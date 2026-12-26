@@ -41,7 +41,7 @@ Topic order in `manifest.json` is the order shown on the site. `file` is the rep
 
 - Use standard Markdown: `##`/`###` headings become the table of contents, tables and lists are supported.
 - Use `$...$` for inline maths and `$$...$$` for display maths (rendered with KaTeX).
-- Put images in `images/<board>/<subject>/` and link them with a repo-root relative path such as `![Ray diagram](images/aqa/physics/ray-diagram.png)`. Relative paths like `../../../../images/aqa/physics/ray-diagram.png` also work. The site rewrites them to jsDelivr URLs.
+- Put images in `images/<board>/<subject>/` and link them with a repo-root relative path such as `![Ray diagram](images/aqa/physics/ray-diagram.png)`. Relative paths like `../../../images/aqa/physics/ray-diagram.png` also work. The site rewrites them to jsDelivr URLs.
 - Raw HTML is escaped by the site, so Markdown is all you need.
 
 ## What is here today
