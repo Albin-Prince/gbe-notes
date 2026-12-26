@@ -61,12 +61,12 @@ OCR Twenty First Century Physics B (J259) and Combined Science B (J260) use a di
 
 ## Caching and updates
 
-The site caches manifests and notes for about 10 minutes in its Cloudflare worker, at the edge and in the browser. jsDelivr can cache files for hours, so every push to `main` runs `.github/workflows/purge-jsdelivr.yml`, which calls the jsDelivr purge API for each changed Markdown, manifest or image file. Changes then appear as soon as the site cache expires.
+The site fetches files through jsDelivr at `@latest` and falls back to raw GitHub at `@main`. `@main` on jsDelivr can serve an old copy of a changed file for up to 12 hours even after a purge, so the site uses `@latest`, which follows HEAD and supports purging. The site caches manifests and notes for about 10 minutes in its Cloudflare worker, at the edge and in the browser. Every push to `main` runs `.github/workflows/purge-jsdelivr.yml`, which calls the jsDelivr purge API for each changed Markdown, manifest or image file on both `@latest` and `@main`. Changes then appear as soon as the site cache expires.
 
 You can also purge a single file by hand:
 
 ```
-https://purge.jsdelivr.net/gh/Albin-Prince/gbe-notes@main/gcse/aqa/physics/4.5.1-forces-and-their-interactions.md
+https://purge.jsdelivr.net/gh/Albin-Prince/gbe-notes@latest/gcse/aqa/physics/4.5.1-forces-and-their-interactions.md
 ```
 
 ## License
