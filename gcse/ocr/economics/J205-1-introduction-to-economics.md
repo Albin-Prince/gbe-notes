@@ -8,84 +8,101 @@
 | This topic | 1. Introduction to Economics |
 | Assessment | Component 01 J205/01 and Component 02 J205/02 (1h30 each, 80 marks, 50% each) |
 | Question styles | Section A 20 multiple-choice questions; Section B three 20-mark case studies (Q21–23) with short answers, calculations, 6-mark analyse and starred 6-mark evaluate parts |
-| Key skill | Define the main economic groups and factors of production, then apply them to the case study |
+| Key skill | Sort any case study into the three groups, name the factor or factors at work and state what the choice costs the decision-maker |
 
-This topic sets up the whole course. It covers the three main economic groups, the four factors of production and the basic economic problem of unlimited wants and scarce resources. It also covers opportunity cost and the choices that households, firms and the government have to make.
+This first topic is the toolkit for the whole course. You learn who makes choices (households, firms, government), what they use (land, labour, capital and enterprise), and why they cannot have everything (scarcity and opportunity cost). Every later case study assumes you can do these three things quickly.
 
 ## 2. What you need to know
 
 ### Core ideas
 
-**The three main economic groups**
+**Who is in the economy: the three main economic groups**
 
-| Group | Role | Examples in a local economy |
+| Group | Short label | What it does in one phrase |
 | --- | --- | --- |
-| Consumers | Buy goods and services; supply labour | A family buying food and paying council tax |
-| Producers | Make goods and provide services; employ workers | A bakery, a hospital, a bus company |
-| Government | Collects taxes, spends on public services, makes rules | A local council running schools and waste collection |
+| Consumers (households) | Buyers | Spend on goods and services and sell their labour |
+| Producers (firms) | Makers and sellers | Bring the factors together to supply goods and services |
+| Government | Rule-maker and big spender | Taxes and borrows, provides public services, sets laws |
 
-- **Producers** combine the factors of production to supply goods (tangible, such as bread) and services (intangible, such as bus travel).
-- **Consumers** want goods and services to satisfy needs and wants. Needs are things people must have to survive, such as food and shelter; wants are things people would like but can live without, such as a new phone.
-- **Government** takes money from households and firms through taxes (for example income tax and VAT). It spends this on public services such as the NHS, schools and roads, and it sets laws and regulations. Government decisions can also affect prices and jobs.
-- All three groups depend on each other. Consumers buy the output of producers and provide the labour they need. Producers pay taxes that fund government spending. Government spending supports consumers and producers.
+- The groups depend on each other in a loop: households earn wages from firms, then spend on what firms sell. Firms collect that spending as revenue, then pay wages, taxes and dividends. Government takes tax from both and spends it back on schools, hospitals and benefits.
+- A household is one unit of consumers even when it has several people in it. A firm is one unit of producers. Forms of government include national government and local councils.
+- Consumers are not only buyers. As workers they supply labour, and as savers they lend money through banks to firms that invest.
 
-**The four factors of production**
+**Needs and wants**
 
-| Factor | Meaning | Reward | Example |
+- A need is something you cannot do without in everyday life: clean water, food, a place to sleep. A want makes life nicer but you can manage without it: takeaway meals, trainers, streaming.
+- The list of wants keeps growing because of advertising, new technology and rising incomes. Resources do not grow in the same way. That gap is the basic economic problem.
+
+**The basic economic problem**
+
+- Scarcity means the factors of production are limited at any one moment: there are only so many hectares, workers, machines and entrepreneurs. Wants are endless. So every person and every country has to choose.
+- Three questions every society must answer: what to produce, how to produce it, and for whom. A school with one budget decides which of those to open: more science labs, or one more teacher? A market economy answers through prices, a planned economy through government decisions, and the UK mixes both (a mixed economy).
+
+**The four factors of production and their rewards**
+
+| Factor | What it is | Reward (the factor income) | Case study clue |
 | --- | --- | --- | --- |
-| Land | Natural resources used in production | Rent | Farmland, oil, water, minerals |
-| Labour | The work done by people | Wages or salaries | A teacher, a delivery driver, a nurse |
-| Capital | Man-made resources used to produce other goods and services | Interest | Machines, tools, delivery vans, a factory building |
-| Enterprise | The idea and risk-taking that organises the other three factors | Profit | A person who sets up a new café |
+| Land | All natural resources: soil, water, oil, minerals, even the sea for fishing | Rent | "a 40-hectare field", "the local reservoir" |
+| Labour | The physical and mental work people do | Wages and salaries | "the firm hires 12 extra staff" |
+| Capital | Man-made aids to production: tools, machines, vehicles, buildings | Interest (as the return on the money invested) | "a new £180,000 oven", "a delivery van" |
+| Enterprise | The decision-making and risk-bearing of the person who starts or runs a business | Profit | "the owner takes out a loan to open a second shop" |
 
-**The basic economic problem and opportunity cost**
+- Money is not one of the four factors. It is only a means of buying them (see the common mistakes table).
+- Capital is the factor students misread most often in case studies. A laptop in a shop office is capital; the bank loan that paid for it is not.
 
-- The **basic economic problem** is that resources are scarce but wants are unlimited. Resources are inputs for production; they are limited in amount, while people's wants are endless. Every choice therefore means giving something up.
-- **Scarcity** applies to the factors of production, not only to money. A country has a fixed amount of land, workers, machines and entrepreneurs at any one time.
-- **Opportunity cost** is the next best alternative that is given up when a choice is made. If a council spends £2 million on new buses instead of a new leisure centre, the opportunity cost is the leisure centre.
-- **Economic choices** are the decisions that consumers, producers and government make because of scarcity. Examples:
-  - Consumers decide how to divide a limited budget between saving, food and entertainment.
-  - Producers decide which goods to make and what to invest in.
-  - Government decides how to split a fixed budget between health, education and defence.
-- Choices are not only about money. Time is also scarce. A student who revises economics for an hour gives up an hour of something else. The opportunity cost is the next best use of that hour.
+**Opportunity cost**
 
-**Governments and the factors of production**
+- Opportunity cost is the next best alternative you give up when a choice is made. It is one option, not a list of everything else you could have done.
+- The cost can be money, time or a physical resource: land used for a new housing estate is not available for a nature reserve; a student who takes a part-time shift instead of revising gives up the revision time.
+- You can express it three ways: in words ("the two all-weather pitches"), in numbers (the £2.1 million they would have cost), or as a factor ("the next-best use of the land").
 
-- Governments can change the amount of factors available. For example, changing the school leaving age raises the supply of labour; a road-building plan adds to capital; planning laws affect what land can be used for.
-- Governments can also change the opportunity cost of choices. A tax on cigarettes makes buying cigarettes more expensive, so a consumer who still buys them gives up more of other goods.
+**Economic choices of each group**
+
+| Who chooses | A real choice | Next best alternative given up |
+| --- | --- | --- |
+| Consumers | Spend the month's wages on a weekend away | The new winter coat not bought |
+| Producers | Spend profit on a second delivery van | The extra delivery driver not hired |
+| Government | Raise the education budget by 5% | The cut in road repairs that paid for it |
+
+**Governments and the factors**
+
+- A government can expand supply-side capacity: fund apprenticeships (labour), part-fund new machinery (capital), or change planning rules so the land can be built on (land).
+- A government can change what a choice costs. A tax on sugary drinks raises the opportunity cost of buying a can: the buyer gives up more of other spending if he or she still buys it.
 
 ### Causes, effects and analysis
 
-| Cause | Effect | Opportunity cost for whom |
+| Decision or event | Linked steps in the reasoning | Which factor or group pays the cost |
 | --- | --- | --- |
-| People's wants increase beyond what resources can provide | More scarcity; prices and queues may rise | Consumers face a smaller choice for the same budget |
-| A firm invests in new machinery (capital) | Output per worker may rise | The firm uses money that could have paid for more workers or been kept as profit |
-| Government raises a tax or cuts a budget | The group paying the tax or losing the spending has less to spend | Taxpayers give up goods they could have bought, or services are reduced |
-| A new factory opens on farmland | More jobs and output in that area | The land is no longer available for farming |
-| Population grows | More labour, but also more people wanting goods and services | Government must spread the same budget across more people |
+| A council freezes its budget while the town's population rises by 3% | Council tax and grants stretch over 3% more residents | Residents give up services the council cannot fund |
+| A packaging firm buys a £200,000 sorting robot | Robot replaces two night-shift jobs; output per remaining worker rises | The two jobs, and the marketing the firm could have paid for from the £200,000 |
+| A farmer turns four hectares from barley to a solar farm | The field now yields electricity instead of grain | The harvest on those hectares, for the farmer and the local mill |
+| A college spends £4 million on engineering workshops | 200 extra engineering places open; the sports hall stays as it is | The long-promised replacement sports hall |
+| The state pension rises by 2.5% while prices rise by 4% | Pensioners' buying power falls by about 1.5% | Pensioners give up goods they could otherwise afford |
 
-**Opportunity cost is about the next best alternative, not every alternative.** It is what a decision-maker would otherwise have chosen.
+- Useful sentence starters for chains: *Because X is limited, Y must do without Z. As a result, ...* Each step must be caused by the step before it.
+- Strong AO3 answers say who bears the cost: consumers, producers or taxpayers. A cost not attached to a group tends to stay in the middle band.
 
 ### Figures and calculations
 
-Opportunity cost questions in a case study often use simple numbers. Show the money or the factor you give up.
+Case-study questions on scarcity and opportunity cost usually sit on budget numbers. Show the sum on its own line, then write the answer in the unit the case study uses.
 
-- Money given up = total budget − money spent on the chosen item
-- Cost per type of factor = total spent on one factor ÷ number of factors bought
-- Percentage of a budget spent on one choice = money spent on that choice ÷ total budget × 100
-- Average reward from a factor = total reward paid out ÷ number of units used
+- Money left after a project = total budget − cost of the project chosen
+- Share of budget taken by one project = cost of that project ÷ total budget × 100
+- Cost of one unit of a factor = total spend on that factor ÷ each separate unit bought
+- Percentage change = (new − old) ÷ old × 100
+- Break-even between two options = (one-off cost of A − one-off cost of B) ÷ (running cost of B per year − running cost of A per year)
 
 ## 3. What the examiner wants
 
-- **AO1 (35%):** give accurate definitions, such as the factors of production and opportunity cost.
-- **AO2 (35%):** apply these terms to the case study. Say which group or factor is affected and quote the data.
-- **AO3 (30%):** build a chain of reasoning, for example from a choice to the next best alternative given up, and weigh the options before a judgement.
+- **AO1 (35%):** know the three groups, the four factors with their rewards, and a one-sentence definition of scarcity and opportunity cost.
+- **AO2 (35%):** attach every term to a named group or factor from the case study. "Grace's Bakery pays the 12 new staff £22,000 each" beats "workers get paid".
+- **AO3 (30%):** form a chain: want → choice → alternative given up → effect on a group.
 - **Command words in J205:**
-  - **Identify** or **state** asks for a fact from the case study. One mark for one point.
-  - **Define** asks for a short, precise meaning, not an example.
-  - **Explain** asks for a reason, added to a point.
-  - **Analyse** asks for linked reasons that lead to an effect.
-  - **Evaluate** (including the starred questions) asks for arguments on both sides and a supported decision.
+  - **Identify / state:** pick out a fact from the case study. One mark per correct point.
+  - **Define:** a precise meaning, no example.
+  - **Explain:** a point plus a reason why, both tied to the case study.
+  - **Analyse:** a chain of at least two steps from cause to effect.
+  - **Evaluate (the starred questions):** arguments from both sides, then a decision backed by a reason.
 
 ## 4. Mark scheme in plain words
 
@@ -99,31 +116,31 @@ Opportunity cost questions in a case study often use simple numbers. Show the mo
 | Analyse (6) | Two or three linked reasons applied to the case study; credit for quoting data |
 | Evaluate (6, starred) | Both sides of the argument, then a judgement that is supported and answered in the context of the case study |
 
-For the 6-mark evaluate, the examiner expects a mini-essay: a reason for one side, a reason for the other, and a clear decision. A one-sided answer usually cannot reach the top mark band.
+The starred evaluate is marked in levels: the top level needs both sides of the case study weighed against each other and a decision that answers the question asked. A conclusion that does not say *which* option wins usually loses the top level.
 
 ## 5. Worked example
 
-**Practice question:** A town council has a fixed budget of £600,000 for young people. It is choosing between a new skatepark for £400,000 or a set of after-school clubs for £350,000. The council can only fund one. Explain the opportunity cost of choosing the skatepark. [3 marks]
+**Practice question:** A town council has £5.4 million for its parks budget this year. It can repair and reopen the lido at a one-off cost of £2.1 million, or spend the same money on two all-weather sports pitches for the town's three secondary schools. It cannot do both. Explain the opportunity cost of reopening the lido. [3 marks]
 
-**Model answer:** If the council builds the skatepark, the next best alternative it gives up is the after-school clubs. The clubs cost £350,000, so the opportunity cost of the skatepark is the after-school clubs it cannot now fund with the same budget. The £250,000 left over could be spent elsewhere, but the clubs are no longer affordable.
+**Model answer:** If the council spends £2.1 million on the lido, the next best alternative it gives up is the two all-weather pitches. It would have had enough money for the pitches, so the pitches are the opportunity cost of the lido. The remaining £3.3 million of the budget was already promised to grass cutting, so the council cannot fund the pitches as well.
 
-**Why it earns marks:** The answer names the next best alternative (the after-school clubs), states the cost it gives up (£350,000) and links the choice to the council's fixed budget.
+**Why it earns marks:** The answer names one next best alternative (the pitches), ties the cost to the council's real budget (£2.1 million of £5.4 million) and says why both options cannot be funded.
 
-### Second practice
+### Second practice (factors of production)
 
-**Question:** The town's population rises by 5% and the number of people of working age rises by 5%, but the amount of land does not change. Explain how this could affect the town's factors of production. [3 marks]
+**Question:** Over three years, a district's working-age population grows by 6% while its area of farmland stays the same. Explain how this could change the factors of production available in the district. [3 marks]
 
-**Model answer:** Labour has increased because there are 5% more workers available, so firms have more labour to employ. Land has not changed, so land is now scarcer compared with labour. This means the town faces a bigger gap between people's wants and the factors available, which raises the opportunity cost of each choice about land.
+**Model answer:** Labour has grown: there are 6% more people who can work, so local firms have a larger pool to hire from. Land has not grown, so there are the same hectares for farming while more people want food and housing. Land is therefore scarcer relative to labour, which lifts the rent of farmland and the opportunity cost of, for example, building on a field.
 
 ## 6. Exam tips
 
-1. **Learn the four factors with their rewards as a set** (land–rent, labour–wages, capital–interest, enterprise–profit). Questions often ask for both the factor and its reward.
-2. **Use the case study's own numbers** when you explain opportunity cost. "The council gives up the £350,000 clubs" earns more than "it gives up something else".
+1. **Learn the four factors with their rewards as a set** (land–rent, labour–wages, capital–interest, enterprise–profit). A question often asks for the factor and its reward together, so learn each pair by heart.
+2. **Use the case study's own numbers** when you explain opportunity cost. "The council gives up the two pitches funded from the £2.1 million" earns more than "it gives up something else".
 3. **Keep opportunity cost to the next best alternative.** Do not list three or four alternatives; the mark scheme looks for the single best foregone option.
 4. **Check whether the question says "consumers", "producers" or "government".** Name the right group from the case study.
 5. **In 6-mark evaluate answers, use both sides of the case study.** Then add a short conclusion that states which option is better and why.
 6. **In multiple choice, watch for the reward in each option.** If the question asks for the reward for capital, interest can be confused with profit, which is the reward for enterprise.
-7. **Answer calculation questions in the case study's units**, for example "£350,000" or "5%".
+7. **Answer calculation questions in the case study's units**, for example "£2.1 million" or "6%".
 
 ## 7. Common mistakes
 
