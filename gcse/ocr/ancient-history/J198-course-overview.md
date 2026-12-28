@@ -170,7 +170,7 @@ Every question in both papers is compulsory except the choice of **one** depth-s
 ## 4. Mark scheme in plain words
 
 - **Q1 and the depth-study factual questions (4 or 5 marks):** point-marked. Each correct fact earns one mark. "Name three…" needs three separate facts. For "Identify two…", give two distinct answers.
-- **Q2 Outline (6 marks):** point-marked. Each developed point earns a mark. The best answers give three or four features, each with a short explanation or example.
+- **Q2 Outline (6 marks):** level-of-response marked (AO1), on levels 1–2, 3–4 and 5–6. The mark scheme rewards accurate, detailed knowledge of several features presented in continuous prose that focuses on the question. The best answers give three or four features, each with a short explanation or example.
 - **Q3 and Q7/12/17 "What can we learn from the source?" (5 or 10 marks):** level-of-response marked. The mark scheme rewards points taken from the source, supported with detail from it, and explained. For 10 marks (Q3), you also add your own knowledge. A typical 10-mark answer needs several points with both source detail and own knowledge.
 - **Q8/13/18 "How accurate…?" (5 marks):** level-of-response marked (AO3). Judge the source against your knowledge: state accurate points, give details from the source as evidence, mention limitations or omissions, and explain why the writer may have presented events in that way.
 - **Q4 and Q9/14/19 second-order concepts (10 or 15 marks):** level-of-response marked with AO1, AO2 and AO3. Q4 (15 marks) is AO1 5, AO2 5, AO3 5. Q9/14/19 (10 marks) is AO1 5, AO2 5. Use the source where Q4 asks for it, and explain cause, consequence, change, continuity, significance or similarity and difference with accurate evidence.
@@ -253,8 +253,8 @@ Overall, the view is partly fair: the kings spent treasure on palaces and devote
   - **J198/01 Greece and Persia** — Section B depth study: From Tyranny to Democracy, 546–483 BC. See [From Tyranny to Democracy, 546–483 BC](J198-from-tyranny-to-democracy.md).
   - **J198/01 Greece and Persia** — Section C depth study: Athens in the Age of Pericles, 462–429 BC. See [Athens in the Age of Pericles, 462–429 BC](J198-athens-age-of-pericles.md).
   - **J198/01 Greece and Persia** — Section D depth study: Alexander the Great, 356–323 BC. See [Alexander the Great, 356–323 BC](J198-alexander-the-great.md).
-  - **J198/02 Rome and its neighbours** — Section A compulsory longer period study: The foundations of Rome: from kingship to republic, 753–440 BC. See [The Foundations of Rome: From Kingship to Republic, 753–440 BC](J198-foundations-of-rome.md).
+  - **J198/02 Rome and its neighbours** — Section A compulsory longer period study: The foundations of Rome: from kingship to republic, 753–440 BC. See [The foundations of Rome: from kingship to republic, 753–440 BC](J198-foundations-of-rome.md).
   - **J198/02 Rome and its neighbours** — Section B depth study: Hannibal and the Second Punic War, 218–201 BC. See [Hannibal and the Second Punic War, 218–201 BC](J198-hannibal-second-punic-war.md).
   - **J198/02 Rome and its neighbours** — Section C depth study: Cleopatra: Rome and Egypt, 69–30 BC. See [Cleopatra: Rome and Egypt, 69–30 BC](J198-cleopatra-rome-and-egypt.md).
-  - **J198/02 Rome and its neighbours** — Section D depth study: Britannia: from conquest to province, AD 43–c.84. See [Britannia: From Conquest to Province, AD 43–c.84](J198-britannia.md).
+  - **J198/02 Rome and its neighbours** — Section D depth study: Britannia: from conquest to province, AD 43–c.84. See [Britannia: from conquest to province, AD 43–c.84](J198-britannia.md).
   - **Assessment objectives, source skills and exam technique across both papers.** See [Ancient Sources, Second-Order Concepts and Exam Skills](J198-ancient-sources-and-exam-skills.md).

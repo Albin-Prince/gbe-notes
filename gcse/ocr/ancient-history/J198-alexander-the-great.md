@@ -221,7 +221,7 @@ In conclusion, I partly agree with the statement. Personal courage was one of Al
   - **Other Greek depth studies (J198/01)** — [From Tyranny to Democracy, 546–483 BC](J198-from-tyranny-to-democracy.md) (Section B); [Athens in the Age of Pericles, 462–429 BC](J198-athens-age-of-pericles.md) (Section C).
   - **Compulsory J198/01 Section A** — period study: [The Persian Empire, 559–465 BC](J198-persian-empire.md).
   - **J198/02 Rome and its neighbours, Sections B–D** — choose one depth study: [Hannibal and the Second Punic War, 218–201 BC](J198-hannibal-second-punic-war.md) (Section B), [Cleopatra: Rome and Egypt, 69–30 BC](J198-cleopatra-rome-and-egypt.md) (Section C), [Britannia: from conquest to province, AD 43–c.84](J198-britannia.md) (Section D). All three are set for June 2026 and June 2027.
-  - **Compulsory J198/02 Section A** — longer period study: [The Foundations of Rome: From Kingship to Republic, 753–440 BC](J198-foundations-of-rome.md).
+  - **Compulsory J198/02 Section A** — longer period study: [The foundations of Rome: from kingship to republic, 753–440 BC](J198-foundations-of-rome.md).
   - **Course and skills notes** — [Course Overview and Assessment](J198-course-overview.md) and [Ancient Sources, Second-Order Concepts and Exam Skills](J198-ancient-sources-and-exam-skills.md).
 
 These notes cover the whole Alexander the Great, 356–323 BC option for J198/01 Section D, together with the period study and exam-skills notes.

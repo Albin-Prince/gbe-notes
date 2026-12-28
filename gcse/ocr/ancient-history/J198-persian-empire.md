@@ -163,12 +163,12 @@ OCR organises the period study around three themes. They are useful hooks for es
 ## 4. Mark scheme in plain words
 
 - **Q1 (4 marks, AO1):** point-marked. One mark for each correct fact: a name, date, place or short statement. Give exactly the number of facts asked for.
-- **Q2 (6 marks, AO1):** point-marked. Six accurate points, or fewer points developed with explanation. Write in continuous prose in sentences, not bullet points or a list.
+- **Q2 (6 marks, AO1):** level-of-response marked on levels 1–2, 3–4 and 5–6. The mark scheme rewards accurate, detailed knowledge of several features presented as a continuous prose account that focuses on the question. Write in sentences, not bullet points or a list.
 - **Q3 (10 marks, AO1 5 + AO3 5):** level-of-response, marked on how well you use the passage and your own knowledge to answer the question about features or characteristics. Levels run from 1 (isolated, limited) to 5 (detailed, accurate and well developed). Top answers give several accurate points from the passage, add accurate own knowledge and explain how they answer the question. Do not evaluate reliability or provenance here.
 - **Q4 (15 marks, AO1 5 + AO2 5 + AO3 5):** level-of-response on a second-order concept (change, continuity, cause, consequence, significance, similarity or difference). Top answers use details from the passage, add accurate own knowledge, and explain the concept with reasons, consequences or comparisons to reach a judgement.
 - **Q5 (25 marks: AO1 10 + AO2 10 + SPaG 5):** level-of-response on the essay. Level descriptors reward thorough, accurate knowledge (AO1) and clear, sustained analysis and substantiated judgement (AO2). A top-level answer has a focused argument, well-chosen evidence from across the period, explains why the evidence supports the view, and reaches a clear conclusion. SPaG is marked separately out of 5.
 - **General rule for levels:** the examiner matches the whole answer to the "best fit" level, so a clear answer with several developed points and a judgement scores higher than a list of facts or a story.
-- **AO shares:** AO1 45% of the GCSE, AO2 25%, AO3 30%. In Section A, AO3 is assessed only in Q3, Q4 and Q5.
+- **AO shares:** AO1 45% of the GCSE, AO2 25%, AO3 30%. In Section A, AO3 is assessed only in Q3 and Q4.
 
 ## 5. Worked example
 
@@ -242,7 +242,7 @@ In conclusion, I agree only partly with the statement. Poor command decisions by
   - **J198/01 Greece and Persia, Section A** — compulsory period study: **The Persian Empire, 559–465 BC**, 60 marks including 5 SPaG, 27.5% of the GCSE; examined Friday 14 May 2027, afternoon (1.30 pm), 2 hours (whole paper). Content: all four time spans in this note; no prescribed sources.
   - **J198/01 Greece and Persia, Sections B–D** — choose one depth study: [From Tyranny to Democracy, 546–483 BC](J198-from-tyranny-to-democracy.md) (Section B), [Athens in the Age of Pericles, 462–429 BC](J198-athens-age-of-pericles.md) (Section C), [Alexander the Great, 356–323 BC](J198-alexander-the-great.md) (Section D). All three are set for June 2026 and June 2027.
   - **J198/02 Rome and its neighbours, Sections B–D** — choose one depth study: [Hannibal and the Second Punic War, 218–201 BC](J198-hannibal-second-punic-war.md) (Section B), [Cleopatra: Rome and Egypt, 69–30 BC](J198-cleopatra-rome-and-egypt.md) (Section C), [Britannia: from conquest to province, AD 43–c.84](J198-britannia.md) (Section D). All three are set for June 2026 and June 2027.
-  - **Compulsory J198/02 Section A** — longer period study: [The Foundations of Rome: From Kingship to Republic, 753–440 BC](J198-foundations-of-rome.md).
+  - **Compulsory J198/02 Section A** — longer period study: [The foundations of Rome: from kingship to republic, 753–440 BC](J198-foundations-of-rome.md).
   - **Course and skills notes** — [Course Overview and Assessment](J198-course-overview.md) and [Ancient Sources, Second-Order Concepts and Exam Skills](J198-ancient-sources-and-exam-skills.md).
 
 These notes cover the whole compulsory period study for J198/01 Section A, together with the course overview and exam-skills notes.

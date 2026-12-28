@@ -176,7 +176,7 @@ In **204 BC** Scipio landed near **Utica** in Africa. He failed to take Utica by
   - a sustained, logical argument that answers the exact question, with analysis and substantiated judgement (AO2);
   - use, analysis and evaluation of the **ancient sources studied**, including how their nature or origin affects their value (AO3).
 - **Best-fit marking:** the examiner matches the whole answer to the level descriptor that fits best. A clear, well-supported answer with a line of argument beats a list of facts.
-- **AO shares across the paper:** AO1 45%, AO2 25%, AO3 30% of the GCSE. In Section B, AO3 is assessed in Q7, Q8 and Q10, so source work is vital. SPaG is **not** assessed in the depth study section: the 5 SPaG marks are in Q5 of Section A only.
+- **AO shares across the course:** AO1 45%, AO2 25%, AO3 30% of the GCSE. In Section B, AO3 is assessed in Q7, Q8 and Q10, so source work is vital. SPaG is **not** assessed in the depth study section: the 5 SPaG marks are in Q5 of Section A only.
 
 ## 5. Worked example
 
@@ -247,8 +247,8 @@ In conclusion, I agree only partly. Hannibal's failure to march on Rome after Ca
 
 - **OCR GCSE Ancient History J198 — specification Version 2.0 (November 2025)**, QAN 603/0664/6, first assessment 2019.
   - **J198/02 Rome and its neighbours, Section B** — depth study option: **Hannibal and the Second Punic War, 218–201 BC**, 45 marks, 22.5% of the GCSE; examined Monday 24 May 2027, afternoon (1.30 pm), 2 hours (whole paper). Content: all four areas in this note; prescribed sources in Appendix 5g.
-  - **J198/02 Rome and its neighbours, Section A** — compulsory longer period study: [The Foundations of Rome: From Kingship to Republic, 753–440 BC](J198-foundations-of-rome.md).
-  - **J198/02 Rome and its neighbours, Sections C–D** — the other depth study options: [Cleopatra: Rome and Egypt, 69–30 BC](J198-cleopatra-rome-and-egypt.md) (Section C), [Britannia: From Conquest to Province, AD 43–c.84](J198-britannia.md) (Section D). All three Roman depth studies are set for June 2026 and June 2027.
+  - **J198/02 Rome and its neighbours, Section A** — compulsory longer period study: [The foundations of Rome: from kingship to republic, 753–440 BC](J198-foundations-of-rome.md).
+  - **J198/02 Rome and its neighbours, Sections C–D** — the other depth study options: [Cleopatra: Rome and Egypt, 69–30 BC](J198-cleopatra-rome-and-egypt.md) (Section C), [Britannia: from conquest to province, AD 43–c.84](J198-britannia.md) (Section D). All three Roman depth studies are set for June 2026 and June 2027.
   - **J198/01 Greece and Persia** — compulsory period study [The Persian Empire, 559–465 BC](J198-persian-empire.md) (Section A) and depth studies [From Tyranny to Democracy, 546–483 BC](J198-from-tyranny-to-democracy.md) (Section B), [Athens in the Age of Pericles, 462–429 BC](J198-athens-age-of-pericles.md) (Section C) and [Alexander the Great, 356–323 BC](J198-alexander-the-great.md) (Section D).
   - **Course and skills notes** — [Course Overview and Assessment](J198-course-overview.md) and [Ancient Sources, Second-Order Concepts and Exam Skills](J198-ancient-sources-and-exam-skills.md).
 

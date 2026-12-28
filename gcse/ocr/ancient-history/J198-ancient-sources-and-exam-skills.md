@@ -50,7 +50,7 @@ Section B is Q6–10, Section C is Q11–15 and Section D is Q16–20. You answe
 
 **Section A (period study) uses one unseen source.** Passage A is printed on the question paper. Q3 asks what you can learn about the period, event or individual from Passage A and your own knowledge. Q4 takes the same passage and asks you to explain a second-order concept. The specification says you are expected to use details from the passage together with your own knowledge, and that there is **no expectation to evaluate reliability or provenance** in these two questions. There are no prescribed sources for the Persian Empire or Foundations of Rome period studies, so the passage will always be new to you.
 
-**Depth-study source questions use the prescribed sources and unseen sources.** OCR publishes a Prescribed Source Booklet for each of the six depth studies (specification Appendix 5d–5i). The exam may print an extract from those sources, or an unseen source such as an inscription, coin or archaeological object. Q7/12/17 and Q8/13/18 are assessed on AO3 only, so every mark comes from what you can do with the source and its context. Q10/15/20 is synoptic: it rewards knowledge of the sources you have studied, an analysis and evaluation of how they portray events and how that portrayal relates to the context in which they were written or produced, and your own knowledge.
+**Depth-study source questions use the prescribed sources.** OCR publishes a Prescribed Source Booklet for each of the six depth studies (specification Appendix 5d–5i). The exam prints an extract from those sources, or reproduces a prescribed inscription, coin or archaeological object. Q7/12/17 and Q8/13/18 are assessed on AO3 only, so every mark comes from what you can do with the source and its context. Q10/15/20 is synoptic: it rewards knowledge of the sources you have studied, an analysis and evaluation of how they portray events and how that portrayal relates to the context in which they were written or produced, and your own knowledge.
 
 ### Source-analysis method: the five steps
 
@@ -230,7 +230,7 @@ The passage tells us that Cleopatra staged her first meeting with Antony as a sp
 | AO2 | Analyse and explain historical events and periods to arrive at substantiated judgements |
 | AO3 | Use, analyse and evaluate ancient sources in their historical context to make judgements and conclusions |
 | SPaG | Spelling, punctuation and grammar: 5 marks in Q5 of each paper, in addition to the AO marks |
-| Unseen source | A source not studied in advance, such as Passage A in Section A or a source printed in a depth-study paper |
+| Unseen source | A source not studied in advance, such as Passage A in Section A of each paper; the depth studies use the prescribed sources instead |
 | Prescribed source | A source listed in specification Appendix 5d–5i that students must study for their depth study; OCR publishes a Prescribed Source Booklet for each option |
 | Provenance | Information about where, when, by whom and for what purpose a source was created |
 | Context | The historical circumstances in which a source was created, and the conventions of its author or maker |
@@ -251,9 +251,9 @@ The passage tells us that Cleopatra staged her first meeting with Antony as a sp
     - Section C depth study: [Athens in the Age of Pericles, 462–429 BC](J198-athens-age-of-pericles.md)
     - Section D depth study: [Alexander the Great, 356–323 BC](J198-alexander-the-great.md)
   - **J198/02 Rome and its neighbours (24 May 2027, PM, 2 hours, 105 marks, 50%)**
-    - Section A period study: [The Foundations of Rome: From Kingship to Republic, 753–440 BC](J198-foundations-of-rome.md)
+    - Section A period study: [The foundations of Rome: from kingship to republic, 753–440 BC](J198-foundations-of-rome.md)
     - Section B depth study: [Hannibal and the Second Punic War, 218–201 BC](J198-hannibal-second-punic-war.md)
     - Section C depth study: [Cleopatra: Rome and Egypt, 69–30 BC](J198-cleopatra-rome-and-egypt.md)
-    - Section D depth study: [Britannia: From Conquest to Province, AD 43–c.84](J198-britannia.md)
+    - Section D depth study: [Britannia: from conquest to province, AD 43–c.84](J198-britannia.md)
 
 Key specification sections: 2b/2c content; 3a question types, marks and AOs; 3f entry and options; Appendices 5d–5i prescribed sources. All three depth studies in each paper are set for June 2026 and June 2027.

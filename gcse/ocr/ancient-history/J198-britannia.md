@@ -1,4 +1,4 @@
-**Specification:** OCR GCSE Ancient History J198 · **Topic:** Britannia: From Conquest to Province, AD 43–c.84
+**Specification:** OCR GCSE Ancient History J198 · **Topic:** Britannia: from conquest to province, AD 43–c.84
 
 ## 1. At a glance
 
@@ -251,7 +251,7 @@ In conclusion, Roman rule brought genuine long-term benefits, such as towns, roa
 
 - **OCR GCSE Ancient History J198 — specification Version 2.0 (November 2025)**, Section 2c and Appendix 5i:
   - **J198/02 Rome and its neighbours, Section D: Britannia: from conquest to province, AD 43–c.84** — one of the three Roman depth studies, set for June 2026 and June 2027. This note covers all four spec areas: Claudius' invasion; the governors' policies; cooperation and the effects of Roman rule; resistance after the invasion.
-  - **J198/02 Section A (compulsory): The foundations of Rome: from kingship to republic, 753–440 BC** — see [The Foundations of Rome: From Kingship to Republic, 753–440 BC](J198-foundations-of-rome.md).
+  - **J198/02 Section A (compulsory): The foundations of Rome: from kingship to republic, 753–440 BC** — see [The foundations of Rome: from kingship to republic, 753–440 BC](J198-foundations-of-rome.md).
   - **Other Roman depth studies:** [Hannibal and the Second Punic War, 218–201 BC](J198-hannibal-second-punic-war.md) (Section B) and [Cleopatra: Rome and Egypt, 69–30 BC](J198-cleopatra-rome-and-egypt.md) (Section C).
   - **Course and skills notes:** [Course Overview and Assessment](J198-course-overview.md) and [Ancient Sources, Second-Order Concepts and Exam Skills](J198-ancient-sources-and-exam-skills.md).
   - **J198/01 Greece and Persia:** [The Persian Empire, 559–465 BC](J198-persian-empire.md) (Section A); Greek depth studies: [From Tyranny to Democracy, 546–483 BC](J198-from-tyranny-to-democracy.md) (Section B), [Athens in the Age of Pericles, 462–429 BC](J198-athens-age-of-pericles.md) (Section C) and [Alexander the Great, 356–323 BC](J198-alexander-the-great.md) (Section D).

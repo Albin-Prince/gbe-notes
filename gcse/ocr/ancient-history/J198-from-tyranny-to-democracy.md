@@ -244,7 +244,7 @@ In conclusion, Cleisthenes did not create Athenian democracy on his own: the fal
   - **Same paper, Section A (compulsory):** [The Persian Empire, 559–465 BC](J198-persian-empire.md).
   - **Other Greek depth-study options on J198/01 (all set for June 2026 and June 2027):** [Athens in the Age of Pericles, 462–429 BC](J198-athens-age-of-pericles.md) (Section C); [Alexander the Great, 356–323 BC](J198-alexander-the-great.md) (Section D).
   - **Roman depth-study options on J198/02 (all set for June 2026 and June 2027):** [Hannibal and the Second Punic War, 218–201 BC](J198-hannibal-second-punic-war.md) (Section B); [Cleopatra: Rome and Egypt, 69–30 BC](J198-cleopatra-rome-and-egypt.md) (Section C); [Britannia: from conquest to province, AD 43–c.84](J198-britannia.md) (Section D).
-  - **Compulsory J198/02 Section A:** [The Foundations of Rome: From Kingship to Republic, 753–440 BC](J198-foundations-of-rome.md).
+  - **Compulsory J198/02 Section A:** [The foundations of Rome: from kingship to republic, 753–440 BC](J198-foundations-of-rome.md).
   - **Course and skills notes:** [Course Overview and Assessment](J198-course-overview.md) and [Ancient Sources, Second-Order Concepts and Exam Skills](J198-ancient-sources-and-exam-skills.md).
 
 These notes cover the whole From Tyranny to Democracy, 546–483 BC depth study for J198/01 Section B. Learn the prescribed sources as well as the narrative content.

@@ -213,8 +213,8 @@ In conclusion, I agree only to a limited extent. Cleopatra relied on Roman suppo
 
 - **OCR GCSE Ancient History J198 — specification Version 2.0 (November 2025)**, QAN 603/0664/6, first assessment 2019.
   - **J198/02 Rome and its neighbours, Section C** — depth study: **Cleopatra: Rome and Egypt, 69–30 BC**, 45 marks, 22.5% of the GCSE; examined Monday 24 May 2027, afternoon (1.30 pm), 2 hours (whole paper). Content: all four areas in this note; prescribed sources in Appendix 5h.
-  - **J198/02 Section A** — compulsory longer period study: [The Foundations of Rome: From Kingship to Republic, 753–440 BC](J198-foundations-of-rome.md).
-  - **Other Roman depth studies (all set for June 2026 and June 2027):** [Hannibal and the Second Punic War, 218–201 BC](J198-hannibal-second-punic-war.md) (Section B) and [Britannia: From Conquest to Province, AD 43–c.84](J198-britannia.md) (Section D).
+  - **J198/02 Section A** — compulsory longer period study: [The foundations of Rome: from kingship to republic, 753–440 BC](J198-foundations-of-rome.md).
+  - **Other Roman depth studies (all set for June 2026 and June 2027):** [Hannibal and the Second Punic War, 218–201 BC](J198-hannibal-second-punic-war.md) (Section B) and [Britannia: from conquest to province, AD 43–c.84](J198-britannia.md) (Section D).
   - **J198/01 Greece and Persia** — compulsory period study: [The Persian Empire, 559–465 BC](J198-persian-empire.md); depth studies: [From Tyranny to Democracy, 546–483 BC](J198-from-tyranny-to-democracy.md), [Athens in the Age of Pericles, 462–429 BC](J198-athens-age-of-pericles.md) and [Alexander the Great, 356–323 BC](J198-alexander-the-great.md).
   - **Course and skills notes:** [Course Overview and Assessment](J198-course-overview.md) and [Ancient Sources, Second-Order Concepts and Exam Skills](J198-ancient-sources-and-exam-skills.md).
 
