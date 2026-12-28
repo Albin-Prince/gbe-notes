@@ -1,4 +1,4 @@
-**Specification:** OCR GCSE Classical Civilisation J199 · **Topic:** J199/12 Women in the Ancient World
+**Specification:** OCR GCSE Classical Civilisation J199 · **Topic:** Women in the Ancient World (J199/12)
 
 ## 1. At a glance
 
@@ -7,22 +7,22 @@
 | Component | J199/12 Women in the Ancient World: Thematic Study, Component Group 1 (one of J199/11 or J199/12) |
 | Assessment | 1 hour 30 minutes · 90 marks · 50% of the GCSE · three sections of 30 marks: Section A Greece, Section B Rome, Section C Greece and Rome |
 | Assessment objectives | AO1 32.2% + AO2 17.8% of the GCSE; AO1 knowledge and context, AO2 analysis, interpretation and evaluation |
-| Question types | Short source and recall questions (1–3 marks), one 8-mark detailed response in Section A and one in Section B (AO1 4 + AO2 4), two 6-mark source comparison questions and one 15-mark essay from a choice of two in Section C (AO1 5 + AO2 10) |
-| Prescribed sources | 13 literary sources and 9 visual/material sources, fixed in specification Version 2.0 (February 2026) |
-| Exam date | Tuesday 19 May 2027, afternoon (J199/12, 1 hour 30 minutes) |
+| Question types | Short source and recall questions (1–3 marks), one 8-mark detailed response in Section A and one in Section B (AO1 4 + AO2 4), short source-comparison questions (3 and 6 marks in June 2025) and one 15-mark essay from a choice of two in Section C (AO1 5 + AO2 10) |
+| Prescribed sources | 12 prescribed literary sources and 9 visual/material sources, fixed in specification Version 2.0 (February 2026) |
+| Exam date | Wednesday 19 May 2027, afternoon (J199/12, 1 hour 30 minutes) |
 | Key skill | Compare the lives, status and portrayal of women in Greece (Athens and Sparta) and Rome, using literary and visual evidence as sources with limits |
 
 This paper is a comparative study of women in Greece and Rome. It asks you to know what women did, how ancient writers and artists presented them, and what those sources show about ancient ideas of gender, virtue, reputation and power. You must use both literary and visual/material sources as evidence, not just retell stories.
 
 ## 2. What you need to know
 
-**Current year check (2026/2027):** This note follows OCR GCSE Classical Civilisation J199 specification **Version 2.0 (February 2026)**. The specification content did not change in Version 2.0 (the update was brand and cover changes only). It is current for the **June 2027** examination. The topics and the **13 prescribed literary sources and 9 prescribed visual/material sources listed by OCR for J199/12** are the ones examined for 2027 and 2028; there is no separate annual set-text change. Unseen sources can also appear in the Thematic Study paper.
+**Current year check (2026/2027):** This note follows OCR GCSE Classical Civilisation J199 specification **Version 2.0 (February 2026)**. The specification content did not change in Version 2.0 (the update was brand and cover changes only). It is current for the **June 2027** examination. The topics and the **12 prescribed literary sources and 9 prescribed visual/material sources listed by OCR for J199/12** are the ones examined for 2027 and 2028; there is no separate annual set-text change. Unseen sources can also appear in the Thematic Study paper.
 
 ### The paper structure (June 2025 model)
 
 - **Section A (Greece, Q1–13, 30 marks):** short questions on Greek sources and topics, ending with an **8-mark** "How far do you agree…?" question using a source as a starting point plus your own knowledge.
 - **Section B (Rome, Q14–24, 30 marks):** the same pattern for Rome, ending with an **8-mark** question.
-- **Section C (Greece and Rome, Q25–29, 30 marks):** two source-comparison questions of 6 marks each (one literary and one visual/material source, one Greek and one Roman), then **one 15-mark essay from a choice of two** asking you to compare Greece and Rome using any suitable sources you have studied.
+- **Section C (Greece and Rome, Q25–29, 30 marks):** short source-comparison questions (3 marks, then two 6-mark questions in June 2025; one literary and one visual/material source, one Greek and one Roman), then **one 15-mark essay from a choice of two** asking you to compare Greece and Rome using any suitable sources you have studied.
 
 ### Women of legend
 

@@ -7,7 +7,7 @@
 | Component | J199/22 Roman City Life: Literature and Culture, optional (one of J199/21, J199/22, J199/23) |
 | Assessment | 1 hour 30 minutes, 90 marks, 50% of the GCSE, externally assessed |
 | Paper structure | Section A Culture (45 marks) and Section B Literature (45 marks) |
-| June 2025 model | Section A: Questions 1–8 short/source answers, then answer Question 9 or 10 (15-mark essay). Section B: Questions 11–18 short/source answers, then answer Question 19 or 20 (15-mark essay) |
+| June 2025 model | Section A: Questions 1–8 short/source answers including the 8-mark response at Q8, then answer Question 9 or 10 (15-mark essay). Section B: Questions 11–18 short/source answers including the 8-mark response at Q18, then answer Question 19 or 20 (15-mark essay) |
 | Question types | Point-marked short answers (1–6 marks), one 8-mark detailed response in each section (AO1 4 + AO2 4), one 15-mark essay in each section (AO1 5 + AO2 10) |
 | Assessment objectives | AO1 27.8% + AO2 22.2% of the GCSE (AO1 60%, AO2 40% overall) |
 | Prescribed visual/material sources | House of Menander, House of Octavius Quartio, Tomb of Naevoleia Tyche (with inscription), the large theatre (Pompeii); six inscriptions from Cooley (F14, F15, D80, D51, H45, D16); House of the Wooden Partition and Central Baths (Herculaneum); Insula of Diana (Ostia); Colosseum and Circus Maximus (Rome) |

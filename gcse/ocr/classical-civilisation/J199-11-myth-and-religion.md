@@ -9,7 +9,7 @@
 | Paper | 1 hour 30 minutes; 90 marks; 50% of the GCSE; externally assessed; no coursework |
 | Sections | Section A: Greece (30 marks) · Section B: Rome (30 marks) · Section C: Greece and Rome (30 marks) |
 | Topics | The gods · Heracles/Hercules · Religion and the city: temples · Myth and the city: foundation stories · Festivals · Myth and symbols of power · Death and burial · Journeying to the underworld |
-| Prescribed sources | 12 prescribed literary passages and 8 prescribed visual/material sources (listed in section 2); unseen sources can also appear |
+| Prescribed sources | 7 prescribed literary texts/passages and 8 prescribed visual/material sources (listed in section 2); unseen sources can also appear |
 | Assessment objectives | AO1 60% and AO2 40% overall; this component contributes AO1 32.2% and AO2 17.8% of the GCSE |
 | Exam date (June 2027) | 19 May 2027, afternoon |
 
@@ -175,7 +175,7 @@ The 8-mark and 15-mark grids use a **best-fit** approach: examiners weigh the wh
 
 ## 6. Exam tips
 
-1. **Make a source sheet for all 20 prescribed sources.** For each one: what it is, date/maker, original location, what it shows or says, what it proves, and at least two limitations.
+1. **Make a source sheet for all 15 prescribed sources.** For each one: what it is, date/maker, original location, what it shows or says, what it proves, and at least two limitations.
 2. **Make a festival grid.** Name, Greek/Roman, date, deity, officials, participants, programme, purpose. Keep Lupercalia, Saturnalia, Parentalia and Lemuria separate.
 3. **Read the question twice and underline the key words.** Match your answer to the exact command word and any bolded words (for example "first day", "problems", "how the gods were affected").
 4. **For the 8-mark question, argue both ways.** Start from the source, give specific details from it, add two or three pieces of your own knowledge, and finish with a clear judgement.
@@ -234,7 +234,7 @@ The 8-mark and 15-mark grids use a **best-fit** approach: examiners weigh the wh
 
 ## 9. Specification links
 
-- **OCR GCSE Classical Civilisation J199/11 Myth and Religion**, specification Version 2.0 (February 2026), current for June 2027. **The eight topics and the 12 prescribed literary passages and 8 prescribed visual/material sources named at the top of this note are the current prescribed material for the 2027 examination.**
+- **OCR GCSE Classical Civilisation J199/11 Myth and Religion**, specification Version 2.0 (February 2026), current for June 2027. **The eight topics and the 7 prescribed literary texts/passages and 8 prescribed visual/material sources named at the top of this note are the current prescribed material for the 2027 examination.**
 - **AO1 (60% overall; 32.2% of the GCSE from this component):** knowledge and understanding of Greek and Roman literature and visual/material culture, how sources reflect their cultural contexts, and possible interpretations by different audiences.
 - **AO2 (40% overall; 17.8% of the GCSE from this component):** analyse, interpret and evaluate literature and visual/material culture, using evidence and producing coherent and reasoned arguments.
 - **Paper structure:** Section A Greece (30 marks), Section B Rome (30 marks), Section C Greece and Rome (30 marks, including a comparison of one Greek and one Roman source); short answers, an 8-mark detailed response (AO1 4 + AO2 4) and a choice of 15-mark extended responses (AO1 5 + AO2 10). From June 2027 the essay instructions are printed directly below each 15-mark question, and 8-mark questions use one source from the insert plus own knowledge.

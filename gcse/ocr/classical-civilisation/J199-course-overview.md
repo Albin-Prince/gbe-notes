@@ -91,7 +91,7 @@ The Thematic Study components carry 32.2% AO1 and 17.8% AO2 of the whole GCSE. T
 
 ### Grade boundaries
 
-Overall qualification grade boundaries for J199, out of 180 (the two 90-mark papers added together):
+Overall qualification grade boundaries for J199, out of 180 (the two 90-mark papers added together). OCR publishes a separate overall boundary for each entry option (A–F). The table below is **Option A (J199/11 + J199/21)**, which is the single overall J199 row stored in the site's boundary data; other options differ, so use the June 2026 option table after it if you sit a different combination.
 
 | Series | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -103,6 +103,17 @@ Overall qualification grade boundaries for J199, out of 180 (the two 90-mark pap
 | June 2026 | 148 | 137 | 126 | 113 | 100 | 87 | 64 | 42 | 20 |
 
 There are no June 2020 or June 2021 series (exams were cancelled). Boundaries change each year with the difficulty of the paper, so they are a guide, not a target for a particular year.
+
+June 2026 overall grade boundaries for all six entry options, out of 180:
+
+| Option and components | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| J199 A: 11 + 21 | 148 | 137 | 126 | 113 | 100 | 87 | 64 | 42 | 20 |
+| J199 B: 11 + 22 | 149 | 138 | 127 | 114 | 102 | 90 | 66 | 43 | 20 |
+| J199 C: 11 + 23 | 149 | 138 | 127 | 113 | 99 | 85 | 63 | 41 | 20 |
+| J199 D: 12 + 21 | 138 | 127 | 116 | 103 | 91 | 79 | 58 | 38 | 18 |
+| J199 E: 12 + 22 | 139 | 128 | 117 | 105 | 93 | 82 | 60 | 39 | 18 |
+| J199 F: 12 + 23 | 139 | 128 | 117 | 103 | 90 | 77 | 57 | 37 | 18 |
 
 June 2026 component grade boundaries, each out of 90:
 
