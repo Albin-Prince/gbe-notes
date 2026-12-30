@@ -1,19 +1,175 @@
-**Specification:** AQA GCSE Chemistry 8462 4.7.3.3 Amino acids (Combined Science: Trilogy 8464 covers the common content) · **Tier:** Separate Chemistry only (Higher tier)
+**Specification:** AQA GCSE Chemistry 4.7.3.3 · **Sub-point:** Amino acids · **Tier:** Separate Chemistry only (Higher tier)
 
-This note covers Amino acids in Organic chemistry for AQA GCSE Chemistry 8462 and Combined Science: Trilogy 8464.
+## What you need to know
 
-## Key facts
+**Amino acids** are small molecules that contain **two different functional groups** in the same molecule: an **amine** group, $-\text{NH}_2$, and a **carboxylic acid** group, $-\text{COOH}$. Because each amino acid has one of each group, amino acids can join together in a chain to make **polypeptides** and **proteins**.
 
-**Condensation polymerisation (Higher tier only):** two different monomers, each with two functional groups, join together. Each bond formed releases a small molecule, usually water.
+This sub-point is **Separate Chemistry only** and is **Higher tier** content. It is not assessed in Combined Science: Trilogy and not on Foundation tier Separate Chemistry papers.
 
-**Amino acids (Higher tier only):** an amino acid has two functional groups: an amine group $-\text{NH}_2$ and a carboxylic acid group $-\text{COOH}$. Amino acids join together by condensation polymerisation to form **polypeptides**, which fold into **proteins**. The bond between amino acids is a peptide bond. Proteins are natural polymers used for structure (muscle, hair) and as enzymes.
+### The structure of an amino acid
 
-**Natural polymers:** starch and cellulose are made from glucose monomers; proteins are made from amino acids; DNA is made from nucleotides. These are all condensation polymers.
+Every amino acid has the same basic skeleton. A central carbon atom is bonded to:
 
-## Exam tip
+- an amine group, $-\text{NH}_2$;
+- a carboxylic acid group, $-\text{COOH}$;
+- a hydrogen atom, $-\text{H}$;
+- an **R group** (also called a side chain), which is different for each amino acid.
 
-Exam tip: use the correct terms (amino and acids) and link each cause to its effect when explaining amino acids.
+$$\text{H}_2\text{N}-\text{CH}(\text{R})-\text{COOH}$$
 
-## Specification link
+The simplest amino acid is **glycine**, where the R group is just a hydrogen atom: $\text{H}_2\text{N}-\text{CH}_2-\text{COOH}$.
 
-[AQA GCSE Chemistry specification](https://www.aqa.org.uk/subjects/chemistry/gcse/chemistry-8462/specification)
+There are about 20 different amino acids commonly found in proteins. They all have the same amine and carboxylic acid groups; it is the R group that makes each one different.
+
+### Two functional groups means two reactions
+
+| Group | Name | Reacts with | Typical reaction |
+| --- | --- | --- | --- |
+| $-\text{NH}_2$ | Amine group | Acids | Forms a salt (amide/ammonium salt) |
+| $-\text{COOH}$ | Carboxylic acid group | Bases and alkalis | Neutralisation to form a salt and water |
+
+Because amino acids have both an acidic group and a basic group, they can react with **acids** and with **alkalis**. You may be asked to name the two functional groups or to state that amino acids can behave as both an acid and a base.
+
+### Joining amino acids: condensation polymerisation
+
+When two amino acids react:
+
+1. The $-\text{COOH}$ group of one amino acid reacts with the $-\text{NH}_2$ group of the next amino acid.
+2. An **amide linkage** (called a **peptide bond** in biology), $-\text{CONH}-$, forms between the two molecules.
+3. A molecule of **water** is eliminated: an $-\text{OH}$ from the carboxylic acid and an $-\text{H}$ from the amine group leave as $\text{H}_2\text{O}$.
+
+Two amino acids joined this way make a **dipeptide**.
+
+$$ \text{H}_2\text{N}-\text{CH}(\text{R}_1)-\text{COOH} + \text{H}_2\text{N}-\text{CH}(\text{R}_2)-\text{COOH} \rightarrow \text{H}_2\text{N}-\text{CH}(\text{R}_1)-\text{CONH}-\text{CH}(\text{R}_2)-\text{COOH} + \text{H}_2\text{O} $$
+
+Many amino acids joined in a chain make a **polypeptide**. Polypeptides fold into **proteins**.
+
+The general equation for polymerising amino acids is:
+
+$$n\ \text{H}_2\text{N}-\text{CH}(\text{R})-\text{COOH} \rightarrow (-\text{NH}-\text{CH}(\text{R})-\text{CO}-)_n + n\ \text{H}_2\text{O}$$
+
+(A small correction: for a chain of $n$ amino acids, $n-1$ molecules of water are lost, because the two end groups do not condense. Mark schemes accept this detail.)
+
+### How the R group changes the protein
+
+The R groups stick out from the polymer chain. They can attract or repel water, form hydrogen bonds or ionic bonds, or form disulfide bridges (in proteins such as hair and nails). These interactions make the polypeptide chain fold into a specific 3D shape. The shape is important: **enzymes** are proteins whose folded shape lets them catalyse specific reactions.
+
+### Proteins in living organisms
+
+Proteins are **natural polymers**. They have several jobs:
+
+- **structure** – muscle, tendons, hair, nails and skin;
+- **enzymes** – biological catalysts that speed up reactions;
+- **transport** – haemoglobin carries oxygen in blood;
+- **defence** – antibodies help destroy pathogens;
+- **hormones** – some hormones, such as insulin, are proteins.
+
+Protein-rich foods include meat, fish, eggs, beans and nuts. In digestion, enzymes break dietary proteins back into amino acids by **hydrolysis** (the reverse of condensation), which are then absorbed and used to build the body's own proteins.
+
+## Key terms
+
+| Term | Meaning |
+| --- | --- |
+| Amino acid | A monomer that contains an amine group ($-\text{NH}_2$) and a carboxylic acid group ($-\text{COOH}$) |
+| Amine group | The functional group $-\text{NH}_2$ |
+| Carboxylic acid group | The functional group $-\text{COOH}$ |
+| R group | The side chain attached to the central carbon of an amino acid; different for each amino acid |
+| Peptide bond | The amide linkage $-\text{CONH}-$ that joins two amino acids together |
+| Dipeptide | A molecule made from two amino acids joined by a peptide bond |
+| Polypeptide | A chain of many amino acids joined by peptide bonds |
+| Protein | A natural polymer made from amino acids; one or more folded polypeptides |
+| Condensation polymerisation | Joining monomers with two functional groups, releasing a small molecule such as water |
+| Hydrolysis | Breaking a polymer chain by adding water, the reverse of condensation |
+
+## Worked examples
+
+**Worked example 1. Drawing a dipeptide (3 marks).**
+
+"Two molecules of glycine join together. Draw the structure of the dipeptide formed and name the linkage."
+
+1. Write both monomers: $\text{H}_2\text{N}-\text{CH}_2-\text{COOH}$ and $\text{H}_2\text{N}-\text{CH}_2-\text{COOH}$.
+2. Join the $-\text{COOH}$ of the first to the $-\text{NH}_2$ of the second by removing $-\text{OH}$ and $-\text{H}$ as water.
+3. The product is:
+
+$$\text{H}_2\text{N}-\text{CH}_2-\text{CONH}-\text{CH}_2-\text{COOH}$$
+
+- Correct peptide bond $-\text{CONH}-$ (1 mark).
+- Rest of the dipeptide structure correct, with one $-\text{NH}_2$ end and one $-\text{COOH}$ end (1 mark).
+- Name of linkage: peptide bond or amide linkage (1 mark).
+
+**Worked example 2. Drawing the repeating unit of a polypeptide (2 marks).**
+
+"Draw the repeating unit of the polypeptide formed from alanine, $\text{H}_2\text{N}-\text{CH}(\text{CH}_3)-\text{COOH}$."
+
+- Open the molecules at $-\text{COOH}$ and $-\text{NH}_2$.
+- The repeating unit is $(-\text{NH}-\text{CH}(\text{CH}_3)-\text{CO}-)_n$. The bond through the left bracket comes from the nitrogen; the bond through the right bracket comes from the carbonyl carbon.
+- Mark: 1 for the correct atoms and peptide bond, 1 for brackets and $n$.
+
+**Worked example 3. Counting water molecules (2 marks).**
+
+"A polypeptide chain is made from 250 amino acid molecules. Calculate the number of water molecules eliminated."
+
+1. Each new peptide bond releases one water molecule.
+2. A chain of $n$ amino acids has $n-1$ peptide bonds: $250 - 1 = 249$.
+3. Answer: **249 water molecules** (about 250 is accepted if the explanation shows $n-1$).
+
+**Worked example 4. Exam style (2 marks).**
+
+"Explain why amino acids can undergo condensation polymerisation." Answer: each amino acid has two functional groups, an amine group and a carboxylic acid group (1 mark); the $-\text{COOH}$ of one reacts with the $-\text{NH}_2$ of another, releasing a molecule of water and forming a peptide bond (1 mark).
+
+## Exam technique and mark-scheme wording
+
+AQA 8462 tests amino acids on **Higher tier Separate Chemistry** papers, usually as short questions worth 1–4 marks on structure, functional groups, condensation and protein roles.
+
+- **"Name the two functional groups in an amino acid":** write "amine ($-\text{NH}_2$)" and "carboxylic acid ($-\text{COOH}$)". Do not just write "$-\text{NH}_2$" without the name if the question asks for the name.
+- **"Name the linkage in a protein/polypeptide":** "peptide bond" or "amide linkage" are accepted.
+- **"State the type of reaction":** condensation polymerisation (condensation). A common follow-up is "name the small molecule eliminated": water.
+- **Drawing dipeptides/polypeptides:** look for the $-\text{CONH}-$ linkage with a single bond from the carbon to the nitrogen, and the correct end groups ($\text{H}_2\text{N}-$ at one end, $-\text{COOH}$ at the other). The mark scheme usually allows the displayed or condensed structural formula.
+- **"Explain why different amino acids form different proteins":** "different R groups" (1 mark) and "the R groups affect the folding/interactions of the chain, giving a different 3D shape and function" (1 mark).
+- **Explain the role of proteins:** link structure to function: enzymes have an active site shape that is complementary to the substrate; haemoglobin carries oxygen; antibodies bind to antigens.
+- **Command words:** *state* a fact (1 mark), *describe* the reaction (sequence marks), *explain* needs a because/cause link.
+
+## Common examiner mistakes
+
+- Writing the amine group as $-\text{NH}_3$ or $-\text{NH}$ instead of $-\text{NH}_2$, or the carboxylic acid as $-\text{CO}_2\text{H}$ without saying what it is when asked to name it.
+- Drawing an ester linkage $-\text{COO}-$ instead of an amide/peptide linkage $-\text{CONH}-$ between amino acids.
+- Forgetting to remove water when drawing a dipeptide: writing both $-\text{COOH}$ and $-\text{NH}_2$ unchanged at the join.
+- Saying amino acids join by addition polymerisation. They join by **condensation** polymerisation, releasing water.
+- Saying "no small molecule is formed" – wrong; water is eliminated.
+- Forgetting that $n$ amino acids release $n-1$ water molecules, not $n$.
+- Confusing the R group with the amine or carboxylic acid group. The R group is the side chain that varies.
+- Naming proteins only as "food" and not giving a function in the body (structure, enzymes, antibodies, haemoglobin, hormones).
+
+## Self-check quiz
+
+1. Name the two functional groups present in every amino acid.
+2. Which part of an amino acid is different in each of the 20 amino acids?
+3. Name the type of reaction that joins amino acids together.
+4. Name the small molecule eliminated when two amino acids join.
+5. Name the linkage formed between two amino acids.
+6. A dipeptide is made from glycine ($\text{R}=\text{H}$) and alanine ($\text{R}=\text{CH}_3$). State how many water molecules are released.
+7. A polypeptide contains 120 amino acids. How many water molecules were released when it was made?
+8. State two functions of proteins in the body.
+
+```youtube
+id: JU1-HApRymY
+title: GCSE Chemistry Revision "Amino Acids" (Triple)
+channel: Freesciencelessons
+```
+
+```youtube
+id: cjQZkdYqXWE
+title: Amino Acids and Proteins: how are polypeptides made? | AQA GCSE Chemistry (Separate, Higher)
+channel: Study Slices
+```
+
+## Self-check answers
+
+1. An amine group ($-\text{NH}_2$) and a carboxylic acid group ($-\text{COOH}$). (2 marks, 1 each)
+2. The R group (side chain). (1 mark)
+3. Condensation polymerisation (condensation). (1 mark)
+4. Water, $\text{H}_2\text{O}$. (1 mark)
+5. A peptide bond (amide linkage), $-\text{CONH}-$. (1 mark)
+6. One water molecule. (1 mark)
+7. $120 - 1 = 119$ water molecules. (1 mark)
+8. Any two of: structure (muscle, hair, tendons); enzymes that act as biological catalysts; transport (haemoglobin carries oxygen); defence (antibodies); hormones (for example insulin); making new cells and tissues. (2 marks)
