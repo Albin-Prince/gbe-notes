@@ -1,26 +1,148 @@
-**Specification:** AQA GCSE Biology 8461 4.5.3.2 Control of blood glucose concentration (Combined Science: Trilogy 8464 also covers this content) · **Tier:** Combined and Separate
+**Specification:** AQA GCSE Biology 4.5.3.2 · **Sub-point:** Control of blood glucose concentration · **Tier:** Combined and Separate
 
-This note covers Control of blood glucose concentration in Homeostasis and response for AQA GCSE Biology 8461 and Combined Science: Trilogy 8464.
+## What you need to know
 
-## Key facts
+Blood glucose concentration must be kept within a narrow range. Too much glucose can damage blood vessels, kidneys, eyes and nerves; too little glucose (hypoglycaemia) leaves cells without the fuel they need for respiration, causing confusion, shaking and, in severe cases, unconsciousness. The **pancreas** monitors blood glucose concentration and releases the hormones **insulin** and **glucagon**. The control of blood glucose is an example of **negative feedback**.
 
-- **Homeostasis:** the regulation of the internal conditions of a cell or organism to keep conditions optimum for function in response to internal and external changes.
-- **Receptor:** a cell or organ that detects a stimulus (a change in the environment).
+### When blood glucose is too high
 
-1. The pancreas releases **insulin** into the blood.
-2. Insulin makes liver and muscle cells take up glucose from the blood.
-3. Cells store excess glucose as glycogen.
-4. Blood glucose concentration falls back to normal.
+This happens after a meal containing carbohydrates.
 
-1. The pancreas releases **glucagon** into the blood.
-2. Glucagon makes liver cells break down glycogen into glucose.
-3. Glucose is released into the blood.
-4. Blood glucose concentration rises back to normal.
+1. The pancreas detects the rise in blood glucose concentration.
+2. The pancreas releases **insulin** into the blood.
+3. Insulin causes **liver and muscle cells** to take up **glucose** from the blood.
+4. In the liver and muscles, excess glucose is converted to **glycogen** for storage.
+5. Blood glucose concentration falls back to normal.
 
-## Exam tip
+### When blood glucose is too low
 
-Exam tip: show the equation or method, substitute values with units, and check rounding and significant figures for questions on control of blood glucose concentration.
+This happens after exercise or when a person has not eaten for a while.
 
-## Specification link
+1. The pancreas detects the fall in blood glucose concentration.
+2. The pancreas releases **glucagon** into the blood.
+3. Glucagon causes **liver cells** to break down stored **glycogen** into glucose.
+4. Glucose is released into the blood.
+5. Blood glucose concentration rises back to normal.
 
-[AQA GCSE Biology specification](https://www.aqa.org.uk/subjects/biology/gcse/biology-8461/specification)
+> **Remember:** **glycogen** is the storage form of glucose, and **glucagon** is the hormone that raises blood glucose. The two names are easy to confuse: gluc**agon** raises glucose; insul**in** lets glucose **in** to cells.
+
+### Negative feedback
+
+The control of blood glucose is a **negative feedback** loop because a change away from normal triggers a response that reverses the change. The pancreas is both the **receptor** (it detects the glucose concentration) and the **coordinating centre**, and the liver and muscle cells are the **effectors**.
+
+### Diabetes
+
+**Diabetes** is a non-communicable disease in which the body cannot control blood glucose concentration properly.
+
+| Type | Cause | Treatment and management |
+| --- | --- | --- |
+| **Type 1 diabetes** | The pancreas does not produce enough (or any) insulin. It often starts in young people and may be caused by the immune system destroying insulin-producing cells. | Insulin injections, regular blood glucose monitoring, a healthy balanced diet and regular exercise |
+| **Type 2 diabetes** | Body cells become **resistant** to insulin, so insulin does not work properly. It is linked to obesity, lack of exercise, older age and family history. | A healthy diet, regular exercise and medicines (for example tablets that help insulin work or reduce glucose absorption); some people eventually need insulin. It can be prevented or delayed by a healthy lifestyle. |
+
+If blood glucose is uncontrolled, high levels can damage blood vessels, kidneys, eyes and nerves, and low levels can cause hypoglycaemia.
+
+## Key terms
+
+| Term | Meaning |
+| --- | --- |
+| Blood glucose concentration | The amount of glucose dissolved in the blood, usually measured in mmol/dm³ |
+| Pancreas | The gland that monitors blood glucose and releases insulin and glucagon |
+| Insulin | A hormone that lowers blood glucose concentration by making liver and muscle cells take up glucose and store it as glycogen |
+| Glucagon | A hormone that raises blood glucose concentration by making liver cells break down glycogen into glucose |
+| Glycogen | The storage carbohydrate made from glucose in the liver and muscles |
+| Negative feedback | A control mechanism in which a response reverses a change and brings a value back towards normal |
+| Receptor | A cell or organ that detects a stimulus (here, the pancreas detects blood glucose concentration) |
+| Effector | A cell or organ that carries out a response (here, liver and muscle cells) |
+| Type 1 diabetes | Diabetes caused by a lack of insulin production, treated with insulin injections |
+| Type 2 diabetes | Diabetes caused by cells becoming resistant to insulin, linked to lifestyle factors |
+
+## Worked examples
+
+**Worked example 1. Percentage change in blood glucose (3 marks).**
+A student's blood glucose concentration was 4.8 mmol/dm³ before lunch and 6.0 mmol/dm³ one hour after lunch. Calculate the percentage increase. Give your answer to one decimal place.
+
+1. Increase = $6.0 - 4.8 = 1.2\ \text{mmol/dm}^3$.
+2. Percentage increase = $\dfrac{\text{increase}}{\text{original}} \times 100 = \dfrac{1.2}{4.8} \times 100$.
+3. Percentage increase = $25.0\%$.
+
+**Worked example 2. Explaining the response to a meal (4 marks).**
+Explain how the body returns blood glucose concentration to normal after a meal.
+
+- Blood glucose concentration rises after the meal (1 mark).
+- The pancreas detects this and releases **insulin** into the blood (1 mark).
+- Insulin makes liver and muscle cells take up glucose from the blood and convert excess glucose to **glycogen** for storage (1 mark).
+- Blood glucose concentration falls back to normal; this is negative feedback (1 mark).
+
+**Worked example 3. Explaining the response during exercise (3 marks).**
+Explain how blood glucose concentration is raised during exercise.
+
+- Respiration in muscle cells uses up glucose, so blood glucose concentration falls (1 mark).
+- The pancreas releases **glucagon** (1 mark).
+- Glucagon makes liver cells break down glycogen into glucose, which is released into the blood, so blood glucose concentration rises back to normal (1 mark).
+
+**Worked example 4. Data question (2 marks).**
+A patient's blood glucose was measured at 14.0 mmol/dm³ two hours after eating. After an insulin injection it fell to 6.5 mmol/dm³. Calculate the fall in blood glucose concentration.
+
+1. Fall = $14.0 - 6.5 = 7.5\ \text{mmol/dm}^3$.
+2. Answer: the blood glucose concentration fell by **7.5 mmol/dm³**.
+
+## Exam technique and mark-scheme wording
+
+AQA examines this sub-point with 1–3 mark short-answer questions on the roles of insulin and glucagon, 4- or 6-mark questions that ask you to explain the control of blood glucose by negative feedback, and data questions based on blood glucose graphs (for example after a meal or during exercise).
+
+- **1 mark:** Name a hormone or organ. Example: "Name the hormone that lowers blood glucose concentration." Answer: "Insulin."
+- **2 marks:** A point and its effect. Example: "Explain one effect of insulin on liver cells." Answer: "Liver cells take up glucose (1 mark) and convert it to glycogen for storage (1 mark)."
+- **3 marks:** A chain for one hormone: stimulus → gland → hormone → effect on target cells → result.
+- **4–6 marks:** Give both loops (high glucose and low glucose) or a full explanation with the words **negative feedback**, **pancreas**, **insulin/glucagon**, **liver/muscle cells**, **glycogen** and **returns to normal**. Do not repeat the same point twice.
+
+Typical mark-scheme wording:
+
+- "The pancreas **detects** the change in blood glucose concentration (1 mark) and releases insulin/glucagon (1 mark)."
+- "Insulin causes glucose to be taken up by liver and muscle cells (1 mark) and converted to glycogen (1 mark)."
+- "Do not accept 'insulin breaks down glycogen' — insulin stores glucose as glycogen; glucagon breaks glycogen down to glucose."
+- For data questions, a mark is usually given for reading a value from the graph or table correctly, and a mark for saying whether it is above or below normal.
+
+## Common examiner mistakes
+
+- **Saying insulin raises blood glucose.** Insulin **lowers** blood glucose; glucagon **raises** it.
+- **Confusing glycogen and glucagon.** Glycogen is the storage carbohydrate; glucagon is the hormone.
+- **Saying insulin breaks down glycogen.** Insulin makes cells take up glucose and store it as glycogen. **Glucagon** makes liver cells break down glycogen into glucose.
+- **Naming only the liver as the target of insulin.** Insulin acts on **liver and muscle cells**.
+- **Forgetting the pancreas.** Always name the pancreas as the gland that detects blood glucose and releases the hormones.
+- **Calling diabetes a communicable disease.** Diabetes is a **non-communicable** disease.
+- **Saying Type 1 diabetes is caused by eating too much sugar.** Type 1 is caused by a lack of insulin production; Type 2 is linked to obesity, inactivity, age and family history.
+- **Not stating the outcome.** Finish a negative-feedback answer with "so blood glucose concentration returns to normal".
+
+## Self-check quiz
+
+1. Name the organ that monitors blood glucose concentration.
+2. Name the two hormones that control blood glucose concentration and state which one raises it.
+3. Describe what insulin does to liver and muscle cells.
+4. Explain how glucagon raises blood glucose concentration.
+5. Explain why the control of blood glucose is an example of negative feedback.
+6. Describe the cause of Type 1 diabetes and how it is treated.
+7. Give two risk factors for Type 2 diabetes and two ways it can be managed.
+8. A person's blood glucose concentration rises from 5.0 to 7.0 mmol/dm³ after a meal. Calculate the percentage increase.
+
+```youtube
+id: r8zVXKbtbFs
+title: GCSE Biology - Regulating Glucose | Glucose & Glycogen & Glucagon | Blood Glucose Graphs
+channel: Cognito
+```
+
+```youtube
+id: 77oyUdNZ054
+title: GCSE Biology Revision "Control of Blood Glucose Concentration"
+channel: Freesciencelessons
+```
+
+## Self-check answers
+
+1. The **pancreas**. (1 mark)
+2. **Insulin** and **glucagon** (1 mark); **glucagon** raises blood glucose concentration (1 mark).
+3. Insulin causes liver and muscle cells to take up **glucose** from the blood (1 mark) and convert excess glucose to **glycogen** for storage (1 mark).
+4. Glucagon causes liver cells to break down **glycogen** into glucose (1 mark), which is released into the blood, so blood glucose concentration rises (1 mark).
+5. A change away from normal (for example a rise in blood glucose) triggers a response (insulin) that **reverses** the change and brings blood glucose **back to normal** (2 marks).
+6. Type 1 diabetes is caused by the pancreas not producing enough (or any) insulin, often because the immune system destroys the insulin-producing cells (1 mark). It is treated with **insulin injections**, blood glucose monitoring, a healthy diet and exercise (1 mark).
+7. Any two risk factors: obesity, lack of exercise, older age, family history (2 marks). Any two management methods: healthy diet, regular exercise, medicines/tablets, weight loss (2 marks).
+8. Increase = $7.0 - 5.0 = 2.0$ (1 mark); percentage increase = $\dfrac{2.0}{5.0} \times 100 = 40\%$ (1 mark).

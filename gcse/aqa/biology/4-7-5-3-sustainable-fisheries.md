@@ -1,25 +1,170 @@
-**Specification:** AQA GCSE Biology 8461 4.7.5.3 Sustainable fisheries (Combined Science: Trilogy 8464 also covers this content) · **Tier:** Separate Biology only
+**Specification:** AQA GCSE Biology 4.7.5.3 · **Sub-point:** Sustainable fisheries · **Tier:** Separate Biology only
 
-This note covers Sustainable fisheries in Ecology for AQA GCSE Biology 8461 and Combined Science: Trilogy 8464.
+## What you need to know
 
-## Key facts
+**Fish stocks in the oceans are declining.** Modern fishing boats can catch huge numbers of fish, and if fish are caught faster than they can reproduce, the population falls. It is important to maintain fish stocks at a level where **breeding continues**, or certain species may disappear altogether in some areas.
 
-- breeding programmes in zoos and botanic gardens, and seed banks;
-- legal protection of endangered species and their habitats;
-- national parks and nature reserves;
-- protecting and replanting hedgerows and trees;
-- reducing deforestation and using sustainable timber;
-- using quotas and protected areas for fishing;
-- reducing waste, reusing materials and recycling;
-- educating people and considering biodiversity when planning new building.
+This sub-point is **Separate Biology only**; Combined Science: Trilogy students do not need it.
 
-- **Greenhouses and polytunnels** keep plants warm and protect them from pests and weather; carbon dioxide can be added as a fertiliser.
-- **Hydroponics** grows plants in nutrient solution without soil, so water and nutrients are controlled.
+A **sustainable** fishery is one where fish are caught at a rate that allows the population to replace the fish that are removed, so the same level of fishing can continue in the future.
 
-## Exam tip
+### Why fish stocks are declining
 
-Exam tip: use the correct terms (sustainable and fisheries) and link each cause to its effect when explaining sustainable fisheries.
+- **Overfishing**: more fish are caught than the population can replace through breeding.
+- **Improved fishing technology**: larger boats, sonar to find shoals, huge nets and freezing equipment let boats catch fish far out at sea and stay out for longer.
+- **Unwanted catch (bycatch)**: nets can catch young fish and other species that are not wanted, which are thrown back dead or injured.
+- **Habitat damage**: trawlers that drag nets along the seabed can damage the sea floor and the places where fish breed.
+- **Pollution and disease**: waste, chemicals and disease can reduce fish numbers, especially in crowded fish farms.
+- **Slow reproduction**: many fish species take several years to become mature and breed, so populations recover slowly.
 
-## Specification link
+### Control of net size
 
-[AQA GCSE Biology specification](https://www.aqa.org.uk/subjects/biology/gcse/biology-8461/specification)
+The **mesh size** (the size of the holes in a fishing net) can be controlled by law.
+
+- **Larger mesh size**: small, young fish can swim through the holes and escape. They can grow to adulthood and breed, adding new fish to the population. This helps the stock recover and remain sustainable. Unwanted species can also escape.
+- **Too small a mesh size**: the net catches young fish as well as adults. Those young fish are removed before they have a chance to breed, so the population falls and there are fewer fish to replace the adults that are caught.
+- **Too large a mesh size**: adult fish of the target species also escape, so the catch is smaller and fishing may become less profitable; authorities must choose a mesh size that protects young fish while still allowing a useful catch.
+
+### Fishing quotas
+
+A **quota** is a limit on the number (or mass) of a particular species that may be caught in a given area and time, usually one year.
+
+- Quotas are set using scientific advice about the size of the stock and how fast it can reproduce.
+- If the quota is set at a level below the number of fish that can be replaced by breeding, the stock remains at a sustainable level.
+- Boats must keep records of their catch and may be inspected at sea or in port, so quotas must be enforced.
+- Quotas need to be set carefully: if a quota is too high, overfishing continues; if it is too low, fishermen may lose income and jobs.
+- When quota is split between boats, each boat has a share it is allowed to catch, which prevents some boats taking more than their fair share.
+
+### Other ways to protect fish stocks
+
+AQA focuses on **net size** and **fishing quotas**, but other measures also help conserve fish stocks:
+
+- **Protected areas and no-fishing zones** where fish can breed undisturbed and then repopulate nearby areas.
+- **Closed seasons** during breeding times.
+- **Restocking programmes** where young fish are bred and released.
+- **Reducing bycatch** with escape panels or different nets.
+- **Fish farming (aquaculture)** can supply fish, but it has its own problems: fish may be crowded, disease spreads easily, antibiotics may be used, and waste can pollute water.
+
+### How different fishing techniques promote recovery
+
+When fish stocks fall, recovery means the population increases back to a level where breeding continues. Selective techniques help recovery because they **avoid catching young or breeding fish** and **reduce the numbers taken**. A recovering stock has more adults breeding, so more young are produced and survive. Once the stock has recovered, a carefully set quota allows fishing to continue at a sustainable rate without causing another collapse.
+
+## Key terms
+
+| Term | Meaning |
+| --- | --- |
+| Sustainable | Able to continue at the same level for a long time without damaging the resource for the future |
+| Fish stock | The population of a particular fish species in a particular area |
+| Overfishing | Catching fish faster than the population can replace them by breeding |
+| Reproduction | The process by which organisms produce offspring |
+| Quota | A limit on the number or mass of a species that may be caught in a time period |
+| Mesh size | The size of the holes in a fishing net; larger mesh lets young, small fish escape |
+| Bycatch | Fish and other sea creatures caught by accident and not wanted |
+| Breeding stock | The adult fish that are mature and able to reproduce |
+| Protected area | A zone where fishing is banned or restricted so fish can breed and recover |
+| Aquaculture (fish farming) | Farming fish in enclosed areas or cages for food |
+
+## Worked examples
+
+**Worked example 1 (calculation, 3 marks).** Scientists estimate that a fish stock is $50\,000$ tonnes and that the stock can produce a sustainable yield of 8% of its mass each year.
+
+1. Calculate the maximum mass of fish that can be caught each year.
+$$50\,000\ \text{tonnes} \times \frac{8}{100} = 4000\ \text{tonnes}$$
+2. The quota is shared equally between 40 boats. Calculate the quota for each boat.
+$$4000\ \text{tonnes} \div 40 = 100\ \text{tonnes per boat}$$
+3. If the boats catch 4500 tonnes in total instead, explain what will happen to the stock. They have exceeded the sustainable yield by 500 tonnes, so fewer fish are left to breed and the stock will fall (1 mark).
+
+**Worked example 2 (explain, 4 marks).** Explain how controlling net size and fishing quotas help to maintain fish stocks at a sustainable level.
+
+- A larger mesh size allows young, small fish to escape through the net (1 mark).
+- These fish can grow to adulthood and breed, so they replace the fish that are caught and the stock can recover (1 mark).
+- A quota limits the number or mass of fish that can be caught (1 mark).
+- If the quota is set below the level that breeding can replace, the population stays at a level where breeding continues, so overfishing is prevented (1 mark).
+
+**Worked example 3 (data interpretation, 3 marks).** A table shows the estimated biomass of cod in an area over time.
+
+| Year | Cod biomass (thousand tonnes) |
+| --- | --- |
+| 1990 | 800 |
+| 2000 | 320 |
+| 2010 | 120 |
+| 2020 | 260 |
+
+Describe the trend and suggest what happened in 2010–2020.
+
+- The cod biomass fell by 700 thousand tonnes from 1990 to 2010 (from 800 to 120), a fall of $85\%$ (1 mark), which suggests overfishing.
+- Between 2010 and 2020 the biomass rose from 120 to 260 thousand tonnes, more than doubling (1 mark).
+- This suggests that conservation measures such as larger mesh sizes and a lower fishing quota were introduced, allowing breeding and recovery (1 mark).
+
+**Worked example 4 (evaluate, 4 marks).** A government plans to reduce the mesh size of fishing nets so that boats can catch more fish. Evaluate this plan.
+
+- A smaller mesh size would let boats catch more small fish, which could increase catches in the short term (1 mark).
+- However, it would also catch young fish before they have a chance to breed (1 mark).
+- Fewer fish would reach adulthood and reproduce, so the fish stock would fall and future catches would be smaller (1 mark).
+- The plan is not sustainable; it would be better to keep a larger mesh size and use quotas so that stocks can recover (1 mark).
+
+## Exam technique and mark-scheme wording
+
+AQA examines this Separate Biology sub-point with short-answer questions (1 to 3 marks), **explain** questions (2 to 4 marks) and **evaluate** or data questions (WS 1.4). You may be asked to understand how applying different fishing techniques promotes recovery of fish stocks.
+
+- **State/name** questions: name the two main methods: **control of net size** and **fishing quotas**.
+- **Explain** questions: always explain the effect on **breeding** and **recovery** of the stock. The key chain for net size is: larger mesh → small/young fish escape → grow and breed → stock remains sustainable.
+- For quotas: quota limits catch → catches stay below the level that breeding can replace → stock stays at a sustainable level.
+- **Describe the trend** questions: quote the starting and ending values and give a percentage change. Calculate $(\text{change} \div \text{original}) \times 100\%$.
+- **Suggest how recovery happened**: link the increase in stock to conservation measures such as larger mesh sizes, lower quotas, protected areas or closed seasons.
+- Use the phrase **"at a level where breeding continues"** rather than just "more fish".
+
+Useful mark-scheme wording to learn:
+
+- "Fish stocks are declining because fish are being caught faster than they can reproduce."
+- "Controlling net size: a larger mesh lets young fish escape so they can grow and breed."
+- "Fishing quotas limit the number of fish caught, so the stock is not overfished."
+- "This keeps the fish stock at a level where breeding continues, so the species does not disappear."
+- "Sustainable means the fish stocks can be maintained for future generations."
+
+## Common examiner mistakes
+
+- **Writing "bigger nets catch more fish so that helps".** The point is the **mesh size**: larger holes let young fish escape.
+- **Confusing net size with the overall size of the net.** Say **mesh size** or "size of the holes in the net" to be clear.
+- **Saying quotas stop all fishing.** Quotas limit the catch to a sustainable amount; they do not ban fishing completely.
+- **Forgetting the link to breeding.** Always say that escaping young fish grow and breed, so they replenish the stock.
+- **Thinking fish stocks recover quickly.** Many fish take years to mature, so recovery takes time.
+- **Mixing up quotas with protected areas.** Both help, but the specification asks for control of net size and quotas; do not offer only protected areas as the answer.
+- **Writing "fewer fish are caught so fishermen get more money".** In the short term, quotas can reduce income for fishermen; the benefit is long-term sustainable stocks and future catches.
+- **Saying all fishing is unsustainable.** Fishing can continue sustainably if stocks are managed at a level where breeding continues; fish are also a valuable source of protein.
+
+## Self-check quiz
+
+1. Why are fish stocks in the oceans declining?
+2. Why is it important to maintain fish stocks at a level where breeding continues?
+3. How does increasing the mesh size of a fishing net help conserve fish stocks?
+4. What is a fishing quota?
+5. Explain how a fishing quota set below the number of fish that breeding can replace keeps a fishery sustainable.
+6. A fish stock of $80\,000$ tonnes has a sustainable yield of 6% per year. Calculate the maximum sustainable catch in tonnes.
+7. Name two other measures, besides net size and quotas, that can help fish stocks recover.
+8. A fishing company wants to use nets with a smaller mesh size to catch more fish. Evaluate this decision.
+
+```youtube
+id: u59Eg1uNr5g
+title: GCSE Biology Revision "Sustainable Fisheries" (Triple)
+channel: Freesciencelessons
+```
+
+```youtube
+id: 82mrKphTXIo
+title: Sustainable Fishing - GCSE Biology
+channel: Launchpad Learning
+```
+
+## Self-check answers
+
+1. Fish are being caught faster than they can reproduce, mainly because of overfishing with modern boats and nets; young fish are caught before they can breed and habitats can be damaged (1–2 marks).
+2. So the species can replace the fish that are caught and does not disappear in that area; this keeps the stock available for the future (1–2 marks).
+3. A larger mesh size lets young, small fish escape (1 mark). They can grow to adulthood and breed, adding new fish to the stock, so the population can recover and fishing remains sustainable (1 mark).
+4. A quota is a limit on the number or mass of a particular fish species that can be caught in a given area and time (1 mark).
+5. The catch is kept below the number of fish that breeding can replace (1 mark), so enough adult fish remain to reproduce and the stock stays at a sustainable level instead of falling (1 mark).
+6. $80\,000 \times 0.06 = 4800\ \text{tonnes}$ (2 marks: one for the method, one for the answer with units).
+7. Any two of: protected areas/no-fishing zones; closed seasons during breeding; restocking programmes; reducing bycatch with escape panels; fish farming; laws to stop illegal fishing (2 marks).
+8. A smaller mesh size catches more small, young fish, which increases the catch in the short term (1 mark). However, these fish are caught before they can breed, so the stock will fall and future catches will be smaller (1 mark). The decision is not sustainable; it is better to keep a larger mesh size and use quotas so enough fish survive to breed (1 mark).
+
+(Source note: the core content matches the AQA GCSE Biology 8461 specification, section 4.7.5.3.)
