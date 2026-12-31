@@ -4,9 +4,13 @@
 
 This sub-topic is for **Separate Physics only**.
 
-### What an electric field is
+### Start from zero: what a field is
 
-A charged object creates an **electric field** around itself. An electric field is a **region around a charged object where another charged object experiences a force**. The field is a way of describing the non-contact force that acts between charges: one charged object creates the field, and a second charged object placed in that field feels the force.
+You already know that a magnet can pull a paper clip towards it without touching it. Scientists say the magnet has a **magnetic field** around it. In the same way, a charged object has an **electric field** around it.
+
+An **electric field** is a **region around a charged object where another charged object experiences a force**. The field is a way of describing the non-contact force that acts between charges: one charged object creates the field, and a second charged object placed in that field feels the force.
+
+Think of a charged object like a heater in a room. You do not have to touch the heater to feel its warmth, but you feel it more strongly when you are close and less strongly when you are far away. In the same way, an electric field is strongest close to the charged object and weaker further away.
 
 Two features of the electric field are important:
 
@@ -24,14 +28,17 @@ We draw electric fields using **field lines**. Field lines show the direction of
 - Field lines that are **closer together** show where the field is **stronger**.
 - Field lines that are **further apart** show where the field is **weaker**.
 
+Memory aid: **positive pushes a positive charge away, negative pulls it in**.
+
 ### The field around an isolated charged sphere
 
 You must be able to draw the electric field pattern for an isolated charged sphere. Draw the sphere as a circle, then draw straight radial lines starting at its surface and pointing in all directions outwards (like the spokes of a wheel):
 
-- For an isolated **positively charged sphere**, the arrows on the lines point **outwards** (away from the sphere).
-- For an isolated **negatively charged sphere**, the arrows point **inwards** (towards the sphere).
-- The lines are closest together at the surface of the sphere and spread further apart as the distance from the sphere increases. This shows that the field is strongest close to the sphere and weaker further away.
-- The pattern is symmetric in every direction round the sphere.
+1. Draw a circle for the sphere.
+2. Draw several straight lines from the surface outwards, evenly spaced, in all directions, like the spokes of a wheel.
+3. Add an arrow on each line: pointing **outwards** for a positively charged sphere, **inwards** for a negatively charged sphere.
+4. Make the lines closest together at the surface of the sphere and further apart as the distance from the sphere increases. This shows the field is strongest close to the sphere and weaker further away.
+5. Make the pattern symmetric in every direction round the sphere.
 
 A field pattern like this is often drawn for a point charge. A charged sphere acts as if all its charge were at its centre, so its external field pattern looks the same: radial lines, strongest at the surface.
 
@@ -47,9 +54,17 @@ The idea of an electric field explains why charged objects exert forces on each 
 
 Sparking can also be explained using electric fields.
 
-When charge builds up on an insulator (for example on your body after walking on a carpet, or on a Van de Graaff generator dome), the charge is concentrated on the surface and the electric field close to the charged object becomes very strong. If the field becomes strong enough to pull the electrons in the air away from their atoms, the air — which is normally an insulator — is forced to conduct. Charge then jumps across the gap between the charged object and a nearby object at a different potential (such as a door handle, another person or the ground). We see and hear this rapid transfer of charge as a **spark**.
+When charge builds up on an insulator (for example on your body after walking on a carpet, or on a Van de Graaff generator dome), the charge is concentrated on the surface and the electric field close to the charged object becomes very strong. If the field becomes strong enough to pull the electrons in the air away from their atoms, the air, which is normally an insulator, is forced to conduct. Charge then jumps across the gap between the charged object and a nearby object at a different potential (such as a door handle, another person or the ground). We see and hear this rapid transfer of charge as a **spark**.
 
 The stronger the charge and the smaller the gap, the stronger the field between them. That is why a spark jumps more easily when the charged object is close to a conductor, and why lightning occurs when the field between a charged cloud and the ground becomes strong enough for charge to jump through the air to earth.
+
+Numbered account of a spark using a field:
+
+1. Charge builds up on the surface of an insulator or isolated conductor.
+2. The charge creates an electric field around the object; the field is strongest close to it.
+3. When a second object is brought close, the gap is small and the field between them becomes very strong.
+4. When the field is strong enough, the air between them is forced to conduct.
+5. Charge jumps through the air, producing a spark.
 
 ### Example: Van de Graaff generator
 
@@ -84,7 +99,7 @@ An isolated sphere carries a negative charge. A small positive test charge is pl
 
 (a) What direction do the field line arrows point around the sphere? (b) What happens to the test charge?
 
-**Answer.** (a) The arrows point inwards, towards the negatively charged sphere. (b) The positive test charge experiences a force towards the negative sphere, so it is attracted. The force is stronger if the test charge is closer to the sphere, because the electric field is stronger close to the charged object.
+**Answer.** (a) The arrows point inwards, towards the negatively charged sphere (1). (b) The positive test charge experiences a force towards the negative sphere, so it is attracted (1). The force is stronger if the test charge is closer to the sphere, because the electric field is stronger close to the charged object (1).
 
 **Worked example 3 (exam-style) – explaining a spark using the electric field.**
 
@@ -96,7 +111,7 @@ Explain how the idea of an electric field can explain the spark that jumps from 
 
 A charged sphere is held near a second charged sphere. How does the force between them change as the spheres are moved apart? Explain your answer using the idea of an electric field.
 
-**Answer.** The force becomes weaker. The charged sphere creates an electric field around itself. The field is strongest close to the sphere and gets weaker with distance. The second sphere therefore experiences a stronger force when the spheres are close together and a weaker force when they are further apart.
+**Answer.** The force becomes weaker (1). The charged sphere creates an electric field around itself, strongest close to the sphere and weaker with distance (1). The second sphere therefore experiences a stronger force when the spheres are close together and a weaker force when they are further apart (1).
 
 ## Exam technique and mark-scheme wording
 
@@ -112,24 +127,32 @@ This is a Separate Physics topic, assessed on Physics Paper 1 (separate science)
 
 **4-mark questions.** Often "Explain how the concept of an electric field helps to explain the non-contact force between two charged objects."
 
-- **Model answer:** "A charged object creates an electric field around itself (1). The field is strongest close to the object and gets weaker with distance (1). When a second charged object is placed in the field it experiences a force (1). Objects with the same charge repel and objects with opposite charge attract, because of the direction of the field lines — so the force acts without contact (1)."
+- **Model answer:** "A charged object creates an electric field around itself (1). The field is strongest close to the object and gets weaker with distance (1). When a second charged object is placed in the field it experiences a force (1). Objects with the same charge repel and objects with opposite charge attract, because of the direction of the field lines, so the force acts without contact (1)."
 
 **6-mark extended response.** A typical question: "Use the idea of an electric field to explain (a) why a charged balloon attracts a neutral wall and (b) why a spark can jump from a charged object to a door handle."
 
 - **Model sentences:** "A charged object creates an electric field around it, strongest close to the object (1). The field acts on the charges in the wall, causing a slight separation of charge in the wall's surface (1). The opposite charges are close together and attract, so the balloon sticks to the wall (1). For sparking, the charge builds up and the electric field near the object becomes very strong (1). When the field is strong enough, the air between the object and the door handle is forced to conduct (1). Charge jumps through the air, producing a spark (1)."
 
-**Equations.** No equation is required for this sub-topic.
+**Equations.** No equation is required for this sub-topic. Marks come from drawing and describing field lines and explaining forces and sparks in words.
 
 ## Common examiner mistakes
 
-- Drawing the field lines around a positive charge with arrows pointing inwards (or around a negative charge with arrows pointing outwards). Arrows point **away from positive** charges and **towards negative** charges.
-- Drawing field lines parallel or crossing each other. Field lines from an isolated sphere radiate outwards; they do not cross.
-- Drawing field lines equally spaced everywhere. The lines must be closer together near the sphere and further apart at a distance.
-- Saying the electric field is strongest far from the charge. It is strongest close to the charged object.
-- Saying the force between two charges gets stronger as they move apart. It gets stronger as the distance decreases.
-- Giving only "they attract/repel" without linking the force to the electric field around the charged object.
-- Confusing electric fields with magnetic fields. Magnetic field lines go from north to south; electric field lines go away from positive charges and towards negative charges.
-- Saying the spark is caused by "electrons flowing all the time" or "air is a conductor". Air is normally an insulator; a strong field forces it to conduct.
+- **Mistake:** Drawing the field lines around a positive charge with arrows pointing inwards, or around a negative charge with arrows pointing outwards.
+  **Correct version:** Arrows point **away from positive** charges and **towards negative** charges.
+- **Mistake:** Drawing field lines parallel or crossing each other.
+  **Correct version:** Field lines from an isolated sphere radiate outwards and never cross.
+- **Mistake:** Drawing field lines equally spaced everywhere.
+  **Correct version:** Make the lines closer together near the sphere and further apart at a distance.
+- **Mistake:** Saying the electric field is strongest far from the charge.
+  **Correct version:** It is strongest close to the charged object and gets weaker with distance.
+- **Mistake:** Saying the force between two charges gets stronger as they move apart.
+  **Correct version:** The force gets stronger as the distance between them decreases.
+- **Mistake:** Giving only "they attract" or "they repel" without linking the force to the electric field around the charged object.
+  **Correct version:** State that the charged object creates an electric field around itself, and the second charge feels a force when it is placed in that field.
+- **Mistake:** Confusing electric fields with magnetic fields.
+  **Correct version:** Magnetic field lines go from north to south; electric field lines go away from positive charges and towards negative charges.
+- **Mistake:** Saying the spark is caused by "electrons flowing all the time" or "air is a conductor".
+  **Correct version:** Air is normally an insulator; a strong electric field forces it to conduct.
 
 ## Self-check quiz
 

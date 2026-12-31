@@ -2,13 +2,26 @@
 
 ## What you need to know
 
-A circuit diagram is a drawing that shows how electrical components are connected. It uses **standard symbols** instead of pictures of bulbs, cells and switches. Every student, teacher and examiner in the country uses the same symbols, so a circuit drawn in your school can be read by anyone. That is why the specification says you must be able to **draw and interpret** circuit diagrams.
+### Start from zero: what is a circuit?
 
-A circuit diagram shows wires as straight lines. A complete circuit is a closed loop: there must be a closed path from one terminal of the supply back to the other. If there is a gap, for example an open switch, charge cannot flow and there is **no current**. Components joined one after another on the same loop are in **series**. Components on separate branches are in **parallel**. A circuit can also contain a mixture of both.
+Everything around you is made of tiny particles called **atoms**. Inside some materials, called **metals**, a few electrons (tiny negatively charged particles) are free to move. When these moving electrons travel round a complete loop, we call it an **electric current**.
+
+A **circuit** is a complete path that lets charge flow round and round. A **circuit diagram** is a drawing of that circuit. It uses **standard symbols** instead of pictures of bulbs, cells and switches.
+
+Think of a circuit diagram as a **map symbol key**. On a map, a blue line always means a river and a wiggle always means a hill, whoever drew the map. In a circuit diagram, a circle with a cross always means a lamp. Every student, teacher and examiner in the country uses the same symbols, so a circuit drawn in one school can be read by anyone.
+
+### The rules of a circuit diagram
+
+1. Wires are drawn as **straight lines** (use a ruler and a pencil).
+2. Wires meet at **right angles** wherever you can.
+3. A **complete circuit** is a closed loop: there must be an unbroken path from one terminal of the supply back to the other.
+4. If there is a gap, for example an **open switch**, charge cannot flow and there is **no current**.
+5. Components joined one after another on the same loop are in **series**.
+6. Components on separate branches are in **parallel**.
 
 ### Standard symbols you must know
 
-You need to recognise every symbol and also draw it neatly. Use a ruler and pencil so the lines are straight and the symbols are the right shape.
+You need to recognise every symbol and also draw it neatly, with the right shape and size.
 
 | Component | How to draw the standard symbol | What it does |
 | --- | --- | --- |
@@ -18,7 +31,7 @@ You need to recognise every symbol and also draw it neatly. Use a ruler and penc
 | Switch (open) | Two small dots with a gap and a line lifted away | Breaks the loop; current stops. |
 | Switch (closed) | Two small dots joined by the line | Completes the loop; current can flow. |
 | Filament lamp | A circle with a cross inside | Transfers electrical energy to light and thermal energy. |
-| Resistor | A plain rectangle | Limits the current; has a fixed resistance. |
+| Resistor | A plain rectangle | Limits the current; it has a fixed resistance. |
 | Variable resistor | A rectangle with a diagonal arrow across it | A resistor whose resistance can be changed. |
 | Thermistor | A rectangle with a diagonal line through it, ending in a short horizontal tail | Its resistance decreases as its temperature increases. |
 | Light-dependent resistor (LDR) | A rectangle with two arrows pointing towards it | Its resistance decreases as light intensity increases. |
@@ -30,7 +43,16 @@ You need to recognise every symbol and also draw it neatly. Use a ruler and penc
 
 ### Cell or battery?
 
-A **cell** is one chemical source of potential difference, so its symbol is one long thin line and one short thick line. A **battery** is two or more cells joined together, so its symbol is a row of alternating long and short lines. The long thin line is always the positive terminal and the short thick line is the negative terminal. Examiners expect you to use the word "cell" only when there is one cell.
+A **cell** is one chemical source of potential difference. Think of it as one battery in a torch. Its symbol is one long thin line and one short thick line. A **battery** is two or more cells joined together, so its symbol is a row of alternating long and short lines.
+
+The long thin line is always the **positive terminal** (+). The short thick line is always the **negative terminal** (−). Examiners expect you to use the word "cell" only when there is one cell.
+
+### Where do meters go?
+
+A useful picture is water flowing round a loop of pipe.
+
+- An **ammeter** measures the **current** (how much charge flows each second). It works like a flow meter fitted **in the pipe itself**, so it is connected **in series** with the component. It has very low resistance, so it does not slow the current down.
+- A **voltmeter** measures the **potential difference** (the energy given to each coulomb of charge). It works like a pressure gauge connected **across** two points, so it is connected **in parallel** across the component. It has very high resistance, so it takes almost no current.
 
 ### Reading a circuit diagram
 
@@ -66,22 +88,28 @@ For example, a loop containing a cell, closed switch, ammeter, fixed resistor an
 
 **Worked example 1 – naming components in a circuit.**
 
-A student draws a single loop containing a cell, an open switch, a variable resistor and a lamp. Describe what each symbol represents and state what happens when the switch is closed.
+A student draws a single loop containing a cell, an open switch, a variable resistor and a lamp. Describe what each symbol represents and state what happens when the switch is closed. **(4 marks)**
 
-- The cell is a long thin line and a short thick line. It supplies the potential difference.
-- The open switch is a line lifted away from the circuit, leaving a gap. No current can flow.
-- The variable resistor is a rectangle with a diagonal arrow. Its resistance can be changed.
-- The lamp is a circle with a cross. It lights when current flows through it.
+- The cell is a long thin line and a short thick line. It supplies the potential difference. (1 mark)
+- The open switch is a line lifted away from the circuit, leaving a gap. No current can flow. (1 mark)
+- The variable resistor is a rectangle with a diagonal arrow. Its resistance can be changed. (1 mark)
+- The lamp is a circle with a cross. (1 mark)
 
-When the switch is closed the loop is complete. Charge flows round the loop, the current is the same through every component, and the lamp lights. Moving the sliding contact of the variable resistor changes the resistance, which changes the current and so the brightness of the lamp.
+When the switch is closed the loop is complete. Charge flows round the loop, the current is the same through every component, and the lamp lights (1 mark). Moving the sliding contact of the variable resistor changes the resistance, which changes the current and so the brightness of the lamp (1 mark).
 
 **Worked example 2 (exam-style) – drawing a measuring circuit.**
 
-A student wants to measure the current through a fixed resistor and the potential difference across it. Draw and describe the circuit diagram.
+A student wants to measure the current through a fixed resistor and the potential difference across it. Describe the circuit diagram. **(4 marks)**
 
-**Answer.** Draw a single loop containing a cell, a closed switch, an ammeter and the fixed resistor. Draw the ammeter as a circle with A in the loop, in series with the resistor. Draw the resistor as a rectangle. Draw the voltmeter, a circle with V, on a separate branch connected across the ends of the resistor (in parallel with it).
+**Answer.** Draw a single loop containing a cell, a closed switch, an ammeter and the fixed resistor (1 mark). Draw the ammeter as a circle with A in the loop, in series with the resistor (1 mark). Draw the resistor as a rectangle. Draw the voltmeter, a circle with V, on a separate branch connected across the ends of the resistor, in parallel with it (1 mark).
 
-The ammeter goes in series because it must carry the same current as the resistor. It has very low resistance, so it does not change the current noticeably. The voltmeter goes in parallel because it measures the potential difference between the two points on either side of the resistor. It has very high resistance, so it takes very little current and does not change the current in the resistor.
+The ammeter goes in series because it must carry the same current as the resistor. It has very low resistance, so it does not change the current noticeably (1 mark). The voltmeter goes in parallel because it measures the potential difference between the two points on either side of the resistor. It has very high resistance, so it takes very little current and does not change the current in the resistor (1 mark).
+
+**Worked example 3 – spot the mistakes.**
+
+A student draws a circuit to measure the current through a lamp. The ammeter is drawn on a branch across the lamp, there is a gap in the loop, and the lamp is drawn as a circle with a squiggle inside. List the mistakes and the corrections. **(3 marks)**
+
+**Answer.** The ammeter must be in series with the lamp, not in parallel (1 mark). The gap must be closed so the loop is complete (1 mark). The lamp must be drawn as a circle with a cross (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -89,7 +117,8 @@ This topic is usually part of a larger electricity question. It is assessed thro
 
 **1-mark questions.** Usually "Name the component shown by this symbol." Write the full name, for example "filament lamp" rather than "bulb", and "light-dependent resistor (LDR)" rather than "light thing".
 
-- *Question:* Name the component represented by a circle with a cross inside. **Answer:** Filament lamp (1).
+- *Question:* Name the component represented by a circle with a cross inside. **Answer:** Filament lamp (1). *Do not accept* "bulb".
+- *Question:* Name the component drawn as a triangle pointing at a vertical bar. **Answer:** Diode (1).
 
 **2-mark questions.** Often "State the function of a switch" or "Describe the symbol for a diode."
 
@@ -100,7 +129,7 @@ This topic is usually part of a larger electricity question. It is assessed thro
 
 - **Answer:** Connect the ammeter in series with the resistor (1). Connect the voltmeter in parallel across the resistor (1). The voltmeter has very high resistance so it takes very little current, and the ammeter has very low resistance so it does not change the current (1).
 
-**4-mark questions.** Often "Describe the circuit a student should use to investigate..." Describe the components and where each meter goes.
+**4-mark questions.** Often "Describe the circuit a student should use to investigate..."
 
 - Model sentence: "The ammeter is connected in series with the resistor so the same current flows through both."
 - Model sentence: "The voltmeter is connected in parallel across the resistor so it measures the potential difference across it."
@@ -111,15 +140,15 @@ This topic is usually part of a larger electricity question. It is assessed thro
 
 ## Common examiner mistakes
 
-- Drawing a lamp as a circle with a squiggly filament instead of a circle with a cross.
-- Drawing the two lines of a cell the same thickness. The positive terminal is the long thin line; the negative terminal is the short thick line.
-- Calling a single cell a battery. A battery is two or more cells.
-- Connecting an ammeter in parallel with a component, or a voltmeter in series. This is a very common error and usually loses marks.
-- Mixing up the LDR and the thermistor. The LDR has two arrows pointing towards it; the thermistor has a diagonal line through it.
-- Drawing an LED with the arrows pointing towards it. On an LED the arrows point away from the diode because light is emitted.
-- Drawing the diode triangle pointing the wrong way. Conventional current flows in the direction the triangle points, and the bar marks the other side.
-- Leaving gaps in the loop or drawing an open switch when the question asks for a circuit in which current flows.
-- Drawing freehand with crooked lines and symbols of different sizes so the diagram is hard to follow.
+- **Mistake:** Drawing a lamp as a circle with a squiggly filament. **Correct version:** Draw a circle with a cross inside.
+- **Mistake:** Drawing the two lines of a cell the same thickness. **Correct version:** Draw a long thin line for the positive terminal and a short thick line for the negative terminal.
+- **Mistake:** Calling a single cell a battery. **Correct version:** A cell is one source; a battery is two or more cells joined together.
+- **Mistake:** Connecting an ammeter in parallel or a voltmeter in series. **Correct version:** Ammeter in series with the component; voltmeter in parallel across it.
+- **Mistake:** Mixing up the LDR and the thermistor. **Correct version:** The LDR is a rectangle with two arrows pointing towards it; the thermistor is a rectangle with a diagonal line through it ending in a short horizontal tail.
+- **Mistake:** Drawing the arrows on an LED pointing towards the diode. **Correct version:** On an LED the arrows point away, because light is emitted.
+- **Mistake:** Drawing the diode triangle pointing the wrong way. **Correct version:** Conventional current flows in the direction the triangle points; the bar marks the other side.
+- **Mistake:** Leaving gaps in the loop, or drawing an open switch when the question asks for a circuit in which current flows. **Correct version:** Draw a closed loop with the switch closed.
+- **Mistake:** Drawing freehand with crooked lines and symbols of different sizes. **Correct version:** Use a ruler and pencil, keep wires straight, and draw symbols the right shape and size.
 
 ## Self-check quiz
 

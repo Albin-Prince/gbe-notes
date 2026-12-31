@@ -2,7 +2,21 @@
 
 ## What you need to know
 
+### Start from zero: charge, current and the cell
+
+Every atom contains tiny particles called **electrons**. Each electron carries a small negative **charge**. In a metal wire, some electrons are free to move along the wire.
+
+When a cell (or battery) is connected to a complete loop of wire, it pushes these electrons round the loop. That flow of charge is an **electric current**.
+
+A useful picture is **people walking through a turnstile**. Charge is like the number of people. Current is like how many people pass the turnstile every second. A bigger current means more charge passes each second.
+
+### What must a circuit have?
+
 For electrical charge to flow through a closed circuit, the circuit must include a **source of potential difference**, such as a cell or a battery. The source supplies the energy that pushes charge around the circuit. With no source of potential difference, there is no current, even if the loop is complete.
+
+Think of the cell as a **pump** in a loop of pipe. The pump does not make water; it gives the water the push it needs to go round the loop. In the same way, the cell does not make charge; it gives charge the energy to move.
+
+### Current is the rate of flow of charge
 
 **Electric current** is a flow of electrical charge. The size of the current is the **rate of flow of electrical charge**: it tells you how much charge passes a point in the circuit every second. A larger current means more charge passes each second.
 
@@ -26,7 +40,7 @@ In a metal wire, the charge carriers are **electrons**. Each electron carries a 
 
 ### Current in a single loop
 
-A current has the **same value at any point in a single closed loop**. If the loop has no branches, the charge passing one point must pass every other point: charge is not used up as it goes past lamps, resistors or motors. For example, if the ammeter beside the cell reads 0.40 A, an ammeter placed between two lamps in the same loop also reads 0.40 A.
+A current has the **same value at any point in a single closed loop**. The people-through-a-turnstile picture shows why. Nobody joins or leaves the loop, so the same number of people must pass every turnstile each second. In the same way, charge is not used up as it goes past lamps, resistors or motors. For example, if the ammeter beside the cell reads 0.40 A, an ammeter placed between two lamps in the same loop also reads 0.40 A.
 
 Where a circuit splits into parallel branches, the current divides between the branches. The current entering the junction equals the total current leaving it: what goes in must come out. The current then joins back together after the branches.
 
@@ -58,36 +72,36 @@ An **ammeter** measures current in amperes. It is connected **in series** with t
 
 **Worked example 1 – charge from current and time.**
 
-A current of 0.25 A flows through a filament lamp for 2.0 minutes. Calculate the charge that flows through the lamp.
+A current of 0.25 A flows through a filament lamp for 2.0 minutes. Calculate the charge that flows through the lamp. **(3 marks)**
 
-1. Write down the equation: $Q = I t$.
+1. Write down the equation: $Q = I t$. (1 mark)
 2. Convert the time to seconds: $t = 2.0 \times 60 = 120\ \text{s}$.
-3. Substitute the values: $Q = 0.25\ \text{A} \times 120\ \text{s} = 30\ \text{C}$.
-4. Give the answer with the unit: **$Q = 30\ \text{C}$**.
+3. Substitute the values: $Q = 0.25\ \text{A} \times 120\ \text{s} = 30\ \text{C}$. (1 mark)
+4. Give the answer with the unit: **$Q = 30\ \text{C}$**. (1 mark)
 
 **Worked example 2 – current from charge and time.**
 
-A charge of 180 C flows through a motor in 1.5 minutes. Calculate the current.
+A charge of 180 C flows through a motor in 1.5 minutes. Calculate the current. **(3 marks)**
 
-1. Rearrange the equation: $I = \dfrac{Q}{t}$.
+1. Rearrange the equation: $I = \dfrac{Q}{t}$. (1 mark)
 2. Convert the time: $t = 1.5 \times 60 = 90\ \text{s}$.
-3. Substitute: $I = \dfrac{180\ \text{C}}{90\ \text{s}} = 2.0\ \text{A}$.
-4. The current is **2.0 A**.
+3. Substitute: $I = \dfrac{180\ \text{C}}{90\ \text{s}} = 2.0\ \text{A}$. (1 mark)
+4. The current is **2.0 A**. (1 mark)
 
 **Worked example 3 (exam-style) – time from charge and current.**
 
-An electric car charges with a current of 32 A. The charger supplies a total charge of 28 800 C during a charging session. Calculate the time of the session in minutes.
+An electric car charges with a current of 32 A. The charger supplies a total charge of 28 800 C during a charging session. Calculate the time of the session in minutes. **(3 marks)**
 
-1. Rearrange: $t = \dfrac{Q}{I} = \dfrac{28\,800\ \text{C}}{32\ \text{A}} = 900\ \text{s}$.
-2. Convert to minutes: $900\ \text{s} \div 60 = 15\ \text{min}$.
-3. The session lasted **15 minutes**. (In a written answer, state that the unit of time in the equation is seconds.)
+1. Rearrange: $t = \dfrac{Q}{I}$ (1 mark).
+2. Substitute: $t = \dfrac{28\,800\ \text{C}}{32\ \text{A}} = 900\ \text{s}$ (1 mark).
+3. Convert to minutes: $900\ \text{s} \div 60 = 15\ \text{min}$ (1 mark). The session lasted **15 minutes**. (In a written answer, state that the unit of time in the equation is seconds.)
 
 **Worked example 4 – converting milliamperes.**
 
-A current of 250 mA flows through an LED for 40 s. Calculate the charge flow.
+A current of 250 mA flows through an LED for 40 s. Calculate the charge flow. **(3 marks)**
 
-1. Convert the current: $250\ \text{mA} = 250 \div 1000 = 0.25\ \text{A}$.
-2. $Q = I t = 0.25\ \text{A} \times 40\ \text{s} = 10\ \text{C}$.
+1. Convert the current: $250\ \text{mA} = 250 \div 1000 = 0.25\ \text{A}$. (1 mark)
+2. $Q = I t$ (1 mark) $= 0.25\ \text{A} \times 40\ \text{s} = 10\ \text{C}$ (1 mark).
 3. The charge flow is **10 C**.
 
 ## Exam technique and mark-scheme wording
@@ -111,18 +125,18 @@ This sub-topic is assessed through definitions, explanations and calculations.
 
 - **Model sentences:** "The cell provides a potential difference across the circuit (1). The potential difference does work on the charge carriers, so charge flows round the closed loop (1). In a metal wire the charge carriers are electrons (1). Conventional current is in the opposite direction to electron flow (1). The size of the current is the rate of flow of charge, measured in amperes (1). The current is the same at every point in the single loop (1)."
 
-**Equations.** The specification lists $Q = I t$ as an equation you must be able to recall and apply. In the recent exam series (2025–2027) AQA also prints the full Physics Equations Sheet in the exam, so it is on the sheet too — but learn it by heart so you can choose it and rearrange it quickly.
+**Equation.** The specification lists $Q = I t$ as an equation you must be able to recall and apply. Recent papers (2025–2027) also provide the Physics Equation Sheet, so the equation is printed too — but learn it by heart so you can choose and rearrange it quickly. The rearrangement $I = Q/t$ and $t = Q/I$ can be done in your head: cover the quantity you want with your finger in the triangle $Q$ on top and $I \times t$ below.
 
 ## Common examiner mistakes
 
-- Forgetting to convert minutes to seconds before using $Q = I t$. This is the most common error in this topic.
-- Forgetting to convert milliamperes to amperes. Divide the number of mA by 1000.
-- Confusing current (measured in A) with charge (measured in C). Current is the rate of flow of charge.
-- Writing the unit of charge as A or A/s instead of C.
-- Thinking that current is "used up" by a lamp, so that the current after the lamp is smaller. In a single loop the current is the same everywhere.
-- Using the wrong rearrangement: dividing when you should multiply, for example writing $I = Q t$.
-- Saying electrons flow from positive to negative. Electrons flow from negative to positive; conventional current is the opposite way.
-- Giving a numerical answer without a unit, which can lose the final mark.
+- **Mistake:** Using minutes in $Q = I t$ without converting. **Correct version:** Multiply minutes by 60 to get seconds first: 2.0 minutes = 120 s.
+- **Mistake:** Using milliamperes as if they were amperes. **Correct version:** Divide mA by 1000: 250 mA = 0.25 A.
+- **Mistake:** Saying current and charge are the same thing. **Correct version:** Charge is the amount of electricity (in C); current is the rate of flow of charge (in A).
+- **Mistake:** Writing the unit of charge as A or A/s. **Correct version:** The unit of charge is the coulomb (C).
+- **Mistake:** Saying a lamp "uses up" current, so the current after the lamp is smaller. **Correct version:** In a single loop the current is the same everywhere; charge is not used up.
+- **Mistake:** Rearranging wrongly, for example writing $I = Q t$ or $t = Q I$. **Correct version:** $I = Q/t$ and $t = Q/I$. Check by units: C ÷ C/s = s.
+- **Mistake:** Saying electrons flow from positive to negative. **Correct version:** Electrons flow from negative to positive; conventional current is the opposite way.
+- **Mistake:** Giving a number without a unit. **Correct version:** Always write the unit after the number, for example 30 C.
 
 ## Self-check quiz
 

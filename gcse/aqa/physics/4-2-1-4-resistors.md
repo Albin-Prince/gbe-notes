@@ -2,22 +2,32 @@
 
 ## What you need to know
 
-For some resistors the value of the resistance $R$ stays constant, but in other components $R$ can change as the current changes. Whether a component is "ohmic" depends on its **current–potential difference characteristic**: the graph of current against potential difference (or potential difference against current).
+### Start from zero: what is an I–V characteristic?
 
-### Ohmic conductors
+**Resistance** ($R$) tells you how much a component opposes the flow of current. It is found from $R = V/I$, where $V$ is the potential difference across the component (in volts) and $I$ is the current through it (in amps).
 
-An **ohmic conductor** at constant temperature has a current that is **directly proportional** to the potential difference across it. Its resistance stays constant as the current changes. On a graph of current against potential difference the line is straight and passes through the origin. For such a resistor, doubling the potential difference doubles the current.
+For some resistors the value of $R$ stays constant, but in other components $R$ can change as the current changes. Whether a component is "ohmic" depends on its **current–potential difference characteristic**: the graph of current against potential difference (or potential difference against current).
+
+Think of the graph as a **fingerprint** of the component. Each type of component leaves a different shape on the graph, so the shape tells you what the component is.
+
+**Which way round are the axes?**
 
 - On an $I$–$V$ graph (current on the vertical axis), the gradient is $\dfrac{1}{R}$.
 - On a $V$–$I$ graph (potential difference on the vertical axis), the gradient is $R$.
 
 Always check which quantity is on each axis before you read a gradient or work out a resistance from a point.
 
+### Ohmic conductors
+
+An **ohmic conductor** at constant temperature has a current that is **directly proportional** to the potential difference across it. Its resistance stays constant as the current changes. On a graph of current against potential difference the line is straight and passes through the origin. For such a resistor, doubling the potential difference doubles the current.
+
+The water picture helps: a **smooth straight pipe** lets water through in proportion to the pressure you push with. Double the push, double the flow.
+
 ### Filament lamp
 
 The resistance of a **filament lamp** increases as the temperature of the filament increases. As the current through the lamp increases, the filament gets hotter, so the resistance rises. A graph of current against potential difference for a filament lamp is a curve: it is steep for small potential differences and gets less steep at higher potential differences, because the resistance is rising.
 
-**Why the resistance rises.** Metal ions in the filament vibrate more when the temperature rises. The electrons flowing through the filament collide with the ions more often, so it is harder for charge to flow and the resistance is higher.
+**Why the resistance rises.** Think of the metal ions in the filament as **people standing in a corridor**. The electrons are people trying to run down the corridor. When the filament gets hotter, the ions jiggle about more, so the runners bump into them more often. It is harder for charge to flow, so the resistance is higher.
 
 ### Diode
 
@@ -25,6 +35,8 @@ The current through a **diode** flows in one direction only.
 
 - In the **forward direction**, the diode has a low resistance once the potential difference reaches a small threshold (about 0.6 V for a typical silicon diode). The current then rises steeply.
 - In the **reverse direction**, the diode has a very high resistance and the current is almost zero.
+
+A diode works like a **one-way valve** in a pipe: water can flow one way easily, but the valve shuts and stops it going the other way.
 
 A **light-emitting diode (LED)** is a diode that emits light when a forward current flows through it. LEDs are more efficient than filament lamps because they transfer more of the electrical energy to light and less to thermal energy.
 
@@ -35,6 +47,8 @@ The resistance of a **thermistor** decreases as the temperature increases. Therm
 ### Light-dependent resistor (LDR)
 
 The resistance of a **light-dependent resistor (LDR)** decreases as light intensity increases. LDRs are used in circuits that need to react to light, such as a lamp that switches on automatically when it gets dark, or a street light that comes on at dusk.
+
+Both the thermistor and the LDR follow the same memory hook: **more heat or more light means less resistance**.
 
 ### Summary table
 
@@ -50,7 +64,13 @@ The resistance of a **light-dependent resistor (LDR)** decreases as light intens
 
 You must be able to describe how to investigate the $I$–$V$ characteristics of a filament lamp, a diode and a resistor at constant temperature, using a circuit diagram with correct symbols.
 
-A suitable circuit has a cell, a switch and a variable resistor in series with the component under test. An **ammeter is in series** with the component and a **voltmeter is in parallel** across it. Set the variable resistor to change the potential difference in steps. Record the ammeter and voltmeter readings each time. Open the switch between readings so the component does not heat up. For a diode, also record readings when the polarity is reversed.
+1. Set up a circuit with a cell, a switch and a variable resistor in series with the component under test.
+2. Connect an **ammeter in series** with the component and a **voltmeter in parallel** across it.
+3. Close the switch and adjust the variable resistor to change the potential difference in steps.
+4. Record the ammeter and voltmeter readings at each step.
+5. Open the switch between readings so the component does not heat up.
+6. For a diode, also record readings when the polarity is reversed.
+7. Plot current on the vertical axis against potential difference on the horizontal axis, and draw the best line or curve.
 
 ## Key terms
 
@@ -74,23 +94,23 @@ A suitable circuit has a cell, a switch and a variable resistor in series with t
 
 The current through a filament lamp is 0.20 A when the potential difference across it is 3.0 V. When the potential difference is 6.0 V the current is 0.25 A.
 
-(a) Calculate the resistance of the lamp at each potential difference. (b) Explain why the resistance changes.
+(a) Calculate the resistance of the lamp at each potential difference. (b) Explain why the resistance changes. **(4 marks)**
 
-**Answer.** (a) $R = V/I$. At 3.0 V: $R = 3.0/0.20 = 15\ \Omega$. At 6.0 V: $R = 6.0/0.25 = 24\ \Omega$. (b) As the potential difference and current rise, the filament gets hotter (1). The metal ions vibrate more and the electrons collide with them more often, so the resistance increases (1). The lamp is therefore not an ohmic conductor when it is lit.
+**Answer.** (a) Rearrange $V = I R$ to get $R = V/I$ (1 mark). At 3.0 V: $R = 3.0/0.20 = 15\ \Omega$ (1 mark). At 6.0 V: $R = 6.0/0.25 = 24\ \Omega$ (1 mark). (b) As the potential difference and current rise, the filament gets hotter. The metal ions vibrate more and the electrons collide with them more often, so the resistance increases (1 mark). The lamp is therefore not an ohmic conductor when it is lit.
 
 **Worked example 2 – diode.**
 
 A diode in the forward direction carries a current of 20 mA when the potential difference across it is 0.70 V.
 
-(a) Calculate the resistance of the diode in the forward direction at this point. (b) Describe what happens to the current when the diode is connected the other way round.
+(a) Calculate the resistance of the diode in the forward direction at this point. (b) Describe what happens to the current when the diode is connected the other way round. **(4 marks)**
 
-**Answer.** (a) $I = 20\ \text{mA} = 0.020\ \text{A}$. $R = V/I = 0.70/0.020 = 35\ \Omega$. (b) In the reverse direction the diode has a very high resistance, so the current is almost zero. The diode blocks the current.
+**Answer.** (a) Convert the current first: $I = 20\ \text{mA} = 0.020\ \text{A}$ (1 mark). $R = V/I$ (1 mark) $= 0.70/0.020 = 35\ \Omega$ (1 mark). (b) In the reverse direction the diode has a very high resistance, so the current is almost zero. The diode blocks the current (1 mark).
 
 **Worked example 3 – thermistor in a thermostat.**
 
-A thermistor has a resistance of 12 $\text{k}\Omega$ at 20 °C and 2.2 $\text{k}\Omega$ at 60 °C. Describe how the thermistor is used in a thermostat and explain the change in resistance.
+A thermistor has a resistance of 12 k$\Omega$ at 20 °C and 2.2 k$\Omega$ at 60 °C. Describe how the thermistor is used in a thermostat and explain the change in resistance. **(3 marks)**
 
-**Answer.** The thermistor is connected in a potential divider circuit. A heating system uses this circuit to switch the heater on when the temperature is low and off when the temperature reaches the set value. As the temperature rises from 20 °C to 60 °C, the resistance falls from 12 $\text{k}\Omega$ to 2.2 $\text{k}\Omega$. The resistance decreases as temperature increases because more charge carriers are released in the thermistor, so it conducts more easily.
+**Answer.** The thermistor is connected in a potential divider circuit (1 mark). A heating system uses this circuit to switch the heater on when the temperature is low and off when the temperature reaches the set value. As the temperature rises from 20 °C to 60 °C, the resistance falls from 12 k$\Omega$ to 2.2 k$\Omega$. The resistance decreases as temperature increases because more charge carriers are released in the thermistor, so it conducts more easily (1 mark for the decrease; 1 mark for the reason or the switching role).
 
 **Worked example 4 – is it ohmic?**
 
@@ -98,9 +118,9 @@ A thermistor has a resistance of 12 $\text{k}\Omega$ at 20 °C and 2.2 $\text{k}
 | --- | --- | --- | --- |
 | Current / A | 0.20 | 0.40 | 0.40 |
 
-Is the component ohmic? Explain your answer.
+Is the component ohmic? Explain your answer. **(3 marks)**
 
-**Answer.** At 2.0 V, $R = 2.0/0.20 = 10\ \Omega$; at 4.0 V, $R = 4.0/0.40 = 10\ \Omega$; at 6.0 V, $R = 6.0/0.40 = 15\ \Omega$. The resistance is not constant and the current is not directly proportional to the potential difference, so the component is **not ohmic** — it behaves like a filament lamp.
+**Answer.** At 2.0 V, $R = 2.0/0.20 = 10\ \Omega$; at 4.0 V, $R = 4.0/0.40 = 10\ \Omega$; at 6.0 V, $R = 6.0/0.40 = 15\ \Omega$ (1 mark). The resistance is not constant (1 mark) and the current is not directly proportional to the potential difference, so the component is **not ohmic** — it behaves like a filament lamp (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -123,18 +143,19 @@ Is the component ohmic? Explain your answer.
 
 - **Model sentences:** "Set up a circuit with a cell, a switch, the filament lamp and a variable resistor in series, with an ammeter in series and a voltmeter in parallel across the lamp (1). Close the switch and adjust the variable resistor to increase the potential difference in equal steps (1). Record the potential difference from the voltmeter and the current from the ammeter (1). Open the switch between readings so the lamp does not heat up more than necessary (1). Repeat the readings and calculate a mean current for each potential difference (1). Plot current on the vertical axis against potential difference on the horizontal axis and draw a smooth curve through the points (1)."
 
-**Equations.** Use $V = I R$ to work out the resistance at any point on a graph. The specification lists $V = I R$ as recall, and it is also printed on the Physics Equations Sheet for the 2025–2027 exams.
+**Equation.** Use $V = I R$, rearranged to $R = V/I$, to work out the resistance at any point on a graph. The specification lists $V = I R$ as recall, and it is also printed on the Physics Equations Sheet for the 2025–2027 exams.
 
 ## Common examiner mistakes
 
-- Stating that a filament lamp obeys Ohm's law at all times. It only behaves ohmic at low currents when it is cool; its resistance rises as it heats up.
-- Saying the resistance of a filament lamp decreases as the temperature increases. It increases.
-- Getting the thermistor and the LDR the wrong way round. For both, the resistance **decreases** as temperature or light intensity **increases**.
-- Writing that the resistance of a diode is zero in the reverse direction. It is very high and the current is almost zero.
-- Reading the wrong axis on an $I$–$V$ graph. Check which quantity is on the vertical axis before finding a gradient.
-- Drawing the voltmeter in series or the ammeter in parallel.
-- Leaving the current on while reading the values so the lamp heats up and changes the characteristic.
-- Giving a current in milliamperes in an equation instead of converting it to amperes: 20 mA = 0.020 A.
+- **Mistake:** Saying a filament lamp obeys Ohm's law at all times. **Correct version:** It is ohmic only at low current when it is cool; its resistance rises as it heats up.
+- **Mistake:** Saying the resistance of a filament lamp decreases as the temperature increases. **Correct version:** It increases, because the ions vibrate more and the electrons collide with them more often.
+- **Mistake:** Getting the thermistor and the LDR the wrong way round. **Correct version:** For both, the resistance **decreases** as temperature or light intensity **increases**. A thermistor reacts to temperature; an LDR reacts to light.
+- **Mistake:** Writing that the resistance of a diode is zero in the reverse direction. **Correct version:** It is very high, and the current is almost zero.
+- **Mistake:** Reading the wrong axis on an $I$–$V$ graph. **Correct version:** Current is on the vertical axis for an $I$–$V$ graph, so the gradient is $1/R$; check the axis labels first.
+- **Mistake:** Drawing the voltmeter in series or the ammeter in parallel. **Correct version:** Voltmeter in parallel across the component; ammeter in series with it.
+- **Mistake:** Leaving the current on while reading the values, so the lamp heats up. **Correct version:** Open the switch between readings so the lamp stays at a steady temperature.
+- **Mistake:** Putting a current in milliamperes into the equation without converting. **Correct version:** 20 mA = 0.020 A; divide mA by 1000.
+- **Mistake:** Giving an answer with no unit. **Correct version:** Write the unit: 35 $\Omega$, 24 $\Omega$.
 
 ## Self-check quiz
 

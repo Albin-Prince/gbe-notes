@@ -2,6 +2,14 @@
 
 ## What you need to know
 
+### Start from zero: three ideas in one circuit
+
+Think of a circuit as **water flowing round a loop of pipe**. The cell or battery is the **pump**.
+
+- **Current** ($I$) is how much charge flows each second. In the water picture, it is how much water flows past a point each second. It is measured in **amperes (A)**.
+- **Potential difference** ($V$) is the energy given to each coulomb of charge. In the water picture, it is like the **pressure difference** the pump creates to push the water round. It is measured in **volts (V)**.
+- **Resistance** ($R$) is how much the component **opposes** the flow. In the water picture, it is like a **narrow pipe**: a narrow pipe lets less water through for the same pressure. It is measured in **ohms ($\Omega$)**.
+
 ### Potential difference
 
 **Potential difference** (pd) is the difference in electrical potential energy per unit charge between two points in a circuit. It tells you how much energy is transferred to, or from, each coulomb of charge as it moves between those points. The unit of potential difference is the **volt (V)**.
@@ -26,7 +34,17 @@ Rearranged for current and resistance:
 
 $$I = \frac{V}{R} \qquad R = \frac{V}{I}$$
 
+A good way to remember how to rearrange is the **formula triangle**: put $V$ at the top and $I$ and $R$ side by side underneath. Cover the quantity you want with your finger. If $I$ is covered you see $V$ over $R$, so $I = V/R$. If $V$ is covered you see $I$ next to $R$, so $V = I R$.
+
 This equation is often called Ohm's law. It shows that if the resistance of a component is constant, the current through it is directly proportional to the potential difference across it. For a fixed resistor at constant temperature, doubling the pd doubles the current. On a graph of current against potential difference the line is straight and passes through the origin.
+
+### The numbered method for every calculation
+
+1. Write the equation (or the rearrangement you need).
+2. Rearrange to make the quantity you want the subject.
+3. Substitute the numbers with their units. Convert units first if needed (mA to A, k$\Omega$ to $\Omega$).
+4. Work out the answer.
+5. Write the answer with its unit, rounded sensibly.
 
 ### Measuring resistance
 
@@ -41,9 +59,13 @@ A suitable circuit contains:
 - an **ammeter in series** with the component;
 - a **voltmeter in parallel** across the component.
 
-Close the switch, adjust the variable resistor, and record the ammeter and voltmeter readings. Calculate $R = V/I$ for each pair of readings. Open the switch between readings to stop the component heating up, because the resistance of a metal wire and of a filament lamp changes when the temperature rises. Repeat each reading and take a mean to reduce the effect of random error.
+1. Close the switch and adjust the variable resistor.
+2. Record the ammeter and voltmeter readings.
+3. Calculate $R = V/I$ for each pair of readings.
+4. Open the switch between readings to stop the component heating up, because the resistance of a metal wire and of a filament lamp changes when the temperature rises.
+5. Repeat each reading and take a mean to reduce the effect of random error.
 
-### Practical: resistance of a wire and combinations of resistors
+### Required practical: resistance of a wire and combinations of resistors
 
 In the required practical you investigate the factors that affect the resistance of electrical circuits. This includes the **length of a wire at constant temperature** and **combinations of resistors in series and parallel**.
 
@@ -71,18 +93,18 @@ In the required practical you investigate the factors that affect the resistance
 
 **Worked example 1 – current from potential difference and resistance.**
 
-A potential difference of 6.0 V is across a fixed resistor of resistance 12 $\Omega$. Calculate the current through the resistor.
+A potential difference of 6.0 V is across a fixed resistor of resistance 12 $\Omega$. Calculate the current through the resistor. **(3 marks)**
 
-1. Write the rearranged equation: $I = \dfrac{V}{R}$.
-2. Substitute the values: $I = \dfrac{6.0\ \text{V}}{12\ \Omega} = 0.50\ \text{A}$.
+1. Write the rearranged equation: $I = \dfrac{V}{R}$. (1 mark)
+2. Substitute the values: $I = \dfrac{6.0\ \text{V}}{12\ \Omega}$ (1 mark) $= 0.50\ \text{A}$ (1 mark).
 3. The current is **0.50 A**.
 
 **Worked example 2 – resistance from potential difference and current.**
 
-A current of 0.25 A flows through a lamp when the potential difference across it is 3.0 V. Calculate the resistance of the lamp.
+A current of 0.25 A flows through a lamp when the potential difference across it is 3.0 V. Calculate the resistance of the lamp. **(3 marks)**
 
-1. $R = \dfrac{V}{I}$.
-2. $R = \dfrac{3.0\ \text{V}}{0.25\ \text{A}} = 12\ \Omega$.
+1. Rearrange $V = I R$ to make $R$ the subject: $R = \dfrac{V}{I}$. (1 mark)
+2. $R = \dfrac{3.0\ \text{V}}{0.25\ \text{A}}$ (1 mark) $= 12\ \Omega$ (1 mark).
 3. The resistance is **12 $\Omega$**.
 
 **Worked example 3 (exam-style) – using a table of readings.**
@@ -93,16 +115,16 @@ A student measures the current through a fixed resistor at constant temperature.
 | --- | --- | --- | --- | --- |
 | Current / A | 0.10 | 0.20 | 0.30 | 0.40 |
 
-(a) Calculate the resistance of the resistor. (b) Describe the shape of the current–potential difference graph and explain what it shows.
+(a) Calculate the resistance of the resistor. (b) Describe the shape of the current–potential difference graph and explain what it shows. **(4 marks)**
 
-**Answer.** (a) For every pair: $R = V/I = 1.0/0.10 = 10\ \Omega$; $2.0/0.20 = 10\ \Omega$; $3.0/0.30 = 10\ \Omega$; $4.0/0.40 = 10\ \Omega$. The resistance is **10 $\Omega$**. (b) The points form a **straight line through the origin**. The current is directly proportional to the potential difference, so the resistance stays constant at 10 $\Omega$: the resistor is an ohmic conductor at constant temperature.
+**Answer.** (a) For each pair use $R = V/I$ (1 mark): $1.0/0.10 = 10\ \Omega$; $2.0/0.20 = 10\ \Omega$; $3.0/0.30 = 10\ \Omega$; $4.0/0.40 = 10\ \Omega$. The resistance is **10 $\Omega$** (1 mark). (b) The points form a **straight line through the origin** (1 mark). The current is directly proportional to the potential difference, so the resistance stays constant at 10 $\Omega$: the resistor is an ohmic conductor at constant temperature (1 mark).
 
 **Worked example 4 – rearranging for potential difference.**
 
-A 12 V battery is connected to a resistor of 20 $\Omega$. Calculate the current. What potential difference across the same resistor would produce a current of 0.90 A?
+A 12 V battery is connected to a resistor of 20 $\Omega$. Calculate the current. What potential difference across the same resistor would produce a current of 0.90 A? **(4 marks)**
 
-1. $I = \dfrac{V}{R} = \dfrac{12\ \text{V}}{20\ \Omega} = 0.60\ \text{A}$.
-2. The resistor is ohmic, so $V = I R = 0.90\ \text{A} \times 20\ \Omega = 18\ \text{V}$.
+1. $I = \dfrac{V}{R} = \dfrac{12\ \text{V}}{20\ \Omega} = 0.60\ \text{A}$ (2 marks: 1 for the rearrangement, 1 for the answer with the unit).
+2. The resistor is ohmic, so $V = I R = 0.90\ \text{A} \times 20\ \Omega = 18\ \text{V}$ (2 marks: 1 for the rearrangement, 1 for the answer with the unit).
 3. The current is **0.60 A** and the potential difference is **18 V**.
 
 ## Exam technique and mark-scheme wording
@@ -116,7 +138,7 @@ A 12 V battery is connected to a resistor of 20 $\Omega$. Calculate the current.
 
 **3-mark calculations.** Always show the equation, the substitution and the answer with its unit.
 
-- *Question:* A pd of 4.5 V is across a 9.0 $\Omega$ resistor. Calculate the current. **Answer:** $I = V/R$ (1); $I = 4.5/9.0$ (1); $I = 0.50\ \text{A}$ (1).
+- *Question:* A pd of 4.5 V is across a 9.0 $\Omega$ resistor. Calculate the current. **Answer:** $I = V/R$ (1); $I = 4.5/9.0$ (1); $I = 0.50\ \text{A}$ (1). *Do not accept* an answer with no unit.
 
 **4-mark questions.** Often "Describe how a student could measure the resistance of a component."
 
@@ -124,20 +146,21 @@ A 12 V battery is connected to a resistor of 20 $\Omega$. Calculate the current.
 
 **6-mark extended response.** A typical question: "A student wants to investigate how the resistance of a wire changes with its length at constant temperature. Describe the method and explain the expected result."
 
-- **Model sentences:** "Set up a circuit with a cell, switch, the wire under test, an ammeter in series and a voltmeter in parallel across the wire (1). Use crocodile clips to change the length of the wire included in the circuit (1). Close the switch and record the current and potential difference (1). Calculate the resistance using $R = V/I$ (1). Keep the current small and open the switch between readings so the wire does not heat up and the temperature stays constant (1). Repeat each length and take a mean. The resistance should be directly proportional to the length, so a graph of resistance against length is a straight line through the origin (1)."
+- **Model sentences:** "Set up a circuit with a cell, switch, the wire under test, an ammeter in series and a voltmeter in parallel across the wire (1). Use crocodile clips to change the length of the wire included in the circuit (1). Close the switch and record the current and potential difference (1). Calculate the resistance using $V/I$ (1). Keep the current small and open the switch between readings so the wire does not heat up and the temperature stays constant (1). Repeat each length and take a mean. The resistance should be directly proportional to the length, so a graph of resistance against length is a straight line through the origin (1)."
 
-**Equations.** The specification lists $V = I R$ as an equation you must be able to recall and apply. Recent papers (2025–2027) also provide the full Physics Equations Sheet, so the equation is printed too — but memorise it so that you choose and rearrange it without hesitation.
+**Equation.** The specification lists $V = I R$ as an equation you must be able to recall and apply. Recent papers (2025–2027) also provide the Physics Equation Sheet, so the equation is printed too — but memorise it and both rearrangements ($I = V/R$, $R = V/I$) so that you choose and rearrange without hesitation.
 
 ## Common examiner mistakes
 
-- Using the wrong rearrangement, for example $I = V R$ or $R = I/V$.
-- Forgetting to convert milliamperes to amperes before substituting: 200 mA is 0.20 A, not 200 A.
-- Forgetting to convert kilohms to ohms: $4.7\ \text{k}\Omega = 4700\ \Omega$.
-- Connecting the voltmeter in series or the ammeter in parallel. The voltmeter must be in parallel across the component; the ammeter must be in series.
-- Using the potential difference of the supply when the question asks for the pd across one component. Read the voltmeter reading across that component.
-- Thinking that a fixed resistor is ohmic at every temperature. It is ohmic only at constant temperature; when it heats up its resistance increases.
-- Writing "resistance = current × potential difference". Check the units: $R = V/I$.
-- Leaving the switch closed between readings so the wire or lamp heats up and the resistance changes.
+- **Mistake:** Rearranging wrongly, for example writing $I = V R$ or $R = I/V$. **Correct version:** $I = V/R$ and $R = V/I$. Check with units: V ÷ $\Omega$ = V ÷ (V/A) = A.
+- **Mistake:** Substituting milliamperes as amperes: 200 mA used as 200 A. **Correct version:** 200 mA = 0.20 A. Divide mA by 1000.
+- **Mistake:** Substituting kilohms as ohms: 4.7 k$\Omega$ used as 4.7 $\Omega$. **Correct version:** 4.7 k$\Omega$ = 4700 $\Omega$. Multiply k$\Omega$ by 1000.
+- **Mistake:** Connecting the voltmeter in series or the ammeter in parallel. **Correct version:** The voltmeter goes in parallel across the component; the ammeter goes in series.
+- **Mistake:** Using the potential difference of the supply when the question asks for the pd across one component. **Correct version:** Read the voltmeter connected across that component.
+- **Mistake:** Saying "resistance = current × potential difference". **Correct version:** Resistance = potential difference ÷ current, $R = V/I$.
+- **Mistake:** Thinking a fixed resistor is ohmic at every temperature. **Correct version:** It is ohmic only at constant temperature; when it heats up its resistance increases.
+- **Mistake:** Leaving the switch closed between readings so the wire or lamp heats up. **Correct version:** Open the switch between readings so the temperature stays constant.
+- **Mistake:** Giving an answer with no unit. **Correct version:** Write 12 $\Omega$, 0.50 A or 6.0 V.
 
 ## Self-check quiz
 
@@ -171,4 +194,4 @@ channel: Cognito
 5. A large current heats the component, so its temperature rises (1). The ions vibrate more and there are more collisions with the flowing electrons, so the resistance increases (1).
 6. The current is directly proportional to the potential difference (1) and the resistance is constant, so the resistor is an ohmic conductor at constant temperature (1).
 7. The ammeter is connected in series with the component (1) and the voltmeter is connected in parallel across the component (1).
-8. $I = V / R = 12 / 20 = 0.60\ \text{A}$ (1); $V = I R = 0.90 \times 20 = 18\ \text{V}$ (1 for rearrangement, 1 for the answer with unit).
+8. $I = V / R = 12 / 20 = 0.60\ \text{A}$ (1); $V = I R = 0.90 \times 20 = 18\ \text{V}$ (2 marks: 1 for the rearrangement, 1 for the answer with unit).
