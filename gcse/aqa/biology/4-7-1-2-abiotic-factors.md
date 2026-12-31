@@ -2,7 +2,11 @@
 
 ## What you need to know
 
-**Abiotic factors** are the non-living parts of the environment. They affect the community because they control where organisms can live and how many can survive there. AQA names **seven** abiotic factors that you must know:
+Every community lives in a place with things that are not alive: sunlight, temperature, water, soil, wind and gases. These non-living parts are called **abiotic factors**. The word "abiotic" means "not living" (think "a" = not, "biotic" = living).
+
+Abiotic factors matter because they control where organisms can live and how many can survive there. Think of a house: the walls, the heating and the water supply are not alive, but they decide who can live in the house and how comfortably.
+
+AQA names **seven** abiotic factors that you must know. Learn the name of each one and one way it affects a community.
 
 | Abiotic factor | How it affects the community | Example |
 | --- | --- | --- |
@@ -16,35 +20,41 @@
 
 ### Distribution and abundance
 
-Abiotic factors change the **distribution** (where an organism is found) and the **abundance** (how many there are) of organisms in a community.
+Abiotic factors change two things in a community:
 
-- A change in an abiotic factor does not affect all species in the same way. Species that are well adapted to the new conditions survive and may increase; species that are poorly adapted may die out locally.
-- Because the abiotic factors also affect plants, a change in an abiotic factor can indirectly affect animals that feed on those plants.
+- **Distribution** = where an organism is found in an area.
+- **Abundance** = how many organisms of a species there are in an area.
 
-### Measuring abiotic factors
+An easy way to remember: distribution is the *address*, abundance is the *headcount*.
 
-You need to know how to measure some abiotic factors in fieldwork (Required practical 9, field investigations):
+- A change in an abiotic factor does not affect all species in the same way. Species that are well adapted to the new conditions survive and may increase. Poorly adapted species may die out locally.
+- Abiotic factors also affect plants, so a change can indirectly affect the animals that feed on those plants.
 
-- **Light intensity:** a light meter, held at the same height above the ground at each sample point. Read the value and allow it to settle.
+### Measuring abiotic factors in fieldwork
+
+You need to know how to measure some abiotic factors in fieldwork (Required practical 9: field investigations):
+
+- **Light intensity:** a light meter, held at the same height above the ground at each sample point. Let the reading settle before you record it.
 - **Temperature:** a thermometer or a digital temperature probe, placed at the same depth or height.
-- **Soil pH and moisture:** a soil pH meter or universal indicator solution and a soil moisture sensor.
+- **Soil pH and moisture:** a soil pH meter, or universal indicator solution, and a soil moisture sensor.
 - **Water oxygen level:** an oxygen meter.
 - **Wind speed:** an anemometer.
 
-When measuring in the field, repeat readings at the same place and take several samples so that the results are reliable. Keep control variables the same, such as the time of day, the depth of soil or water, and the distance from the ground.
+When measuring in the field, repeat readings at the same place and take several samples so the results are reliable. Keep control variables the same, such as the time of day, the depth of soil or water, and the distance from the ground.
 
 ### Required practical 9: field investigations (sampling)
 
 One required practical uses sampling to measure the population size of a common species and to investigate how a factor affects its distribution.
 
-- **Quadrat sampling:** place a quadrat at random positions. Random positions are chosen using a random number generator or random coordinates so that the sample is not biased. Count the individuals (or estimate percentage cover) in each quadrat, repeat at least 10 times and calculate the mean.
-- **Transect sampling:** stretch a tape measure across the area. Place quadrats at regular intervals along the tape and record the number of organisms and the abiotic factor (for example light intensity) at each position.
-- **Formula:**
+1. **Choose sample positions.** Pick them at random using a random number generator or random coordinates. This stops you choosing the biggest or prettiest plants, which would bias the sample.
+2. **Quadrat sampling.** Place a **quadrat** (a square frame of known area) on the ground and count the individuals inside, or estimate the percentage cover. Repeat at least 10 times and calculate the mean.
+3. **Transect sampling.** Stretch a tape measure across the area. Place quadrats at regular intervals along the tape and record the number of organisms and the abiotic factor (for example light intensity) at each position.
+4. **Estimate the population size.** Use the formula:
 
 $$\text{estimated population size} = \text{mean number per quadrat} \times \frac{\text{total area}}{\text{area of one quadrat}}$$
 
-- **Variables:** independent variable — the sampling position, distance along the transect or the abiotic factor being investigated; dependent variable — the number or percentage cover of the species; control variables — quadrat size, time of day, weather, sampling method and interval.
-- **Safety:** get permission before sampling, wash hands afterwards, take care on uneven ground and with nettles, thorns and broken glass.
+5. **Name the variables.** Independent variable — the sampling position, distance along the transect or the abiotic factor being investigated. Dependent variable — the number or percentage cover of the species. Control variables — quadrat size, time of day, weather, sampling method and interval.
+6. **Stay safe.** Get permission before sampling, wash your hands afterwards, and take care on uneven ground and with nettles, thorns and broken glass.
 
 ## Key terms
 
@@ -93,7 +103,7 @@ Abiotic factors are usually tested with **1–4 mark** questions, often linked t
 - **Name/state:** "Name two abiotic factors." Keep to the AQA list: light, temperature, moisture, soil pH and mineral content, wind, carbon dioxide, oxygen. "Weather" is too vague for a mark.
 - **Explain:** link the factor to the organism. For example: "less light → less photosynthesis → less glucose for growth → fewer plants". One mark per correct link in the chain.
 - **Data questions:** quote figures from the graph with units, then write the conclusion. "As light intensity increases from 40 lux to 320 lux, the number of species increases" is better than "light affects plants".
-- **Describe a method:** say how to choose sample positions (random using a random number generator), how many repeats, and what to measure or control.
+- **Describe a method:** say how to choose sample positions (random, using a random number generator), how many repeats, and what to measure or control.
 - **Improve reliability:** say "take more samples/repeats" and "calculate a mean". Say "repeat the whole survey" if asked about reliability of the whole method.
 - **Avoid bias:** do not place quadrats where the plants are easiest to see; choose random positions.
 
@@ -101,14 +111,14 @@ Useful mark-scheme wording: "allow one mark for a named abiotic factor"; "do not
 
 ## Common examiner mistakes
 
-- **Listing biotic factors instead of abiotic factors.** Predators, pathogens and food availability are biotic. Light, temperature, moisture, soil pH, wind, oxygen and carbon dioxide are abiotic.
-- **Saying "wind affects plants" with no effect.** Explain that wind increases water loss by transpiration or spreads seeds, or makes plants grow low to the ground.
-- **Forgetting that oxygen is an abiotic factor in water.** Dissolved oxygen matters for fish and other aquatic animals, not only for air-breathing organisms.
-- **Giving "weather" or "the environment" as an abiotic factor.** Name the specific factor, such as temperature or light intensity.
-- **Saying a quadrat is placed "randomly" without saying how.** Say a random number generator or random coordinates were used.
-- **Forgetting to repeat samples.** One quadrat is not reliable; take at least 10 and calculate the mean.
-- **Mixing up distribution and abundance.** Distribution is where the organisms are found; abundance is how many there are.
-- **Calculating percentage change with the new value as the denominator.** Always divide by the *original* value and multiply by 100.
+- **Mistake:** listing biotic factors instead of abiotic factors. → **Correct version:** predators, pathogens and food availability are biotic. Light, temperature, moisture, soil pH, wind, oxygen and carbon dioxide are abiotic.
+- **Mistake:** saying "wind affects plants" with no effect. → **Correct version:** explain that wind increases water loss by transpiration or spreads seeds, or makes plants grow low to the ground.
+- **Mistake:** forgetting that oxygen is an abiotic factor in water. → **Correct version:** dissolved oxygen matters for fish and other aquatic animals, not only for air-breathing organisms.
+- **Mistake:** giving "weather" or "the environment" as an abiotic factor. → **Correct version:** name the specific factor, such as temperature or light intensity.
+- **Mistake:** saying a quadrat is placed "randomly" without saying how. → **Correct version:** say a random number generator or random coordinates were used.
+- **Mistake:** forgetting to repeat samples. → **Correct version:** take at least 10 samples and calculate the mean.
+- **Mistake:** mixing up distribution and abundance. → **Correct version:** distribution is where the organisms are found; abundance is how many there are.
+- **Mistake:** calculating percentage change with the new value as the denominator. → **Correct version:** always divide by the *original* value and multiply by 100.
 
 ## Self-check quiz
 
@@ -125,12 +135,6 @@ Useful mark-scheme wording: "allow one mark for a named abiotic factor"; "do not
 id: KtsWPiG_0HM
 title: GCSE Biology - Abiotic & Biotic Factors (2027/28 exams)
 channel: Cognito
-```
-
-```youtube
-id: Vcfb0uA99ao
-title: Abiotic Factors: which non-living factors matter? | AQA GCSE Biology
-channel: Study Slices
 ```
 
 ## Self-check answers

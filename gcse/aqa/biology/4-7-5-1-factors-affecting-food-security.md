@@ -2,68 +2,84 @@
 
 ## What you need to know
 
-**Food security** means **having enough food to feed a population**. A population has food security when every person has reliable access to enough safe, nutritious food to lead a healthy life.
-
 This sub-point is **Separate Biology only**; Combined Science: Trilogy students do not need it.
 
-The world's human population is increasing. At the same time, food production can be reduced by pests, disease, extreme weather and conflict, and some resources are becoming more expensive. The specification says that **sustainable methods must be found to feed all people on Earth**.
+### Start with a simple idea
 
-### Biological factors that threaten food security
+Imagine a family fridge. It is not enough for the shop to have lots of food. The family needs food they can **afford**, food that is **safe to eat**, and food that can **reach them** every day. If prices rise, if a delivery is blocked, or if a crop fails, the fridge can be empty even when the country produces plenty of food.
 
-AQA names these biological factors. Learn each one with a reason why it reduces food security.
+**Food security** means **having enough food to feed a population**. A population has food security when every person can reliably get enough safe, nutritious food to lead a healthy life.
+
+The world's human population is growing. At the same time, food production can be hit by pests, disease, extreme weather and conflict, and some farming resources are getting more expensive. The specification says that **sustainable methods must be found to feed all people on Earth**.
+
+### The factors that threaten food security
+
+AQA names the factors below. For each one, learn **the factor** and **why it reduces food security**. In the exam, one factor plus its effect usually earns 2 marks.
 
 | Factor | How it threatens food security |
 | --- | --- |
-| **Increasing birth rate** | More people are born each year, so more food is needed. In some countries the population is growing faster than the food supply, which threatens food security. |
-| **Changing diets in developed countries** | As people become richer, they eat more meat and more foods that are out of season or not grown locally. This means scarce food resources are transported around the world, which raises demand and can increase prices and shortages elsewhere. |
-| **New pests and pathogens that affect farming** | New insect pests, fungi, bacteria and viruses can damage crops or kill livestock. Farmers may have no resistant varieties or treatments, so yields fall and food supplies drop. |
-| **Environmental changes that affect food production** | Changes such as drought, floods, heatwaves and climate change reduce crop yields. For example, widespread famine can occur in some countries if the rains fail. |
-| **The cost of agricultural inputs** | Farming needs inputs such as seeds, fertilisers, pesticides, fuel, machinery, animal feed and water. If these become more expensive, farmers cannot afford enough of them, so yields fall and food prices rise. |
-| **Conflicts** | Wars and other conflicts destroy farms, block transport and trade, and make it hard to grow, harvest, store or distribute food. Conflicts can also affect the availability of water or food. |
+| **Increasing birth rate** | More babies are born each year, so more food is needed. If the population grows faster than the food supply, there is not enough food for everyone. |
+| **Changing diets in developed countries** | As people get richer, they eat more meat and more foods that are not grown locally or are out of season. Scarce food resources are transported around the world, which raises demand and prices and can cause shortages elsewhere. |
+| **New pests and pathogens that affect farming** | New insect pests, fungi, bacteria and viruses can damage crops or kill farm animals. Farmers may have no resistant varieties or treatments, so yields fall and food supplies drop. |
+| **Environmental changes that affect food production** | Drought, floods, heatwaves and climate change reduce crop yields. For example, widespread famine can happen in some countries if the rains fail. |
+| **The cost of agricultural inputs** | Farming needs inputs such as seeds, fertilisers, pesticides, fuel, machinery, animal feed and water. If these cost more, farmers cannot afford enough of them, so yields fall and food prices rise. |
+| **Conflicts** | Wars destroy farms, block transport and trade, and make it hard to grow, harvest, store or move food. Conflicts can also cut off water supplies. |
 
-### Other factors to link in answers
+### How to explain each factor in small steps
 
-- **Food waste.** Food that is spoiled during storage or thrown away by shops and consumers does not feed anyone, so reducing waste helps food security.
-- **Pests and disease control.** Better farming techniques, such as biological control and disease-resistant crops, protect yields.
-- **Food production methods.** Improving the efficiency of food production (see note 4.7.5.2), sustainable fishing (4.7.5.3) and biotechnology and genetic modification (4.7.5.4) can increase the food available.
-- **Climate change and sustainability.** Food production must be sustainable so that soil, water and fish stocks are not damaged for future generations.
+Use this three-step pattern for any "explain" question:
 
-### Interpreting population and food production data (WS 1.4)
+1. **Name the factor.**
+2. **Say what it does to food production or supply.**
+3. **Say why that means less food, or food that is harder to get, for people.**
 
-The specification asks you to **interpret population and food production statistics to evaluate food security**. When you see a table or graph:
+For example: "New pests (1) damage crops (2), so crop yields fall and less food is available (3)."
 
-1. Describe the trend in **population** (is it rising, falling or steady?).
+### Interpreting population and food production data
+
+The specification asks you to **interpret population and food production statistics** to judge food security. When you see a table or graph:
+
+1. Describe the trend in **population** (rising, falling or steady).
 2. Describe the trend in **food production** (total or per person).
-3. Compare the two trends: if food production per person falls while population rises, food security is getting worse.
-4. Look at **distribution**, not just total food: a country may produce enough food overall but still have food insecurity if the food is not affordable, is exported, or cannot reach the people who need it.
-5. Quote figures from the data and use the word **"implies"** or **"suggests"** when you evaluate.
+3. Compare the two: if food production per person falls while population rises, food security is getting worse.
+4. Look at **distribution**, not just the total. A country can produce enough food overall and still have food insecurity if the food is too expensive, is exported, or cannot reach the people who need it.
+5. Quote figures from the data and use "**suggests**" or "**implies**" when you evaluate.
+
+### Ways to improve food security
+
+- **Reduce food waste.** Food spoiled in storage or thrown away by shops and consumers feeds nobody.
+- **Improve the efficiency of food production** (see 4.7.5.2), for example by restricting energy transfer in farm animals.
+- **Use sustainable fishing** (see 4.7.5.3) so fish stocks are not damaged.
+- **Use biotechnology and genetic modification** (see 4.7.5.4) to make food more efficiently.
+- **Control pests and disease** better, for example with biological control or disease-resistant crops.
+- **Farm sustainably** so that soil, water and fish stocks are not damaged for future generations.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Food security | Having enough food to feed a population (everyone having reliable access to enough safe, nutritious food) |
+| Food security | Having enough food to feed a population (everyone can reliably get enough safe, nutritious food) |
 | Food insecurity | Not having reliable access to enough affordable, nutritious food |
 | Birth rate | The number of live births per 1000 people per year |
 | Population | All the organisms of one species living in a particular area |
 | Pathogen | A microorganism that causes disease |
-| Pest | An organism that damages crops, livestock or stored food |
+| Pest | An organism that damages crops, farm animals or stored food |
 | Agricultural inputs | Resources used in farming, such as seeds, fertilisers, pesticides, fuel, machinery, feed and water |
-| Famine | Widespread shortage of food that causes hunger and starvation |
+| Famine | A widespread shortage of food that causes hunger and starvation |
 | Sustainable | Able to continue at the same level for a long time without damaging resources for the future |
-| Yield | The amount of food produced per unit area of land or per animal |
+| Yield | The amount of food produced per unit area of land, or per animal |
 
 ## Worked examples
 
-**Worked example 1 (describe factors, 4 marks).** Describe two biological factors that can threaten food security and explain how each has its effect.
+**Worked example 1 (describe, 4 marks).** Describe two biological factors that can threaten food security and explain how each has its effect.
 
-- **Increasing birth rate (1 mark for the factor).** A growing population needs more food (1 mark). If the birth rate is high, food demand can grow faster than food production, so there is not enough food for everyone.
-- **New pests and pathogens (1 mark for the factor).** A new pest or pathogen can damage crops or kill livestock (1 mark). Crop yields or animal production fall, so less food is available and prices may rise.
+- **Increasing birth rate (1 mark).** A growing population needs more food (1 mark). If the birth rate is high, food demand can grow faster than food production, so there is not enough food for everyone.
+- **New pests and pathogens (1 mark).** A new pest or pathogen can damage crops or kill farm animals (1 mark). Yields fall, so less food is available and prices may rise.
 
 **Worked example 2 (explain, 3 marks).** Explain how conflicts can reduce food security.
 
-- Conflict can destroy crops, livestock, farmland, machinery and food stores (1 mark).
-- It can stop farmers harvesting or transporting food, and block imports, so food cannot reach the people who need it (1 mark).
+- Conflict can destroy crops, farm animals, farmland, machinery and food stores (1 mark).
+- It can stop farmers harvesting or moving food, and block imports, so food cannot reach the people who need it (1 mark).
 - It can also cut off clean water supplies, which makes it harder to grow food and can spread disease (1 mark).
 
 **Worked example 3 (data interpretation, 4 marks).** A country's population and total cereal production are shown for two years.
@@ -75,22 +91,22 @@ The specification asks you to **interpret population and food production statist
 
 Is food security likely to have improved or worsened? Use the data to explain.
 
-1. Population rose from 50 million to 60 million, an increase of $10 \div 50 \times 100\% = 20\%$ (1 mark).
-2. Cereal production rose from 100 million tonnes to 108 million tonnes, an increase of $8\%$ (1 mark).
-3. Cereal per person in 2020: $100\ \text{million tonnes} \div 50\ \text{million people} = 2.0\ \text{tonnes per person}$ (1 mark).
-4. Cereal per person in 2030: $108 \div 60 = 1.8\ \text{tonnes per person}$. Food production per person fell by about 10%, so food security is likely to have **worsened**, even though total production rose (1 mark).
+1. Population rose from 50 million to 60 million: $\frac{10}{50} \times 100\% = 20\%$ (1 mark).
+2. Cereal production rose from 100 to 108 million tonnes: an increase of 8% (1 mark).
+3. Cereal per person in 2020: $100 \div 50 = 2.0$ tonnes per person (1 mark).
+4. Cereal per person in 2030: $108 \div 60 = 1.8$ tonnes per person. Production per person fell by about 10%, so food security is likely to have **worsened**, even though total production rose (1 mark).
 
-**Worked example 4 (exam style, 6 marks).** "Food security is the most serious biological problem facing the world today." Evaluate this statement.
+**Worked example 4 (evaluate, 6 marks).** "Food security is the most serious biological problem facing the world today." Evaluate this statement.
 
 - Food security is having enough food to feed a population (1 mark). The world population is rising, which increases demand for food (1 mark).
 - Biological threats include new pests and pathogens, which reduce yields, and environmental changes such as drought or failed rains, which cause crop failure and famine (1 mark).
 - Changing diets in developed countries increase demand for meat and imported foods, and the cost of agricultural inputs can price farmers out of production (1 mark).
 - Another view: other biological problems are also serious, such as antibiotic resistance, new infectious diseases and loss of biodiversity (1 mark).
-- However, food security is linked to these problems because malnutrition weakens people and makes disease worse, and farming methods used to increase food production can damage biodiversity (1 mark). Overall, food security is a very serious problem because everyone depends on food, but it must be tackled together with sustainability (a clear judgement is needed for full marks).
+- However, food security is linked to these problems because malnutrition weakens people and makes disease worse, and farming methods used to increase food production can damage biodiversity (1 mark). Overall, food security is very serious because everyone depends on food, but it must be tackled together with sustainability (a clear judgement is needed for full marks).
 
 ## Exam technique and mark-scheme wording
 
-AQA examines this Separate Biology sub-point using **describe** (2–4 marks), **explain** (2–4 marks) and **evaluate** (6 marks) questions, and data interpretation questions (WS 1.4) using population and food production statistics.
+AQA examines this Separate Biology sub-point using **describe** (2–4 marks), **explain** (2–4 marks) and **evaluate** (6 marks) questions, plus data interpretation questions using population and food production statistics.
 
 - **Describe questions**: give separate points without needing a reason. One named factor plus what it does earns a mark; keep each factor in its own sentence.
 - **Explain questions**: give the factor and then a clear chain of reasoning. Use connectives: "so…", "which means that…", "as a result…".
@@ -112,13 +128,13 @@ Useful mark-scheme wording to learn:
 
 ## Common examiner mistakes
 
-- **Giving a vague factor such as "climate change" with no mechanism.** Say how it reduces food security: for example, "drought causes crop failure because crops do not have enough water for photosynthesis and growth".
-- **Listing only human or economic factors.** The specification asks for **biological** factors. The cost of agricultural inputs and conflicts are named factors, but link them to food production and availability.
-- **Saying the problem is only that the population is rising.** Population growth is one factor; you must also explain other named factors such as pests, pathogens, environmental change, changing diets, input costs and conflict.
-- **Confusing food security with food production.** A country can produce plenty of food and still have low food security if food is too expensive, wasted, exported or cannot reach people.
-- **Forgetting the sustainability point.** The specification says sustainable methods must be found. Mention this when asked how food security can be improved.
-- **Using total food production instead of food per person when judging food security.** If the population grows faster than food production, food per person falls.
-- **Writing "farmers use too much fertiliser" as a biological factor.** That is a farming method or environmental issue; describe the factor asked for and its effect on food supply.
+- **Mistake: Giving a vague factor such as "climate change" with no mechanism.** → **Correct version:** Say how it reduces food security: "drought causes crop failure because crops do not have enough water for photosynthesis and growth."
+- **Mistake: Listing only human or economic factors.** → **Correct version:** The specification asks for biological factors. The cost of agricultural inputs and conflicts are named factors, but link them to food production and availability.
+- **Mistake: Saying the problem is only that the population is rising.** → **Correct version:** Population growth is one factor; also explain other named factors such as pests, pathogens, environmental change, changing diets, input costs and conflict.
+- **Mistake: Confusing food security with food production.** → **Correct version:** A country can produce plenty of food and still have low food security if food is too expensive, wasted, exported or cannot reach people.
+- **Mistake: Using total food production instead of food per person when judging food security.** → **Correct version:** If the population grows faster than food production, food per person falls.
+- **Mistake: Forgetting the sustainability point.** → **Correct version:** The specification says sustainable methods must be found. Mention this when asked how food security can be improved.
+- **Mistake: Offering "use more fertiliser" as a factor that threatens food security.** → **Correct version:** Describe the factor asked for and its effect on food supply. Excess fertiliser is a farming method issue, not a threat factor.
 
 ## Self-check quiz
 
@@ -137,21 +153,13 @@ title: GCSE Biology Revision "Food Security" (Triple)
 channel: Freesciencelessons
 ```
 
-```youtube
-id: yHeFljBZYBs
-title: Food Security: what threatens it? | AQA GCSE Biology (Separate only)
-channel: Study Slices
-```
-
 ## Self-check answers
 
 1. Food security is having enough food to feed a population (1 mark). It means everyone has reliable access to enough safe, nutritious food.
 2. Any three of: increasing birth rate; changing diets in developed countries; new pests and pathogens that affect farming; environmental changes such as drought or failed rains; the cost of agricultural inputs; conflicts (3 marks).
-3. New pests and pathogens damage crops or kill livestock (1 mark), so yields fall and less food is available (1 mark).
-4. People in developed countries eat more meat and more imported or out-of-season foods (1 mark). This means scarce food resources are transported around the world, which increases demand and can raise prices or cause shortages in the countries that produce the food (1 mark).
+3. New pests and pathogens damage crops or kill farm animals (1 mark), so yields fall and less food is available (1 mark).
+4. People in developed countries eat more meat and more imported or out-of-season foods (1 mark). Scarce food resources are transported around the world, which increases demand and can raise prices or cause shortages in the countries that produce the food (1 mark).
 5. Conflicts destroy farms and food stores, and stop farmers growing, harvesting or transporting food (1 mark). They can also cut off water supplies and block imports, so food cannot reach people (1 mark).
 6. Food production per person falls, because population rises faster than food production (1 mark). This suggests food security is getting worse, unless food is distributed more fairly or imports increase (1 mark).
 7. So that enough food can be produced now without damaging soil, water, fish stocks and biodiversity for future generations (1 mark).
 8. Any two sensible ways, for example: reduce food waste; improve the efficiency of food production; use sustainable fishing methods; use biotechnology or genetic modification to increase yields; use better pest control; improve storage and transport so less food is spoiled (2 marks).
-
-(Source note: the factors listed match the AQA GCSE Biology 8461 specification, section 4.7.5.1.)

@@ -2,7 +2,7 @@
 
 ## What you need to know
 
-The human population is growing. A larger population needs more space for **houses**, **roads**, **farming**, **quarrying** and **industry**. All of this land used to be the habitat of other organisms. Using land for humans therefore **reduces the amount of land available for other organisms**, which lowers **biodiversity**.
+Imagine a family growing bigger. They need more rooms, so they build an extension on the garden. The garden is smaller, and the animals and plants that lived there lose their space. Humans do the same thing on a huge scale. The human population is growing, so we need more land for **houses, roads, farming, quarrying and industry**. All of this land used to be the **habitat** of other organisms. Using land for humans therefore **reduces the amount of land available for other organisms**, which lowers **biodiversity**.
 
 ### How human land use reduces biodiversity
 
@@ -20,8 +20,8 @@ Modern farming often uses large fields with a single crop. This is called **mono
 
 - A monoculture provides food for only a few species, so the number of species (biodiversity) falls.
 - Pests that eat the crop have plenty of food, so farmers use more pesticides and herbicides. These chemicals can harm non-target species and pollute water.
-- Hedgerows are removed so that large machines can work the fields. Hedgerows normally provide shelter, food and nesting sites for birds and insects, so removing them reduces biodiversity.
-- Removing hedgerows and trees also leaves the soil exposed to wind and rain, so soil can be washed or blown away (**soil erosion**).
+- **Hedgerows** are removed so that large machines can work the fields. Hedgerows normally provide shelter, food and nesting sites for birds and insects, so removing them reduces biodiversity.
+- Removing hedgerows and trees also leaves the soil exposed to wind and rain, so soil can be washed or blown away. This is **soil erosion**. The soil enters rivers and can pollute them.
 
 ### Peat bogs
 
@@ -108,14 +108,14 @@ For data questions, read the values from the table or graph and quote them. When
 
 ## Common examiner mistakes
 
-- Writing only "land use reduces biodiversity" with no explanation. You must say *how*: habitat loss, less food and shelter, fewer species.
-- Saying "building kills all the animals". Animals may move away or die, but the mark is for habitat loss, reduced food or reduced shelter.
-- Calling hedgerows "useless". Hedgerows give food, shelter and nesting sites for birds, insects and small mammals.
-- Saying peat bogs release carbon dioxide because "peat burns". Peat releases carbon dioxide when it is **drained and decomposed** (and when burned as fuel); the key point is that peat is a **carbon store**.
-- Saying monoculture increases biodiversity because there is more of one crop. Monoculture reduces biodiversity because one crop supports fewer species.
-- Confusing land use with global warming. Land use is about how humans use the land; global warming is about greenhouse gases (note 4.7.3.5).
-- Writing "soil erosion" without a cause. Name the cause: roots are removed, so soil is washed or blown away.
-- Giving a solution without saying what problem it solves. Link "plant hedgerows again" to "restores habitats and food for wildlife".
+- **Mistake:** writing only "land use reduces biodiversity" with no explanation. **Correct version:** say *how* — habitat loss, less food and shelter, fewer species.
+- **Mistake:** "Building kills all the animals." **Correct version:** animals may move away or die; the mark is for habitat loss, reduced food or reduced shelter.
+- **Mistake:** calling hedgerows "useless". **Correct version:** hedgerows give food, shelter and nesting sites for birds, insects and small mammals.
+- **Mistake:** "Peat bogs release carbon dioxide because the peat burns." **Correct version:** peat releases carbon dioxide when it is **drained and decomposed** (and when burned as fuel); the key point is that peat is a **carbon store**.
+- **Mistake:** "Monoculture increases biodiversity because there is more of one crop." **Correct version:** monoculture reduces biodiversity because one crop supports fewer species.
+- **Mistake:** confusing land use with global warming. **Correct version:** land use is about how humans use land; global warming is about greenhouse gases (note 4.7.3.5).
+- **Mistake:** writing "soil erosion" without a cause. **Correct version:** roots are removed, so soil is washed or blown away.
+- **Mistake:** giving a solution without saying what problem it solves. **Correct version:** link "plant hedgerows again" to "restores habitats and food for wildlife".
 
 ## Self-check quiz
 
@@ -127,12 +127,6 @@ For data questions, read the values from the table or graph and quote them. When
 6. Explain why draining a peat bog releases carbon dioxide into the atmosphere. (2 marks)
 7. A wildflower meadow has 20 plant species; the wheat field that replaces it has 4. Calculate the percentage decrease in species number.
 8. Give one way people can help protect peat bogs.
-
-```youtube
-id: 40o6Py7W1rs
-title: GCSE Biology -  Deforestation & Land Use (2027/28 exams)
-channel: Cognito
-```
 
 ```youtube
 id: WfJsDfm5BXE

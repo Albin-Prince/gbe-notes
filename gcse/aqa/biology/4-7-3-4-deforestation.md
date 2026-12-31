@@ -2,18 +2,20 @@
 
 ## What you need to know
 
+Imagine a library that holds thousands of different books. If someone bulldozes the library, they do not just remove the building. They remove every story inside it. A forest works in the same way. It is not just a group of trees: it is a home, a food store and a carbon store for thousands of species. Removing the forest removes all of that.
+
 **Deforestation** is the large-scale removal of forests or woodland. Forests are cut down for **timber** and paper, to clear land for **farming** (cattle, palm oil, soya), for **mining**, and for **building** roads and settlements. Trees are also cut down for **fuel**, especially in poorer countries.
 
 Deforestation has a large effect on biodiversity and on the atmosphere.
 
 ### Effects of deforestation on biodiversity
 
-- **Habitat loss.** Trees are homes, nesting places and shelter for many animals and plants. When the trees are removed, these habitats disappear.
-- **Loss of food.** Many species feed on tree leaves, flowers, fruit and seeds. Removing the trees removes their food supply.
-- **Fewer species.** Species that cannot survive in the cleared land die out locally or move away, so the number of species (**biodiversity**) falls.
-- **Loss of soil.** Tree roots hold the soil together. Without roots, rain washes the soil away (**soil erosion**) and wind blows it away. The soil can be washed into rivers, polluting the water.
-- **Flooding.** Soil washed into rivers raises river beds, and water is not taken up by tree roots, so rivers can flood more easily.
-- **Climate.** Trees cool the land by shading it and by releasing water vapour by **transpiration**. Removing large forests can make the local climate drier and hotter.
+1. **Habitat loss.** Trees are homes, nesting places and shelter for many animals and plants. When the trees are removed, these habitats disappear.
+2. **Loss of food.** Many species feed on tree leaves, flowers, fruit and seeds. Removing the trees removes their food supply.
+3. **Fewer species.** Species that cannot survive in the cleared land die out locally or move away, so the number of species (**biodiversity**) falls.
+4. **Loss of soil.** Tree roots hold the soil together. Without roots, rain washes the soil away (**soil erosion**) and wind blows it away. The soil can be washed into rivers, polluting the water.
+5. **Flooding.** Soil washed into rivers raises river beds, and water is not taken up by tree roots, so rivers can flood more easily.
+6. **Climate.** Trees cool the land by shading it and by releasing water vapour by **transpiration**. Removing large forests can make the local climate drier and hotter.
 
 ### Effects of deforestation on the atmosphere
 
@@ -99,14 +101,14 @@ When a question asks for a **snapshot** of a data graph (for example forest area
 
 ## Common examiner mistakes
 
-- Writing "deforestation removes oxygen". Trees release oxygen during photosynthesis; the key effect on the atmosphere is that less **carbon dioxide** is removed.
-- Saying trees "burn" when they are simply cut down. Trees release carbon dioxide when they are **burned** or **decay**; cutting alone removes the carbon store and stops photosynthesis.
-- Confusing soil erosion with pollution. Soil washed into rivers is erosion that can also pollute the water; name both effects.
-- Saying deforestation only affects animals. It also affects plants, the soil, rivers, local climate and the atmosphere.
-- Forgetting the effect on photosynthesis. Even if trees are not burned, cutting them down means less carbon dioxide is removed from the atmosphere.
-- Giving only one effect in a 4-mark question. Read the mark tariff and give one clear point per mark.
-- Writing vague answers such as "it is bad for the environment". Name the specific effect (habitat loss, soil erosion, flooding, carbon dioxide release).
-- Confusing deforestation with peat bog destruction. Deforestation is about removing forests; peat bogs are a separate wetland habitat.
+- **Mistake:** "Deforestation removes oxygen." **Correct version:** trees release oxygen during photosynthesis; the key effect on the atmosphere is that less **carbon dioxide** is removed.
+- **Mistake:** saying trees "burn" when they are simply cut down. **Correct version:** trees release carbon dioxide when they are **burned** or **decay**; cutting alone removes the carbon store and stops photosynthesis.
+- **Mistake:** confusing soil erosion with pollution. **Correct version:** soil washed into rivers is erosion that can also pollute the water; name both effects.
+- **Mistake:** "Deforestation only affects animals." **Correct version:** it also affects plants, the soil, rivers, local climate and the atmosphere.
+- **Mistake:** forgetting the effect on photosynthesis. **Correct version:** even if trees are not burned, cutting them down means less carbon dioxide is removed from the atmosphere.
+- **Mistake:** giving only one effect in a 4-mark question. **Correct version:** read the mark tariff and give one clear point per mark.
+- **Mistake:** writing "it is bad for the environment". **Correct version:** name the specific effect (habitat loss, soil erosion, flooding, carbon dioxide release).
+- **Mistake:** confusing deforestation with peat bog destruction. **Correct version:** deforestation is about removing forests; peat bogs are a separate wetland habitat.
 
 ## Self-check quiz
 
@@ -123,12 +125,6 @@ When a question asks for a **snapshot** of a data graph (for example forest area
 id: 40o6Py7W1rs
 title: GCSE Biology -  Deforestation & Land Use (2027/28 exams)
 channel: Cognito
-```
-
-```youtube
-id: 1JQ428VkG0E
-title: DEFORESTATION AND PEAT BOG DESTRUCTION GCSE Biology 9-1 | Combined (Revision & Qs)
-channel: emmatheteachie
 ```
 
 ## Self-check answers

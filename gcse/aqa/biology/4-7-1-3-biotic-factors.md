@@ -2,7 +2,9 @@
 
 ## What you need to know
 
-**Biotic factors** are the living parts of the environment. They affect the community because organisms depend on each other and compete with each other. AQA names **four** biotic factors that you must know:
+Living things in a community affect each other. Anything that comes from a living thing (or is itself alive) and changes a community is called a **biotic factor**. The word "biotic" means "living". Think about a group of friends: what one friend does (eats the snacks, shares a game, is ill) changes what the others can do. That is how biotic factors work in a community.
+
+AQA names **four** biotic factors that you must know. Learn each one and one way it affects a community.
 
 | Biotic factor | How it affects the community | Example |
 | --- | --- | --- |
@@ -11,7 +13,7 @@
 | Pathogens and disease | A pathogen can spread through a population and kill many individuals, especially if the population is crowded | A disease can reduce the number of rabbits in a field, affecting foxes and the grass |
 | Competition | Organisms compete for the same limited resources; the better adapted species wins | Two species of plants compete for light; two species of birds compete for nesting sites |
 
-### Competition
+### Competition: fighting for the same things
 
 Competition happens when two or more organisms need the same resource that is in short supply.
 
@@ -20,18 +22,20 @@ Competition happens when two or more organisms need the same resource that is in
 
 Competition can be between members of the **same species** (for example two oak trees competing for light) or between **different species** (for example red and grey squirrels competing for food and space). The organism that is best adapted to use the resource is more likely to survive and reproduce. Over time, less well-adapted species may decline in number or disappear from the area.
 
-### Predators and prey
+### Predators and prey: a repeating cycle
 
-The numbers of predators and prey in a community are linked. In a simple predator–prey relationship:
+The numbers of predators and prey in a community are linked. A **predator** is an animal that kills and eats other animals. The animal it eats is the **prey**.
 
-- If the number of prey increases, the predators have more food, so more predators survive and reproduce. Predator numbers rise.
-- More predators eat more prey, so prey numbers fall.
-- With fewer prey, the predators have less food, so predator numbers fall again.
-- With fewer predators, prey numbers can rise again.
+Here is the cycle in four small steps:
+
+1. If the number of prey increases, the predators have more food, so more predators survive and reproduce. Predator numbers rise.
+2. More predators eat more prey, so prey numbers fall.
+3. With fewer prey, the predators have less food, so predator numbers fall again.
+4. With fewer predators, prey numbers can rise again.
 
 This makes the populations rise and fall in cycles. The peaks and troughs of the prey cycle come before those of the predator cycle. In real ecosystems, food supply, disease, shelter and other factors also affect the numbers, so the cycles are not perfectly regular.
 
-### Pathogens
+### Pathogens and disease
 
 A **pathogen** is a microorganism that causes disease. Pathogens are biotic factors because they are living things. A disease can spread quickly through a population when organisms live close together. The disease reduces the number of individuals of the affected species, which then affects the species that feed on it and the species it feeds on. For example, a disease that kills many rabbits reduces food for foxes and lets grass grow more.
 
@@ -42,6 +46,15 @@ Biotic factors change the **distribution** (where a species is found) and the **
 - A new predator may cause a prey species to disappear from part of its range.
 - A disease may reduce the abundance of one species in a whole area.
 - A competitor that is better adapted may replace another species in a habitat.
+
+### Steps for a "change in one species" question
+
+Use these steps every time:
+
+1. Say what changed (for example, a disease killed many rabbits).
+2. Say how this affects the species that feeds on it (foxes have less food, so their numbers fall).
+3. Say how this affects the species it feeds on (with fewer rabbits, more grass survives).
+4. Say that the change can then affect other species in the food web.
 
 ## Key terms
 
@@ -97,14 +110,14 @@ Useful mark-scheme wording: "allow one mark for a named biotic factor"; "do not 
 
 ## Common examiner mistakes
 
-- **Confusing biotic and abiotic factors.** Abiotic factors are non-living (light, temperature, moisture, soil pH, wind, carbon dioxide, oxygen). Biotic factors are living or come from living things (food, predators, pathogens, competition).
-- **Saying "disease" with no effect.** Explain that a pathogen kills members of a population, so their numbers fall and the species that depend on them are affected.
-- **Writing the predator–prey cycle backwards.** Start with the increase in prey, then the increase in predators, then the fall in prey.
-- **Forgetting that plants compete too.** Plants compete for light, space, water and mineral ions, not for "food".
-- **Assuming a change affects only two species.** A change in one population affects predators, prey, competitors and plants in the same community.
-- **Saying "the strongest animal survives".** Survival depends on being well adapted to the environment and able to compete for resources.
-- **Giving an opinion with no biological reason.** Always link the effect to resources, food, disease or competition.
-- **Missing the units or the % sign in calculations.** Marks are often lost for a missing unit even when the number is right.
+- **Mistake:** confusing biotic and abiotic factors. → **Correct version:** abiotic factors are non-living (light, temperature, moisture, soil pH, wind, carbon dioxide, oxygen). Biotic factors are living or come from living things (food, predators, pathogens, competition).
+- **Mistake:** saying "disease" with no effect. → **Correct version:** explain that a pathogen kills members of a population, so their numbers fall and the species that depend on them are affected.
+- **Mistake:** writing the predator–prey cycle backwards. → **Correct version:** start with the increase in prey, then the increase in predators, then the fall in prey.
+- **Mistake:** forgetting that plants compete too. → **Correct version:** plants compete for light, space, water and mineral ions, not for "food".
+- **Mistake:** assuming a change affects only two species. → **Correct version:** a change in one population affects predators, prey, competitors and plants in the same community.
+- **Mistake:** saying "the strongest animal survives". → **Correct version:** survival depends on being well adapted to the environment and able to compete for resources.
+- **Mistake:** giving an opinion with no biological reason. → **Correct version:** always link the effect to resources, food, disease or competition.
+- **Mistake:** missing the units or the % sign in calculations. → **Correct version:** always include the unit or the % sign, even when the number is right.
 
 ## Self-check quiz
 
@@ -121,12 +134,6 @@ Useful mark-scheme wording: "allow one mark for a named biotic factor"; "do not 
 id: kIfMwZU8nk4
 title: GCSE Biology Revision "Biotic and Abiotic Factors"
 channel: Freesciencelessons
-```
-
-```youtube
-id: sMR3HX3FP5s
-title: Biotic Factors: which living factors matter? | AQA GCSE Biology
-channel: Study Slices
 ```
 
 ## Self-check answers

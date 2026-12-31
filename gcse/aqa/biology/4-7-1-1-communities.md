@@ -2,42 +2,54 @@
 
 ## What you need to know
 
-An **ecosystem** is the living organisms in an area together with all the non-living (abiotic) parts of their environment. Ecologists study ecosystems at different levels. You must be able to use these terms correctly and in order of size:
+Imagine a pond. It has fish, water plants, insects, frogs, bacteria in the mud, and algae. It also has things that are not alive: sunlight, water, stones, air and the temperature of the water. All of these parts belong together. When we study them as one whole system, we call it an **ecosystem**.
 
-| Level | Definition | Example |
+This page teaches the words we use to describe living things and how they depend on each other, from the smallest unit up to the whole ecosystem.
+
+### The levels of life, from one organism to a whole ecosystem
+
+A good way to remember the order is to climb a ladder. Each rung is bigger than the one below it.
+
+| Level | What it means in plain words | Example in a wood |
 | --- | --- | --- |
-| Individual | One organism of one species | One oak tree |
-| Population | All the organisms of **one species** living in a particular area | All the oak trees in a wood |
-| Community | All the **populations of different species** living in the same area | The oak trees, squirrels, insects, fungi and bacteria in the wood |
-| Ecosystem | The community **plus** the non-living parts of the environment (soil, water, air, temperature, light) | The wood and its soil, climate and water |
+| Individual | One living thing | One oak tree |
+| Population | All the living things of **one species** in one place | All the oak trees in the wood |
+| Community | All the **different species** living together in one place | The oak trees, squirrels, insects, fungi and bacteria in the wood |
+| Ecosystem | The community **plus** the non-living parts (soil, water, air, temperature, light) | The wood and its soil, climate and water |
 
-A **habitat** is the place where an organism lives, for example a pond, a hedgerow or the leaf litter on a forest floor. Each species has its own habitat within the wider ecosystem.
+A **species** is a group of organisms with similar features that can breed together to make fertile offspring (offspring that can also breed).
 
-### Interdependence
+A **habitat** is the place where an organism lives. A pond, a hedgerow or the leaf litter on a forest floor is a habitat. Each species has its own habitat within the larger ecosystem.
 
-The populations in a community depend on each other. This is called **interdependence**. AQA expects you to give examples of what organisms depend on each other for:
+> **Remember:** a population is ONE species. A community is MANY species. An ecosystem is the community PLUS the non-living surroundings.
 
-- **Food:** animals eat plants or other animals. A change in the number of prey changes the number of predators, and the other way round.
-- **Shelter:** trees and bushes give birds and insects places to nest and hide. In return, birds may eat insect pests or spread seeds.
-- **Pollination:** insects such as bees visit flowers for nectar and carry pollen from flower to flower, so the plants can make seeds.
-- **Seed dispersal:** animals such as birds and squirrels eat berries and nuts and carry the seeds away from the parent plant, so new plants grow in new places.
+### Interdependence: living things need each other
+
+**Interdependence** means that the populations in a community depend on each other. A change in one population can change the others, like a chain of dominoes falling.
+
+AQA expects you to know four things organisms depend on each other for:
+
+1. **Food.** Animals eat plants or other animals. If the number of prey changes, the number of predators changes too.
+2. **Shelter.** Trees and bushes give birds and insects places to nest and hide. In return, birds may eat insect pests or spread seeds.
+3. **Pollination.** Insects such as bees visit flowers for nectar and carry pollen from flower to flower, so the plants can make seeds.
+4. **Seed dispersal.** Animals such as birds and squirrels eat berries and nuts and carry the seeds away from the parent plant, so new plants grow in new places.
 
 ### Examples of interdependence
 
-1. **Bees and flowering plants.** Bees collect nectar from flowers for food. While they feed, pollen sticks to their bodies and is carried to the next flower. The plant is pollinated and can produce seeds. If the number of bees falls, for example because of disease or pesticides, the plants produce fewer seeds and the numbers of many plants in the community fall.
-2. **A food chain in a wood.** Oak tree → caterpillar → blue tit → sparrowhawk. If a disease kills many caterpillars, the blue tits have less food, so their numbers fall. The sparrowhawks then have fewer blue tits to eat, so their numbers may also fall. With fewer caterpillars, more oak leaves survive.
+1. **Bees and flowers.** Bees collect nectar from flowers for food. While they feed, pollen sticks to their bodies and is carried to the next flower. The plant is pollinated and can make seeds. If the number of bees falls (for example because of disease or pesticides), the plants make fewer seeds, so the numbers of many plants in the community fall.
+2. **A food chain in a wood.** Oak tree → caterpillar → blue tit → sparrowhawk. If a disease kills many caterpillars, the blue tits have less food, so their numbers fall. The sparrowhawks then have fewer blue tits to eat, so their numbers may fall too. With fewer caterpillars, more oak leaves survive.
 3. **Cleaner fish and sharks.** Cleaner fish remove parasites from sharks. The shark gets rid of parasites and the cleaner fish gets food. Both species benefit.
 
-### Competition within a community
+### Competition: fighting for the same things
 
-Organisms in a community also **compete** with each other for the resources they need. Competition can be between members of the same species or between different species.
+Living things in a community also **compete** with each other for the things they need. Competition can be between members of the same species or between different species.
 
 - **Plants compete for:** light, space, water and mineral ions from the soil.
 - **Animals compete for:** food, water, mates, shelter and territory.
 
-Species that are well adapted to compete for these resources survive and reproduce. Species that are poor competitors may decline in number or disappear from the area. When two species compete for the same resource, the better adapted species usually gains an advantage.
+Species that are well adapted to compete for these resources survive and reproduce. Poor competitors may decline in number or disappear from the area. When two species compete for the same resource, the better adapted species usually wins.
 
-### Changes to a community
+### What changes a community?
 
 A community changes if one of the factors that organisms depend on changes. For example:
 
@@ -48,20 +60,29 @@ A community changes if one of the factors that organisms depend on changes. For 
 
 A **stable community** is one where all the species and the environmental factors are balanced, so the population sizes stay roughly the same over time. Changes in one population are usually balanced by changes in other populations, and the numbers do not rise or fall without limit.
 
+### Steps for an "effect of a change" question
+
+Use these steps every time:
+
+1. Say what changed (for example, the bees died).
+2. Say how this affects a species (less pollination).
+3. Say what that leads to (fewer seeds, so fewer plants).
+4. Say how this affects another species (less food or shelter for animals).
+
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Ecosystem | The living organisms in an area together with all the non-living parts of their environment |
-| Community | All the populations of different species living in the same area |
+| Species | A group of organisms that can breed together to produce fertile offspring |
 | Population | All the organisms of one species living in a particular area |
+| Community | All the populations of different species living in the same area |
+| Ecosystem | The living organisms in an area together with all the non-living parts of their environment |
 | Habitat | The place where an organism lives |
-| Interdependence | When organisms in a community depend on each other for resources such as food, shelter, pollination and seed dispersal |
+| Interdependence | When organisms in a community depend on each other for things such as food, shelter, pollination and seed dispersal |
 | Competition | The struggle between organisms for the same limited resources, such as light, water, food or space |
 | Abiotic | A non-living part of the environment, such as temperature, light or soil pH |
 | Biotic | A living part of the environment, such as a predator, a food source or a pathogen |
 | Stable community | A community in which all species and environmental factors are in balance, so population sizes stay roughly constant |
-| Species | A group of organisms that can breed together to produce fertile offspring |
 
 ## Worked examples
 
@@ -92,7 +113,7 @@ Questions on communities are usually **1–4 mark** short-answer questions, with
 
 - **Define questions (1 mark):** give the exact AQA definition. "All the populations of different species living in the same area" earns the mark. "All the animals in an area" does not, because it misses different species and populations.
 - **Describe questions (2 marks):** give two separate points from the mark scheme, one mark each. Do not repeat the same point in different words.
-- **Explain questions (2–3 marks):** make a chain of cause and effect: *change → effect on one species → effect on another species*. Use words from the question, such as the names of the species.
+- **Explain questions (2–3 marks):** make a chain of cause and effect: *change → effect on one species → effect on another species*. Use the names of the species from the question.
 - **"Suggest" questions:** suggest a sensible effect and link it to the biology, for example "the number of caterpillars will fall because the disease kills them, so blue tits have less food".
 - **Data questions:** show the calculation, give the unit and the % sign where needed. Round to a sensible number of significant figures.
 
@@ -100,14 +121,14 @@ Useful mark-scheme wording: "allow one mark for...", "if no other mark is given,
 
 ## Common examiner mistakes
 
-- **Saying a community is "all the organisms in an area" without saying different species.** A community is all the *populations of different species*. A group of one species is a population.
-- **Mixing up population, community and ecosystem.** A population is one species; a community is many species; an ecosystem also includes the non-living parts.
-- **Forgetting the abiotic part of an ecosystem.** An ecosystem is the community *plus* the non-living environment, such as soil, water and temperature.
-- **Saying "animals compete for food and plants compete for food".** Plants compete for light, space, water and mineral ions; animals compete for food, water, mates, shelter and territory.
-- **Writing only "the bees die so the plants die".** Marks need the mechanism: fewer bees → less pollination → fewer seeds → fewer plants.
-- **Describing interdependence without naming the benefit.** Say what each organism gets, for example "the bee gets nectar and the plant gets pollinated".
-- **Assuming a change only affects one species.** A change in one population affects predators, prey, competitors and plants in the same community.
-- **Not using the data in a data question.** Write the numbers from the table or graph and show the calculation.
+- **Mistake:** "A community is all the organisms in an area." → **Correct version:** "A community is all the populations of *different species* living in the same area. A group of one species is a population."
+- **Mistake:** mixing up population, community and ecosystem. → **Correct version:** population = one species; community = many species; ecosystem = community plus non-living parts.
+- **Mistake:** leaving out the non-living part of an ecosystem. → **Correct version:** an ecosystem is the community *plus* the non-living environment, such as soil, water and temperature.
+- **Mistake:** "Animals compete for food and plants compete for food." → **Correct version:** plants compete for light, space, water and mineral ions; animals compete for food, water, mates, shelter and territory.
+- **Mistake:** writing only "the bees die so the plants die". → **Correct version:** give the chain: fewer bees → less pollination → fewer seeds → fewer plants.
+- **Mistake:** describing interdependence without saying the benefit. → **Correct version:** say what each organism gets, for example "the bee gets nectar and the plant gets pollinated".
+- **Mistake:** assuming a change only affects one species. → **Correct version:** a change in one population affects predators, prey, competitors and plants in the same community.
+- **Mistake:** not using the data in a data question. → **Correct version:** write the numbers from the table or graph and show the calculation.
 
 ## Self-check quiz
 
@@ -121,15 +142,15 @@ Useful mark-scheme wording: "allow one mark for...", "if no other mark is given,
 8. In a pond survey, the number of water fleas fell from 500 to 425. Calculate the percentage decrease.
 
 ```youtube
-id: ePsjdKoSA9g
-title: GCSE Biology Revision "Competition and Interdependence"
-channel: Freesciencelessons
+id: IwVdrk_M1hU
+title: GCSE Biology - Competition & Interdependence (2027/28 exams)
+channel: Cognito
 ```
 
 ```youtube
-id: EC5XZ-JUFI0
-title: Communities and Interdependence | AQA GCSE Biology (9-1) | Lesson 53
-channel: MyScienceAcademyNet
+id: ePsjdKoSA9g
+title: GCSE Biology Revision "Competition and Interdependence"
+channel: Freesciencelessons
 ```
 
 ## Self-check answers

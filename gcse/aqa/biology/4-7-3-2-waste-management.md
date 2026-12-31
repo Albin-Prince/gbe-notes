@@ -2,32 +2,42 @@
 
 ## What you need to know
 
-Humans produce a large amount of **waste** — from homes, farms and industry. The amount of waste is increasing because the human population is growing and the standard of living is rising. If waste is not managed properly it **pollutes** the land, water and air, harms organisms and reduces biodiversity.
+Every home, farm and factory makes **waste**. The amount of waste is increasing because the human population is growing and the standard of living is rising. Think of a household bin. If nobody collected it, it would soon spill into the garden, the drains and the street. The same happens on a much larger scale with human waste. If waste is not managed properly it **pollutes** the land, water and air, harms living things and reduces biodiversity.
 
 ### How waste is disposed of
 
-- **Landfill:** waste is buried in large holes in the ground. Landfill takes up land, destroys habitats and can release **methane** (a greenhouse gas) as waste decays without oxygen. Chemicals from the waste can leak into the soil and groundwater.
-- **Incineration (burning):** waste is burned at high temperature. This reduces the volume of waste and can generate electricity, but it releases **carbon dioxide** and other gases into the air, which cause air pollution.
-- **Recycling and reusing:** materials such as glass, metal, paper and plastic are recycled to make new products. This reduces the amount of waste sent to landfill or incinerators and reduces the need for raw materials and the energy used to extract them.
+1. **Landfill.** Waste is buried in large holes in the ground.
+   - It takes up land and destroys habitats.
+   - Waste buried without oxygen decays slowly and releases **methane**, a greenhouse gas.
+   - Chemicals from the waste can leak into the soil and groundwater.
+2. **Incineration (burning).** Waste is burned at high temperature.
+   - It reduces the volume of waste and can generate electricity.
+   - It releases **carbon dioxide** and other polluting gases into the air, causing air pollution.
+3. **Recycling and reusing.** Materials such as glass, metal, paper and plastic are made into new products.
+   - This reduces the waste sent to landfill or incinerators.
+   - It also reduces the need for raw materials and the energy used to extract and process them.
 
 ### Water pollution
 
 Water can be polluted by:
 
 - **sewage** from homes and farms;
-- **fertilisers** containing nitrates and phosphates washed off farmland by rain;
+- **fertilisers** containing nitrates and phosphates, washed off farmland by rain;
 - **toxic chemicals** such as pesticides from farming or industrial waste;
 - **plastic waste** and litter.
 
 ### Eutrophication
 
-**Eutrophication** is the process by which excess nutrients in water cause a chain of events that kills fish and other aquatic animals. Learn the steps in order:
+**Eutrophication** is the process by which excess nutrients in water cause a chain of events that kills fish and other water animals. Picture a pond being given too much plant food. The algae grow fast, block the light, then die and rot, and the rotting uses up the oxygen.
 
-1. **Fertilisers (or sewage) containing nitrates and phosphates** are washed into rivers and lakes (for example by rain).
-2. These minerals build up in the water, so **algae and other water plants grow rapidly** — an **algal bloom** forms on the surface.
-3. The algae **block light** from reaching plants deeper in the water, so those plants **cannot photosynthesise** and **die**.
-4. **Decomposers (bacteria)** break down the dead plants and algae. They respire aerobically and **use up oxygen** dissolved in the water.
-5. There is too little oxygen for fish and other animals, so they **die** (and the cycle continues as decomposers break them down too).
+Learn the steps in order:
+
+1. **Fertilisers (or sewage) containing nitrates and phosphates** are washed into rivers and lakes, for example by rain.
+2. These minerals build up in the water, so **algae and other water plants grow rapidly**. This is called an **algal bloom**.
+3. The algae form a layer on the surface and **block light** from reaching plants deeper in the water.
+4. Those deeper plants **cannot photosynthesise** and **die**.
+5. **Decomposers (bacteria)** break down the dead plants and algae. They respire aerobically and **use up oxygen** dissolved in the water.
+6. There is too little oxygen for fish and other animals, so they **die**. Their bodies are also decomposed, which uses up even more oxygen.
 
 ### Air pollution
 
@@ -39,9 +49,9 @@ Air pollution comes mainly from burning **fossil fuels** (and from incineration 
 
 ### Monitoring pollution with indicator species
 
-**Indicator species** are organisms whose presence or absence shows the level of pollution.
+An **indicator species** is an organism whose presence or absence shows the level of pollution.
 
-- **Water pollution (oxygen levels):** mayfly larvae and freshwater shrimps are very sensitive to low oxygen, so they are found only in clean, oxygen-rich water. Sludgeworms and rat-tailed maggots can survive in badly polluted, low-oxygen water. Finding many sludgeworms and no mayfly larvae suggests the water is polluted.
+- **Water pollution (oxygen levels):** mayfly larvae and freshwater shrimps need a lot of oxygen, so they are found only in clean, oxygen-rich water. Sludgeworms and rat-tailed maggots can survive in badly polluted, low-oxygen water. Finding many sludgeworms and no mayfly larvae suggests the water is polluted.
 - **Air pollution (sulfur dioxide):** **lichens** on trees and rocks are sensitive to sulfur dioxide. Few lichens, or only tolerant species, suggest high sulfur dioxide pollution. Lichens are also damaged by acid rain.
 
 ## Key terms
@@ -99,14 +109,14 @@ AQA examines this sub-point with 1–2 mark recall questions ("Name two sources 
 
 ## Common examiner mistakes
 
-- Writing eutrophication steps in the wrong order, for example saying oxygen is used up before the algae grow.
-- Saying the algae "kill the fish directly" instead of explaining that decomposers use up oxygen.
-- Naming carbon dioxide as the cause of acid rain. Acid rain is mainly caused by sulfur dioxide (and oxides of nitrogen).
-- Confusing water pollution with air pollution, or listing only one type of pollution in a question that asks for both.
-- Saying lichens are a sign of clean air when they are absent; low lichen numbers (especially sensitive species) suggest high sulfur dioxide.
-- Writing "landfill makes methane which is toxic to humans" as the main point; methane is mainly a greenhouse gas, and landfill also destroys habitats.
-- Leaving out recycling when asked how humans can reduce the effects of waste.
-- Saying indicator species "eat the pollution". They do not remove pollution; they show whether it is present.
+- **Mistake:** writing eutrophication steps in the wrong order, for example saying oxygen is used up before the algae grow. **Correct version:** fertiliser → algae grow → light blocked → plants die → bacteria use up oxygen → fish die.
+- **Mistake:** "The algae kill the fish directly." **Correct version:** decomposers break down the dead algae and plants and use up dissolved oxygen, so the fish die.
+- **Mistake:** naming carbon dioxide as the cause of acid rain. **Correct version:** acid rain is mainly caused by sulfur dioxide (and oxides of nitrogen).
+- **Mistake:** confusing water pollution with air pollution. **Correct version:** read the question; if it asks for both, give one of each.
+- **Mistake:** "Lichens are a sign of clean air when they are present." **Correct version:** low lichen numbers (especially sensitive species) suggest high sulfur dioxide.
+- **Mistake:** saying landfill methane is "toxic to humans". **Correct version:** methane is mainly a greenhouse gas; landfill also destroys habitats and can leak chemicals.
+- **Mistake:** leaving out recycling when asked how humans can reduce the effects of waste. **Correct version:** mention recycling, reusing and reducing waste.
+- **Mistake:** saying indicator species "eat the pollution". **Correct version:** they do not remove pollution; they show whether it is present.
 
 ## Self-check quiz
 
@@ -123,12 +133,6 @@ AQA examines this sub-point with 1–2 mark recall questions ("Name two sources 
 id: 1Z405uGDZGo
 title: GCSE Biology Revision "Waste Management"
 channel: Freesciencelessons
-```
-
-```youtube
-id: pXCXXTgLoLE
-title: Pollution - Eutrophication - GCSE Biology (9-1)
-channel: Mr Exham Biology
 ```
 
 ## Self-check answers

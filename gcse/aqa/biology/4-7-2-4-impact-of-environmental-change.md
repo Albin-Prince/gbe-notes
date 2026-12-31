@@ -2,9 +2,18 @@
 
 ## What you need to know
 
-An **environmental change** is a change in the non-living (abiotic) conditions of an ecosystem. Examples include a change in **temperature**, **water availability**, **atmospheric gases** such as carbon dioxide or sulfur dioxide, or **light intensity**. Environmental change is part of the **Separate Biology only** specification and it is **Higher tier only**, so it is not assessed in Combined Science: Trilogy and not on Foundation tier papers.
+An **environmental change** is a change in the non-living (**abiotic**) conditions of an ecosystem. Examples are a change in **temperature**, **water availability**, **atmospheric gases** such as carbon dioxide or sulfur dioxide, or **light intensity**.
 
-When an abiotic factor changes, organisms respond in different ways. Some can move to a more suitable area, some adapt their behaviour or breeding, some grow faster or slower, and some may die out locally. Because of this, an environmental change can alter the **distribution** (where a species is found) and the **abundance** (how many there are) of organisms in a community. AQA says you should be able to **evaluate the impact of environmental change on a community**, using data.
+This sub-point is **Separate Biology only** and **Higher tier only**, so it is not assessed in Combined Science: Trilogy and not on Foundation tier papers.
+
+When an abiotic factor changes, living things cannot always just carry on. Think of a community like a sports team playing in a changing stadium: if the pitch floods, some players cope, some move, and some cannot play at all. Organisms respond in different ways:
+
+- Some **move** to a more suitable area.
+- Some change their **behaviour** or breeding.
+- Some **grow** faster or slower, or **adapt**.
+- Some may **die out** locally.
+
+Because of this, an environmental change can alter the **distribution** of a species (where it is found) and its **abundance** (how many there are). AQA says you should be able to **evaluate the impact of environmental change on a community**, using data.
 
 ### Examples of environmental change and their effects
 
@@ -19,16 +28,18 @@ When an abiotic factor changes, organisms respond in different ways. Some can mo
 
 ### Interpreting data
 
-In the exam you may be given a table or graph showing where species are found (for example along a transect, at different altitudes, or before and after an environmental change) and asked to:
+In the exam you may be given a table or graph showing where species are found (for example along a transect, at different altitudes, or before and after an environmental change). You may be asked to:
 
 - **Describe the pattern:** "As altitude increased from 0 m to 800 m, the number of plants of species A per quadrat decreased from 12 to 0."
-- **Calculate a percentage change:** use
+- **Calculate a percentage change:**
+
 $$\text{percentage change} = \frac{\text{change in value}}{\text{original value}} \times 100\%$$
+
 - **Evaluate a claim:** give a judgement supported by data, and comment on whether the data are reliable (sample size, repeats) and whether other factors (biotic factors such as predators or competition) could also explain the change. One factor alone rarely proves a cause.
 
 ### Evaluating impacts on a community
 
-To evaluate the impact, you should think about:
+To evaluate the impact, think about:
 
 - **Distribution and abundance:** which species are present and how their numbers change.
 - **Food webs and interdependence:** if one species declines, its predators lose food and its prey may increase, so the change spreads through the community.
@@ -55,26 +66,26 @@ To evaluate the impact, you should think about:
 
 ## Worked examples
 
-**Worked example 1. Percentage change (2 marks).** In a survey, 250 oak trees were found in a wood in 2005. In 2025 there were 190. Calculate the percentage change in the number of oak trees.
+**Worked example 1 (2 marks).** In a survey, 250 oak trees were found in a wood in 2005. In 2025 there were 190. Calculate the percentage change in the number of oak trees.
 
 $$\text{change} = 250 - 190 = 60$$
 $$\text{percentage change} = \frac{60}{250} \times 100\% = 24\%$$
 The number of oak trees fell by **$24\%$**. Give the answer with the $\%$ sign.
 
-**Worked example 2. Describing a distribution (3 marks).** A student measured the mean number of a plant species per quadrat at different altitudes. The mean was 14 at 100 m, 9 at 300 m, 3 at 500 m and 0 at 700 m. Describe the pattern.
+**Worked example 2 (3 marks).** A student measured the mean number of a plant species per quadrat at different altitudes. The mean was 14 at 100 m, 9 at 300 m, 3 at 500 m and 0 at 700 m. Describe the pattern.
 
 - As altitude increases, the mean number of plants per quadrat decreases (1 mark).
 - From 14 at 100 m to 9 at 300 m to 3 at 500 m to 0 at 700 m (1 mark).
 - The species is not found at 700 m, so its upper limit is between 500 m and 700 m (1 mark).
 
-**Worked example 3. Evaluating the impact of a drought on a community (4 marks).** A wetland community experiences a long drought. Evaluate the possible impact on the community.
+**Worked example 3 (4 marks).** A wetland community experiences a long drought. Evaluate the possible impact on the community.
 
 - Water availability falls, so plants that need a lot of water wilt and die, which lowers the plant biomass (1 mark).
 - Herbivores lose food, so their numbers fall and they may migrate elsewhere (1 mark).
 - The decline of some species lowers biodiversity and may break food chains, affecting predators (1 mark).
 - Species that can tolerate dry conditions may survive or increase and compete with the remaining species; the community becomes less stable (1 mark).
 
-**Worked example 4. Evaluating evidence (3 marks).** A scientist found that the range of a butterfly species moved 150 km north between 1975 and 2025, while average summer temperature rose by $1.2\ ^\circ\text{C}$. Evaluate the claim that climate change caused the change in range.
+**Worked example 4 (3 marks).** A scientist found that the range of a butterfly species moved 150 km north between 1975 and 2025, while average summer temperature rose by $1.2\ ^\circ\text{C}$. Evaluate the claim that climate change caused the change in range.
 
 - The butterfly's range moved north over the same period that temperature rose, so the data are consistent with the claim (1 mark).
 - A warmer climate makes northern areas more suitable for this species, so it can survive further north (1 mark).
@@ -93,14 +104,14 @@ Because this sub-point is Higher tier and Separate Biology only, AQA tends to us
 
 ## Common examiner mistakes
 
-- Confusing **environmental change** (abiotic) with **biotic** factors such as predators or disease.
-- Saying "the species will die" instead of "the species may decline, move to a more suitable area, or become extinct".
-- Writing "the temperature rises, so animals move north" without explaining that the habitat they need becomes unsuitable and they need to find suitable conditions.
-- Describing a graph without quoting numbers, or quoting numbers without saying what the trend is.
-- Claiming a correlation proves that environmental change caused a change in distribution, without mentioning other factors or reliability.
-- Forgetting that plants and slow-moving species cannot migrate to escape a change.
-- Calculating percentage change by dividing by the new value instead of the original value.
-- Writing that the whole community is destroyed when only one species is affected; the mark is for explaining knock-on effects through food chains and interdependence.
+- **Mistake: confusing environmental change (abiotic) with biotic factors.** Correct version: environmental change is non-living (temperature, water, gases, light). Predators and disease are biotic.
+- **Mistake: saying "the species will die".** Correct version: say the species may decline, move to a more suitable area, or become extinct.
+- **Mistake: writing "the temperature rises, so animals move north".** Correct version: explain that the habitat they need becomes unsuitable, so they need to find suitable conditions.
+- **Mistake: describing a graph without quoting numbers, or quoting numbers without saying what the trend is.** Correct version: give the trend and a figure to support it.
+- **Mistake: claiming a correlation proves that environmental change caused a change in distribution.** Correct version: mention other factors and reliability.
+- **Mistake: forgetting that plants and slow-moving species cannot migrate.** Correct version: state that they must tolerate the change or die.
+- **Mistake: calculating percentage change by dividing by the new value.** Correct version: divide by the original value, then multiply by 100.
+- **Mistake: writing that the whole community is destroyed when only one species is affected.** Correct version: explain knock-on effects through food chains and interdependence.
 
 ## Self-check quiz
 
@@ -117,12 +128,6 @@ Because this sub-point is Higher tier and Separate Biology only, AQA tends to us
 id: fZxw0QiaSN4
 title: GCSE Biology Revision "Environmental Change" (Triple)
 channel: Freesciencelessons
-```
-
-```youtube
-id: 1QW1IgE7D9U
-title: AQA GCSE Biology: Impact of Environmental Change
-channel: Study Mind
 ```
 
 ## Self-check answers

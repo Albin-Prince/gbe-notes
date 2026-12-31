@@ -2,23 +2,31 @@
 
 ## What you need to know
 
-An **adaptation** is a feature of an organism that helps it survive and reproduce in its habitat. Adaptations are inherited and have evolved over many generations by natural selection. AQA groups adaptations into **three types**: structural, behavioural and functional. You must be able to recognise each type and explain how it helps the organism survive.
+Every living thing lives somewhere that is not always easy: too cold, too dry, full of predators or short of food. A feature that helps an organism survive and reproduce in its habitat is called an **adaptation**.
 
-### Structural adaptations
+Think of a swimming kit. Goggles, a swim cap and a costume are not alive, but each one helps a swimmer in the water. In the same way, an adaptation is a "kit" that an organism is born with (it is **inherited**) that helps it cope with its habitat.
 
-Structural adaptations are **physical features** of the body, such as body shape, body covering, teeth or limbs.
+Adaptations are not chosen. They have evolved over many generations by **natural selection**: organisms with helpful features survive and pass them to their offspring.
+
+AQA groups adaptations into **three types**:
+
+- **Structural** — a physical feature of the body (shape, fur, teeth, limbs).
+- **Behavioural** — a way the organism behaves (migrating, hibernating, being active at night).
+- **Functional** — an internal process inside the body (enzymes, hormones, metabolic rate).
+
+Learn to recognise the three types and to explain how each feature helps the organism survive.
+
+### Structural adaptations (body features)
 
 | Organism | Structural adaptation | How it helps the organism survive |
 | --- | --- | --- |
 | Polar bear | Thick fur and a layer of blubber; white fur; small ears and a large body | Thick fur and blubber keep the bear warm; white fur camouflages it against the snow so it can sneak up on seals; small ears reduce heat loss |
-| Camel | Fat stored in a hump; long legs; wide feet | The hump stores energy and water (from respiration of fat); long legs keep the body away from the hot sand and help it run; wide feet stop it sinking into the sand |
+| Camel | Fat stored in a hump; long legs; wide feet | The hump stores energy (and water released when the fat is respired); long legs keep the body away from the hot sand and help it run; wide feet stop it sinking into the sand |
 | Cactus | Spines instead of leaves; thick waxy cuticle; deep roots | Spines reduce water loss and stop animals eating the plant; a thick cuticle reduces evaporation; deep roots reach water underground |
 | Fish | Gills; streamlined body; fins | Gills take in dissolved oxygen from water; a streamlined body reduces drag in water; fins help the fish swim |
 | Predator (for example a lion) | Sharp teeth and claws; forward-facing eyes | Sharp teeth and claws catch and kill prey; forward-facing eyes help judge distance when hunting |
 
-### Behavioural adaptations
-
-Behavioural adaptations are **ways an organism behaves**.
+### Behavioural adaptations (ways of behaving)
 
 | Organism | Behavioural adaptation | How it helps the organism survive |
 | --- | --- | --- |
@@ -28,9 +36,7 @@ Behavioural adaptations are **ways an organism behaves**.
 | Birds | Displaying to attract a mate | Increases the chance of reproducing |
 | Earthworms | Moving deeper into soil in cold or dry weather | Keeps the body moist and avoids cold temperatures |
 
-### Functional adaptations
-
-Functional adaptations are **internal processes** inside the body, such as enzymes, hormones or metabolic rate.
+### Functional adaptations (internal processes)
 
 | Organism | Functional adaptation | How it helps the organism survive |
 | --- | --- | --- |
@@ -42,17 +48,22 @@ Functional adaptations are **internal processes** inside the body, such as enzym
 
 ### Extremophiles
 
-**Extremophiles** are organisms that are adapted to live in extreme environments, such as very high or very low temperatures, high salt concentration, high pressure or highly acidic conditions.
+**Extremophiles** are organisms adapted to live in extreme environments: very high or very low temperatures, high salt concentration, high pressure or highly acidic conditions.
 
 - Bacteria living in hot springs or deep-sea hydrothermal vents have enzymes that do not denature at high temperatures.
 - Salt-loving microorganisms have adaptations that stop too much water leaving their cells by osmosis in very salty water.
 - Extremophiles are useful to humans: their enzymes are used in processes such as PCR (polymerase chain reaction) and some industrial reactions that need high temperatures.
 
-### How to answer adaptation questions
+### Steps for an adaptation question
 
-An adaptation question usually asks you to **"describe one adaptation"** and then **"explain how it helps the organism survive"**. Always name the adaptation, say what type it is if asked, and link it to the organism's environment. For example:
+Always use these steps:
 
-- "The polar bear has a white coat. This camouflages it against the snow so it can hunt seals without being seen. It also gets food, which it needs for energy." (That earns the adaptation mark and the explanation mark.)
+1. **Name the adaptation** (for example, "the polar bear has a white coat").
+2. **Say what type it is** if the question asks (structural, behavioural or functional).
+3. **Explain how it helps** the organism get food, water, mates or shelter, or avoid predators or extreme conditions.
+4. **Link to survival** ("so it survives and can reproduce").
+
+Example: "The polar bear has a white coat. This camouflages it against the snow so it can hunt seals without being seen. It gets food, which it needs for energy and to survive."
 
 ## Key terms
 
@@ -67,7 +78,7 @@ An adaptation question usually asks you to **"describe one adaptation"** and the
 | Natural selection | The process in which organisms better adapted to their environment are more likely to survive and reproduce |
 | Hibernation | A deep sleep in winter that reduces an animal's metabolism and saves energy |
 | Transpiration | The loss of water vapour from plant leaves through stomata |
-| Cactus | A plant adapted to dry conditions, with spines and a thick waxy cuticle |
+| Inherited | Passed from parent to offspring through genes |
 
 ## Worked examples
 
@@ -99,20 +110,20 @@ Adaptation questions are usually **2–4 marks** and often ask you to link a fea
 - **Give the type of adaptation when asked:** structural (body feature), behavioural (how it acts), functional (internal process).
 - **Do not describe the habitat only.** "It lives in the desert" earns no mark. You must say what the feature does.
 - **Use the organism's name and the feature from the diagram.** If given a picture of an organism, pick out a feature you can see and say how it helps in the habitat described.
-- **For 6-mark questions:** choose three adaptations, give the type of each and a full explanation for each. Annotate the answer if it helps.
+- **For 6-mark questions:** choose three adaptations, give the type of each and a full explanation for each.
 
 Useful mark-scheme wording: "allow one mark for naming the adaptation and one mark for the explanation"; "do not accept 'it keeps it warm' without a reason such as 'reduces heat loss'"; "ignore 'it is adapted to its environment'".
 
 ## Common examiner mistakes
 
-- **Saying "it is adapted to its environment" with no explanation.** This earns no marks. State what the feature does.
-- **Mixing up structural, behavioural and functional.** Fur and spines are structural; migrating and hibernating are behavioural; producing venom or sweating are functional.
-- **Giving an adaptation that does not match the habitat.** A thick fur coat is not an adaptation for a hot desert.
-- **Explaining heat loss badly.** Say "reduces heat loss" or "traps a layer of air", not "keeps the heat in" on its own.
-- **Confusing hibernation with sleeping in summer.** Hibernation is a winter survival strategy that reduces metabolism; aestivation is resting in hot, dry conditions.
-- **Forgetting extremophiles live in extreme environments.** Examples include hot vents, salt lakes and acidic springs, not ordinary ponds.
-- **Describing what the plant looks like without saying how it helps.** "The cactus has a thick cuticle" needs "which reduces water loss by evaporation".
-- **Writing a feature that the organism does not have.** Use the named organism or the picture in the question.
+- **Mistake:** saying "it is adapted to its environment" with no explanation. → **Correct version:** state what the feature does, for example "thick fur reduces heat loss".
+- **Mistake:** mixing up structural, behavioural and functional. → **Correct version:** fur and spines are structural; migrating and hibernating are behavioural; producing venom or sweating are functional.
+- **Mistake:** giving an adaptation that does not match the habitat. → **Correct version:** match the feature to the habitat, for example a thick fur coat is not an adaptation for a hot desert.
+- **Mistake:** explaining heat loss badly ("keeps the heat in"). → **Correct version:** say "reduces heat loss" or "traps a layer of air".
+- **Mistake:** confusing hibernation with resting in summer. → **Correct version:** hibernation is a winter survival strategy that reduces metabolism; aestivation is resting in hot, dry conditions.
+- **Mistake:** forgetting extremophiles live in extreme environments. → **Correct version:** examples include hot vents, salt lakes and acidic springs, not ordinary ponds.
+- **Mistake:** describing what the plant looks like without saying how it helps. → **Correct version:** "The cactus has a thick cuticle, which reduces water loss by evaporation."
+- **Mistake:** writing a feature that the organism does not have. → **Correct version:** use the named organism or the picture in the question.
 
 ## Self-check quiz
 

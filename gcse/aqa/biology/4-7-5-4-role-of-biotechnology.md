@@ -2,7 +2,15 @@
 
 ## What you need to know
 
-**Biotechnology** means using living organisms, or parts of living organisms such as enzymes, to make useful products or carry out useful processes. In food production, biotechnology is used to make food more efficiently, to make new foods, and to help feed a growing population. This sub-point is **Separate Biology only**; Combined Science: Trilogy students do not need it.
+This sub-point is **Separate Biology only**; Combined Science: Trilogy students do not need it.
+
+### Start with a simple idea
+
+Think of a **fermenter** as a hotel for microbes. The hotel gives its guests everything they need: the right food, plenty of air, a warm optimum temperature and a clean room. The guests (fungi) multiply quickly, and the farmer harvests them as food. That is what this sub-point is about: using living things to make food.
+
+### What is biotechnology?
+
+**Biotechnology** means using living organisms, or parts of living organisms such as enzymes, to make useful products or carry out useful processes. In food production, biotechnology is used to make food more efficiently, to make new foods, and to help feed a growing population.
 
 ### Mycoprotein and *Fusarium*
 
@@ -79,14 +87,14 @@ The examiner may describe any of these as biotechnology. The link to **food secu
 
 ## Worked examples
 
-**Worked example 1 (4 marks).** Describe how *Fusarium* is grown in a fermenter to produce mycoprotein.
+**Worked example 1 (describe, 4 marks).** Describe how *Fusarium* is grown in a fermenter to produce mycoprotein.
 
 1. Sterile glucose syrup and ammonia solution are added to the fermenter, and air is pumped in (1 mark).
 2. The glucose syrup provides energy for respiration, and the ammonia provides nitrogen to make amino acids and proteins (1 mark).
 3. The oxygen is needed for aerobic respiration, which releases the energy the fungus needs to grow (1 mark).
 4. Temperature and pH are kept at the optimum so enzymes work efficiently and are not denatured; the mixture is stirred and kept sterile to prevent contamination (1 mark).
 
-**Worked example 2 (2 marks).** Explain why the fermenter is kept sterile.
+**Worked example 2 (explain, 2 marks).** Explain why the fermenter is kept sterile.
 
 - Sterilising the fermenter and filtering the air kills unwanted microorganisms (1 mark).
 - This stops other microorganisms competing with *Fusarium* for nutrients (and contaminating the product), so the yield of mycoprotein stays high (1 mark).
@@ -94,15 +102,14 @@ The examiner may describe any of these as biotechnology. The link to **food secu
 **Worked example 3 (calculation).** A fermenter has a working volume of $50\ \text{m}^3$ and produces $8.0\ \text{kg}$ of mycoprotein per hour. Calculate the mass of mycoprotein produced in 14 days.
 
 1. Find the time in hours: $14 \times 24 = 336\ \text{h}$.
-2. Multiply the rate by the time:
-$$8.0\ \text{kg/h} \times 336\ \text{h} = 2688\ \text{kg}$$
-3. Give the answer with a unit: $2688\ \text{kg} \approx 2.7 \times 10^3\ \text{kg}$ (about 2.7 tonnes).
+2. Multiply the rate by the time: $8.0\ \text{kg/h} \times 336\ \text{h} = 2688\ \text{kg}$.
+3. Give the answer with a unit: about $2.7 \times 10^3\ \text{kg}$ (about 2.7 tonnes).
 
 **Worked example 4 (calculation).** A sample of dried mycoprotein has a mass of $25\ \text{g}$ and contains $11\ \text{g}$ of protein. Calculate the percentage of protein in the sample.
 
 $$\text{Percentage protein} = \frac{\text{mass of protein}}{\text{total mass of sample}} \times 100 = \frac{11}{25} \times 100 = 44\%$$
 
-**Worked example 5 (exam style, 6 marks).** A company plans to replace some beef burgers with mycoprotein burgers. Evaluate this decision.
+**Worked example 5 (evaluate, 6 marks).** A company plans to replace some beef burgers with mycoprotein burgers. Evaluate this decision.
 
 - Mycoprotein is produced from *Fusarium* in fermenters, so less land is needed for grazing cattle and for growing cattle feed (1 mark). This can reduce deforestation and habitat destruction (1 mark).
 - Cattle produce methane, a greenhouse gas, so producing fewer cattle reduces greenhouse gas emissions (1 mark).
@@ -129,21 +136,21 @@ Useful mark-scheme wording to learn:
 - "Sterile conditions prevent contamination / competition from other microorganisms."
 - "The stirrer keeps the fungus in contact with nutrients and oxygen and keeps the temperature uniform."
 
-AQA often uses "allow" and "ignore" in mark schemes. For example, "allow 'keeps conditions at the optimum' for the temperature/pH mark", but "ignore 'so the fungus doesn't die'" if it is vague. "Denatured" is the precise term; "killed" is not the same as denatured. Always use the words **fungus**, **mycoprotein**, **fermenter**, **optimum** and **sterile** correctly.
+"Denatured" is the precise term; "killed" is not the same as denatured. Always use the words **fungus**, **mycoprotein**, **fermenter**, **optimum** and **sterile** correctly.
 
 For calculations, show the equation, substitute with units, then give the answer with the unit. Read the rate from a graph or table carefully, and make sure the time units match the rate units (hours, days or seconds).
 
 ## Common examiner mistakes
 
-- **Calling *Fusarium* a bacterium or a yeast.** *Fusarium* is a fungus (it grows as hyphae); it is not a bacterium and not a single-celled yeast.
-- **Mixing up the roles of glucose and ammonia.** Glucose syrup is the energy and carbon source; ammonia is the nitrogen source for making amino acids and proteins.
-- **Saying oxygen is needed for photosynthesis.** The fungus has no chloroplasts. Oxygen is needed for aerobic respiration.
-- **Saying the fermenter is heated as high as possible to make it grow faster.** Too high a temperature denatures the enzymes. The temperature is kept at the optimum, not as high as possible.
-- **Forgetting the word "optimum".** "Kept warm" or "kept at a good temperature" is too vague to earn the mark; write "kept at the optimum temperature for the fungus's enzymes".
-- **Leaving out sterile conditions.** Many students describe adding nutrients and then forget to mention sterilising the fermenter and filtering the air.
-- **Giving an advantage without a reason.** "It is better for the environment" earns no mark on its own. Say "less land is needed because no cattle are reared" or "less methane is released from cattle".
-- **Claiming that mycoprotein production uses no energy.** Fermenters use energy for stirring, aeration, cooling and sterilising; a balanced evaluation must mention this.
-- **Confusing biotechnology with genetic engineering.** Genetic engineering is one type of biotechnology, but traditional fermentation and enzyme use are also biotechnology.
+- **Mistake: Calling *Fusarium* a bacterium or a yeast.** → **Correct version:** *Fusarium* is a fungus (it grows as hyphae); it is not a bacterium and not a single-celled yeast.
+- **Mistake: Mixing up the roles of glucose and ammonia.** → **Correct version:** Glucose syrup is the energy and carbon source; ammonia is the nitrogen source for making amino acids and proteins.
+- **Mistake: Saying oxygen is needed for photosynthesis.** → **Correct version:** The fungus has no chloroplasts. Oxygen is needed for aerobic respiration.
+- **Mistake: Saying the fermenter is heated as high as possible to make it grow faster.** → **Correct version:** Too high a temperature denatures the enzymes. The temperature is kept at the optimum, not as high as possible.
+- **Mistake: Forgetting the word "optimum".** → **Correct version:** "Kept warm" or "kept at a good temperature" is too vague. Write "kept at the optimum temperature for the fungus's enzymes".
+- **Mistake: Leaving out sterile conditions.** → **Correct version:** Many students describe adding nutrients and forget to mention sterilising the fermenter and filtering the air.
+- **Mistake: Giving an advantage without a reason.** → **Correct version:** "It is better for the environment" earns no mark on its own. Say "less land is needed because no cattle are reared" or "less methane is released from cattle".
+- **Mistake: Claiming that mycoprotein production uses no energy.** → **Correct version:** Fermenters use energy for stirring, aeration, cooling and sterilising; a balanced evaluation must mention this.
+- **Mistake: Confusing biotechnology with genetic engineering.** → **Correct version:** Genetic engineering is one type of biotechnology, but traditional fermentation and enzyme use are also biotechnology.
 
 ## Self-check quiz
 
@@ -157,22 +164,16 @@ For calculations, show the equation, substitute with units, then give the answer
 8. Give two advantages and two disadvantages of producing protein from *Fusarium* compared with beef.
 
 ```youtube
-id: Ii-RkMwFSlQ
-title: Food Production - Biotechnology - Fermenters - GCSE Biology (9-1)
-channel: Mr Exham Biology
-```
-
-```youtube
-id: xXROZMDBhsg
-title: Biotechnology and Food Production (AQA GCSE Biology ONLY)
-channel: DrBiology
+id: 6C6lPfQbtek
+title: GCSE Biology Revision "Role of Biotechnology" (Triple)
+channel: Freesciencelessons
 ```
 
 ## Self-check answers
 
 1. Biotechnology is the use of living organisms, or parts of them such as enzymes, to make useful products or carry out useful processes (1 mark).
 2. *Fusarium* (a fungus) (1 mark).
-3. Any two of: glucose syrup provides energy for respiration / a carbon source (1 mark); ammonia provides nitrogen for making amino acids and proteins (1 mark); oxygen is needed for aerobic respiration (1 mark); water is needed for chemical reactions and dissolving nutrients (1 mark); air provides oxygen. Accept the nutrient with its matching reason, one mark each (2 marks).
+3. Any two of: glucose syrup provides energy for respiration / a carbon source (1 mark); ammonia provides nitrogen for making amino acids and proteins (1 mark); oxygen is needed for aerobic respiration (1 mark); water is needed for chemical reactions and dissolving nutrients (1 mark). Accept a nutrient with its matching reason, one mark each (2 marks).
 4. At the optimum temperature the enzymes work at their fastest rate, so growth is fastest (1 mark). If the temperature is too high the enzymes denature, so growth slows or stops (1 mark).
 5. Sterile conditions stop other microorganisms growing in the fermenter (1 mark). This prevents them competing with *Fusarium* for nutrients and contaminating the mycoprotein, so the yield stays high (1 mark).
 6. The stirrer keeps the fungus suspended and in contact with the glucose syrup, oxygen and ammonia (1 mark). It also spreads the nutrients and oxygen evenly and keeps the temperature uniform (1 mark).

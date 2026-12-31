@@ -2,18 +2,22 @@
 
 ## What you need to know
 
-This sub-point is about how farmers can increase the amount of food they produce from animals. The key idea is that **the efficiency of food production can be improved by restricting energy transfer from food animals to the environment**.
-
 This sub-point is **Separate Biology only**; Combined Science: Trilogy students do not need it.
 
-### The main idea: stop energy being wasted
+### Start with a simple idea
+
+Think of a farm animal's body as a small factory. Every day the factory receives money (its food). It must spend some money on three things: **staying alive** (breathing, digesting), **moving around**, and **keeping warm**. Only what is left over goes into **growth** — meat, milk or eggs.
+
+A farmer cannot stop an animal from living. But a farmer can reduce the money spent on moving and keeping warm, so more is left for growth. That is the whole idea of this sub-point: **the efficiency of food production can be improved by restricting energy transfer from food animals to the environment.**
+
+### Where does the energy from food go?
 
 When an animal eats food, the energy and material in the food are used for:
 
-- **growth** (making new muscle and other body tissue);
-- **movement** (muscle contraction, walking, running);
-- **keeping warm** (releasing heat to maintain body temperature, especially in cool conditions);
-- **other life processes** (breathing, digestion, excretion).
+- **growth** — making new muscle and other body tissue;
+- **movement** — muscle contraction, walking and running;
+- **keeping warm** — releasing heat to maintain body temperature, especially in cool conditions;
+- **other life processes** — breathing, digestion and excretion.
 
 Energy used for movement and keeping warm is transferred to the surroundings and is **not** turned into meat, milk or eggs. The less energy an animal wastes, the more of its food goes into growth, and the more efficient food production becomes.
 
@@ -22,8 +26,8 @@ Energy used for movement and keeping warm is transferred to the surroundings and
 | Technique | What the farmer does | Why it increases food production |
 | --- | --- | --- |
 | **Limiting movement** | Animals are kept in small pens, cages or indoor enclosures so they cannot move around much. | Less energy is released by muscle contraction for movement, so more energy and protein from the food are used for growth. Animals grow faster and produce more meat, milk or eggs for the same amount of feed. |
-| **Controlling the temperature of their surroundings** | Animals are housed in insulated sheds or barns, and the temperature is kept at the optimum (for example, warm housing for pigs and poultry in cold weather, or cooling in hot weather). | Animals lose less energy by heating their surroundings, so they need less respiration for keeping warm. More energy is available for growth, and less feed is needed to reach market weight. |
-| **Feeding high-protein foods** | Animals are given feed with a high protein content, containing the amino acids they need. | Protein is needed to build new cells and muscle tissue. A high-protein diet lets animals grow faster and produce more meat, milk or eggs. |
+| **Controlling the temperature of their surroundings** | Animals are housed in insulated sheds or barns, and the temperature is kept at the optimum. | Animals lose less energy by heating their surroundings, so they need less respiration for keeping warm. More energy is available for growth, and less feed is needed to reach market weight. |
+| **Feeding high-protein foods** | Animals are given feed with a high protein content. | Protein provides the amino acids needed to build new cells and muscle tissue. A high-protein diet lets animals grow faster and produce more meat, milk or eggs. |
 
 ### Intensive farming
 
@@ -45,9 +49,9 @@ These methods are used in **intensive farming**, where farmers keep large number
 - **High energy and water use**: heating sheds, making feed and transporting animals and meat all use energy and water.
 - **Reduced biodiversity**: intensive farms often grow a single crop or keep one type of animal, replacing natural habitats.
 
-Some consumers choose **free-range** or **organic** products, where animals have more space and can move freely, even though these products usually cost more.
+Some consumers choose **free-range** or **organic** products, where animals have more space and can move freely. These products usually cost more.
 
-### Wider farming techniques (context)
+### Other farming techniques (context)
 
 AQA also expects you to know that food production can be increased in other ways, for example:
 
@@ -78,7 +82,7 @@ When a question asks about **farming techniques in this sub-point**, focus on **
 **Worked example 1 (explain, 2 marks).** Explain how keeping pigs in a warm, enclosed shed with little space increases food production.
 
 - The pigs move less, so less energy is released in muscle contraction for movement (1 mark).
-- The warm shed reduces heat loss to the surroundings, so the pigs use less energy for keeping warm; more energy and protein from the feed are used for growth, so the pigs grow faster and more meat is produced from the same feed (1 mark).
+- The warm shed reduces heat loss to the surroundings, so the pigs use less energy for keeping warm; more energy and protein from the feed is used for growth, so the pigs grow faster and more meat is produced from the same feed (1 mark).
 
 **Worked example 2 (explain, 2 marks).** Explain why farmers feed high-protein food to poultry.
 
@@ -87,11 +91,9 @@ When a question asks about **farming techniques in this sub-point**, focus on **
 
 **Worked example 3 (calculation, 3 marks).** A farmer has two groups of cattle. The housed group needs $8.0\ \text{kg}$ of feed to produce $1.0\ \text{kg}$ of meat. The free-range group needs $12.0\ \text{kg}$ of feed to produce $1.0\ \text{kg}$ of meat.
 
-1. Calculate the feed saving per kg of meat when the cattle are housed.
-$$12.0\ \text{kg} - 8.0\ \text{kg} = 4.0\ \text{kg per kg of meat}$$
-2. Calculate the percentage improvement in feed efficiency for the housed group.
-$$\frac{12.0 - 8.0}{12.0} \times 100\% = 33.3\%$$
-3. The housed group uses $33\%$ less feed for the same amount of meat, so food production is more efficient (2 marks for the calculation, 1 mark for the conclusion).
+1. Feed saved per kg of meat for the housed group: $12.0 - 8.0 = 4.0\ \text{kg}$.
+2. Percentage improvement: $\frac{12.0 - 8.0}{12.0} \times 100\% = 33.3\%$.
+3. The housed group uses about 33% less feed for the same amount of meat, so food production is more efficient (2 marks for the calculation, 1 mark for the conclusion).
 
 **Worked example 4 (evaluate, 6 marks).** Evaluate the advantages and disadvantages of intensive farming methods for feeding a growing human population.
 
@@ -103,13 +105,13 @@ $$\frac{12.0 - 8.0}{12.0} \times 100\% = 33.3\%$$
 
 ## Exam technique and mark-scheme wording
 
-AQA examines this Separate Biology sub-point with short-answer **state**, **describe** and **explain** questions (1 to 3 marks) and an **evaluate** question (4 to 6 marks) on modern farming techniques. The specification also asks you to understand that some people have ethical objections to intensive farming (WS 1.3) and to evaluate advantages and disadvantages (WS 1.4).
+AQA examines this Separate Biology sub-point with short-answer **state**, **describe** and **explain** questions (1 to 3 marks) and an **evaluate** question (4 to 6 marks) on modern farming techniques. The specification also asks you to understand that some people have ethical objections to intensive farming and to evaluate advantages and disadvantages.
 
-- **Name/state** questions: name the three methods: limiting movement, controlling the temperature of surroundings, and feeding high-protein foods.
-- **Explain** questions need the chain: technique → less energy wasted (where relevant) → more energy/material for growth → faster growth / more food from the same feed.
-- **Describe** questions: give the method and what the farmer does; for example "Animals are kept in small pens so they cannot move around."
-- **Evaluate** questions: give advantages and disadvantages and finish with a judgement. Use "however" and "overall".
-- Link to **efficiency**: the correct phrase is "restricting energy transfer from food animals to the environment". Marks are often given for this exact idea.
+- **Name/state questions**: name the three methods: limiting movement, controlling the temperature of surroundings, and feeding high-protein foods.
+- **Explain questions** need the chain: technique → less energy wasted (where relevant) → more energy/material for growth → faster growth / more food from the same feed.
+- **Describe questions**: give the method and what the farmer does, for example "Animals are kept in small pens so they cannot move around."
+- **Evaluate questions**: give advantages and disadvantages and finish with a judgement. Use "however" and "overall".
+- Link to **efficiency**: the correct phrase is "restricting energy transfer from food animals to the environment".
 - Use the word **ethical** when discussing welfare concerns, and give a specific reason (for example "animals cannot move freely or behave naturally").
 - Remember **antibiotics** and **antibiotic resistance** as a disadvantage of intensive farming.
 
@@ -124,14 +126,14 @@ Useful mark-scheme wording to learn:
 
 ## Common examiner mistakes
 
-- **Giving a method without explaining the energy saving.** "Keeping chickens in cages" earns little on its own; say that limiting movement reduces energy used for movement, so more energy goes into growth.
-- **Writing "high protein makes animals grow because protein is good for them".** Be precise: protein provides amino acids to build muscle and new cells.
-- **Confusing "controlling temperature" with "making animals cold".** The aim is to keep the surroundings at the optimum temperature so the animal loses as little energy as possible to the environment.
-- **Saying the animals "don't waste energy".** Energy is always transferred to the surroundings; the point is that less is transferred and more goes into growth.
-- **Forgetting the disadvantages.** An evaluate question needs both sides: food supply and cost benefits versus animal welfare, antibiotics and pollution.
-- **Mixing up this sub-point with sustainable fisheries.** Fish quotas and net sizes belong to 4.7.5.3, not to farming techniques for food animals.
-- **Claiming intensive farming uses no land or energy.** It uses less land than free-range systems, but still needs land for feed, plus energy for heating, feed production and transport.
-- **Thinking free-range meat is more environmentally efficient.** Free-range animals move more and lose more heat, so they often need more feed and land for the same amount of meat.
+- **Mistake: Giving a method without explaining the energy saving.** → **Correct version:** Say that limiting movement reduces energy used for movement, so more energy goes into growth.
+- **Mistake: "High protein makes animals grow because protein is good for them."** → **Correct version:** Protein provides amino acids to build muscle and new cells.
+- **Mistake: Confusing "controlling temperature" with "making animals cold".** → **Correct version:** The surroundings are kept at the optimum temperature so the animal loses as little energy as possible to the environment.
+- **Mistake: Saying the animals "don't waste energy".** → **Correct version:** Energy is always transferred to the surroundings; the point is that less is transferred and more goes into growth.
+- **Mistake: Forgetting the disadvantages.** → **Correct version:** An evaluate question needs both sides: food supply and cost benefits versus animal welfare, antibiotics and pollution.
+- **Mistake: Mixing up this sub-point with sustainable fisheries.** → **Correct version:** Fish quotas and net sizes belong to 4.7.5.3, not to farming techniques for food animals.
+- **Mistake: Claiming intensive farming uses no land or energy.** → **Correct version:** It uses less land than free-range systems, but still needs land for feed, plus energy for heating, feed production and transport.
+- **Mistake: Thinking free-range meat is more environmentally efficient.** → **Correct version:** Free-range animals move more and lose more heat, so they often need more feed and land for the same amount of meat.
 
 ## Self-check quiz
 
@@ -150,12 +152,6 @@ title: GCSE Biology Revision "Modern Farming Methods" (Triple)
 channel: Freesciencelessons
 ```
 
-```youtube
-id: hmFMlTzkf2A
-title: Intensive Farming AQA GCSE Biology (ONLY)
-channel: DrBiology
-```
-
 ## Self-check answers
 
 1. Limiting movement; controlling the temperature of their surroundings; feeding high-protein foods (3 marks).
@@ -166,5 +162,3 @@ channel: DrBiology
 6. Animals kept close together can spread disease easily, so farmers may give antibiotics routinely or overuse them (1 mark). This allows bacteria that are resistant to antibiotics to survive and multiply, so resistant bacteria can spread to humans and infections become harder to treat (1 mark).
 7. Feed saved: $4.0 - 2.5 = 1.5\ \text{kg}$. Percentage reduction: $\frac{1.5}{4.0} \times 100\% = 37.5\%$ (about 38%) (2 marks: one for the working, one for the answer).
 8. Advantage: more food is produced per animal and per unit of land, so food is cheaper and more people can be fed (1 mark). Disadvantage: animals may have poor welfare because they are kept in crowded conditions, or waste and antibiotics can harm the environment or human health (1 mark).
-
-(Source note: the core content matches the AQA GCSE Biology 8461 specification, section 4.7.5.2.)
