@@ -2,9 +2,17 @@
 
 ## What you need to know
 
-The Earth's resources are used for food, water, materials, energy and chemicals. Many of them are **finite**: once they are used up, they cannot be replaced, for example crude oil and metal ores. A **sustainable** approach uses resources in a way that meets the needs of people today without preventing future generations from meeting their needs.
+Everything we make comes from the Earth. Food, water, fuels, plastics and metals all start as **natural resources**: materials and energy taken from the planet.
 
-The main ways to reduce the use of resources are often called the **three Rs**: **reduce**, **reuse** and **recycle**.
+Some of these resources are **finite**. A finite resource cannot be replaced once it is used up. Crude oil and metal ores are finite: once the oil is burned or the ore is dug out, it is gone. Other resources are **renewable** and can be replaced naturally in a reasonable time, such as wood, wind and sunlight.
+
+A **sustainable** approach uses resources in a way that meets the needs of people today without preventing future generations from meeting their needs.
+
+**Analogy.** Imagine you have a savings account with no new money coming in. If you spend it all quickly, nothing is left for later. If you spend less, reuse what you have and recycle what you no longer need, the money lasts much longer. The Earth's finite resources work like that account.
+
+### The three Rs: reduce, reuse, recycle
+
+The main ways to reduce the use of resources are often called the **three Rs**.
 
 | Method | What it means | Examples |
 | --- | --- | --- |
@@ -12,24 +20,30 @@ The main ways to reduce the use of resources are often called the **three Rs**: 
 | **Reuse** | Use the same item again for the same or a different purpose instead of throwing it away | Refillable bottles; reusable shopping bags; passing on clothes; refilling printer cartridges |
 | **Recycle** | Collect used materials and process them into new products | Recycling steel, aluminium, glass, paper and some plastics |
 
+**Reduce** and **reuse** are often the best options, because they avoid making a new product at all. **Recycle** is next best: it still saves raw materials and energy, but collecting and reprocessing the material uses some energy.
+
 ### Recycling metals
 
-- Metals such as steel and aluminium can be melted and remade into new products (for example new cans, car parts and construction steel).
-- Recycling uses **much less energy** than extracting the metal from its ore. Extracting aluminium needs **electrolysis** of aluminium oxide dissolved in molten cryolite, which uses a very large amount of electrical energy. Recycling aluminium only needs melting, so it uses a small fraction of that energy.
-- Recycling metals also reduces the amount of ore that must be mined, so there is less landscape damage, less waste rock and less transport of ore.
-- Steel cans are easily separated from other waste using magnets. Aluminium cans are separated from steel cans because aluminium is not magnetic and has a lower density (they can be separated by eddy-current or density methods).
+1. Used metal items are collected.
+2. They are sorted from other waste. Steel cans are easily separated from other waste using magnets.
+3. The metal is melted.
+4. The molten metal is made into new products (for example new cans, car parts and construction steel).
+
+Recycling uses **much less energy** than extracting the metal from its ore. Extracting aluminium needs **electrolysis** of aluminium oxide dissolved in molten cryolite, which uses a very large amount of electrical energy. Recycling aluminium only needs melting, so it uses a small fraction of that energy.
+
+Recycling metals also reduces the amount of ore that must be mined, so there is less landscape damage, less waste rock and less transport of ore. Aluminium cans are separated from steel cans because aluminium is not magnetic and has a lower density.
 
 ### Recycling glass, paper and plastics
 
-- **Glass:** crushed glass (cullet) is melted to make new glass. Glass can be recycled many times without losing quality, but it must be sorted by colour because different colours cannot be mixed. Collecting and transporting glass also uses energy.
-- **Paper:** recycled paper is repulped and made into new paper. Paper fibres shorten each time, so recycled paper is often lower quality, but recycling reduces the trees cut down and the energy needed compared with making new paper.
+- **Glass:** crushed glass (called cullet) is melted to make new glass. Glass can be recycled many times without losing quality, but it must be sorted by colour because different colours cannot be mixed.
+- **Paper:** recycled paper is repulped and made into new paper. Paper fibres get shorter each time, so recycled paper is often lower quality, but recycling reduces the trees cut down and the energy needed compared with making new paper.
 - **Plastics:** some plastics can be melted and remoulded. Mixed plastics are difficult to separate because they look similar and have different melting points, so many plastic items are **downcycled** into lower-value products (such as plastic lumber) or are burned or buried. Burning plastics releases carbon dioxide and can release harmful gases unless the incinerator controls them.
 
 ### Why recycling is useful but not always the best option
 
 **Benefits:** reduces waste sent to landfill; saves finite raw materials; saves energy; reduces pollution and carbon dioxide from extracting and processing raw materials; reduces the need for new mines and oil drilling.
 
-**Costs and problems:** recycling needs separate collection, transport, sorting and energy for reprocessing; some materials are mixed or contaminated and hard to separate; the recycled material may be lower quality; in some places the cost is higher than making the product from new raw materials. This is why **reduce** and **reuse** are often better than recycling: they do not need reprocessing energy at all.
+**Costs and problems:** recycling needs separate collection, transport, sorting and energy for reprocessing; some materials are mixed or contaminated and hard to separate; the recycled material may be lower quality; in some places the cost is higher than making the product from new raw materials.
 
 ### Other ways to reduce the use of resources
 
@@ -38,12 +52,13 @@ The main ways to reduce the use of resources are often called the **three Rs**: 
 - Governments and shops can charge for carrier bags or set recycling targets; schools and households can sort waste.
 - Industry can use waste from one process as the raw material for another.
 
-> **Remember:** recycle means the material is **broken down and made into something new**. Reuse means the item is used again **without being reprocessed**.
+**Remember:** recycle means the material is **broken down and made into something new**. Reuse means the item is used again **without being reprocessed**.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
+| Natural resource | A material or form of energy taken from the Earth, such as oil, metal ore, wood or water |
 | Finite resource | A resource that cannot be replaced once it is used up, such as crude oil or metal ores |
 | Renewable resource | A resource that can be replaced naturally in a reasonable time, such as wood, wind or solar energy |
 | Sustainable development | Development that meets the needs of people today without preventing future generations from meeting their needs |
@@ -89,26 +104,26 @@ $$\frac{75}{100} \times 18 = 13.5\ \text{kg}$$
 
 ## Exam technique and mark-scheme wording
 
-AQA 8462 examines this sub-point with **state/name** questions (1 mark), **describe/explain** questions (2–4 marks) and **evaluate** questions (4–6 marks) about whether an option is the best for the environment.
+AQA 8462 examines this sub-point with **state or name** questions (1 mark), **describe or explain** questions (2–4 marks) and **evaluate** questions (4–6 marks) about whether an option is the best for the environment.
 
-- **1 mark:** Name a method. Example: "State one way of reducing the use of metal ores." Answer: "Recycle metal / reuse metal items / use less metal."
+- **1 mark:** Name a method. Example: "State one way of reducing the use of metal ores." Answer: "Recycle metal, reuse metal items, or use less metal."
 - **2 marks:** Give two ways or one way with a reason. Example: "Explain how reusing a bottle reduces the use of resources." Answer: "The same bottle is used again (1 mark), so fewer new bottles are made and less raw material and energy are used (1 mark)."
 - **4 marks:** Explain both the saving and the reason. Link each point to an environmental benefit: "recycling aluminium saves energy, which reduces carbon dioxide emissions from power stations".
 - **6-mark evaluate:** Compare reduce, reuse and recycle. Arguably "reduce" and "reuse" are best because they avoid manufacturing and reprocessing entirely; recycling still uses energy for collection, transport and melting. Finish with a judgement: "the best choice depends on the material and how many times the item can be reused".
 - **Command words:** "describe" means give the method or what happens to the material (melted, sorted, remade); "explain" means give the benefit or drawback and link it to the environment or cost.
 
-Useful mark-scheme wording: "saves raw materials/ores", "reduces energy use", "reduces carbon dioxide emissions", "reduces waste sent to landfill", "reduces pollution from mining", "finite resources last longer". Do not accept "it helps the Earth" without saying how.
+Useful mark-scheme wording: "saves raw materials or ores", "reduces energy use", "reduces carbon dioxide emissions", "reduces waste sent to landfill", "reduces pollution from mining", "finite resources last longer". Do not accept "it helps the Earth" without saying how.
 
 ## Common examiner mistakes
 
-- **Confusing reuse with recycle.** Reuse means using the item again without changing it. Recycle means breaking the material down and making it into a new product. A glass bottle used as a vase is reuse, not recycling.
-- **Saying recycling produces no pollution.** Recycling still needs collection, transport, sorting and energy, so it has some impact. It usually has a **smaller** impact than using new raw materials, not zero impact.
-- **Claiming recycling aluminium uses the same energy as extracting it.** Recycling aluminium uses much less energy than electrolysis of aluminium oxide, because it only needs melting.
-- **Forgetting that resources are finite.** Metal ores and crude oil cannot be replaced, so reducing their use matters for future generations.
-- **Saying "reduce" means recycling more.** Reduce means using less in the first place, for example less packaging or longer-lasting products.
-- **Saying all plastics can be recycled easily.** Mixed plastics are difficult to separate; many are downcycled, burned or buried.
-- **Giving only environmental benefits.** A good answer also mentions costs: energy for transport, sorting, cost, and the quality of recycled material.
-- **Ignoring the link to energy in a "sustainable" answer.** Recycling metals saves the energy of extraction, so it also cuts carbon dioxide emissions.
+- **Mistake:** Treating reuse and recycle as the same thing. **Correct version:** Reuse means using the item again without changing it; recycle means breaking the material down and making it into a new product. A glass bottle used as a vase is reuse, not recycling.
+- **Mistake:** Saying recycling produces no pollution. **Correct version:** Recycling still needs collection, transport, sorting and energy, so it has some impact; it usually has a smaller impact than using new raw materials, not zero impact.
+- **Mistake:** Saying recycling aluminium uses the same energy as extracting it. **Correct version:** Recycling aluminium uses much less energy than electrolysis of aluminium oxide, because it only needs melting.
+- **Mistake:** Forgetting that resources are finite. **Correct version:** Metal ores and crude oil cannot be replaced, so reducing their use matters for future generations.
+- **Mistake:** Saying "reduce" means recycling more. **Correct version:** Reduce means using less in the first place, for example less packaging or longer-lasting products.
+- **Mistake:** Saying all plastics can be recycled easily. **Correct version:** Mixed plastics are difficult to separate; many are downcycled, burned or buried.
+- **Mistake:** Giving only environmental benefits. **Correct version:** A good answer also mentions costs: energy for transport and sorting, cost, and the quality of recycled material.
+- **Mistake:** Ignoring the link to energy in a "sustainable" answer. **Correct version:** Recycling metals saves the energy of extraction, so it also cuts carbon dioxide emissions.
 
 ## Self-check quiz
 
@@ -136,7 +151,7 @@ channel: Cognito
 ## Self-check answers
 
 1. A resource that cannot be replaced once it has been used up, such as a metal ore or crude oil (1 mark).
-2. Reduce: use less packaging / thinner bottles (1 mark). Reuse: refillable bottle / reusable bag (1 mark). Recycle: melt used steel/aluminium/glass into new products (1 mark).
+2. Reduce: use less packaging or thinner bottles (1 mark). Reuse: refillable bottle or reusable bag (1 mark). Recycle: melt used steel, aluminium or glass into new products (1 mark).
 3. Extracting aluminium requires electrolysis of aluminium oxide, which uses a very large amount of electrical energy; recycling only needs melting, which uses far less energy (2 marks).
 4. Any two: reduces waste sent to landfill; saves finite metal ores; saves energy and reduces carbon dioxide emissions; reduces pollution and landscape damage from mining (2 marks).
 5. Any two: mixed plastics are difficult to separate; plastic may be downcycled to lower quality products; burning releases carbon dioxide and harmful gases; energy is needed for collection and reprocessing (2 marks).

@@ -2,21 +2,32 @@
 
 ## What you need to know
 
-**Waste water** is water that has been used in **homes, industry or agriculture**. It contains organic matter (such as sewage and food waste), harmful microbes, detergents, and sometimes heavy metal ions or agricultural chemicals such as fertilisers and pesticides. If it is released into rivers or the sea without treatment, it pollutes water supplies, harms wildlife and can spread disease. Treating it removes these harmful substances so the water can be returned safely to the environment. This sub-point is in both GCSE Chemistry and Combined Science: Trilogy.
+Every time you flush a toilet, wash up or take a shower, the water goes down the drain. That water has been used, so it is no longer clean. Water that has been used in **homes, industry or agriculture** (farming) is called **waste water**.
+
+Waste water contains:
+
+- **organic matter** (waste from living things, such as sewage and food scraps);
+- **harmful microbes** (microscopic living things, such as bacteria, that can cause disease);
+- **detergents** (soaps and cleaning chemicals);
+- sometimes **heavy metal ions** (toxic metal particles) or **agricultural chemicals** such as fertilisers and pesticides.
+
+Think of it like this: pouring waste water straight into a river is like tipping a bucket of dirty dishwater into a fish tank. If it is released without treatment, it pollutes water supplies, harms wildlife and can spread disease. Treating it removes these harmful substances so the water can be returned safely to the environment.
+
+This sub-point is in both GCSE Chemistry and Combined Science: Trilogy.
 
 ### The stages of waste water treatment
 
-Waste water is treated in several stages. The exact details vary from plant to plant, but the AQA specification expects these main stages:
+Waste water is treated in several stages. The exact details vary from plant to plant, but the AQA specification expects these main stages, in this order:
 
 | Stage | What happens | Why it is done |
 | --- | --- | --- |
-| 1. Screening and grit removal | Large objects (such as rags and plastics) are caught by screens, and grit settles out | Protects equipment and removes large solids |
-| 2. Primary sedimentation | The waste water is left to stand in large tanks. Heavy solid particles settle to the bottom as **sludge**, while lighter materials (such as oils and grease) float to the top as **scum** | Separates solid waste from the liquid sewage |
-| 3. Biological treatment (aerobic) | Air is bubbled through the liquid (aeration). Aerobic bacteria digest the organic matter | Breaks down organic waste so it is no longer polluting |
-| 4. Secondary sedimentation | The treated liquid is left to stand again so remaining solid particles settle out | Removes more suspended solids |
-| 5. Anaerobic digestion of sludge | The sludge is broken down by bacteria in the absence of air (anaerobic digestion). This produces **biogas** (mainly methane) | Biogas is a useful fuel, and the remaining residue can be used as a fertiliser |
-| 6. Sterilisation | The final liquid is treated with **chlorine**, **ozone** or **ultraviolet light** | Kills harmful microbes before the water is released |
-| 7. Discharge | The treated water (effluent) is released into a river or the sea if it meets safety standards | Returns clean water to the environment |
+| 1. **Screening** and grit removal | Large objects (such as rags and plastics) are caught by screens, and grit settles out | Protects equipment and removes large solids |
+| 2. **Primary sedimentation** | The waste water is left to stand in large tanks. Heavy solid particles settle to the bottom as **sludge**, while lighter materials (such as oils and grease) float to the top as **scum** | Separates solid waste from the liquid sewage |
+| 3. **Biological treatment** (aerobic) | Air is bubbled through the liquid (aeration). Aerobic bacteria digest the organic matter | Breaks down organic waste so it is no longer polluting |
+| 4. **Secondary sedimentation** | The treated liquid is left to stand again so remaining solid particles settle out | Removes more suspended solids |
+| 5. **Anaerobic digestion of sludge** | The sludge is broken down by bacteria in the absence of air (anaerobic digestion). This produces **biogas** (mainly methane) | Biogas is a useful fuel, and the remaining residue can be used as a fertiliser |
+| 6. **Sterilisation** | The final liquid is treated with **chlorine**, **ozone** or **ultraviolet light** | Kills harmful microbes before the water is released |
+| 7. **Discharge** | The treated water (**effluent**) is released into a river or the sea if it meets safety standards | Returns clean water to the environment |
 
 > **Remember the order:** screening → primary sedimentation → biological treatment → secondary sedimentation → sterilisation → discharge. Sludge goes to anaerobic digestion to make biogas and fertiliser.
 
@@ -30,17 +41,17 @@ Waste water is treated in several stages. The exact details vary from plant to p
 ### Waste water from industry and agriculture
 
 - **Industrial waste water** may contain toxic chemicals, heavy metal ions or oils. These must be removed or treated before the water is released.
-- **Agricultural waste water** (runoff from fields) may contain fertilisers, pesticides and slurry. Fertilisers cause **eutrophication** in rivers and lakes if they are not treated: algae grow rapidly, then die and decompose, using up oxygen and killing aquatic life.
+- **Agricultural waste water** (runoff from fields) may contain fertilisers, pesticides and slurry. Fertilisers cause **eutrophication** in rivers and lakes if they are not treated. Eutrophication means: the nutrients make algae grow rapidly, the algae then die and are decomposed by bacteria, the bacteria use up the dissolved oxygen, and fish and other aquatic life die.
 - **In some countries**, waste water is not treated before release because treatment plants are expensive to build and run. This causes serious water pollution, spreads disease and damages ecosystems.
 
 ### Reducing waste water at source
 
 Treatment is expensive and uses energy, so the best approach is to produce less waste water and pollute it less:
 
-- use less water at home (for example, shorter showers and water-efficient appliances);
-- do not pour oils, medicines or chemicals down the drain;
-- reduce the use of fertilisers and pesticides on farms;
-- reuse treated water where possible.
+1. Use less water at home (for example, shorter showers and water-efficient appliances).
+2. Do not pour oils, medicines or chemicals down the drain.
+3. Reduce the use of fertilisers and pesticides on farms.
+4. Reuse treated water where possible.
 
 ## Key terms
 
@@ -56,6 +67,7 @@ Treatment is expensive and uses energy, so the best approach is to produce less 
 | Aerobic digestion | Breakdown of organic matter by bacteria in the presence of oxygen (aeration) |
 | Anaerobic digestion | Breakdown of sludge by bacteria without oxygen, producing biogas and a fertiliser residue |
 | Biogas | A gas mixture (mainly methane) produced by anaerobic digestion of sludge; used as a fuel |
+| Eutrophication | Nutrient pollution that makes algae grow rapidly, then die; decomposers use up the oxygen and aquatic life dies |
 | Sterilisation | Killing harmful microbes in treated water using chlorine, ozone or ultraviolet light |
 
 ## Worked examples
@@ -96,18 +108,26 @@ AQA examines this sub-point with **1–2 mark recall** ("Name the gas produced b
 - For **"why add chlorine?"**, the answer is "to kill harmful microbes/bacteria" (sterilise), not "to make it pure".
 - For **"explain why releasing untreated sewage is a problem"**, link to microbes/disease, oxygen use by bacteria, and eutrophication from nutrients.
 - AQA mark schemes often say "**allow** one mark for..." for reasonable stage names and "**do not accept** 'filtering' on its own for biological treatment". Use the correct terms: screening, sedimentation, aerobic digestion/aeration, anaerobic digestion, biogas, sterilisation.
-- In required practical or data questions, check the units of the answer (e.g. $\text{kg/dm}^3$, $\text{mg/dm}^3$) and show your working.
+- In data questions, check the units of the answer (e.g. $\text{kg/dm}^3$, $\text{mg/dm}^3$) and show your working.
 
 ## Common examiner mistakes
 
-- **Saying waste water only needs screening before release.** It must also be treated to remove organic matter and microbes.
-- **Calling sedimentation "filtration".** Sedimentation is letting solids settle out; screening only removes large objects.
-- **Forgetting the order of the stages.** Biological treatment comes after primary sedimentation, not before it.
-- **Saying anaerobic digestion produces oxygen.** Anaerobic digestion happens without oxygen and produces biogas (methane and carbon dioxide).
-- **Saying chlorine removes dissolved salts.** It sterilises (kills microbes); it does not remove salts.
-- **Saying sludge is thrown away.** It is treated by anaerobic digestion; the biogas is a fuel and the residue is a fertiliser.
-- **Forgetting why untreated sewage harms rivers.** Bacteria use up dissolved oxygen, so aquatic organisms die.
-- **Confusing waste water treatment with potable water treatment.** Potable water from a fresh source uses filter beds, sterilisation and pH adjustment; waste water uses screening, sedimentation, biological treatment and sterilisation.
+- Mistake: Waste water only needs screening before it is released.
+  Correct version: It must also be treated to remove **organic matter** and **microbes**.
+- Mistake: Call sedimentation "filtration".
+  Correct version: **Sedimentation** is letting solids settle out; **screening** removes only large objects.
+- Mistake: Put biological treatment before primary sedimentation.
+  Correct version: The order is screening → **primary sedimentation** → biological treatment → secondary sedimentation → sterilisation.
+- Mistake: Anaerobic digestion produces oxygen.
+  Correct version: Anaerobic means **without oxygen**. It produces **biogas** (mainly methane and carbon dioxide).
+- Mistake: Chlorine removes dissolved salts.
+  Correct version: Chlorine **sterilises** (kills microbes); it does not remove salts.
+- Mistake: Sludge is thrown away.
+  Correct version: Sludge goes to **anaerobic digestion**; the biogas is a fuel and the residue is a fertiliser.
+- Mistake: Forget why untreated sewage harms rivers.
+  Correct version: Bacteria use up **dissolved oxygen**, so aquatic organisms die; nutrients can also cause **eutrophication**.
+- Mistake: Confuse waste water treatment with potable water treatment.
+  Correct version: Fresh water for drinking uses filter beds, sterilisation and pH adjustment; waste water uses screening, sedimentation, biological treatment and sterilisation.
 
 ## Self-check quiz
 

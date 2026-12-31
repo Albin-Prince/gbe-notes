@@ -2,13 +2,28 @@
 
 ## What you need to know
 
-An **alloy** is a mixture of a metal with one or more other elements, usually other metals or a non-metal such as carbon. Alloys are useful because their properties are different from those of pure metals, and often better for a particular job. This sub-point is **Separate Chemistry only**.
+### Separate Chemistry only
+
+This sub-point is **Separate Chemistry only**. It is examined on GCSE Chemistry (8462) papers only. Combined Science: Trilogy students do not need it.
+
+### Pure metals and alloys from zero
+
+In a **pure metal**, every atom is the same element, so every atom is the same size. The atoms are arranged in regular layers.
+
+When a force is applied, the layers can slide over each other. This is why pure metals are **soft** and **malleable** (they can be bent or pressed into shape).
+
+An **alloy** is a mixture of a metal with one or more other elements, usually other metals or a non-metal such as carbon.
+
+**Analogy.** Imagine a tray of identical marbles in neat rows. The rows slide over each other easily. Now swap some marbles for bigger or smaller balls. The rows no longer line up, so they jam and cannot slide. That is why an alloy is harder than a pure metal.
 
 ### Why alloys are harder than pure metals
 
-- In a **pure metal**, the atoms are all the same size and are arranged in regular layers. The layers can slide over each other easily when a force is applied, so pure metals are **soft** and **malleable** (they can be bent or shaped).
-- In an **alloy**, the atoms of the different elements have **different sizes**. The different-sized atoms disrupt the regular layers, so the layers cannot slide over each other easily. This makes the alloy **harder** and less malleable.
-- The atoms in an alloy are not present in a fixed ratio and are not joined by ionic or covalent bonds in a fixed formula: an alloy is a mixture, not a compound.
+1. In a pure metal, the atoms are all the same size and sit in regular layers.
+2. In an alloy, the atoms of the different elements have **different sizes**.
+3. The different-sized atoms disrupt the regular layers, so the layers cannot slide over each other easily.
+4. This makes the alloy **harder** and less malleable than the pure metal.
+
+The atoms in an alloy are not present in a fixed ratio and are not joined by ionic or covalent bonds in a fixed formula: an alloy is a mixture, not a compound.
 
 ### Named alloys you must know
 
@@ -38,13 +53,14 @@ The carat value tells you the proportion of gold **by mass** in the alloy, not t
 
 Engineers choose an alloy by matching its properties to the job:
 
-- **Properties:** hardness, strength, density, corrosion resistance, melting point, conductivity and appearance.
-- **Cost:** alloying elements such as chromium and nickel are expensive, so stainless steel costs more than low-carbon steel.
-- **Recyclability and environmental impact:** metals can be recycled, which saves energy and ore.
+1. Decide which properties the job needs (for example hard, strong, light, or resistant to corrosion).
+2. Find an alloy with those properties.
+3. Check the cost. Alloying elements such as chromium and nickel are expensive, so stainless steel costs more than low-carbon steel.
+4. Check the environmental impact. Metals can be recycled, which saves energy and ore.
 
 For example, aircraft bodies need a material that is strong but has a **low density** (to keep the aircraft light) and resists corrosion, so aluminium alloys are used instead of steel. Car bodies need a metal that can be pressed into shape, so **low-carbon steel** is used because it is malleable and strong.
 
-> **Remember:** pure metals are soft because their layers slide. In an alloy, different-sized atoms distort the layers so they cannot slide easily, making the alloy harder.
+**Remember:** pure metals are soft because their layers slide. In an alloy, different-sized atoms distort the layers so they cannot slide easily, making the alloy harder.
 
 ## Key terms
 
@@ -94,25 +110,25 @@ $$m = 0.0080 \times 500 = 4.0\ \text{g}$$
 
 ## Exam technique and mark-scheme wording
 
-AQA 8462 examines this Separate Chemistry sub-point with **short-answer explanations** (2–4 marks), **data/property questions** and **calculation questions** about alloy composition.
+AQA 8462 examines this Separate Chemistry sub-point with **short-answer explanations** (2–4 marks), **data or property questions** and **calculation questions** about alloy composition.
 
 - **1 mark:** Name an alloy for a use or state one property. Example: "Name the alloy of copper and tin." Answer: "Bronze." Example: "State one property of stainless steel that makes it suitable for cutlery." Answer: "It resists corrosion."
 - **2 marks:** Give two properties or one property with its use. Example: "Give two properties of aluminium that make it suitable for aircraft." Answer: "Low density and strong."
-- **3 marks:** Explain a property from the structure. Example: "Explain why an alloy is harder than a pure metal." Answer: "Different-sized atoms disrupt the regular arrangement/layers (1 mark); the layers cannot slide over each other (1 mark); so the alloy is harder (1 mark)."
-- **4 marks:** Link composition → structure → property → use. For example, brass contains copper and zinc atoms of different sizes, which prevent layers sliding; brass is harder and resists corrosion, so it is used for door fittings and musical instruments.
+- **3 marks:** Explain a property from the structure. Example: "Explain why an alloy is harder than a pure metal." Answer: "Different-sized atoms disrupt the regular arrangement or layers (1 mark); the layers cannot slide over each other (1 mark); so the alloy is harder (1 mark)."
+- **4 marks:** Link composition, structure, property and use. For example, brass contains copper and zinc atoms of different sizes, which prevent layers sliding; brass is harder and resists corrosion, so it is used for door fittings and musical instruments.
 - **Command words:** "state" and "name" need a short answer; "describe" needs the composition or property; "explain" needs the particle-layer reason or the property linked to the use.
 - **Mark-scheme wording:** "atoms of different sizes", "disrupt the regular layers", "layers cannot slide", "harder", "less malleable", "resistant to corrosion", "low density". Do **not** accept "the bonds are stronger" or "the atoms are bonded in a fixed ratio" for why alloys are harder.
 
 ## Common examiner mistakes
 
-- **Saying pure metals are harder than alloys.** Pure metals are soft because their layers slide. Alloys are harder because the layers are disrupted.
-- **Saying an alloy is a compound.** An alloy is a mixture; its elements are not combined in a fixed ratio and it has no formula.
-- **Saying alloys are harder because their atoms are held by stronger bonds.** The bonds in a metal are metallic bonds; the hardening comes from different-sized atoms preventing the layers from sliding.
-- **Confusing bronze and brass.** Bronze is copper with **tin**; brass is copper with **zinc**.
-- **Thinking pure gold is used in jewellery because it is hard.** Pure (24 carat) gold is too soft; it is alloyed with other metals to make it harder.
-- **Saying higher-carbon steel is softer or more malleable.** Higher-carbon steel is **harder and more brittle**. Low-carbon steel is soft and malleable, which is why it is used for car bodies.
-- **Saying stainless steel is pure iron or contains only iron and carbon.** Stainless steel also contains chromium and nickel, which make it resistant to corrosion.
-- **Giving a property without linking it to the use.** In a "why is this alloy used for..." question, link the property to the job, for example "low density, so the aircraft is light".
+- **Mistake:** Saying pure metals are harder than alloys. **Correct version:** Pure metals are soft because their layers slide; alloys are harder because different-sized atoms disrupt the layers.
+- **Mistake:** Saying an alloy is a compound. **Correct version:** An alloy is a mixture; its elements are not combined in a fixed ratio and it has no formula.
+- **Mistake:** Saying alloys are harder because their atoms are held by stronger bonds. **Correct version:** The hardening comes from different-sized atoms preventing the layers from sliding.
+- **Mistake:** Confusing bronze and brass. **Correct version:** Bronze is copper with **tin**; brass is copper with **zinc**.
+- **Mistake:** Thinking pure gold is used in jewellery because it is hard. **Correct version:** Pure (24 carat) gold is too soft; it is alloyed with other metals to make it harder.
+- **Mistake:** Saying higher-carbon steel is softer or more malleable. **Correct version:** Higher-carbon steel is **harder and more brittle**. Low-carbon steel is soft and malleable, which is why it is used for car bodies.
+- **Mistake:** Saying stainless steel is pure iron or contains only iron and carbon. **Correct version:** Stainless steel also contains chromium and nickel, which make it resistant to corrosion.
+- **Mistake:** Giving a property without linking it to the use. **Correct version:** In a "why is this alloy used for..." question, link the property to the job, for example "low density, so the aircraft is light".
 
 ## Self-check quiz
 
@@ -132,9 +148,9 @@ channel: Freesciencelessons
 ```
 
 ```youtube
-id: vi4URa1du0o
-title: Alloys as useful Materials | Explained | GCSE Chemistry
-channel: The Chemistry Tutor
+id: tRKkGRBndto
+title: GCSE Chemistry - Metallic Bonding - Properties of Metals | Alloys & Pure Metals (2027/28 exams)
+channel: Cognito
 ```
 
 ## Self-check answers
