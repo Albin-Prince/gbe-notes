@@ -2,33 +2,43 @@
 
 ## What you need to know
 
-This sub-point is **Separate Chemistry only**. It is not assessed in Combined Science: Trilogy.
+### Separate Chemistry only
 
-Matter can be broken into particles of very different sizes. AQA compares three size ranges:
+This sub-point is **Separate Chemistry only**. It is for GCSE Chemistry (8462) students. It is not assessed in Combined Science: Trilogy (8464).
 
-| Type of particle | Size range | Example |
+### Starting from zero: matter is made of tiny particles
+
+Everything around you is made of **particles**. A particle here means a very small piece of a substance. A grain of sand is a particle. A speck of dust is a particle. The atoms inside the sand are particles too.
+
+Particles come in very different sizes. Think of a bag of flour: some grains are big lumps you can see, some are fine dust that hangs in the air, and some pieces are far too small to see at all. AQA groups particles into three size ranges.
+
+| Type of particle | Size range | Everyday example |
 | --- | --- | --- |
 | Coarse particles (dust) | Between $1 \times 10^{-5}\ \text{m}$ and $1 \times 10^{-7}\ \text{m}$ | Dust, sand grains, powders |
 | Fine particles | Between $1 \times 10^{-7}\ \text{m}$ and $1 \times 10^{-9}\ \text{m}$ | Fine dust, some pigments |
 | Nanoparticles | Between $1\ \text{nm}$ and $100\ \text{nm}$, which is $1 \times 10^{-9}\ \text{m}$ to $1 \times 10^{-7}\ \text{m}$ | Nanoparticles of silver, titanium dioxide, carbon |
 
-Useful conversions:
+The numbers look scary, so here is a simple way to read them. A **nanometre (nm)** is one billionth of a metre: $1\ \text{nm} = 1 \times 10^{-9}\ \text{m}$. A negative power of ten is just a way to write a small decimal without lots of zeros. For example, $1 \times 10^{-9}\ \text{m} = 0.000000001\ \text{m}$.
 
-- $1\ \text{nm} = 1 \times 10^{-9}\ \text{m}$.
-- $1\ \mu\text{m} = 1 \times 10^{-6}\ \text{m} = 1000\ \text{nm}$.
-- $1\ \text{mm} = 1 \times 10^{-3}\ \text{m} = 1\,000\,000\ \text{nm}$.
-- A nanoparticle is therefore between about 1 and 100 nm across.
-- A nanoparticle has **at least one dimension** in that range (for example, a nanotube is long but only a few nanometres wide).
+| Unit | In metres | In nanometres |
+| --- | --- | --- |
+| 1 nanometre (nm) | $1 \times 10^{-9}\ \text{m}$ | 1 nm |
+| 1 micrometre ($\mu\text{m}$) | $1 \times 10^{-6}\ \text{m}$ | 1000 nm |
+| 1 millimetre (mm) | $1 \times 10^{-3}\ \text{m}$ | $1\,000\,000$ nm |
 
-### Surface area to volume ratio
+So a **nanoparticle** is a particle between about 1 nm and 100 nm across. It only needs **at least one dimension** (length, width or thickness) in that range. A nanotube is long, but it is only a few nanometres wide, so it counts as a nanoparticle.
 
-The most important idea is **surface area to volume ratio (SA:V)**.
+### Surface area to volume ratio: the key idea
 
-- When a particle becomes smaller, its **volume falls faster than its surface area**.
-- So, for the same total mass or volume of material, smaller particles have a **much larger surface area**.
-- The **surface area to volume ratio** of a nanoparticle is therefore very large compared with a coarse particle or a bulk material.
+The most important idea in this sub-point is the **surface area to volume ratio (SA:V)**.
 
-A simple way to see this is with cubes:
+- **Surface area** is the total area of the outside of a particle. It is measured in square units, such as $\text{cm}^2$ or $\text{nm}^2$.
+- **Volume** is the amount of space inside the particle. It is measured in cubic units, such as $\text{cm}^3$ or $\text{nm}^3$.
+- The **ratio** compares the two: surface area divided by volume. A big ratio means "a lot of outside for the amount of inside".
+
+**Analogy.** Imagine a large block of chocolate. To melt it, you can only use a knife on its outside faces. If you chop the block into many tiny pieces, there is far more outside surface in total for the same amount of chocolate. The tiny pieces melt faster. Small particles are like the chopped chocolate: they have much more surface for their size.
+
+Here is the maths with cubes. A cube of edge length $l$ has surface area $6 \times l^2$ (six square faces) and volume $l^3$.
 
 | Cube edge length | Surface area ($6 \times l^2$) | Volume ($l^3$) | Surface area to volume ratio |
 | --- | --- | --- | --- |
@@ -37,20 +47,29 @@ A simple way to see this is with cubes:
 | $1\ \text{cm}$ | $6\ \text{cm}^2$ | $1\ \text{cm}^3$ | $6 : 1$ |
 | $0.5\ \text{cm}$ | $1.5\ \text{cm}^2$ | $0.125\ \text{cm}^3$ | $12 : 1$ |
 
-Each time the cube edge is halved, the surface area to volume ratio **doubles**.
+Look at the pattern. When the edge is halved, the surface area to volume ratio **doubles**.
 
-### Why this changes the properties of a material
+**Why this happens, in small steps:**
 
-A large surface area to volume ratio means that a **much higher proportion of the atoms or particles are on the surface**, where they can take part in reactions.
+1. When a particle shrinks, its **volume shrinks faster** than its surface area.
+2. So for the same total mass or volume of material, smaller particles have a **much larger total surface area**.
+3. So the surface area to volume ratio of a nanoparticle is **very large** compared with a coarse particle or a normal bulk material.
 
-As a result, compared with the same mass of larger (bulk) particles, nanoparticles:
+### Why the large ratio changes the properties
+
+A large surface area to volume ratio means that a **much higher proportion of the atoms or particles are on the surface**, where they can take part in reactions. Atoms deep inside the particle are hidden and cannot react with anything outside.
+
+Compared with the same mass of larger (bulk) particles, nanoparticles:
 
 - are **more reactive**;
 - can be **better catalysts**, because there is more surface for reacting particles to meet;
 - have different **melting points, strengths and solubilities**;
-- dissolve faster and can spread more evenly.
+- dissolve faster and spread more evenly.
 
-Nanoparticles also behave differently from bulk materials in other ways. For example, a very thin layer or small particle of a material may be **transparent** because it is too small to scatter visible light, while the bulk material is opaque. Some nanoparticles have **different electrical, magnetic and optical properties** from the bulk material because a high fraction of their atoms are at the surface.
+Nanoparticles can also behave differently from bulk materials in other ways:
+
+- A very thin layer or small particle may be **transparent** because it is too small to scatter visible light, while the bulk material is opaque.
+- Some nanoparticles have **different electrical, magnetic and optical properties** from the bulk material, because a high fraction of their atoms are at the surface.
 
 ### Risks and benefits
 
@@ -65,6 +84,7 @@ Nanoparticles may be useful, but their small size also brings risks (developed f
 
 | Term | Meaning |
 | --- | --- |
+| Particle | A very small piece of matter; here it means a piece of a substance of any size from a dust grain down to an atom |
 | Nanoparticle | A particle with at least one dimension between 1 nm and 100 nm |
 | Coarse particle | A particle in the range $1 \times 10^{-5}\ \text{m}$ to $1 \times 10^{-7}\ \text{m}$, such as dust |
 | Fine particle | A particle in the range $1 \times 10^{-7}\ \text{m}$ to $1 \times 10^{-9}\ \text{m}$ |
@@ -73,6 +93,7 @@ Nanoparticles may be useful, but their small size also brings risks (developed f
 | Bulk material | A normal-sized amount of a substance, much larger than a nanoparticle |
 | Catalyst | A substance that speeds up a reaction without being used up |
 | Reactivity | How easily a substance takes part in a chemical reaction |
+| Standard form | Writing a number as a value between 1 and 10 multiplied by a power of ten, such as $5.0 \times 10^{-8}$ |
 
 ## Worked examples
 
@@ -84,21 +105,23 @@ $$50\ \text{nm} = 50 \times 1 \times 10^{-9}\ \text{m} = 5.0 \times 10^{-8}\ \te
 
 This is within the nanoparticle range (1 nm to 100 nm).
 
-**Worked example 2. Comparing particle sizes.**
+**Worked example 2. Comparing particle sizes (2 marks).**
 
 A dust particle is $40\ \mu\text{m}$ across. A nanoparticle is $40\ \text{nm}$ across. Calculate how many times larger the dust particle is.
 
-Convert both to metres:
+1. Convert both sizes to metres:
 
 $$40\ \mu\text{m} = 40 \times 10^{-6}\ \text{m} = 4.0 \times 10^{-5}\ \text{m}$$
 
 $$40\ \text{nm} = 40 \times 10^{-9}\ \text{m} = 4.0 \times 10^{-8}\ \text{m}$$
 
+2. Divide the larger size by the smaller size:
+
 $$\frac{4.0 \times 10^{-5}}{4.0 \times 10^{-8}} = 1000$$
 
-The dust particle is **1000 times** larger than the nanoparticle.
+The dust particle is **1000 times** larger than the nanoparticle (1 mark for the conversion, 1 mark for the answer).
 
-**Worked example 3. Surface area to volume ratio.**
+**Worked example 3. Surface area to volume ratio (3 marks).**
 
 A cubic nanoparticle has an edge length of $20\ \text{nm}$. Calculate its surface area to volume ratio.
 
@@ -106,7 +129,7 @@ A cubic nanoparticle has an edge length of $20\ \text{nm}$. Calculate its surfac
 2. Volume of the cube: $20^3 = 8000\ \text{nm}^3$.
 3. Ratio: $2400 : 8000 = 0.30 : 1$, or $0.30\ \text{nm}^{-1}$.
 
-If the cube were $200\ \text{nm}$ across, the ratio would be $6 \times 200^2 : 200^3 = 240000 : 8000000 = 0.03 : 1$. The smaller cube has **ten times** the surface area to volume ratio.
+If the cube were $200\ \text{nm}$ across, the ratio would be $6 \times 200^2 : 200^3 = 240000 : 8000000 = 0.03 : 1$. The smaller cube has **ten times** the surface area to volume ratio (1 mark for surface area, 1 mark for volume or ratio, 1 mark for comparing).
 
 **Worked example 4. Exam style — explain why nanoparticles are very reactive (2 marks).**
 
@@ -115,7 +138,7 @@ If the cube were $200\ \text{nm}$ across, the ratio would be $6 \times 200^2 : 2
 
 ## Exam technique and mark-scheme wording
 
-This topic is assessed with short-answer questions (1–3 marks), calculations (usually 1–2 marks) and 4-mark **evaluate** questions about benefits and risks. Command words include **state**, **describe**, **calculate**, **compare** and **evaluate**.
+This topic is assessed with short-answer questions (1 to 3 marks), calculations (usually 1 to 2 marks) and 4-mark **evaluate** questions about benefits and risks. Command words include **state**, **describe**, **calculate**, **compare** and **evaluate**.
 
 - **1 mark:** State a size range or a fact. "Nanoparticles are between 1 nm and 100 nm across." "1 nm = $1 \times 10^{-9}$ m."
 - **2 marks:** A cause and an effect. "Nanoparticles have a large surface area to volume ratio (1 mark), so more of their atoms are on the surface and they are more reactive (1 mark)."
@@ -132,14 +155,29 @@ Mark-scheme wording to match:
 
 ## Common examiner mistakes
 
-- **Confusing nm and $\mu$m.** $1\ \mu\text{m} = 1000\ \text{nm}$. A size of $500\ \text{nm}$ is $0.5\ \mu\text{m}$, not $0.5\ \text{m}$.
-- **Saying smaller particles have a smaller surface area to volume ratio.** The opposite is true: smaller particles have a **larger** surface area to volume ratio.
-- **Saying nanoparticles have "more surface area" for the same mass without saying why.** State that more atoms are on the surface or that the surface area to volume ratio is larger.
-- **Writing the size of a nanoparticle as "1 to 100 m" or "1 to 100 $\mu$m".** The correct range is **1 to 100 nm**.
-- **Writing answers without standard form when asked.** Write $5.0 \times 10^{-8}\ \text{m}$, not $0.00000005\ \text{m}$.
-- **Forgetting units for area, volume or ratio.** Surface area is in $\text{nm}^2$ or $\text{cm}^2$; volume is in $\text{nm}^3$ or $\text{cm}^3$; a ratio has no unit or uses $\text{nm}^{-1}$.
-- **Only listing benefits in an evaluate question.** An evaluate answer needs **both** benefits and risks, plus a conclusion.
-- **Saying nanoparticles are a different element from the bulk material.** They are the **same element or compound**; only the particle size is different.
+Mistake: Confusing nm and $\mu$m.
+Correct version: $1\ \mu\text{m} = 1000\ \text{nm}$. A size of $500\ \text{nm}$ is $0.5\ \mu\text{m}$, not $0.5\ \text{m}$.
+
+Mistake: Saying smaller particles have a smaller surface area to volume ratio.
+Correct version: Smaller particles have a **larger** surface area to volume ratio.
+
+Mistake: Saying nanoparticles have "more surface area" for the same mass without saying why.
+Correct version: State that more atoms are on the surface, or that the surface area to volume ratio is larger.
+
+Mistake: Writing the size of a nanoparticle as "1 to 100 m" or "1 to 100 $\mu$m".
+Correct version: The range is **1 to 100 nm**.
+
+Mistake: Writing answers without standard form when the question asks for it.
+Correct version: Write $5.0 \times 10^{-8}\ \text{m}$, not $0.00000005\ \text{m}$.
+
+Mistake: Forgetting units for area, volume or ratio.
+Correct version: Surface area is in $\text{nm}^2$ or $\text{cm}^2$; volume is in $\text{nm}^3$ or $\text{cm}^3$; a ratio has no unit or uses $\text{nm}^{-1}$.
+
+Mistake: Only listing benefits in an evaluate question.
+Correct version: An evaluate answer needs **both** benefits and risks, plus a conclusion.
+
+Mistake: Saying nanoparticles are a different element from the bulk material.
+Correct version: They are the **same element or compound**; only the particle size is different.
 
 ## Self-check quiz
 
@@ -159,9 +197,9 @@ channel: Freesciencelessons
 ```
 
 ```youtube
-id: ONmiyST-55w
-title: Nanoparticles: how small are they? | AQA GCSE Chemistry (Separate only)
-channel: Study Slices
+id: NtRgKuNiQ-Y
+title: GCSE Chemistry - Nanoparticles - Uses | Risks (2027/28 exams)
+channel: Cognito
 ```
 
 ## Self-check answers

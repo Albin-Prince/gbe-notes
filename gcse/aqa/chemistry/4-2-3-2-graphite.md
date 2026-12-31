@@ -2,46 +2,58 @@
 
 ## What you need to know
 
-**Graphite** is a form of carbon with a **giant covalent structure**. It is the form of carbon used in pencil leads, lubricants and electrodes. Graphite is unusual because it is a non-metal that **conducts electricity**.
+Graphite is the form of carbon in a pencil lead. It is also used in lubricants and in electrodes. Graphite is unusual: it is a **non-metal**, yet it conducts electricity. It is also soft and slippery, but has a very high melting point. All of these facts come from one thing: the way its carbon atoms are arranged and bonded.
 
 This sub-point is in both GCSE Chemistry 8462 and Combined Science: Trilogy 8464 (chemistry 5.2.3.2).
 
-### Structure of graphite
+### Start from zero: what you need before you start
 
-- Every atom in graphite is a **carbon atom**.
-- Each carbon atom is joined to **three** other carbon atoms by strong **covalent bonds**.
-- The carbon atoms form **hexagonal rings**, which join together to make flat **layers**.
-- The layers are held together by **weak forces** (weak intermolecular forces). These are much weaker than the covalent bonds inside each layer.
-- Each carbon atom has one **delocalised electron** left over after forming three covalent bonds. These delocalised electrons are free to move along the layers.
+An **atom** is the smallest particle of an element. Its electrons move around the nucleus in shells, and the **outer shell** electrons form bonds.
+
+A **covalent bond** is a strong bond made when two non-metal atoms **share a pair of electrons**.
+
+A **giant covalent structure** is a structure in which a huge number of atoms are joined by strong covalent bonds in a regular pattern. Diamond, graphite and graphene are all giant covalent structures of carbon.
+
+A carbon atom has **four** outer electrons. It can form **four** covalent bonds. In graphite it only makes **three** — and that fact is the key to everything in this note.
+
+### The structure of graphite
+
+1. Every atom in graphite is a **carbon atom**.
+2. Each carbon atom is joined to **three** other carbon atoms by strong covalent bonds.
+3. The carbon atoms form **hexagonal rings**, which join together to make flat **layers** (like a honeycomb sheet).
+4. The layers are stacked on top of each other. The layers are held together by **weak forces** (weak intermolecular forces). These are much weaker than the covalent bonds inside each layer.
+5. Each carbon atom has used only three of its four outer electrons in bonds. The fourth is a **delocalised electron**: it is not fixed to one atom and is free to move along the layer.
 
 There are no separate molecules in graphite: the layers themselves are giant covalent structures.
 
-### Properties of graphite
+**Analogy.** Picture a pile of paper sheets. Each sheet is tough — you cannot tear it easily, because it is one strong, continuous piece. But the sheets slide over each other easily because there is nothing holding one sheet to the next. The paper sheets are the layers of graphite: strong within, weakly held together.
+
+### Why graphite has its properties
 
 | Property | Explanation in terms of structure |
 | --- | --- |
 | **Very high melting point** | Melting breaks the many strong covalent bonds within the layers, which needs a very large amount of energy. |
-| **Soft and slippery** | The layers are held together by weak forces, so the layers can slide over each other easily. This makes graphite soft and slippery. |
+| **Soft and slippery** | The layers are held together by weak forces, so the layers can slide over each other easily. |
 | **Conducts electricity** | Each carbon atom has one delocalised electron. These delocalised electrons can move along the layers and carry charge. |
 | **Conducts heat** | The delocalised electrons can also carry thermal energy quickly through the layers. |
 | **Insoluble in water** | The strong covalent bonds within the layers are not broken by water. |
 | **Less dense than diamond** | The layers have empty space between them, so graphite is less dense than diamond. |
 
-### Uses of graphite
-
-- **Pencil leads** because graphite is soft and leaves a mark on paper when layers slide off.
-- **Lubricant** (for example in locks or engines) because the layers slide over each other easily, reducing friction.
-- **Electrodes** in electrolysis and in batteries (for example in lithium-ion batteries) because graphite conducts electricity and is unreactive.
-- **Furnace linings** and **crucibles** because graphite has a very high melting point.
-
 ### Why graphite is soft but has a high melting point
 
 These two properties seem to contradict each other, but they come from different parts of the structure:
 
-- **Melting** breaks the strong covalent bonds **within** the layers, so a very large amount of energy is needed and the melting point is very high.
 - **Softness** happens when the weak forces **between** the layers are overcome, so the layers slide over each other easily.
+- **Melting** breaks the strong covalent bonds **within** the layers, so a very large amount of energy is needed and the melting point is very high.
 
-When you write your answer, always make clear which forces you are breaking: strong covalent bonds within the layers, weak forces between the layers.
+Always make clear which forces you are talking about: strong covalent bonds within the layers, weak forces between the layers.
+
+### Uses of graphite
+
+- **Pencil leads**, because graphite is soft and leaves a mark on paper when layers slide off.
+- **Lubricant** (for example in locks or engines), because the layers slide over each other easily, reducing friction.
+- **Electrodes** in electrolysis and in batteries, because graphite conducts electricity and is unreactive.
+- **Furnace linings** and **crucibles**, because graphite has a very high melting point.
 
 ### Graphite compared with diamond
 
@@ -54,8 +66,6 @@ When you write your answer, always make clear which forces you are breaking: str
 | Hardness | Soft and slippery | Very hard |
 | Conducts electricity? | Yes | No |
 | Melting point | Very high | Very high |
-
-### Graphene
 
 **Graphene** is a single layer of graphite, just one atom thick. It is covered in note 4.2.3.3.
 
@@ -119,14 +129,29 @@ Mark-scheme wording that earns marks:
 
 ## Common examiner mistakes
 
-- **Saying graphite has weak covalent bonds between the layers.** The layers are held by weak intermolecular forces, not covalent bonds. The covalent bonds within the layers are strong.
-- **Saying graphite conducts because it has free ions.** It conducts because of delocalised electrons.
-- **Saying graphite is a metal.** Graphite is a non-metal form of carbon that conducts electricity because of delocalised electrons.
-- **Confusing the bond count with diamond.** Graphite has three bonds per carbon atom; diamond has four.
-- **Saying graphite has a low melting point because it is soft.** Graphite is soft because layers slide, but its melting point is very high because the covalent bonds within layers are strong.
-- **Writing "free electrons" without "move" and "carry charge".** AQA expects delocalised electrons that are free to move and carry charge.
-- **Saying all forms of carbon conduct.** Diamond does not; graphite does.
-- **Forgetting units or numerical detail in data questions.** Give temperatures in $°\text{C}$ and mass in $\text{g}$.
+**Mistake:** Saying graphite has weak covalent bonds between the layers.
+**Correct version:** The layers are held by weak intermolecular forces, not covalent bonds. The covalent bonds within the layers are strong.
+
+**Mistake:** Saying graphite conducts because it has free ions.
+**Correct version:** Graphite conducts because it has delocalised electrons that are free to move along the layers and carry charge.
+
+**Mistake:** Saying graphite is a metal.
+**Correct version:** Graphite is a non-metal form of carbon that conducts electricity because of delocalised electrons.
+
+**Mistake:** Confusing the bond count with diamond.
+**Correct version:** Graphite has three bonds per carbon atom; diamond has four.
+
+**Mistake:** Saying graphite has a low melting point because it is soft.
+**Correct version:** Graphite is soft because its layers slide, but its melting point is very high because the covalent bonds within the layers are strong.
+
+**Mistake:** Writing "free electrons" without saying they move and carry charge.
+**Correct version:** Write "delocalised electrons are free to move along the layers and carry charge".
+
+**Mistake:** Saying all forms of carbon conduct electricity.
+**Correct version:** Graphite conducts, but diamond does not, because diamond has no delocalised electrons.
+
+**Mistake:** Giving a temperature or mass with no unit in a data question.
+**Correct version:** Give temperatures in $°\text{C}$ and masses in $\text{g}$.
 
 ## Self-check quiz
 
@@ -146,9 +171,9 @@ channel: Freesciencelessons
 ```
 
 ```youtube
-id: sdKhrjlGZ9s
-title: Graphite: why is it soft and conductive? | AQA GCSE Chemistry
-channel: Study Slices
+id: RVV8pncaA7A
+title: GCSE Chemistry - Diamond & Graphite - Structure | Properties (2027/28 exams)
+channel: Cognito
 ```
 
 ## Self-check answers

@@ -2,11 +2,21 @@
 
 ## What you need to know
 
-**Diamond** and **graphite** are two giant covalent structures of carbon. **Graphene** and **fullerenes** are two more forms of carbon with very different arrangements. All of them are made of carbon atoms joined by strong covalent bonds, but the way the atoms are arranged gives each one different properties.
+Diamond, graphite, graphene and fullerenes are all made of the **same element**: carbon. They are called **allotropes** of carbon — different structural forms of the same element. The carbon atoms in all four are joined by strong covalent bonds, but the atoms are arranged differently, so each form has different properties and uses.
+
+This sub-point is in both GCSE Chemistry 8462 and Combined Science: Trilogy 8464 (chemistry 5.2.3.3).
+
+### Start from zero: what you need before you start
+
+An **atom** is the smallest particle of an element. Its outer electrons are the ones that form bonds.
+
+A **covalent bond** is a strong bond made when two non-metal atoms **share a pair of electrons**. A carbon atom has **four** outer electrons and can form four covalent bonds.
+
+A **molecule** is a small, separate group of atoms held together by covalent bonds. **Intermolecular forces** are the weak forces of attraction between separate molecules.
 
 ### Graphene
 
-**Graphene** is a **single layer of graphite**, only **one atom thick**. The carbon atoms are arranged in a flat sheet of **hexagonal rings**, with each carbon atom covalently bonded to **three** other carbon atoms.
+**Graphene** is a **single layer of graphite**, only **one atom thick**. The carbon atoms are arranged in a flat sheet of **hexagonal rings**, and each carbon atom is covalently bonded to **three** other carbon atoms.
 
 Each carbon atom has one electron that is **delocalised** across the sheet. These delocalised electrons can move along the layer, so graphene **conducts electricity** (and heat).
 
@@ -22,7 +32,7 @@ Because it is strong, light, flexible and conducts electricity, graphene has man
 
 - in **electronics** and **sensors**, for example flexible touch screens;
 - in **composite materials**, to make them stronger without adding much mass;
-- in **solar cells** and batteries;
+- in **solar cells** and **batteries**;
 - in **coatings** and protective layers.
 
 ### Fullerenes
@@ -31,6 +41,8 @@ Because it is strong, light, flexible and conducts electricity, graphene has man
 
 - **Buckminsterfullerene, $\text{C}_{60}$**, is a hollow sphere made of exactly **60 carbon atoms**. It looks like a football, with the carbon atoms arranged in hexagons and pentagons. Each carbon atom is covalently bonded to three others.
 - **Carbon nanotubes** are long, thin cylinders of graphene rolled up. They have a very **large length-to-width ratio** (they are much longer than they are wide).
+
+**Analogy.** Think of a fullerene as a cage made of carbon atoms. The bars of the cage are strong covalent bonds. But two separate cages sitting next to each other are only held by weak intermolecular forces, so the cages can be pulled apart easily. That is why fullerenes melt at much lower temperatures than diamond.
 
 | Form of carbon | Property | Use or reason |
 | --- | --- | --- |
@@ -44,11 +56,11 @@ Fullerenes can also be used as **catalysts** because of their large surface area
 | Form | Structure | Conducts electricity? | Key use |
 | --- | --- | --- | --- |
 | Diamond | Giant covalent lattice; each C bonded to 4 C | No | Cutting tools, jewellery |
-| Graphite | Giant covalent layers; each C bonded to 3 C | Yes (delocalised electrons between layers) | Pencils, lubricants, electrodes |
+| Graphite | Giant covalent layers; each C bonded to 3 C | Yes (delocalised electrons along the layers) | Pencils, lubricants, electrodes |
 | Graphene | Single layer of graphite, one atom thick | Yes | Electronics, sensors, composites |
 | Fullerenes and nanotubes | Molecules: hollow spheres, cages or tubes | Nanotubes yes; $\text{C}_{60}$ no | Drug delivery, reinforcing composites, catalysts |
 
-> **Remember:** graphene is a single layer, graphite is many layers held together weakly, and fullerenes are separate molecules. A property mark usually needs the structure or bonding reason too: "strong covalent bonds" or "delocalised electrons".
+Remember: graphene is a single layer, graphite is many layers held together weakly, and fullerenes are separate molecules. A property mark usually needs the structure or bonding reason too: "strong covalent bonds" or "delocalised electrons".
 
 ## Key terms
 
@@ -63,26 +75,32 @@ Fullerenes can also be used as **catalysts** because of their large surface area
 | Covalent bond | A shared pair of electrons between two non-metal atoms |
 | Composite material | A material made from two or more materials, for example carbon nanotubes in a polymer, to combine useful properties |
 | Intermolecular force | The weak attraction between separate molecules |
+| Molecule | A small, separate group of atoms held together by covalent bonds |
 
 ## Worked examples
 
-**Worked example 1. Why does graphene conduct electricity? (2 marks).**
+**Worked example 1 (2 marks).** Why does graphene conduct electricity?
 
 Graphene is a single layer of carbon atoms arranged in hexagonal rings (1 mark). Each carbon atom has a delocalised electron, and these electrons can move along the layer and carry charge (1 mark).
 
-**Worked example 2. Why are carbon nanotubes used to reinforce tennis rackets? (3 marks).**
+**Worked example 2 (3 marks).** Why are carbon nanotubes used to reinforce tennis rackets?
 
 - Carbon nanotubes are made of strong covalent bonds between carbon atoms, so they are very strong (1 mark).
 - They have a very high length-to-width ratio, which makes them good at reinforcing a composite material (1 mark).
-- They are light and stiff, so the racket can be strong without being too heavy, and they also conduct heat away (1 mark).
+- They are light and stiff, so the racket can be strong without being too heavy (1 mark).
 
-**Worked example 3. A tennis racket has a mass of 300 g. Carbon nanotubes make up 12% of its mass. Calculate the mass of carbon nanotubes in the racket.**
+**Worked example 3 (2 marks).** A tennis racket has a mass of 300 g. Carbon nanotubes make up 12% of its mass. Calculate the mass of carbon nanotubes in the racket.
+
+1. Write the percentage as a decimal or a fraction: $12\% = \frac{12}{100} = 0.12$.
+2. Multiply by the total mass: $0.12 \times 300\ \text{g} = 36\ \text{g}$.
 
 $$\text{mass of nanotubes} = \frac{12}{100} \times 300\ \text{g} = 36\ \text{g}$$
 
-**Worked example 4. A student says, "Graphite and graphene are the same thing." Evaluate this statement. (3 marks).**
+Answer: **36 g** (1 mark for the method, 1 mark for the answer with the unit).
 
-The statement is not fully correct (1 mark). Both are made of carbon atoms arranged in hexagonal rings joined by strong covalent bonds (1 mark). However, graphite is made of many layers held together by weak forces, while graphene is a single layer only one atom thick (1 mark). Because of this, graphene is very light and nearly transparent, whereas graphite is a grey solid used in pencils.
+**Worked example 4 (3 marks).** A student says, "Graphite and graphene are the same thing." Evaluate this statement.
+
+The statement is not fully correct (1 mark). Both are made of carbon atoms arranged in hexagonal rings joined by strong covalent bonds (1 mark). However, graphite is made of many layers held together by weak forces, while graphene is a single layer only one atom thick (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -104,13 +122,29 @@ In extended answers, link each property to its use: strong covalent bonds → st
 
 ## Common examiner mistakes
 
-- **Saying graphene is made of layers.** Graphene is a **single layer** of graphite, one atom thick. Graphite is the one with layers.
-- **Saying fullerenes are giant covalent structures.** Fullerenes are **molecules** (hollow spheres, cages or tubes). They are not giant lattices like diamond or graphite.
-- **Saying there are weak covalent bonds between fullerene molecules.** The covalent bonds **inside** each molecule are strong; the forces **between** separate molecules are weak intermolecular forces.
-- **Saying carbon nanotubes conduct because of ions.** They conduct because of **delocalised electrons**, just like graphite and graphene.
-- **Giving a use without a reason.** "Nanotubes are used in tennis rackets" earns a mark only with a reason such as "they are strong and light".
-- **Saying graphene is a metal.** It is a non-metal made of carbon; it conducts because of delocalised electrons, not because it is a metal.
-- **Saying $\text{C}_{60}$ has 60 pairs of atoms or 60 rings.** It contains exactly **60 carbon atoms** in a hollow sphere.
+**Mistake:** Saying graphene is made of layers.
+**Correct version:** Graphene is a **single layer** of graphite, one atom thick. Graphite is the one with layers.
+
+**Mistake:** Saying fullerenes are giant covalent structures.
+**Correct version:** Fullerenes are **molecules** (hollow spheres, cages or tubes), not giant lattices like diamond or graphite.
+
+**Mistake:** Saying there are weak covalent bonds between fullerene molecules.
+**Correct version:** The covalent bonds **inside** each molecule are strong; the forces **between** separate molecules are weak intermolecular forces.
+
+**Mistake:** Saying carbon nanotubes conduct because of ions.
+**Correct version:** They conduct because of **delocalised electrons**, just like graphite and graphene.
+
+**Mistake:** Giving a use without a reason.
+**Correct version:** "Carbon nanotubes are used in tennis rackets because they are strong and light." Link the use to a property.
+
+**Mistake:** Saying graphene is a metal.
+**Correct version:** Graphene is a non-metal made of carbon; it conducts because of delocalised electrons, not because it is a metal.
+
+**Mistake:** Saying $\text{C}_{60}$ has 60 pairs of atoms or 60 rings.
+**Correct version:** $\text{C}_{60}$ contains exactly **60 carbon atoms** in a hollow sphere.
+
+**Mistake:** Giving a percentage calculation answer without the unit or working.
+**Correct version:** Show the method, for example $\frac{8}{100} \times 250\ \text{g} = 20\ \text{g}$, and include the unit g.
 
 ## Self-check quiz
 

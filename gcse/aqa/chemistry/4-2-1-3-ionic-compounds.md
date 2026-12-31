@@ -2,7 +2,13 @@
 
 ## What you need to know
 
-An **ionic compound** is made of oppositely charged ions held together in a **giant ionic lattice**. The lattice is a regular, repeating three-dimensional arrangement of ions. Every positive ion is surrounded by negative ions, and every negative ion is surrounded by positive ions.
+### Start here: what a compound is
+
+A **compound** is a substance made of two or more elements joined together chemically. An **ionic compound** is a compound made of oppositely charged ions.
+
+The ions are not loose. They are held in a **giant ionic lattice**: a regular, repeating three-dimensional arrangement of ions. Every positive ion is surrounded by negative ions, and every negative ion is surrounded by positive ions.
+
+Picture a wall built from two kinds of brick, one marked "+" and one marked "−", stacked so that no two of the same kind touch. The pattern repeats in every direction, and the wall keeps going. That is the ionic lattice.
 
 The ions are held together by **strong electrostatic forces of attraction** acting in all directions. These forces are the ionic bonds. There are no separate molecules in an ionic compound, so the formula (for example $\text{NaCl}$) only shows the simplest whole-number ratio of ions.
 
@@ -41,8 +47,11 @@ The strength of the electrostatic attraction depends on the charges on the ions 
 
 To write the formula, balance the charges:
 
-- One $\text{Mg}^{2+}$ needs two $\text{Cl}^-$ → $\text{MgCl}_2$.
-- Two $\text{Al}^{3+}$ need three $\text{O}^{2-}$ → $\text{Al}_2\text{O}_3$.
+1. Write the charge on each ion.
+2. Find the lowest whole-number ratio that gives a total charge of zero.
+3. Write the ratio as subscripts.
+
+For example: one $\text{Mg}^{2+}$ needs two $\text{Cl}^-$ → $\text{MgCl}_2$. Two $\text{Al}^{3+}$ need three $\text{O}^{2-}$ → $\text{Al}_2\text{O}_3$.
 
 When you draw a dot-and-cross diagram, show the ions in square brackets with their charges, for example $[\text{Na}]^+$ and $[\text{Cl}]^-$. Show outer-shell electrons only. Remember the diagram does not show the three-dimensional lattice or the relative sizes of the ions.
 
@@ -50,6 +59,7 @@ When you draw a dot-and-cross diagram, show the ions in square brackets with the
 
 | Term | Meaning |
 | --- | --- |
+| Compound | A substance made of two or more elements chemically joined |
 | Ionic compound | A compound made of oppositely charged ions held in a giant ionic lattice |
 | Giant ionic lattice | A regular repeating arrangement of ions held together by strong electrostatic forces in all directions |
 | Electrostatic force | The strong force of attraction between oppositely charged ions |
@@ -70,17 +80,17 @@ When you draw a dot-and-cross diagram, show the ions in square brackets with the
 
 **Worked example 2. Compare magnesium oxide and sodium chloride.** Both have a 1 : 1 formula. Explain why magnesium oxide has a higher melting point.
 
-1. Magnesium oxide contains $\text{Mg}^{2+}$ and $\text{O}^{2-}$ ions; sodium chloride contains $\text{Na}^+$ and $\text{Cl}^-$ ions.
-2. The ions in magnesium oxide have higher charges ($2+$ and $2-$) than those in sodium chloride ($1+$ and $1-$).
-3. The electrostatic attraction between $\text{Mg}^{2+}$ and $\text{O}^{2-}$ is therefore stronger than between $\text{Na}^+$ and $\text{Cl}^-$.
-4. More energy is needed to overcome the stronger forces in magnesium oxide, so it has the higher melting point.
+1. Magnesium oxide contains $\text{Mg}^{2+}$ and $\text{O}^{2-}$ ions; sodium chloride contains $\text{Na}^+$ and $\text{Cl}^-$ ions (1 mark).
+2. The ions in magnesium oxide have higher charges ($2+$ and $2-$) than those in sodium chloride ($1+$ and $1-$) (1 mark).
+3. The electrostatic attraction between $\text{Mg}^{2+}$ and $\text{O}^{2-}$ is therefore stronger than between $\text{Na}^+$ and $\text{Cl}^-$ (1 mark).
+4. More energy is needed to overcome the stronger forces in magnesium oxide, so it has the higher melting point (1 mark).
 
 **Worked example 3. Write the formula from the ions.** A compound contains $\text{Al}^{3+}$ and $\text{S}^{2-}$ ions. Find its formula.
 
-1. The total positive charge must equal the total negative charge.
+1. The total positive charge must equal the total negative charge (1 mark).
 2. The lowest common multiple of 3 and 2 is 6.
-3. Two $\text{Al}^{3+}$ ions give $2 \times (+3) = +6$; three $\text{S}^{2-}$ ions give $3 \times (-2) = -6$.
-4. The formula is $\text{Al}_2\text{S}_3$.
+3. Two $\text{Al}^{3+}$ ions give $2 \times (+3) = +6$; three $\text{S}^{2-}$ ions give $3 \times (-2) = -6$ (1 mark).
+4. The formula is $\text{Al}_2\text{S}_3$ (1 mark).
 
 **Worked example 4 (exam style, 2 marks).** Explain why an ionic compound has a high melting point.
 
@@ -110,14 +120,22 @@ Questions on ionic compounds usually ask you to link the structure to a property
 
 ## Common examiner mistakes
 
-- **Saying ionic compounds conduct when solid.** They do not: the ions are fixed in the lattice and cannot move.
-- **Saying ionic compounds conduct because of free electrons.** They conduct because of **mobile ions** when molten or in solution.
-- **Saying "weak forces" between ions.** The electrostatic forces in an ionic lattice are strong; this is why melting points are high.
-- **Forgetting "oppositely charged ions".** Write "electrostatic attraction between oppositely charged ions", not just "attraction between ions".
-- **Writing a molecule for an ionic compound.** $\text{NaCl}$ is a formula unit showing the ratio of ions in a giant lattice, not a molecule.
-- **Getting the formula wrong by not balancing the charges.** Check that the total positive and negative charges cancel, for example $\text{Al}_2\text{O}_3$.
-- **Saying ionic compounds are soft.** They are brittle: layers shift and like charges repel, so the crystal splits.
-- **Confusing solubility with conductivity.** Dissolving in water can help conduction because the ions become free to move; being soluble alone does not mean a solid conducts.
+- **Mistake:** Ionic compounds conduct electricity when solid.
+  **Correct version:** They do not conduct when solid. The ions are fixed in the lattice and cannot move.
+- **Mistake:** Ionic compounds conduct because of free electrons.
+  **Correct version:** They conduct because of **mobile ions** when molten or dissolved in water.
+- **Mistake:** "Weak forces" between ions.
+  **Correct version:** The electrostatic forces in an ionic lattice are strong. This is why melting points are high.
+- **Mistake:** Writing "attraction between ions" without "oppositely charged".
+  **Correct version:** Write "strong electrostatic forces of attraction between oppositely charged ions".
+- **Mistake:** Writing a molecule for an ionic compound.
+  **Correct version:** $\text{NaCl}$ is a formula unit showing the ratio of ions in a giant lattice, not a molecule.
+- **Mistake:** Getting the formula wrong by not balancing the charges.
+  **Correct version:** Check that the total positive and negative charges cancel, for example $\text{Al}_2\text{O}_3$.
+- **Mistake:** Saying ionic compounds are soft.
+  **Correct version:** They are brittle: layers shift, like charges repel, so the crystal splits.
+- **Mistake:** Thinking dissolving and conducting are the same thing.
+  **Correct version:** A solid ionic compound does not conduct. It conducts once it melts or dissolves, because then the ions are free to move.
 
 ## Self-check quiz
 

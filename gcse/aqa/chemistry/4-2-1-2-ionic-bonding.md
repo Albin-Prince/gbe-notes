@@ -2,7 +2,23 @@
 
 ## What you need to know
 
-**Ionic bonding** happens between a **metal** and a **non-metal**. Metal atoms lose electrons to form **positive ions** (cations), and non-metal atoms gain electrons to form **negative ions** (anions). Both types of ion have a **full outer shell**.
+### Start here: atoms, shells and ions
+
+An **atom** has a tiny centre called the **nucleus**, which holds positively charged **protons** and neutral **neutrons**. Around the nucleus are very light, negatively charged **electrons** in layers called **shells**. The outer shell is the one that matters in bonding.
+
+Atoms are most stable when their outer shell is **full**. A full outer shell gives the atom a stable electronic structure, like the noble gases in Group 0.
+
+To get a full outer shell, a metal atom can **lose** electrons and a non-metal atom can **gain** electrons. An atom that loses or gains electrons becomes an **ion**: an atom with an electric charge.
+
+Think of it like a trade. Electrons are negative. If an atom gives away a negative electron, it is left with more positive charge than negative charge, so it becomes a **positive ion**. If an atom takes an extra negative electron, it becomes a **negative ion**. The number of electrons lost must equal the number of electrons gained, so nothing is left over.
+
+### What ionic bonding is
+
+**Ionic bonding** happens between a **metal** and a **non-metal**.
+
+- Metal atoms **lose** electrons to form **positive ions** (cations).
+- Non-metal atoms **gain** electrons to form **negative ions** (anions).
+- Both types of ion have a **full outer shell**.
 
 The ionic bond is the **strong electrostatic force of attraction between oppositely charged ions**, acting in all directions. Ionic compounds therefore form a **giant ionic lattice**: a regular, repeating arrangement of ions.
 
@@ -21,8 +37,8 @@ You can work out the charge on an ion from the group of the element in the perio
 
 ### Sodium chloride: a worked electron transfer
 
-- Sodium is in Group 1 and has the electronic structure 2, 8, 1. It loses one electron to become $\text{Na}^+$ (2, 8).
-- Chlorine is in Group 7 and has the electronic structure 2, 8, 7. It gains one electron to become $\text{Cl}^-$ (2, 8, 8).
+1. Sodium is in Group 1 and has the electronic structure 2, 8, 1. It loses one electron to become $\text{Na}^+$ (2, 8).
+2. Chlorine is in Group 7 and has the electronic structure 2, 8, 7. It gains one electron to become $\text{Cl}^-$ (2, 8, 8).
 
 $$\text{Na} \rightarrow \text{Na}^+ + e^-$$
 $$\text{Cl} + e^- \rightarrow \text{Cl}^-$$
@@ -35,8 +51,8 @@ The $\text{Na}^+$ and $\text{Cl}^-$ ions are held together by strong electrostat
 
 ### Magnesium oxide: a 2+ ion and a 2− ion
 
-- Magnesium (2, 8, 2) loses two electrons to form $\text{Mg}^{2+}$ (2, 8).
-- Oxygen (2, 6) gains two electrons to form $\text{O}^{2-}$ (2, 8).
+1. Magnesium (2, 8, 2) loses two electrons to form $\text{Mg}^{2+}$ (2, 8).
+2. Oxygen (2, 6) gains two electrons to form $\text{O}^{2-}$ (2, 8).
 
 $$\text{Mg} \rightarrow \text{Mg}^{2+} + 2e^-$$
 $$\text{O} + 2e^- \rightarrow \text{O}^{2-}$$
@@ -45,7 +61,11 @@ The charges are equal and opposite, so the formula is $\text{MgO}$. The ionic bo
 
 ### Working out the formula of an ionic compound
 
-For an ionic compound, the total positive charge must equal the total negative charge, so the formula is electrically neutral.
+For an ionic compound, the total positive charge must equal the total negative charge, so the formula is electrically neutral. Use these steps:
+
+1. Write the charge on each ion.
+2. Find the lowest whole-number ratio that makes the total charge zero.
+3. Write those numbers as subscripts after each symbol.
 
 - Magnesium chloride: $\text{Mg}^{2+}$ and $\text{Cl}^-$ → two $\text{Cl}^-$ ions for each $\text{Mg}^{2+}$ ion → $\text{MgCl}_2$.
 - Sodium oxide: $\text{Na}^+$ and $\text{O}^{2-}$ → two $\text{Na}^+$ ions for each $\text{O}^{2-}$ ion → $\text{Na}_2\text{O}$.
@@ -61,7 +81,7 @@ A dot-and-cross diagram for an ionic compound shows the ions after the electron 
 
 Remember the limitations of dot-and-cross diagrams: they show outer-shell electrons only and do not show the three-dimensional lattice, the relative sizes of the ions, or the forces between ions.
 
-### Half equations (Higher tier)
+### Half equations (Higher tier, links to 4.4.1.4)
 
 Half equations show the electrons lost or gained by each ion, for example:
 
@@ -74,6 +94,7 @@ The number of electrons must balance when you combine the half equations. Oxidat
 
 | Term | Meaning |
 | --- | --- |
+| Atom | The smallest particle of an element; it has a nucleus with electrons in shells around it |
 | Ion | An atom or group of atoms that has gained or lost electrons and carries an electric charge |
 | Cation | A positively charged ion, formed when an atom loses electrons |
 | Anion | A negatively charged ion, formed when an atom gains electrons |
@@ -89,9 +110,9 @@ The number of electrons must balance when you combine the half equations. Oxidat
 
 **Worked example 1. Work out the ions and the formula for calcium chloride.**
 
-1. Calcium is in Group 2, so it loses 2 electrons: $\text{Ca} \rightarrow \text{Ca}^{2+} + 2e^-$.
-2. Chlorine is in Group 7, so each chlorine atom gains 1 electron: $\text{Cl} + e^- \rightarrow \text{Cl}^-$.
-3. To balance $\text{Ca}^{2+}$, two $\text{Cl}^-$ ions are needed: $(+2) + 2(-1) = 0$.
+1. Calcium is in Group 2, so it loses 2 electrons: $\text{Ca} \rightarrow \text{Ca}^{2+} + 2e^-$ (1 mark).
+2. Chlorine is in Group 7, so each chlorine atom gains 1 electron: $\text{Cl} + e^- \rightarrow \text{Cl}^-$ (1 mark).
+3. To balance $\text{Ca}^{2+}$, two $\text{Cl}^-$ ions are needed: $(+2) + 2(-1) = 0$ (1 mark).
 4. The formula is $\text{CaCl}_2$.
 
 **Worked example 2. Explain the bonding in magnesium oxide.** (3 marks)
@@ -103,9 +124,9 @@ The number of electrons must balance when you combine the half equations. Oxidat
 
 **Worked example 3. Electronic structures of ions.** A magnesium atom has the electronic structure 2, 8, 2. A chlorine atom has the electronic structure 2, 8, 7. Write the electronic structure of the ions they form.
 
-1. Magnesium loses its 2 outer electrons, so $\text{Mg}^{2+}$ is 2, 8.
-2. Chlorine gains 1 electron, so $\text{Cl}^-$ is 2, 8, 8.
-3. The charges are $2+$ and $1-$, so the formula is $\text{MgCl}_2$.
+1. Magnesium loses its 2 outer electrons, so $\text{Mg}^{2+}$ is 2, 8 (1 mark).
+2. Chlorine gains 1 electron, so $\text{Cl}^-$ is 2, 8, 8 (1 mark).
+3. The charges are $2+$ and $1-$, so the formula is $\text{MgCl}_2$ (1 mark).
 
 **Worked example 4 (exam style, 2 marks).** Explain why the formula of aluminium oxide is $\text{Al}_2\text{O}_3$.
 
@@ -126,7 +147,7 @@ Ionic bonding questions are usually worth 1 to 4 marks: give the ion, write the 
 - Say "**oppositely charged ions**" and "**electrostatic force of attraction**".
 - Say the ions have "**full outer shells**".
 - For "give the formula": check the charges balance. Do not write $\text{MgCl}$ or $\text{AlO}$.
-- For higher-tier half equations, balance both the atoms and the electrons.
+- For half equations, balance both the atoms and the electrons.
 
 **Command words:** *Give* the formula or ion needs no explanation. *Explain* requires the electron transfer and the electrostatic attraction. *Describe* the formation of an ionic bond should be in order: electron loss/gain, ions formed, attraction.
 
@@ -134,14 +155,22 @@ Ionic bonding questions are usually worth 1 to 4 marks: give the ion, write the 
 
 ## Common examiner mistakes
 
-- **Writing "covalent" or "shared" for ionic bonding.** Ionic bonding involves electron **transfer**, not sharing.
-- **Missing the charge on the ion.** Write $\text{Mg}^{2+}$, not $\text{Mg}^+$ or $\text{Mg}_2$.
-- **Wrong formula because charges are not balanced.** $\text{Al}_2\text{O}_3$, not $\text{AlO}$; $\text{MgCl}_2$, not $\text{MgCl}$.
-- **Leaving out "electrostatic".** "Attraction between ions" is not a full mark-scheme answer; write "strong electrostatic force of attraction between oppositely charged ions".
-- **Saying ionic bonds act only between a cation and one anion.** In a giant lattice the attraction acts in all directions to all nearby oppositely charged ions.
-- **Drawing shared electrons in an ionic dot-and-cross diagram.** For ionic bonding, show the transfer: the ions are in square brackets with charges.
-- **Saying ionic compounds are molecules.** They are giant ionic lattices, and the formula shows the simplest ratio of ions.
-- **Forgetting to balance electrons in half equations.** $\text{Mg} \rightarrow \text{Mg}^{2+} + 2e^-$, not one electron.
+- **Mistake:** Writing "covalent" or "shared" for ionic bonding.
+  **Correct version:** Ionic bonding involves electron **transfer**, not sharing.
+- **Mistake:** Leaving the charge off the ion, such as $\text{Mg}^+$ or $\text{Mg}_2$.
+  **Correct version:** Write $\text{Mg}^{2+}$: the 2+ charge is part of the ion's symbol.
+- **Mistake:** Writing a formula without balancing the charges, such as $\text{AlO}$ or $\text{MgCl}$.
+  **Correct version:** Check that the total positive and negative charges cancel: $\text{Al}_2\text{O}_3$ and $\text{MgCl}_2$.
+- **Mistake:** Writing "attraction between ions" and stopping.
+  **Correct version:** Write "strong electrostatic force of attraction between oppositely charged ions".
+- **Mistake:** Saying an ionic bond acts only between one cation and one anion.
+  **Correct version:** In a giant lattice the attraction acts in all directions to all nearby oppositely charged ions.
+- **Mistake:** Showing shared electrons in an ionic dot-and-cross diagram.
+  **Correct version:** Show the transfer: put each ion in square brackets with its charge.
+- **Mistake:** Saying ionic compounds are molecules.
+  **Correct version:** They are giant ionic lattices. The formula shows the simplest ratio of ions.
+- **Mistake:** Writing $\text{Mg} \rightarrow \text{Mg}^{2+} + e^-$.
+  **Correct version:** Balance the electrons: $\text{Mg} \rightarrow \text{Mg}^{2+} + 2e^-$.
 
 ## Self-check quiz
 

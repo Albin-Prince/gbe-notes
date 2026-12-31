@@ -2,11 +2,21 @@
 
 ## What you need to know
 
-This sub-point is **Separate Chemistry only**. It is not assessed in Combined Science: Trilogy.
+### Separate Chemistry only
 
-**Nanoparticles** (1 nm to 100 nm across) have a very large **surface area to volume ratio** and properties that are different from the same material in bulk. These properties make them useful in many products. The same small size also creates **risks**, so scientists must weigh benefits against risks.
+This sub-point is **Separate Chemistry only**. It is for GCSE Chemistry (8462) students. It is not assessed in Combined Science: Trilogy (8464).
 
-### Why nanoparticles are useful
+### Starting from zero: what a nanoparticle is
+
+**Matter** is anything that has mass and takes up space. Matter is made of tiny **particles**, meaning very small pieces of a substance.
+
+A **nanoparticle** is a particle between **1 nm and 100 nm** across (at least one of its dimensions is in that range). A **nanometre (nm)** is one billionth of a metre: $1\ \text{nm} = 1 \times 10^{-9}\ \text{m}$. For comparison, a human hair is about 80,000 nm wide.
+
+Nanoparticles have a very large **surface area to volume ratio**: when a particle is tiny, most of its atoms are on the outside surface instead of hidden inside. That unusual surface gives nanoparticles properties that the same material in normal **bulk** form does not have. Scientists use these properties in products. The same small size also creates **risks**, so scientists must weigh benefits against risks.
+
+### Why nanoparticles are useful: the properties
+
+**Analogy.** Think of a big block of cheese and the same cheese grated. The grated pile has far more surface, so sauces thicken and flavours spread faster. Nanoparticles are the "grated" version of a material: more surface for the same mass, so they react, dissolve or cover things faster and better.
 
 | Use | Why nanoparticles work well | Example |
 | --- | --- | --- |
@@ -19,19 +29,24 @@ This sub-point is **Separate Chemistry only**. It is not assessed in Combined Sc
 
 ### Catalysts and reactivity
 
-A **catalyst** increases the rate of a reaction by providing a surface for reactant particles to meet, lowering the activation energy. Nanoparticle catalysts have a huge surface area for their mass, so:
+A **catalyst** is a substance that speeds up a chemical reaction without being used up. It works by giving reactant particles a surface to meet on, which lowers the energy barrier called the **activation energy**.
 
-- more reactant particles can be adsorbed on the surface at once;
-- a smaller mass of catalyst is needed, which saves money and materials;
-- reactions can run at lower temperatures, saving energy.
+**Analogy.** Imagine a crowded dance floor where people can only pair up if they meet at a marked spot. A bigger marked spot lets more pairs form at once. A nanoparticle catalyst is like a very large marked spot for its mass.
+
+Nanoparticle catalysts have a huge surface area for their mass, so:
+
+1. More reactant particles can be adsorbed (stuck) on the surface at once.
+2. So the rate of reaction is faster.
+3. A smaller mass of catalyst is needed, which saves money and materials.
+4. Reactions can run at lower temperatures, saving energy.
 
 ### Sunscreens
 
 Sunscreen nanoparticles of titanium dioxide or zinc oxide:
 
-- **absorb** or reflect harmful UV radiation;
-- are small enough to be **transparent** (they do not scatter visible light strongly), so they do not leave a thick white layer on the skin;
-- spread over a large area with a small mass of material.
+1. **Absorb** or reflect harmful **UV radiation** (ultraviolet light from the Sun, which can damage skin and cause skin cancer).
+2. Are small enough to be **transparent** (they do not scatter visible light strongly), so they do not leave a thick white layer on the skin.
+3. Spread over a large area with a small mass of material.
 
 ### Medicine
 
@@ -45,11 +60,20 @@ Nanoparticles have two useful medical roles:
 Nanoparticles are not automatically safe just because they are useful. Possible risks include:
 
 - **Health:** they may be small enough to be breathed in and reach the lungs, or to pass through cell membranes and enter cells. Their long-term effects on the body are not fully understood.
-- **Environment:** nanoparticles can be washed into rivers and seas from sunscreens, cosmetics and coatings. They may be harmful to aquatic organisms.
+- **Environment:** nanoparticles can be washed into rivers and seas from sunscreens, cosmetics and coatings. They may be harmful to aquatic organisms (living things in water).
 - **Exposure at work:** people who make or handle nanoparticles may need protective equipment and careful control of dust.
 - **Unknown long-term effects:** because nanoparticles have only been used widely for a relatively short time, scientists cannot yet be certain about all their effects.
 
-When scientists **evaluate** a use of nanoparticles, they compare the **benefits** (for example better UV protection, lower catalyst cost, targeted medicine) with the **risks** (for example possible harm to health or the environment) and recommend whether the use should continue, be controlled or be replaced.
+### Evaluating a use
+
+To **evaluate** a use of nanoparticles, compare the **benefits** (for example better UV protection, lower catalyst cost, targeted medicine) with the **risks** (for example possible harm to health or the environment). Then give a judgement: should the use continue, be controlled, or be replaced?
+
+**Steps for an evaluate answer:**
+
+1. Give at least one benefit, with a reason.
+2. Give at least one risk, with a reason.
+3. Compare them: which is more serious, and for whom?
+4. Give a conclusion: continue, control it, or stop, and say why.
 
 ### Comparing bulk material and nanoparticles
 
@@ -66,13 +90,15 @@ When scientists **evaluate** a use of nanoparticles, they compare the **benefits
 | Term | Meaning |
 | --- | --- |
 | Nanoparticle | A particle with at least one dimension between 1 nm and 100 nm |
+| Nanometre (nm) | One billionth of a metre, $1 \times 10^{-9}\ \text{m}$ |
 | Catalyst | A substance that speeds up a chemical reaction without being used up; it lowers the activation energy |
-| Active site / surface | The part of a catalyst where reactant particles meet and react |
+| Activation energy | The minimum energy reactant particles need to react when they collide |
 | Surface area to volume ratio | The surface area of a particle divided by its volume; very large for nanoparticles |
 | Antibacterial | Able to kill bacteria or stop them growing |
 | UV radiation | Ultraviolet radiation from the Sun; too much can damage skin and cause skin cancer |
 | Drug delivery | Carrying a medicine to the part of the body where it is needed |
-| Risk evaluation | Comparing the benefits of a product with its possible harmful effects before making a decision |
+| Bulk material | A normal-sized amount of a substance, much larger than a nanoparticle |
+| Evaluate | Compare benefits and risks, then make a judgement |
 
 ## Worked examples
 
@@ -82,9 +108,14 @@ When scientists **evaluate** a use of nanoparticles, they compare the **benefits
 - This means a much larger surface is available, so more reactant particles can meet the catalyst at the same time (1 mark).
 - Therefore the rate of reaction is faster, or a smaller mass of catalyst is needed to give the same rate (1 mark).
 
-**Worked example 2. A sunscreen contains 4.0% titanium dioxide nanoparticles by mass. A tube contains 150 g of sunscreen. Calculate the mass of titanium dioxide nanoparticles in the tube.**
+**Worked example 2. A sunscreen contains 4.0% titanium dioxide nanoparticles by mass. A tube contains 150 g of sunscreen. Calculate the mass of titanium dioxide nanoparticles in the tube. (2 marks).**
+
+1. A percentage means "out of 100", so 4.0% is $\frac{4.0}{100}$ of the mass.
+2. Multiply the fraction by the total mass:
 
 $$\text{mass} = \frac{4.0}{100} \times 150\ \text{g} = 6.0\ \text{g}$$
+
+(1 mark for the method, 1 mark for the answer with the unit.)
 
 **Worked example 3. Evaluate the use of silver nanoparticles in wound dressings. (4 marks).**
 
@@ -100,7 +131,7 @@ $$\text{mass} = \frac{4.0}{100} \times 150\ \text{g} = 6.0\ \text{g}$$
 
 ## Exam technique and mark-scheme wording
 
-Questions here are usually 1–3 mark **explain** questions and 4-mark **evaluate** questions. Command words include **give**, **state**, **describe**, **explain**, **suggest** and **evaluate**.
+Questions here are usually 1 to 3 mark **explain** questions and 4-mark **evaluate** questions. Command words include **give**, **state**, **describe**, **explain**, **suggest** and **evaluate**.
 
 - **1 mark:** Give one use and one property. "Nanoparticles are used in sunscreens because they absorb UV radiation."
 - **2 marks:** Property **and** reason. "Nanoparticles make good catalysts (1 mark) because they have a very large surface area to volume ratio (1 mark)."
@@ -118,14 +149,29 @@ Mark-scheme wording you should match:
 
 ## Common examiner mistakes
 
-- **Giving a use without the property or reason.** "Used in sunscreens" is not a mark unless you say they absorb UV radiation or give a transparent protective layer.
-- **Saying nanoparticles are "more reactive because they are smaller" and stopping there.** Add "because they have a large surface area to volume ratio, so more atoms are on the surface".
-- **Saying nanoparticles in sunscreen work by reflecting all light.** They absorb UV radiation, and because they are smaller than the wavelength of visible light they do not scatter much visible light, so they appear transparent.
-- **Forgetting the risks in an evaluate question.** You must give at least one risk as well as the benefits.
-- **Saying nanoparticles are a different element.** They are the same substance as the bulk material, just with much smaller particles.
-- **Saying "nanoparticles are safe because they are used in medicine".** Safety depends on the substance, the dose, how it is used and how it is disposed of.
-- **Confusing catalysts with reactants.** A catalyst is not used up in the reaction and does not change the products.
-- **Writing "silver nanoparticles cure wounds".** They **kill bacteria** (antiseptic) and help reduce the risk of infection; they do not heal the wound by themselves.
+Mistake: Giving a use without the property or reason.
+Correct version: "Used in sunscreens" is not a mark unless you say they absorb UV radiation or give a transparent protective layer.
+
+Mistake: Saying nanoparticles are "more reactive because they are smaller" and stopping there.
+Correct version: Add "because they have a large surface area to volume ratio, so more atoms are on the surface".
+
+Mistake: Saying nanoparticles in sunscreen work by reflecting all light.
+Correct version: They absorb UV radiation, and because they are smaller than the wavelength of visible light they do not scatter much visible light, so they appear transparent.
+
+Mistake: Forgetting the risks in an evaluate question.
+Correct version: You must give at least one risk as well as the benefits.
+
+Mistake: Saying nanoparticles are a different element.
+Correct version: They are the same substance as the bulk material, just with much smaller particles.
+
+Mistake: Saying "nanoparticles are safe because they are used in medicine".
+Correct version: Safety depends on the substance, the dose, how it is used and how it is disposed of.
+
+Mistake: Confusing catalysts with reactants.
+Correct version: A catalyst is not used up in the reaction and does not change the products.
+
+Mistake: Writing "silver nanoparticles cure wounds".
+Correct version: They **kill bacteria** (antiseptic) and help reduce the risk of infection; they do not heal the wound by themselves.
 
 ## Self-check quiz
 
@@ -145,9 +191,9 @@ channel: Cognito
 ```
 
 ```youtube
-id: duJhw0NzT_E
-title: Uses and Risks of Nanoparticles: benefits and dangers | AQA GCSE Chemistry (Separate only)
-channel: Study Slices
+id: VxKHzt93h-0
+title: GCSE Chemistry Revision "Nanoparticles" (Triple)
+channel: Freesciencelessons
 ```
 
 ## Self-check answers

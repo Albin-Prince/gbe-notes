@@ -2,37 +2,49 @@
 
 ## What you need to know
 
-**Diamond** is a form of carbon with a **giant covalent structure**. It is one of the three carbon structures you must know (diamond, graphite and graphene/fullerenes).
+Diamond is a form of the element carbon. It is the same element as the graphite in a pencil, but the carbon atoms are joined in a totally different way. That different arrangement makes diamond one of the hardest natural materials on Earth, and it is why diamond can cut glass and drill through rock.
 
 This sub-point is in both GCSE Chemistry 8462 and Combined Science: Trilogy 8464 (chemistry 5.2.3.1).
 
-### Structure of diamond
+### Start from zero: atoms, covalent bonds and giant structures
 
-- Every atom in diamond is a **carbon atom**.
-- Each carbon atom is joined to **four** other carbon atoms by strong **covalent bonds**.
-- The four bonds point towards the corners of a **tetrahedron**, so the carbon atoms form a repeated three-dimensional lattice.
-- There are **no separate molecules** in diamond: the whole crystal is one giant covalent lattice.
-- All four outer electrons of each carbon atom are used in covalent bonds, so there are **no delocalised electrons** and **no free ions**.
+An **atom** is the smallest particle of an element. Its electrons move around the nucleus in shells, and the **outer shell** electrons are the ones that form bonds.
 
-### Properties of diamond
+A **covalent bond** is a strong bond made when two non-metal atoms **share a pair of electrons**. The two atoms are held together because both are attracted to the shared electrons.
+
+A **giant covalent structure** is a structure in which a huge number of atoms (millions of them) are joined together by strong covalent bonds in a regular pattern. There are no separate little molecules. The whole crystal is one enormous "lattice" — a regular, repeating arrangement of atoms.
+
+**Analogy.** Think of a climbing frame built from atoms as the corners and strong covalent bonds as the bars. Each corner is joined to several bars, so the frame is rigid. You cannot pull one corner away without breaking several bars.
+
+### The structure of diamond
+
+1. Every atom in diamond is a **carbon atom**.
+2. Each carbon atom is joined to **four** other carbon atoms by strong covalent bonds.
+3. The four bonds point towards the corners of a **tetrahedron** (a pyramid shape with a triangular base). This makes a rigid three-dimensional lattice.
+4. There are **no separate molecules**. The whole diamond crystal is one giant covalent lattice.
+5. All **four** outer electrons of each carbon atom are used in covalent bonds. So there are **no delocalised electrons** and **no free ions**.
+
+**Analogy for the electrons.** Each carbon atom has four outer electrons and four bonds to make. It uses all four electrons in those bonds, like using all four hands to hold on to four neighbours. Nothing is left over to move around and carry charge.
+
+### Why diamond has its properties
 
 | Property | Explanation in terms of structure |
 | --- | --- |
 | **Very high melting point** (about $3500\ °\text{C}$) | Melting breaks the many strong covalent bonds in the giant lattice. A very large amount of energy is needed to break them. |
-| **Very hard** | Every atom is held in place by four strong covalent bonds in a rigid tetrahedral lattice, so the layers cannot slide and the lattice resists scratching. |
-| **Does not conduct electricity** | All four outer electrons of each carbon atom are used in covalent bonds, so there are no delocalised electrons or free ions that can move and carry charge. |
+| **Very hard** | Every atom is held in place by four strong covalent bonds in a rigid tetrahedral lattice. The layers cannot slide, so the lattice resists scratching and cutting. |
+| **Does not conduct electricity** | All four outer electrons of each carbon atom are used in covalent bonds, so there are no delocalised electrons or free ions to carry charge. |
 | **Insoluble in water** | The strong covalent bonds hold the lattice together and are not broken by water. |
-| **High density and shiny** | The atoms are packed tightly in the regular lattice; cut and polished diamond reflects light, so it is used in jewellery. |
+| **Shiny when cut** | The atoms are packed tightly and regularly, so cut diamond reflects light attractively. |
 
 ### Uses of diamond
 
-- **Cutting tools, drill bits and saw blades** because diamond is extremely hard.
-- **Jewellery** because cut diamond is shiny and attractive.
-- Diamond dust is used in grinding and polishing.
+- **Cutting tools, drill bits and saw blades**, because diamond is extremely hard.
+- **Jewellery**, because cut diamond is shiny and attractive.
+- **Diamond dust** for grinding and polishing hard materials.
 
 ### Silicon dioxide is similar
 
-**Silicon dioxide** ($\text{SiO}_2$, found in sand and quartz) has a giant covalent structure similar to diamond. Each silicon atom is bonded to four oxygen atoms and each oxygen atom to two silicon atoms. It is also very hard and has a very high melting point, and it does not conduct electricity.
+**Silicon dioxide** ($\text{SiO}_2$, found in sand and quartz) has a giant covalent structure similar to diamond. Each silicon atom is bonded to four oxygen atoms, and each oxygen atom is bonded to two silicon atoms. Like diamond, it is very hard, has a very high melting point and does not conduct electricity.
 
 ### Diamond compared with graphite
 
@@ -53,11 +65,12 @@ Both have very high melting points because both are giant covalent structures wi
 | --- | --- |
 | Diamond | A giant covalent form of carbon in which each carbon atom is bonded to four others in a tetrahedral lattice |
 | Giant covalent structure | A structure in which millions of atoms are joined by strong covalent bonds in a regular lattice |
-| Tetrahedral | Having four bonds arranged towards the corners of a tetrahedron |
+| Tetrahedral | Having four bonds pointing towards the corners of a tetrahedron |
 | Covalent bond | A strong shared pair of electrons between two non-metal atoms |
 | Delocalised electron | An outer electron that is free to move through a structure and carry charge |
 | Lattice | A regular, repeating arrangement of atoms or ions |
 | Allotrope | A different structural form of the same element, such as diamond and graphite for carbon |
+| Outer shell | The last shell of electrons around a nucleus; it holds the electrons used in bonding |
 | Silicon dioxide | $\text{SiO}_2$, a giant covalent compound with a diamond-like structure |
 
 ## Worked examples
@@ -95,24 +108,39 @@ AQA asks short-answer questions (1 to 3 marks) and 4-mark explanation questions.
 
 Mark-scheme wording that earns marks:
 
-- "Each carbon atom is covalently bonded to **four** other carbon atoms" (not "joined to four atoms" alone — say covalent bonds).
-- "Giant covalent structure" / "giant lattice".
+- "Each carbon atom is covalently bonded to **four** other carbon atoms" (not just "joined to four atoms" — say covalent bonds).
+- "Giant covalent structure" or "giant lattice".
 - "Many strong covalent bonds must be broken" for the high melting point.
-- "**No delocalised electrons**" or "no free electrons" for why it does not conduct; "all outer electrons are used in bonds" is the reason.
+- "**No delocalised electrons**" (or "no free electrons") for why it does not conduct; "all outer electrons are used in bonds" is the reason.
 - "Rigid lattice" and "atoms cannot slide" for hardness.
 - Do not write "strong intermolecular forces" for diamond: there are no separate molecules.
 - Do not say diamond conducts because it is carbon: carbon in different structures has different properties.
 
 ## Common examiner mistakes
 
-- **Saying diamond has free electrons.** All four outer electrons of each carbon atom are used in covalent bonds.
-- **Saying diamond is made of molecules.** It is one giant covalent lattice with no separate molecules.
-- **Writing "weak intermolecular forces" when diamond melts.** Strong covalent bonds are broken.
-- **Confusing the number of bonds in diamond and graphite.** Diamond: four bonds per carbon atom. Graphite: three bonds per carbon atom.
-- **Saying diamond is soft because it is a non-metal.** Diamond is the hardest natural substance because of its rigid tetrahedral covalent lattice.
-- **Saying diamond conducts because it has ions.** It has no ions and no delocalised electrons.
-- **Forgetting to name the bond type.** Write "strong covalent bonds", not just "strong bonds".
-- **Claiming diamond melts at a low temperature.** It has a very high melting point, about $3500\ °\text{C}$.
+**Mistake:** Saying diamond has free electrons.
+**Correct version:** All four outer electrons of each carbon atom are used in covalent bonds, so diamond has no delocalised electrons.
+
+**Mistake:** Saying diamond is made of molecules.
+**Correct version:** Diamond is one giant covalent lattice with no separate molecules.
+
+**Mistake:** Writing "weak intermolecular forces" when diamond melts.
+**Correct version:** Melting diamond breaks strong covalent bonds, so a large amount of energy is needed.
+
+**Mistake:** Confusing the number of bonds in diamond and graphite.
+**Correct version:** Diamond has four bonds per carbon atom; graphite has three.
+
+**Mistake:** Saying diamond is soft because it is a non-metal.
+**Correct version:** Diamond is very hard because its rigid tetrahedral covalent lattice stops the atoms sliding.
+
+**Mistake:** Saying diamond conducts because it has ions.
+**Correct version:** Diamond has no ions and no delocalised electrons, so it does not conduct electricity.
+
+**Mistake:** Writing just "strong bonds" for the high melting point.
+**Correct version:** Write "strong covalent bonds" and say that a large amount of energy is needed to break them.
+
+**Mistake:** Claiming diamond melts at a low temperature.
+**Correct version:** Diamond has a very high melting point, about $3500\ °\text{C}$, because it is a giant covalent structure.
 
 ## Self-check quiz
 
@@ -146,4 +174,4 @@ channel: Cognito
 5. Diamond is a giant covalent structure with many strong covalent bonds (1 mark); a very large amount of energy is needed to break them, so the melting point is very high (2 marks).
 6. Silicon dioxide. (1 mark)
 7. Any one: cutting tools or drill bits because diamond is very hard; jewellery because cut diamond is shiny. (2 marks: 1 for use, 1 for property)
-8. Shared: both have very high melting points (both are giant covalent structures with many strong covalent bonds). Different: diamond does not conduct electricity but graphite does; diamond is very hard but graphite is soft and slippery. (2 marks)
+8. Shared: both have very high melting points because both are giant covalent structures with many strong covalent bonds. Different: diamond does not conduct electricity but graphite does; or diamond is very hard but graphite is soft and slippery. (2 marks)

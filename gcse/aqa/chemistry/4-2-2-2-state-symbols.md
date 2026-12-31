@@ -2,7 +2,19 @@
 
 ## What you need to know
 
-A chemical equation can show not only which substances react and form, but also the **physical state** of each substance. **State symbols** are written in brackets straight after the chemical formula in an equation.
+### Start from zero: what an equation shows
+
+A **chemical equation** is a shorthand way to show what happens in a reaction. The substances you start with are called the **reactants** (left of the arrow) and the new substances made are called the **products** (right of the arrow).
+
+In a **symbol equation**, each substance is written as a **chemical formula**, such as $\text{H}_2\text{O}$ for water or $\text{CO}_2$ for carbon dioxide. A small number written low after a letter tells you how many of that atom are in the formula.
+
+A chemical equation also shows the **physical state** of each substance: is it a solid, a liquid, a gas, or dissolved in water? We show this with a **state symbol**.
+
+**Analogy:** state symbols are like labels on parcels. A parcel label tells the delivery driver "this one is fragile" or "keep this cold". A state symbol tells the reader of the equation how each substance is present.
+
+### The four state symbols
+
+State symbols are written in brackets straight after the chemical formula.
 
 | Symbol | Meaning | Example |
 | --- | --- | --- |
@@ -16,17 +28,17 @@ A chemical equation can show not only which substances react and form, but also 
 This is the most important distinction in this sub-point:
 
 - $\text{H}_2\text{O(l)}$ means **pure liquid water**.
-- $\text{HCl(aq)}$ means **hydrogen chloride gas dissolved in water**: hydrochloric acid. The hydrogen chloride is not a liquid on its own; it is in water solution.
+- $\text{HCl(aq)}$ means **hydrogen chloride gas dissolved in water**: hydrochloric acid. The hydrogen chloride is not a liquid on its own; it is in a water solution.
 - $\text{NaCl(aq)}$ means sodium chloride dissolved in water.
 - A substance that is **molten** (melted by heating, with no water) is a pure liquid, so it gets $(l)$, for example $\text{NaCl(l)}$ for molten sodium chloride.
 - A substance dissolved in any solvent other than water is not $(aq)$.
 
-### Writing state symbols correctly
+### Writing state symbols correctly: step by step
 
 1. Write the balanced symbol equation first.
 2. Work out the physical state of each reactant and product at room temperature and pressure, unless the question tells you the conditions.
 3. Add the state symbol immediately after each formula, with no space between the formula and the bracket: $\text{CO}_2\text{(g)}$, not $\text{CO}_2\text{ (g)}$.
-4. Check the equation balances again after adding the symbols.
+4. Check the equation balances again after adding the symbols. State symbols do not change the numbers of atoms.
 
 Examples you should know:
 
@@ -40,11 +52,13 @@ In the last equation the water is written as a gas $(g)$ because the reaction ha
 
 ### Predicting the state from melting and boiling point data
 
-If you are given the melting point and boiling point of a substance, you can deduce its state at a given temperature:
+If you are given the melting point and boiling point of a substance, you can work out its state at a given temperature:
 
-- Temperature **below** the melting point: $\text{solid (s)}$.
-- Temperature **between** the melting point and the boiling point: $\text{liquid (l)}$.
-- Temperature **above** the boiling point: $\text{gas (g)}$.
+1. Compare the temperature with the **melting point**.
+2. Compare the temperature with the **boiling point**.
+3. Below the melting point: $\text{solid (s)}$.
+4. Between the melting point and the boiling point: $\text{liquid (l)}$.
+5. Above the boiling point: $\text{gas (g)}$.
 
 **Example.** Substance Y has a melting point of 44 °C and a boiling point of 280 °C. At 100 °C, Y is between the two values, so it is a liquid: $(l)$.
 
@@ -73,25 +87,27 @@ At exactly the melting point or boiling point, the substance is changing state, 
 
 ## Worked examples
 
-**Worked example 1. Adding state symbols (3 marks).** Ethanoic acid reacts with sodium hydrogencarbonate solution to form sodium ethanoate solution, water and carbon dioxide gas. Write the word equation's symbol form with state symbols. Use the formula $\text{CH}_3\text{COOH}$, $\text{NaHCO}_3$, $\text{CH}_3\text{COONa}$.
+**Worked example 1 (3 marks).** Ethanoic acid reacts with sodium hydrogencarbonate solution to form sodium ethanoate solution, water and carbon dioxide gas. Write the word equation's symbol form with state symbols. Use the formula $\text{CH}_3\text{COOH}$, $\text{NaHCO}_3$, $\text{CH}_3\text{COONa}$.
 
 - $\text{CH}_3\text{COOH(aq)} + \text{NaHCO}_3\text{(aq)} \rightarrow \text{CH}_3\text{COONa(aq)} + \text{H}_2\text{O(l)} + \text{CO}_2\text{(g)}$ (3 marks: 1 for reactants aqueous, 1 for sodium ethanoate aqueous and water liquid, 1 for carbon dioxide gas and the equation balanced).
 - Carbon dioxide is a gas, so it gets $(g)$. Ethanoic acid, sodium hydrogencarbonate and sodium ethanoate are all dissolved in water, so they get $(aq)$. The water is pure liquid water, so it gets $(l)$.
 
-**Worked example 2. Predicting a state from data (2 marks).** Bromine has a melting point of −7.2 °C and a boiling point of 59 °C. Deducing the state, write the state symbol for bromine at:
+**Worked example 2 (2 marks).** Bromine has a melting point of −7.2 °C and a boiling point of 59 °C. Deducing the state, write the state symbol for bromine at:
 (a) 20 °C, (b) 70 °C.
 
 - (a) 20 °C is between −7.2 °C and 59 °C, so bromine is a **liquid**: $\text{Br}_2\text{(l)}$ (1 mark).
 - (b) 70 °C is above the boiling point of 59 °C, so bromine is a **gas**: $\text{Br}_2\text{(g)}$ (1 mark).
 
-**Worked example 3. Finding the error (2 marks).** A student writes:
+**Worked example 3 (2 marks).** A student writes:
+
 $$\text{Mg(s)} + \text{2HCl(l)} \rightarrow \text{MgCl}_2\text{(aq)} + \text{H}_2\text{(aq)}$$
+
 Explain what is wrong with the state symbols.
 
 - Hydrochloric acid is a solution of hydrogen chloride in water, so it should be $\text{HCl(aq)}$, not $\text{HCl(l)}$ (1 mark).
 - Hydrogen is a gas that bubbles out of the solution, so it should be $\text{H}_2\text{(g)}$, not $\text{H}_2\text{(aq)}$ (1 mark).
 
-**Worked example 4. State symbols in a thermal decomposition (2 marks).** When solid calcium carbonate is heated strongly it forms solid calcium oxide and carbon dioxide gas. Write the balanced symbol equation with state symbols.
+**Worked example 4 (2 marks).** When solid calcium carbonate is heated strongly it forms solid calcium oxide and carbon dioxide gas. Write the balanced symbol equation with state symbols.
 
 $$\text{CaCO}_3\text{(s)} \rightarrow \text{CaO(s)} + \text{CO}_2\text{(g)}$$
 
@@ -117,14 +133,22 @@ Do **not** accept $(l)$ for an acid solution or for a gas that bubbles off. In m
 
 ## Common examiner mistakes
 
-- **Writing $(l)$ for hydrochloric acid or any solution.** An acid in water is aqueous: $\text{HCl(aq)}$.
-- **Writing $(aq)$ for a molten substance.** Molten sodium chloride with no water is $\text{NaCl(l)}$.
-- **Writing $(l)$ for pure water when it is a gas at high temperature.** In a combustion reaction water leaves as steam, so $\text{H}_2\text{O(g)}$ may be required.
-- **Giving $(g)$ for a solid reactant.** Magnesium and calcium carbonate in the solid state are $(s)$.
-- **Forgetting that water is a product in neutralisation.** Water is $\text{H}_2\text{O(l)}$ at room temperature.
-- **Comparing the temperature with only one of the melting or boiling points.** You must check both to decide between solid, liquid and gas.
-- **Writing state symbols with a space or in the wrong place.** Put the symbol immediately after the formula, before the plus sign.
-- **Using state symbols to change the balancing.** Adding state symbols does not change the numbers of atoms; balance the equation first and then add the symbols.
+- Mistake: Writing $(l)$ for hydrochloric acid or any solution.
+  Correct version: An acid in water is aqueous: $\text{HCl(aq)}$. The $(aq)$ symbol means **dissolved in water**.
+- Mistake: Writing $(aq)$ for a molten substance.
+  Correct version: Molten sodium chloride with no water is $\text{NaCl(l)}$, because it is a pure liquid.
+- Mistake: Writing $(l)$ for water formed in a combustion reaction.
+  Correct version: In a hot reaction water leaves as steam, so $\text{H}_2\text{O(g)}$ may be required. State symbols depend on the conditions.
+- Mistake: Giving $(g)$ for a solid reactant.
+  Correct version: Magnesium and calcium carbonate in the solid state are $(s)$.
+- Mistake: Forgetting that water is a product in neutralisation.
+  Correct version: Water is $\text{H}_2\text{O(l)}$ at room temperature.
+- Mistake: Comparing the temperature with only one of the melting or boiling points.
+  Correct version: Check **both** values to decide between solid, liquid and gas.
+- Mistake: Writing state symbols with a space or in the wrong place.
+  Correct version: Put the symbol immediately after the formula, before the plus sign: $\text{CO}_2\text{(g)}$.
+- Mistake: Changing the balancing when adding state symbols.
+  Correct version: Adding state symbols does not change the numbers of atoms. Balance the equation first, then add the symbols.
 
 ## Self-check quiz
 
@@ -141,12 +165,6 @@ Do **not** accept $(l)$ for an acid solution or for a gas that bubbles off. In m
 id: h7ErVAZbeu0
 title: GCSE Chemistry - State Symbols & Predicting States of Matter
 channel: Cognito
-```
-
-```youtube
-id: 66rR7-3AOjo
-title: State Symbols: what do s, l, g and aq mean? | AQA GCSE Chemistry
-channel: Study Slices
 ```
 
 ## Self-check answers

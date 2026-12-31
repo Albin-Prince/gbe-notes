@@ -2,7 +2,15 @@
 
 ## What you need to know
 
-A **giant covalent structure** is a substance in which millions of atoms are joined together by strong **covalent bonds** in a regular three-dimensional lattice. There are **no separate molecules** in a giant covalent structure: the whole solid is one huge network of atoms.
+### Start from zero: atoms and covalent bonds
+
+Everything is made of tiny particles called **atoms**. Atoms are far too small to see. When two non-metal atoms get close, they can share a pair of their **electrons** (tiny negatively charged particles in the atom). The shared pair holds the two atoms together. This hold is called a **covalent bond**, and it is strong.
+
+In a **small molecule** such as water, only a few atoms are joined. In a **giant covalent structure**, millions of atoms are joined together by strong **covalent bonds** in a regular three-dimensional pattern called a **lattice**. There are **no separate molecules** at all: the whole solid is one huge network of atoms.
+
+### Analogy: a climbing frame
+
+Picture a climbing frame at a playground. Every bar is joined firmly to the bars next to it. If you pull one part, the whole frame holds on. A giant covalent structure is like that climbing frame: there is no small, separate piece that can simply lift away. A pile of small molecules is more like a pile of separate toy bricks: each brick is strong, but the bricks are only resting on each other.
 
 This sub-point is in both GCSE Chemistry 8462 and Combined Science: Trilogy 8464 (chemistry 5.2.2.6). The examples you must know are **diamond**, **graphite** (both carbon) and **silicon dioxide** ($\text{SiO}_2$). Diamond and graphite have their own notes (4.2.3.1 and 4.2.3.2). This note covers the shared ideas and the properties that all giant covalent structures have in common.
 
@@ -28,7 +36,7 @@ In each substance, the atoms are held by strong covalent bonds throughout the st
 
 ### The graphite exception
 
-Graphite is a giant covalent structure, yet it **conducts electricity**. Each carbon atom in graphite forms only **three** covalent bonds, so its fourth outer electron is **delocalised**. These delocalised electrons can move along the layers and carry charge and thermal energy. Graphite is also soft and slippery because the layers are held together by weak forces and can slide over each other. This is explained fully in note 4.2.3.2.
+Graphite is a giant covalent structure, yet it **conducts electricity**. Each carbon atom in graphite forms only **three** covalent bonds, so its fourth outer electron is **delocalised** (not fixed in a bond, free to move). These delocalised electrons can move along the layers and carry charge and thermal energy. Graphite is also soft and slippery because the layers are held together by weak forces and can slide over each other. This is explained fully in note 4.2.3.2.
 
 ### Giant covalent compared with simple molecular
 
@@ -48,8 +56,9 @@ Do not confuse the two:
 
 | Term | Meaning |
 | --- | --- |
-| Giant covalent structure | A substance in which millions of atoms are joined by strong covalent bonds in a regular lattice (also called a macromolecule) |
+| Atom | The smallest particle of an element; atoms are the building blocks of all substances |
 | Covalent bond | A strong shared pair of electrons between two non-metal atoms |
+| Giant covalent structure | A substance in which millions of atoms are joined by strong covalent bonds in a regular lattice (also called a macromolecule); there are no separate molecules |
 | Lattice | A regular, repeating arrangement of atoms or ions |
 | Tetrahedral | Arranged with four bonds pointing to the corners of a tetrahedron, as around each carbon atom in diamond |
 | Delocalised electron | An outer electron that is not fixed in a bond and can move through the structure, carrying charge or energy |
@@ -97,20 +106,28 @@ Mark-scheme wording that earns marks:
 - "Many strong covalent bonds" (not just "strong bonds" — name the bond type).
 - "A large amount of energy is needed to break the bonds" (not "the bonds are unbreakable").
 - For poor conduction: "no delocalised electrons" or "no free electrons or ions"; "all outer electrons are used in covalent bonds".
-- For the difference from simple molecules: "weak **intermolecular forces** between molecules" (allow: forces between molecules), and "do **not** say intermolecular forces are broken in a giant covalent structure".
+- For the difference from simple molecules: "weak **intermolecular forces** between molecules" (allow: forces between molecules), and do **not** say intermolecular forces are broken in a giant covalent structure.
 
-The mark scheme often allows "refractory" or "very high melting point" for the property mark, but you need the structural reason for the explanation mark. Do not write about "strong intermolecular forces" in diamond: there are no separate molecules.
+The mark scheme often allows "very high melting point" for the property mark, but you need the structural reason for the explanation mark. Do not write about "strong intermolecular forces" in diamond: there are no separate molecules.
 
 ## Common examiner mistakes
 
-- **Saying diamond is made of molecules.** Diamond, graphite and silicon dioxide are giant covalent lattices with no separate molecules.
-- **Writing "weak intermolecular forces" for diamond or graphite melting.** Melting a giant covalent solid breaks strong covalent bonds, not intermolecular forces.
-- **Saying diamond conducts electricity because it is made of carbon.** All four outer electrons of each carbon atom in diamond are used in bonds, so there are no delocalised electrons.
-- **Saying graphite conducts because it has ions.** Graphite conducts because of delocalised electrons; it has no ions.
-- **Calling the bonds "ionic".** The atoms in diamond, graphite and silicon dioxide are held by covalent bonds.
-- **Forgetting "many" strong covalent bonds.** A 3-mark answer needs to say that there are many strong covalent bonds, not just one strong bond.
-- **Confusing silicon dioxide with carbon dioxide.** Silicon dioxide is giant covalent; carbon dioxide is simple molecular.
-- **Saying diamond has a low melting point because it has a giant structure.** It is the opposite: the giant lattice makes the melting point very high.
+- Mistake: "Diamond is made of molecules."
+  Correct version: Diamond, graphite and silicon dioxide are giant covalent lattices with no separate molecules.
+- Mistake: "Weak intermolecular forces are broken when diamond melts."
+  Correct version: Melting a giant covalent solid breaks strong covalent bonds, not intermolecular forces.
+- Mistake: "Diamond conducts electricity because it is made of carbon."
+  Correct version: All four outer electrons of each carbon atom in diamond are used in bonds, so there are no delocalised electrons.
+- Mistake: "Graphite conducts because it has ions."
+  Correct version: Graphite conducts because of delocalised electrons. It has no ions.
+- Mistake: Calling the bonds "ionic".
+  Correct version: The atoms in diamond, graphite and silicon dioxide are held by covalent bonds.
+- Mistake: Saying "strong covalent bonds" without "many".
+  Correct version: A 3-mark answer needs "many strong covalent bonds", because the whole lattice must be taken apart.
+- Mistake: Confusing silicon dioxide with carbon dioxide.
+  Correct version: Silicon dioxide is giant covalent. Carbon dioxide is simple molecular.
+- Mistake: "Diamond has a low melting point because it has a giant structure."
+  Correct version: It is the opposite. The giant lattice makes the melting point very high.
 
 ## Self-check quiz
 
@@ -130,9 +147,9 @@ channel: Cognito
 ```
 
 ```youtube
-id: NS16XfJ-MlU
-title: AQA GCSE Chemistry: Giant covalent structures | Properties and examples
-channel: The Science Break
+id: gUNkLFf2WXU
+title: GCSE Chemistry Revision "Diamond and Silicon Dioxide"
+channel: Freesciencelessons
 ```
 
 ## Self-check answers

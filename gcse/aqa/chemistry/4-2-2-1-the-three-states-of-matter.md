@@ -2,7 +2,18 @@
 
 ## What you need to know
 
-Matter is made of tiny particles: atoms, molecules or ions. The **particle model** describes how these particles are arranged and how they move in a **solid**, a **liquid** and a **gas**. The state of a substance depends on the **strength of the forces between its particles** and on the **energy** the particles have.
+### Start from zero: matter is made of particles
+
+Everything around you that has mass and takes up space is called **matter**. Matter is made of tiny particles: **atoms**, **molecules** (groups of atoms joined together) or **ions** (charged particles).
+
+The particles are always moving. How much they move depends on how much **energy** they have. Adding heat gives the particles more energy, so they move faster and spread further apart.
+
+The **particle model** describes how these particles are arranged and how they move in a **solid**, a **liquid** and a **gas**. The state of a substance depends on two things:
+
+1. the **strength of the forces between its particles**;
+2. the **energy** the particles have.
+
+**Analogy:** picture a class of students. In a **solid** they sit still on their chairs in neat rows and only fidget on the spot. In a **liquid** they stand up and walk slowly around the room, staying close to each other. In a **gas** they run around the playground as fast as they can, far apart from each other.
 
 ### Arrangement and movement of particles
 
@@ -12,7 +23,7 @@ Matter is made of tiny particles: atoms, molecules or ions. The **particle model
 | Liquid | Particles are close together but in an **irregular** arrangement | Particles can **slide past** each other | Particles have more energy than in a solid. The forces between particles are weaker than in a solid, so the particles can move around |
 | Gas | Particles are **far apart** and arranged randomly | Particles move quickly in **random** directions | Particles have the most energy. The forces between particles are very weak (negligible) |
 
-The particles themselves do **not** change size when a substance changes state. The gaps between the particles change, which is why gases can be compressed and liquids cannot be compressed easily.
+The particles themselves do **not** change size when a substance changes state. Only the **gaps** between the particles change. That is why a gas can be squeezed (compressed) into a smaller space but a liquid cannot.
 
 ### Properties linked to the particle model
 
@@ -36,15 +47,19 @@ A **change of state** is a physical change. No new substance is made, so the cha
 
 At the melting point and boiling point, the temperature **does not change** while the state changes. Energy is still being transferred, but it is used to **overcome the forces between particles**, not to raise the temperature. This is why a heating curve has flat sections at the melting point and boiling point.
 
-### Heating and cooling curves
+### Heating and cooling curves: how to read them
 
-A **heating curve** shows temperature on the y-axis against time on the x-axis:
+A **heating curve** shows temperature on the y-axis against time on the x-axis.
 
-- The temperature **rises** while the substance is a solid, a liquid or a gas. The particles gain kinetic energy.
-- The curve is **flat** at the melting point while the solid melts, and **flat** again at the boiling point while the liquid boils. The energy taken in is used to break the forces between particles, so the temperature stays constant.
-- The gas curve is much longer in real experiments because a large amount of energy is needed to boil a liquid into a gas.
+1. Find the **sloping parts**. Here the temperature is rising because the particles are gaining kinetic energy (they move faster).
+2. Find the **first flat part** (the lower temperature). This is the **melting point**, where solid turns to liquid.
+3. Find the **second flat part** (the higher temperature). This is the **boiling point**, where liquid turns to gas.
+4. Find the **state at any temperature**: below the melting point the substance is a solid; between the two flat parts it is a liquid; above the boiling point it is a gas.
+5. Explain each flat part: the energy taken in is used to overcome the forces between the particles, so the temperature stays constant.
 
-A cooling curve is the reverse: temperature falls, with flat sections at the boiling point (gas condensing) and the melting point (liquid freezing).
+In real experiments the gas part of the curve takes much longer because a large amount of energy is needed to boil a liquid into a gas.
+
+A **cooling curve** is the reverse: temperature falls, with flat sections at the boiling point (gas condensing) and the melting point (liquid freezing).
 
 ### Limitations of the particle model
 
@@ -76,24 +91,24 @@ The particle model is a model, not a perfect picture. Its limitations include:
 
 ## Worked examples
 
-**Worked example 1. Explaining a cooling curve (4 marks).** A pure substance is cooled from a gas to a solid. The cooling curve falls, is flat at 78 °C for several minutes, then falls again and is flat at −114 °C. Explain what happens at each flat section.
+**Worked example 1 (4 marks).** A pure substance is cooled from a gas to a solid. The cooling curve falls, is flat at 78 °C for several minutes, then falls again and is flat at −114 °C. Explain what happens at each flat section.
 
 - At 78 °C the gas is **condensing** to a liquid (1 mark). The temperature stays constant because energy is released to the surroundings as the forces of attraction pull the particles closer together (1 mark).
 - At −114 °C the liquid is **freezing** to a solid (1 mark). The temperature stays constant because energy is released as the particles are pulled into a regular fixed arrangement (1 mark).
 - The substance is a liquid between 78 °C and −114 °C, so its boiling point is 78 °C and its melting point is −114 °C.
 
-**Worked example 2. Energy and temperature (3 marks).** A student heats ice at −10 °C. The temperature rises to 0 °C and then stays at 0 °C for 4 minutes while the ice melts. Explain why the temperature does not rise during these 4 minutes.
+**Worked example 2 (3 marks).** A student heats ice at −10 °C. The temperature rises to 0 °C and then stays at 0 °C for 4 minutes while the ice melts. Explain why the temperature does not rise during these 4 minutes.
 
 - The ice is melting (changing state from solid to liquid) (1 mark).
 - The energy transferred is used to **overcome the forces of attraction** between the particles, not to increase their kinetic energy (1 mark).
 - Therefore the average kinetic energy of the particles, and so the temperature, stays constant until all the ice has melted (1 mark).
 
-**Worked example 3. Mass during a change of state (2 marks).** 25.0 g of ice is sealed in a closed container and left until it has completely melted. What mass of water is formed? Explain your answer.
+**Worked example 3 (2 marks).** 25.0 g of ice is sealed in a closed container and left until it has completely melted. What mass of water is formed? Explain your answer.
 
 - The mass of water is **25.0 g** (1 mark).
 - Melting is a physical change: no particles are gained or lost, so mass is conserved (1 mark). The particles are arranged differently, but their number and mass do not change.
 
-**Worked example 4. Using data (2 marks).** Substance X melts at 1083 °C and boils at 2567 °C. Predict the state of X at 1200 °C. Explain your answer.
+**Worked example 4 (2 marks).** Substance X melts at 1083 °C and boils at 2567 °C. Predict the state of X at 1200 °C. Explain your answer.
 
 - X is a **liquid** at 1200 °C (1 mark).
 - 1200 °C is above the melting point (1083 °C) but below the boiling point (2567 °C), so X has melted but has not boiled (1 mark).
@@ -117,14 +132,22 @@ Common mark-scheme wording to aim for:
 
 ## Common examiner mistakes
 
-- **Saying particles expand when a substance is heated.** The particles themselves do not change size; they move faster and the gaps between them get bigger.
-- **Saying particles in a liquid are in a regular arrangement.** Liquids are irregular and closely packed; solids are regular.
-- **Saying the temperature rises while a substance is melting.** The temperature stays constant at the melting point until all the solid has melted.
-- **Saying energy is "used up" to melt a solid.** Energy is transferred to overcome the forces between particles; it is not destroyed.
-- **Forgetting the forces between particles.** A description of particle arrangement without mentioning forces or energy rarely earns the explanation mark.
-- **Confusing boiling with evaporation.** Boiling happens throughout the liquid at the boiling point; evaporation happens at the surface at any temperature.
-- **Giving the state without checking both values.** For "state at temperature T", compare T with both the melting point and the boiling point; do not use only one of them.
-- **Saying a chemical change happens during melting.** Changes of state are physical and reversible, and no new substance is formed.
+- Mistake: "Particles expand when a substance is heated."
+  Correct version: The particles themselves do not change size; they move faster and the **gaps** between them get bigger.
+- Mistake: "Particles in a liquid are in a regular arrangement."
+  Correct version: Liquids are **irregular** and closely packed; solids are **regular**.
+- Mistake: "The temperature rises while a substance is melting."
+  Correct version: The temperature stays **constant** at the melting point until all the solid has melted.
+- Mistake: "Energy is used up to melt a solid."
+  Correct version: Energy is **transferred** to overcome the forces between particles; it is not destroyed.
+- Mistake: Describing only the particle arrangement, with no mention of forces or energy.
+  Correct version: An explanation mark needs the link: particles gain energy (1 mark), so the forces between them are overcome (1 mark).
+- Mistake: Treating boiling and evaporation as the same thing.
+  Correct version: **Boiling** happens throughout the liquid at the boiling point; **evaporation** happens at the surface at any temperature.
+- Mistake: Giving the state after comparing the temperature with only the melting point or only the boiling point.
+  Correct version: Compare the temperature with **both** the melting point and the boiling point before naming the state.
+- Mistake: "A chemical change happens during melting."
+  Correct version: Changes of state are **physical** and reversible, and no new substance is formed.
 
 ## Self-check quiz
 
@@ -152,7 +175,7 @@ channel: Freesciencelessons
 ## Self-check answers
 
 1. Particles are close together in a regular arrangement (1 mark). They vibrate about fixed positions (1 mark) and are held by strong forces of attraction.
-2. Particles are far apart and arranged randomly (1 mark). They move quickly in random directions in all directions (1 mark); the forces between them are very weak.
+2. Particles are far apart and arranged randomly (1 mark). They move quickly in random directions (1 mark); the forces between them are very weak.
 3. Boiling (or evaporating). (1 mark)
 4. Liquid. 20 °C is above the melting point of −7 °C but below the boiling point of 59 °C, so it has melted but not boiled. (2 marks: 1 for liquid, 1 for the comparison)
 5. Energy transferred to the solid is used to overcome the forces of attraction between the particles (1 mark), not to increase their kinetic energy (1 mark). So the temperature stays constant until all the solid has melted.

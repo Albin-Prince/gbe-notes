@@ -2,13 +2,27 @@
 
 ## What you need to know
 
-Metals have a **giant metallic structure**. Their atoms are arranged in regular layers, and the outer electrons of each metal atom are **delocalised**: they do not belong to any one atom but form a "sea" of electrons around a lattice of positive metal ions.
+### Start from zero: atoms, ions and electrons
 
-The **metallic bond** is the electrostatic attraction between the positive metal ions and the delocalised electrons. This structure explains all the typical properties of metals and why alloys behave differently from pure metals.
+Everything is made of tiny particles called **atoms**. Each atom has a tiny, positive centre called the **nucleus** and **electrons** around it. Electrons are tiny particles with a negative charge. The electrons farthest from the nucleus are called the **outer electrons**, and these are the ones that take part in bonding.
+
+An **ion** is an atom (or group of atoms) that has gained or lost electrons, so it carries a positive or negative charge.
+
+Metals have a **giant metallic structure**. Their atoms are arranged in regular layers, and the outer electrons of each metal atom break free from their own atom. These electrons are called **delocalised electrons**, because they are not fixed to one atom. They form a kind of "sea" of negative charge around a regular grid of positive metal ions.
+
+The **metallic bond** is the electrostatic attraction (the pull between opposite charges) between the positive metal ions and the delocalised electrons. This structure explains all the typical properties of metals and why alloys behave differently from pure metals.
+
+### Analogy: marbles in a tray of oil
+
+Picture a tray filled with rows of marbles, packed neatly. Now imagine the marbles are held in place by a sticky liquid that fills the gaps and sticks to all of them. The marbles are the positive metal ions; the sticky liquid is the sea of delocalised electrons; the grip between them is the metallic bond.
+
+If you push the top row gently, the marbles slide over each other. The sticky liquid is still there and still grips them in their new positions. That is why a metal can be bent into a new shape without breaking.
 
 This sub-point is in both GCSE Chemistry 8462 and Combined Science: Trilogy 8464 (chemistry 5.2.2.7).
 
 ### Properties of pure metals
+
+A **pure metal** is made of only one type of atom, so all the ions in its lattice are the same size.
 
 | Property | Explanation in terms of structure |
 | --- | --- |
@@ -18,13 +32,15 @@ This sub-point is in both GCSE Chemistry 8462 and Combined Science: Trilogy 8464
 | **Malleable and ductile** | The layers of positive ions can slide over each other when a force is applied, so the metal can be bent or hammered into shape without breaking. |
 | **Insoluble in water** | The strong metallic lattice does not break apart in water. |
 
-Malleable means it can be hammered or pressed into shape. Ductile means it can be drawn into a wire. Both are possible because the layers of ions slide while the delocalised electrons continue to hold the metal together in its new shape.
+**Malleable** means it can be hammered or pressed into shape. **Ductile** means it can be drawn into a wire. Both are possible because the layers of ions slide while the delocalised electrons continue to hold the metal together in its new shape.
 
 ### What an alloy is
 
 An **alloy** is a mixture of a metal with one or more other elements (another metal or a non-metal such as carbon). The different atoms are mixed through the metal lattice.
 
 **Why alloys are harder than pure metals:** pure metals have layers of atoms that are all the **same size**, so the layers slide easily over each other. In an alloy, the atoms of the different elements have **different sizes**. These differently sized atoms **disrupt the regular layers**, so the layers cannot slide over each other as easily. This makes the alloy **harder** and stronger than the pure metal.
+
+Think of a drawer full of identical marbles: they roll over each other easily. Now mix in some marbles that are twice as big. The big ones jam the rows and the marbles do not slide nearly as well. That is what a different-sized atom does in an alloy.
 
 | Alloy | Elements it contains | Common use |
 | --- | --- | --- |
@@ -50,6 +66,7 @@ An alloy is a **mixture**, not a compound: the different elements are not joined
 
 | Term | Meaning |
 | --- | --- |
+| Ion | An atom that has gained or lost electrons and so carries a charge |
 | Metallic bond | The electrostatic attraction between positive metal ions and delocalised electrons |
 | Delocalised electron | An outer electron that is free to move through the metal lattice |
 | Malleable | Can be hammered or bent into shape without breaking |
@@ -98,7 +115,7 @@ AQA asks short-answer questions (1 to 3 marks) and 4-mark explanation questions 
 Mark-scheme wording that earns marks:
 
 - "Layers of **ions** can slide over each other" (allow: layers of atoms slide) — for malleability.
-- "**Delocalised electrons** can move and carry charge" — for electrical conductivity. Do not accept "free electrons carry electricity" unless "move" or "carry charge" is implied in a 2-mark answer; always write "delocalised".
+- "**Delocalised electrons** can move and carry charge" — for electrical conductivity. Always write "delocalised".
 - "The layers are **disrupted** by atoms of a **different size**" — for why alloys are harder.
 - "The layers **cannot slide** over each other" — for the hardness mark.
 - For an alloy: "a **mixture** of a metal with other elements" — do not call it a compound.
@@ -107,14 +124,22 @@ If a question says "use the particle model" or shows a diagram, describe the row
 
 ## Common examiner mistakes
 
-- **Saying the layers of atoms slide in an alloy.** The different-sized atoms disrupt the layers so they cannot slide easily; that is why alloys are hard.
-- **Calling an alloy a compound.** An alloy is a mixture of elements, not a compound.
-- **Writing "free electrons" without saying they carry charge.** Say delocalised electrons move through the metal and carry charge or energy.
-- **Saying a pure metal is an alloy.** Brass, bronze and steel are alloys; copper, iron and zinc are pure metals.
-- **Claiming alloys do not conduct electricity at all.** Alloys still contain delocalised electrons and conduct, though usually less well than the pure metal.
-- **Explaining malleability by saying "the bonds break".** The bonds do not break; the layers slide and the delocalised electrons keep the structure together.
-- **Mixing up brass and bronze.** Brass is copper and zinc; bronze is copper and tin.
-- **Forgetting the unit in a composition calculation.** Give the mass in grams ($\text{g}$) or as a percentage ($\%$).
+- Mistake: "The layers of atoms slide easily in an alloy."
+  Correct version: The different-sized atoms disrupt the layers, so they cannot slide easily. That is why alloys are hard.
+- Mistake: Calling an alloy a compound.
+  Correct version: An alloy is a mixture of elements, not a compound.
+- Mistake: Writing "free electrons" and stopping there.
+  Correct version: Delocalised electrons move through the metal and carry charge or energy.
+- Mistake: "Brass is a pure metal."
+  Correct version: Brass, bronze and steel are alloys. Copper, iron and zinc are pure metals.
+- Mistake: "Alloys do not conduct electricity at all."
+  Correct version: Alloys still contain delocalised electrons and conduct, though usually less well than the pure metal.
+- Mistake: Explaining malleability by saying "the bonds break".
+  Correct version: The bonds do not break. The layers slide and the delocalised electrons keep the structure together.
+- Mistake: Mixing up brass and bronze.
+  Correct version: Brass is copper and zinc. Bronze is copper and tin.
+- Mistake: Giving a mass in a composition calculation without a unit.
+  Correct version: Give the mass in grams ($\text{g}$) or as a percentage ($\%$).
 
 ## Self-check quiz
 

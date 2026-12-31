@@ -2,6 +2,14 @@
 
 ## What you need to know
 
+### Start here: why non-metal atoms share
+
+An **atom** has a nucleus in the middle and **electrons** in shells around it. The **outer shell** is the last shell. Atoms are most stable when this outer shell is **full**.
+
+Metals get a full outer shell by losing electrons. **Non-metal atoms** do something different: they **share** electrons with each other. When two non-metal atoms share a pair of electrons, the shared pair counts towards the outer shell of **both** atoms. Each atom ends up with a full outer shell.
+
+Think of two people who each need one more piece to finish a jigsaw. Instead of giving the piece away, they hold it together, and both count it as part of their own picture. That is covalent bonding.
+
 **Covalent bonding** happens between **non-metal atoms**. The atoms **share pairs of electrons** so that each atom has a **full outer shell**. Each shared pair of electrons is one covalent bond.
 
 The bond is the strong electrostatic attraction between the shared electrons and the nuclei of the two atoms. Covalent bonds are strong, which is why molecules such as water and methane are stable.
@@ -32,7 +40,7 @@ Dot-and-cross diagrams show the outer-shell electrons of each atom. Electrons fr
 3. Put a shared pair of electrons (one dot and one cross) in each overlap.
 4. Add lone pairs where needed, then check that each atom has a full outer shell.
 
-For example, in $\text{H}_2\text{O}$ the oxygen atom has two lone pairs and shares one pair with each hydrogen atom. In $\text{CO}_2$ the carbon atom shares two pairs with each oxygen atom (two double bonds).
+A **lone pair** is a pair of outer-shell electrons that is not shared. For example, in $\text{H}_2\text{O}$ the oxygen atom has two lone pairs and shares one pair with each hydrogen atom. In $\text{CO}_2$ the carbon atom shares two pairs with each oxygen atom (two double bonds).
 
 Remember the limitations of dot-and-cross diagrams: they show outer-shell electrons only and do not show the three-dimensional shape or the relative sizes of the atoms.
 
@@ -55,6 +63,9 @@ Some non-metal substances, such as diamond, graphite and silicon dioxide, form *
 
 | Term | Meaning |
 | --- | --- |
+| Atom | The smallest particle of an element; it has a nucleus with electrons in shells around it |
+| Outer shell | The last shell of electrons; atoms are most stable when it is full |
+| Non-metal | An element that tends to gain or share electrons, found on the right of the periodic table (and hydrogen) |
 | Covalent bond | A shared pair of electrons between two non-metal atoms, held by strong electrostatic attraction to the nuclei |
 | Shared pair | Two electrons, one from each atom, that form a single covalent bond |
 | Lone pair | A pair of outer-shell electrons that is not involved in bonding |
@@ -64,15 +75,14 @@ Some non-metal substances, such as diamond, graphite and silicon dioxide, form *
 | Intermolecular force | The weak force of attraction between separate molecules |
 | Dot-and-cross diagram | A diagram showing outer-shell electrons as dots and crosses to show sharing or transfer |
 | Giant covalent structure | A lattice of many atoms joined by strong covalent bonds, such as diamond or silicon dioxide |
-| Non-metal | An element that tends to gain or share electrons, found on the right of the periodic table (and hydrogen) |
 
 ## Worked examples
 
 **Worked example 1. Draw the bonding in methane, $\text{CH}_4$.**
 
-1. Carbon is in Group 4, so it has 4 outer-shell electrons. Each hydrogen has 1 outer-shell electron.
+1. Carbon is in Group 4, so it has 4 outer-shell electrons. Each hydrogen has 1 outer-shell electron (1 mark).
 2. Carbon needs 4 more electrons to fill its outer shell; each hydrogen needs 1 more.
-3. Carbon shares one pair of electrons with each of the four hydrogen atoms: four single covalent bonds.
+3. Carbon shares one pair of electrons with each of the four hydrogen atoms: four single covalent bonds (1 mark).
 4. Each hydrogen now has 2 electrons in its outer shell, and carbon has 8 electrons in its outer shell. There are no lone pairs on carbon.
 
 **Worked example 2. Explain why chlorine is a gas at room temperature.** (2 marks)
@@ -82,9 +92,9 @@ Some non-metal substances, such as diamond, graphite and silicon dioxide, form *
 
 **Worked example 3. Compare the bonds in water.** Explain why water boils at 100 °C but the covalent bonds in water do not break when it boils.
 
-1. Water molecules contain strong covalent $\text{O}-\text{H}$ bonds.
-2. Between separate water molecules there are weak intermolecular forces.
-3. When water boils, energy is used to overcome the weak intermolecular forces, so the molecules separate and become a gas.
+1. Water molecules contain strong covalent $\text{O}-\text{H}$ bonds (1 mark).
+2. Between separate water molecules there are weak intermolecular forces (1 mark).
+3. When water boils, energy is used to overcome the weak intermolecular forces, so the molecules separate and become a gas (1 mark).
 4. The covalent bonds are much stronger, so they stay intact during boiling.
 
 **Worked example 4 (exam style, 2 marks).** Explain why carbon dioxide does not conduct electricity.
@@ -114,14 +124,22 @@ Covalent bonding questions usually ask you to draw a dot-and-cross diagram, name
 
 ## Common examiner mistakes
 
-- **Saying covalent bonds are broken when a molecular substance melts or boils.** Only the weak intermolecular forces are overcome; the covalent bonds stay intact.
-- **Saying "weak covalent bonds between molecules".** Intermolecular forces are weak; covalent bonds are strong.
-- **Forgetting lone pairs in dot-and-cross diagrams.** Atoms such as O, N, F and Cl keep lone pairs in their outer shells; omit them and the outer shell is not full.
-- **Showing inner-shell electrons.** Only outer-shell electrons are drawn.
-- **Not showing which electrons came from which atom.** Use a dot and a cross in each shared pair so the sharing is clear.
-- **Saying small molecules conduct because they have electrons.** They have no free ions or delocalised electrons, so they do not conduct.
-- **Confusing molecules with giant covalent structures.** Diamond and silicon dioxide are giant covalent lattices, not small molecules, so they have very high melting points.
-- **Saying carbon forms four bonds because carbon is in Group 4 without linking it to sharing electrons.** Carbon has 4 outer electrons and needs 4 more to fill its shell, so it forms 4 shared pairs.
+- **Mistake:** Covalent bonds are broken when a molecular substance melts or boils.
+  **Correct version:** Only the weak intermolecular forces are overcome. The covalent bonds stay intact.
+- **Mistake:** Writing "weak covalent bonds between molecules".
+  **Correct version:** Intermolecular forces are weak; covalent bonds are strong.
+- **Mistake:** Leaving lone pairs out of dot-and-cross diagrams.
+  **Correct version:** Atoms such as O, N, F and Cl keep lone pairs in their outer shells. Without them the outer shell is not full.
+- **Mistake:** Showing inner-shell electrons.
+  **Correct version:** Draw only the outer-shell electrons.
+- **Mistake:** Not showing which electrons came from which atom.
+  **Correct version:** Use a dot and a cross in each shared pair so the sharing is clear.
+- **Mistake:** Saying small molecules conduct because they have electrons.
+  **Correct version:** They have no free ions or delocalised electrons, so they do not conduct.
+- **Mistake:** Confusing molecules with giant covalent structures.
+  **Correct version:** Diamond and silicon dioxide are giant covalent lattices, not small molecules, so they have very high melting points.
+- **Mistake:** Saying carbon forms four bonds just because it is in Group 4.
+  **Correct version:** Carbon has 4 outer electrons and needs 4 more to fill its shell, so it forms 4 shared pairs.
 
 ## Self-check quiz
 
@@ -141,9 +159,9 @@ channel: Cognito
 ```
 
 ```youtube
-id: yIGdYcIw40A
-title: GCSE Chemistry - Covalent Bonding
-channel: Matt Green
+id: m5u4STdFlOE
+title: GCSE Chemistry Revision "Covalent Bonding 1: Bonding in Hydrogen, Chlorine and Hydrogen chloride"
+channel: Freesciencelessons
 ```
 
 ## Self-check answers

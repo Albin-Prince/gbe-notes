@@ -2,13 +2,27 @@
 
 ## What you need to know
 
-A **polymer** is a very large molecule made when many small, repeating units called **monomers** join together. The monomers are joined by **covalent bonds**. You need to be able to recognise the bonding and structure of a polymer from a diagram and explain its properties.
+### Start from zero: what a polymer is
+
+Atoms are the tiny particles that make up everything. A **covalent bond** is the strong hold formed when two non-metal atoms share a pair of electrons. A small group of atoms joined by covalent bonds is a **molecule**.
+
+Some molecules contain a **double bond**: two shared pairs of electrons between the same two atoms. A simple example is ethene, $\text{C}_2\text{H}_4$, which has a double bond between its two carbon atoms.
+
+When many ethene molecules are heated with a catalyst, the double bond in each molecule opens up. Each carbon atom then forms a new covalent bond to a carbon atom in the next molecule. This repeats thousands of times and builds one very long molecule.
+
+A **polymer** is a very large molecule made when many small, repeating units called **monomers** join together. In the reaction the monomers join by covalent bonds and the polymer is the only product; nothing else is given off.
+
+### Analogy: a necklace of beads
+
+Think of a polymer as a very long necklace. Each bead is a **monomer**. Once the beads are threaded and tied together, the necklace is the **polymer**. The thread through the beads is like the covalent bonds along the chain. Two separate necklaces lying side by side are not tied together; they just rest against each other. That light contact is like the **intermolecular forces** between polymer chains.
+
+Short necklaces (small molecules such as ethene) barely touch, so they fall apart easily. Long necklaces have many points of contact along their whole length, so they grip each other much more strongly. This is the key to why polymers are solids.
 
 ### Structure of a polymer
 
-- A polymer molecule is a long chain of carbon atoms with other atoms (usually hydrogen, or other groups such as chlorine) attached.
+- A polymer molecule is a long chain of carbon atoms with other atoms (usually hydrogen, or groups such as chlorine) attached.
 - The atoms **within** each polymer chain are joined by **strong covalent bonds**.
-- The forces **between** separate polymer chains are **intermolecular forces**. These are much weaker than the covalent bonds, but they are **relatively strong** compared with the intermolecular forces between small molecules. That is why polymers are usually **solids at room temperature**.
+- The forces **between** separate polymer chains are **intermolecular forces**. These are much weaker than covalent bonds, but they are **relatively strong** compared with the forces between small molecules. That is why polymers are usually **solids at room temperature**.
 - The polymer is drawn as a **repeating unit** inside brackets with an $n$ after the bracket. The $n$ shows that the unit repeats many times. The bonds that cross the brackets show where the chain continues in both directions.
 
 ### Poly(ethene) as the key example
@@ -27,13 +41,13 @@ The repeating unit of poly(ethene) is $-\text{CH}_2-\text{CH}_2-$, and its monom
 
 To melt or boil a polymer, you need to overcome the **intermolecular forces between the polymer chains**. Because the chains are very long, there are many points of contact between them, so the total intermolecular forces are **relatively strong**. A large amount of energy is needed to separate the chains, so polymers have relatively high melting points and are **solids at room temperature**.
 
-Compare this with a small molecule such as ethene: ethene molecules are short, so the intermolecular forces between them are weak and ethene is a gas at room temperature.
+Compare this with ethene itself: ethene molecules are short, so the intermolecular forces between them are weak and ethene is a gas at room temperature.
 
 ### How the properties of polymers depend on their structure
 
 - **Longer chains** give stronger intermolecular forces and a higher melting point, because there is more contact between neighbouring chains.
 - **Branched chains** cannot pack as closely together, so the intermolecular forces are weaker and the polymer is softer and melts at a lower temperature.
-- **Cross-links** (covalent bonds joining one chain to another) hold the chains together, so the polymer cannot melt and is rigid. This is the difference between **thermosoftening** polymers (no cross-links: they soften and melt when heated) and **thermosetting** polymers (cross-linked: they set hard and cannot be melted). These uses are covered in more detail in 4.7.3 (Separate Chemistry only).
+- **Cross-links** (covalent bonds joining one chain to another) hold the chains together, so the polymer cannot melt and is rigid. This is the difference between **thermosoftening** polymers (no cross-links: they soften and melt when heated) and **thermosetting** polymers (cross-linked: they set hard and cannot be melted). Their uses are covered in more detail in 4.7.3 (Separate Chemistry only).
 
 ### Natural polymers
 
@@ -62,6 +76,7 @@ They are all made of many small units joined by covalent bonds, just like synthe
 | Repeating unit | The part of a polymer molecule that repeats many times, shown in brackets with $n$ |
 | Poly(ethene) | A polymer made from ethene monomers; its repeating unit is $-\text{CH}_2-\text{CH}_2-$ |
 | Poly(propene) | A polymer made from propene monomers; its repeating unit is $-\text{CH}_2-\text{CH}(\text{CH}_3)-$ |
+| Double bond | Two shared pairs of electrons between the same two atoms; it opens when a monomer joins a polymer chain |
 | Covalent bond | A strong bond formed when a pair of electrons is shared between two atoms |
 | Intermolecular force | The force of attraction between separate molecules or between polymer chains |
 | Thermosoftening polymer | A polymer with no cross-links between chains that softens and melts when heated |
@@ -114,14 +129,22 @@ Do **not** accept "polymer molecules are held by weak forces" without saying why
 
 ## Common examiner mistakes
 
-- **Saying the covalent bonds between polymer chains are broken when a polymer melts.** The covalent bonds stay intact; the **intermolecular forces between chains** are overcome.
-- **Forgetting the $n$ and brackets around the repeating unit.** A repeating unit must be shown in brackets with $n$ and bonds crossing the brackets.
-- **Drawing the monomer instead of the repeating unit.** The repeating unit has a single bond where the double bond was, and two open bonds crossing the brackets.
-- **Saying polymers are gases or liquids at room temperature.** Most common addition polymers such as poly(ethene) and poly(propene) are solids at room temperature.
-- **Saying polymer chains are held together by covalent bonds.** Chains are separate molecules held by intermolecular forces; covalent bonds join atoms inside each chain.
-- **Mixing up monomer and polymer.** Ethene is the monomer; poly(ethene) is the polymer, and its name starts with "poly".
-- **Claiming all polymers have the same properties.** Chain length, branching and cross-links change the strength and melting point.
-- **Writing the monomer as $-\text{CH}_2-\text{CH}_2-$.** The monomer is $\text{CH}_2=\text{CH}_2$ with a double bond.
+- Mistake: "The covalent bonds between polymer chains are broken when a polymer melts."
+  Correct version: The covalent bonds stay intact. The **intermolecular forces between chains** are overcome.
+- Mistake: Writing the repeating unit without brackets or the $n$.
+  Correct version: A repeating unit must be shown in brackets with $n$ and bonds crossing the brackets.
+- Mistake: Drawing the monomer instead of the repeating unit.
+  Correct version: The repeating unit has a single bond where the double bond was, and two open bonds crossing the brackets.
+- Mistake: "Polymers are gases or liquids at room temperature."
+  Correct version: Most common addition polymers such as poly(ethene) and poly(propene) are solids at room temperature.
+- Mistake: "Polymer chains are held together by covalent bonds."
+  Correct version: Chains are separate molecules held by intermolecular forces. Covalent bonds join the atoms inside each chain.
+- Mistake: Mixing up monomer and polymer.
+  Correct version: Ethene is the monomer; poly(ethene) is the polymer, and its name starts with "poly".
+- Mistake: "All polymers have the same properties."
+  Correct version: Chain length, branching and cross-links change the strength and melting point.
+- Mistake: Writing the monomer as $-\text{CH}_2-\text{CH}_2-$.
+  Correct version: The monomer is $\text{CH}_2=\text{CH}_2$ with a double bond.
 
 ## Self-check quiz
 

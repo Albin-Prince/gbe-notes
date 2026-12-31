@@ -2,55 +2,67 @@
 
 ## What you need to know
 
-Metals are **good conductors of electricity** and **good conductors of heat**. Both properties come from the same feature of the metallic structure: the **delocalised electrons**.
+Every metal you have ever held — a copper wire, a steel spoon, a silver coin — is made of tiny particles called **atoms**. In a metal, the atoms are not separate. They pack together in fixed layers and share their outer electrons. Those shared electrons are the reason metals carry electricity and heat so well.
 
 This sub-point is in both GCSE Chemistry 8462 and Combined Science: Trilogy 8464 (chemistry 5.2.2.8).
 
-### The metallic structure
+### Start from zero: what a metal looks like inside
 
-In a solid metal:
+First, remember what an atom is: the smallest particle of an element. It has a tiny centre called the **nucleus** (made of protons and neutrons) and **electrons** moving around it in shells. The outer-shell electrons are the ones that matter here.
 
-- the metal atoms lose their outer electrons and become **positive ions**;
-- the positive ions are packed in regular layers (a giant lattice);
-- the outer electrons form a "sea" of **delocalised electrons** that are free to move throughout the structure;
-- the electrostatic attraction between the positive ions and the delocalised electrons is the **metallic bond**.
+Now picture a solid metal, such as copper:
 
-The delocalised electrons are not attached to any one ion. They can move through the whole lattice, which is what makes metals conduct.
+1. Each metal atom **loses its outer electrons**. It is left with more protons than electrons, so it becomes a **positive ion**.
+2. These positive ions pack tightly together in regular rows. This regular, repeating arrangement is called a **lattice**.
+3. The outer electrons that were lost are no longer tied to any one ion. They form a "sea" of **delocalised electrons** that flows through the whole lattice.
+4. The attraction between the positive ions and these negative delocalised electrons holds the metal together. This attraction is the **metallic bond**.
+
+**Analogy.** Imagine a stadium of seats fixed in the ground. The seats are the positive ions: they cannot move. The crowd of people wandering freely up and down the aisles are the delocalised electrons. The stadium stays in one piece because the seats and the crowd are in the same place, but the crowd can go anywhere. In a metal, the "crowd" is the electrons, and they can move through the whole lattice.
+
+The key word is **delocalised**: it means "not belonging to one place". A delocalised electron is free to move away from its atom and through the metal.
 
 ### Why metals conduct electricity
 
+A **current** is simply a flow of electric charge. In a metal, the charge carriers are the delocalised electrons.
+
 When a voltage is applied across a metal wire:
 
-1. The **delocalised electrons** experience a force.
-2. The electrons **move through the metal** (towards the positive terminal).
-3. Moving electrons **carry charge** from one place to another, so a **current** flows.
+1. The delocalised electrons are pushed by the voltage.
+2. They **move through the metal** towards the positive terminal.
+3. As they move, they **carry charge** from one end to the other.
+4. A **current** flows.
 
-A metal conducts electricity in the **solid** state and also when **molten**. The ions stay in their lattice positions in a solid metal, but the delocalised electrons are free to move, so the metal does not need to be melted before it conducts.
+A metal does not need to be melted to conduct. The positive ions are fixed in place, but the delocalised electrons are already free to move in the **solid** state. Metals also conduct when **molten**, because the delocalised electrons are still free to move.
 
 ### Why metals conduct heat
+
+**Kinetic energy** is the energy of movement: the faster a particle moves, the more kinetic energy it has.
 
 When one end of a metal rod is heated:
 
 1. The particles at the hot end gain **kinetic energy**.
-2. The **delocalised electrons** gain energy and move faster through the metal.
-3. They collide with the ions and pass the energy on quickly along the metal, so the other end becomes hot quickly.
+2. The delocalised electrons there gain energy and move faster.
+3. They travel quickly through the lattice and **collide with the ions** further along the rod, passing energy on.
+4. This happens very fast, so the other end of the rod becomes hot quickly.
 
-Metals conduct heat much better than non-metals such as plastics or wood because their delocalised electrons can carry energy rapidly through the lattice.
+Metals conduct heat much better than non-metals such as plastic or wood, because their delocalised electrons carry energy rapidly through the lattice.
 
 ### Why other substances conduct or do not conduct
+
+Conduction needs **charged particles that are free to move**.
 
 | Substance | Conducts electricity? | Reason |
 | --- | --- | --- |
 | Solid metal, for example copper | Yes | Delocalised electrons are free to move and carry charge |
 | Molten metal, for example molten sodium | Yes | Delocalised electrons are free to move |
-| Graphite | Yes | Each carbon atom has one delocalised electron that can move along the layers |
-| Ionic compound, solid | No | Ions are held in a fixed lattice and cannot move |
+| Graphite (a non-metal form of carbon) | Yes | Each carbon atom has one delocalised electron that can move along the layers |
+| Ionic compound, solid, for example sodium chloride | No | Ions are held in a fixed lattice and cannot move |
 | Ionic compound, molten or dissolved (aqueous) | Yes | Ions are free to move and carry charge |
 | Simple molecular substance, for example water | No | No free ions and no delocalised electrons |
 
 ### Alloys and conductivity
 
-An alloy still contains delocalised electrons, so it still conducts electricity. However, the atoms of different elements have different sizes and disrupt the regular layers, so electrons are scattered more and the alloy is usually a **less good conductor** than the pure metal.
+An **alloy** is a mixture of a metal with one or more other elements, such as brass (copper and zinc). An alloy still has delocalised electrons, so it still conducts electricity. But the atoms of the different elements have different sizes, so they do not fit neatly into the regular layers. The layers are distorted, so the electrons are scattered more as they move, and the alloy usually conducts **less well** than the pure metal.
 
 ## Key terms
 
@@ -58,12 +70,14 @@ An alloy still contains delocalised electrons, so it still conducts electricity.
 | --- | --- |
 | Delocalised electron | An outer electron that is not fixed to one atom and can move through the structure |
 | Metallic bond | The electrostatic attraction between positive metal ions and delocalised electrons |
-| Conductor | A material that allows charge or heat to pass through it easily |
-| Electric current | The flow of electric charge; in a metal it is a flow of delocalised electrons |
+| Conductor | A material that lets charge or heat pass through it easily |
+| Electric current | A flow of electric charge; in a metal it is a flow of delocalised electrons |
 | Charge | A property of electrons (negative) and ions; moving charge makes a current |
 | Kinetic energy | The energy of movement; particles with more kinetic energy move faster |
 | Lattice | A regular, repeating arrangement of ions or atoms |
-| Alloy | A mixture of a metal with other elements; still contains delocalised electrons |
+| Alloy | A mixture of a metal with other elements; it still contains delocalised electrons |
+| Ion | A charged particle made when an atom gains or loses electrons |
+| Insulator | A material that does not let charge or heat pass through easily, for example plastic |
 
 ## Worked examples
 
@@ -71,11 +85,12 @@ An alloy still contains delocalised electrons, so it still conducts electricity.
 
 - Copper has a lattice of positive copper ions surrounded by delocalised electrons (1 mark).
 - The delocalised electrons are free to move through the metal (1 mark).
-- When the wire is connected to a voltage, the electrons move and carry charge through the wire, so a current flows (1 mark).
+- When a voltage is applied, the electrons move and carry charge through the wire, so a current flows (1 mark).
 
 **Worked example 2 (2 marks).** Explain why a metal spoon becomes hot when it is left in a hot drink.
 
-- The delocalised electrons gain kinetic energy from the hot end (1 mark) and move quickly through the metal, passing energy on to other particles by collisions (1 mark).
+- The delocalised electrons at the hot end gain kinetic energy and move faster (1 mark).
+- They travel quickly through the metal and pass energy on to other particles by colliding with them (1 mark).
 
 **Worked example 3 (2 marks).** Solid sodium chloride does not conduct electricity, but molten sodium chloride does. Explain why.
 
@@ -84,8 +99,8 @@ An alloy still contains delocalised electrons, so it still conducts electricity.
 
 **Worked example 4 (2 marks).** A metal cooking pan has a plastic handle. Explain why the pan is made of metal and the handle is made of plastic.
 
-- Metal is a good conductor of heat because it has delocalised electrons, so heat passes quickly to the food (1 mark).
-- Plastic is a poor conductor (an insulator) with no delocalised electrons, so it protects the hand from the heat (1 mark).
+- Metal is a good conductor of heat because it has delocalised electrons that carry energy quickly, so heat passes to the food fast (1 mark).
+- Plastic is an insulator with no delocalised electrons, so it conducts heat slowly and protects the hand (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -93,14 +108,14 @@ AQA tests this sub-point with 1 to 3 mark short-answer questions and sometimes a
 
 - **1 mark:** Name the particle that carries charge in a metal. Answer: "Delocalised electrons."
 - **2 marks:** Give a property and its reason. Example: "Explain why metals conduct heat." Answer: "Delocalised electrons gain kinetic energy and move faster through the metal (1 mark); they pass the energy on by colliding with ions (1 mark)."
-- **3 marks:** Give the full sequence: delocalised electrons → free to move → carry charge/energy.
-- **4 marks:** Compare conduction in a metal and in an ionic compound, naming the charge carriers in each.
+- **3 marks:** Give the full sequence: delocalised electrons → free to move → carry charge or energy.
+- **4 marks:** Compare conduction in a metal and in an ionic compound, naming the charge carrier in each.
 
 Mark-scheme wording that earns marks:
 
-- "**Delocalised electrons** are free to move" / "can move through the structure".
-- "They **carry charge**" for electricity, or "carry **energy**" for heat.
-- For ionic compounds: "**ions** are free to move when molten or aqueous" and "ions are **fixed** in a solid lattice".
+- "**Delocalised electrons** are free to move" or "can move through the structure".
+- They **carry charge** (for electricity) or carry **energy** (for heat).
+- For ionic compounds: "**ions** are free to move when molten or aqueous", and "ions are **fixed** in a solid lattice".
 - Do not accept "electrons carry electricity" as a full explanation without "move" and "delocalised" in an explain question.
 - For comparing with graphite: graphite also conducts because of delocalised electrons, but in graphite they move along the layers, not around positive metal ions.
 
@@ -108,14 +123,29 @@ Be precise about the charge carrier: **electrons** in metals and graphite, **ion
 
 ## Common examiner mistakes
 
-- **Saying "free electrons" instead of "delocalised electrons".** AQA mark schemes expect "delocalised electrons are free to move".
-- **Saying the ions move in a solid metal.** In a solid metal the positive ions are fixed in the lattice; the delocalised electrons move.
-- **Claiming electrons carry heat as "heat particles".** They gain kinetic energy and transfer it through the metal.
-- **Saying graphite conducts because of ions.** Graphite conducts because of delocalised electrons.
-- **Saying ionic compounds conduct when solid.** They only conduct when molten or dissolved, when the ions are free to move.
-- **Writing that metals conduct only when melted.** Metals conduct in both the solid and molten states.
-- **Forgetting to link the property to the structure.** A statement such as "metals are good conductors" earns no mark in an explain question without the delocalised-electron reason.
-- **Saying alloys do not conduct at all.** Alloys still have delocalised electrons and conduct, though usually less well than pure metals.
+**Mistake:** Saying "free electrons" instead of "delocalised electrons".
+**Correct version:** Write "delocalised electrons are free to move". AQA mark schemes expect the word "delocalised".
+
+**Mistake:** Saying the ions move in a solid metal.
+**Correct version:** In a solid metal the positive ions are fixed in the lattice; the delocalised electrons are the particles that move.
+
+**Mistake:** Claiming electrons carry heat as "heat particles".
+**Correct version:** The delocalised electrons gain kinetic energy and transfer it through the metal by colliding with ions.
+
+**Mistake:** Saying graphite conducts because of ions.
+**Correct version:** Graphite conducts because of delocalised electrons, one from each carbon atom.
+
+**Mistake:** Saying ionic compounds conduct when solid.
+**Correct version:** Ionic compounds only conduct when molten or dissolved, when the ions are free to move.
+
+**Mistake:** Writing that metals conduct only when melted.
+**Correct version:** Metals conduct in both the solid and the molten states, because the delocalised electrons are free to move in both.
+
+**Mistake:** Writing "metals are good conductors" with no reason in an explain question.
+**Correct version:** Link the property to the structure: "delocalised electrons are free to move and carry charge or energy".
+
+**Mistake:** Saying alloys do not conduct at all.
+**Correct version:** Alloys still have delocalised electrons and conduct, but usually less well than pure metals because the different-sized atoms distort the layers.
 
 ## Self-check quiz
 
@@ -129,15 +159,15 @@ Be precise about the charge carrier: **electrons** in metals and graphite, **ion
 8. Explain why a pure copper wire usually conducts electricity better than a brass wire of the same thickness.
 
 ```youtube
-id: UUO9RWemWPQ
-title: Metals as Conductors: why do metals conduct heat and electricity? | AQA GCSE Chemistry
-channel: Study Slices
+id: tRKkGRBndto
+title: GCSE Chemistry - Metallic Bonding - Properties of Metals | Alloys & Pure Metals (2027/28 exams)
+channel: Cognito
 ```
 
 ```youtube
-id: Y6Kd4CsSl74
-title: Metallic Bonding: why can metals conduct? | AQA GCSE Chemistry
-channel: Study Slices
+id: o56nWrsp-hI
+title: GCSE Chemistry Revision "Metals and Alloys"
+channel: Freesciencelessons
 ```
 
 ## Self-check answers
