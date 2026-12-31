@@ -2,133 +2,193 @@
 
 ## What you need to know
 
-A **system** is an object, or a group of objects, that we choose to study. When a system changes, energy moves from one store to another, or it is transferred to or from the surroundings. Energy is never used up. You can only describe what happens by naming the **energy stores** that change and the **pathways** that move the energy between them.
+### Start here: what is energy?
 
-### The energy stores
+Energy is not a thing you can hold. It is a way of describing what can happen. When something can move, warm up, light up or make a sound, we say it has energy. Energy is measured in **joules** (J). One joule is a small amount of energy: lifting a medium apple by about 1 metre takes roughly 1 joule.
 
-You need to know all eight stores. Learn the store name, what it means and one clear example for each.
+Think of energy like money. You can keep money in different accounts, and you can move it between accounts. You cannot create new money out of nothing. In the same way, energy is kept in **stores**, and it moves between stores along **pathways**.
 
-| Energy store | What it is | Example |
+### Systems
+
+A **system** is one object, or a group of objects, that we choose to study. For example, the system could be a ball, or a ball plus the Earth, or the water in a kettle.
+
+When a system changes, energy moves from one store to another, or it moves to or from the surroundings. The **surroundings** are everything outside the system.
+
+The key rule is **conservation of energy**: energy cannot be created or destroyed. It can only be transferred from one store to another, or from one place to another. This rule is why we always say "energy is transferred" and never "energy is used up".
+
+### The eight energy stores
+
+You must name the store correctly. An easy way to remember them is **KEG CNEM**: **K**inetic, **E**lastic potential, **G**ravitational potential, **C**hemical, **N**uclear, **E**lectrostatic, **M**agnetic, plus **T**hermal.
+
+| Energy store | What it means in plain words | Example |
 | --- | --- | --- |
-| Kinetic | Energy of a moving object, because it has mass and speed | A cyclist riding along a road |
-| Gravitational potential | Energy of an object because of its height above a ground level | A book on a high shelf |
-| Elastic potential | Energy stored in a stretched or squashed elastic object | A stretched bowstring |
+| Kinetic | Energy of anything that is moving | A cyclist riding along a road |
+| Gravitational potential | Energy an object has because it is high up | A book on a high shelf |
+| Elastic potential | Energy stored in something stretched or squashed | A stretched bowstring |
 | Chemical | Energy stored in food, fuels and battery chemicals | Petrol in a car tank |
-| Thermal (internal) | The total kinetic and potential energy of the particles in an object | A cup of hot water |
-| Nuclear | Energy stored in the nucleus of an atom | Fuel rods in a nuclear power station |
-| Electrostatic | Energy between electric charges that are repelled or attracted | Two like charges held close together |
-| Magnetic | Energy between magnetic poles that are repelled or attracted | Two like magnetic poles held close together |
+| Thermal (internal) | Energy of the particles inside an object: their movement and positions | A cup of hot water |
+| Nuclear | Energy stored inside the nucleus of an atom | Fuel rods in a nuclear power station |
+| Electrostatic | Energy between electric charges that push or pull on each other | Two like charges held close together |
+| Magnetic | Energy between magnetic poles that push or pull on each other | Two like magnetic poles held close together |
 
-An easy way to remember the first six is **KEGCN** plus **Electric** and **Magnetic**: **K**inetic, **E**lastic potential, **G**ravitational potential, **C**hemical, **N**uclear, **E**lectrostatic, **M**agnetic — and **T**hermal. The order does not matter, but you must name a store accurately, not an object. Write "the thermal store of the water", not "the heat of the kettle".
+A store is not the same as an object. Say "the thermal store of the water", not "the heat of the water". Say "the chemical store of the food", not "the food energy".
 
-### The transfer pathways
+### The four transfer pathways
 
-Energy moves between stores through four pathways. Do not call a pathway a store.
+A **pathway** is how energy moves from one store to another. There are four:
 
 | Pathway | What it means | Example |
 | --- | --- | --- |
 | Heating | Energy moves because of a temperature difference | A hot radiator warms the air in a room |
-| Work done by forces (mechanical) | A force moves an object through a distance | Friction between a bicycle brake and wheel |
+| Work done by forces (mechanical) | A force moves an object through a distance | A bicycle brake rubbing on the wheel |
 | Work done when a current flows (electrical) | A current transfers energy to a component | A kettle heating water |
-| Radiation | Energy travels as electromagnetic waves or sound waves | Light from a lamp, sound from a speaker |
+| Radiation | Energy travels as electromagnetic waves or sound waves | Light from a lamp; sound from a speaker |
 
-### Describing energy changes in common situations
+Do not mix up a store and a pathway. "Heating" is a pathway. "Thermal" is a store. "Electrical" is not a store at all: it describes work done when a current flows.
 
-The specification names five situations. For each one, be ready to say which store decreases, which store increases, and through which pathway.
+### The five situations you must know
 
-1. **An object projected upwards** (for example a ball thrown up). Elastic potential or chemical energy store (the arm or spring) transfers energy to the kinetic store of the ball. As the ball rises, work is done against gravity, so the ball loses kinetic energy and gains gravitational potential energy. At the highest point it is briefly not moving, so all the energy it had at the bottom is now in its gravitational potential store (ignoring air resistance).
-2. **A moving object hitting an obstacle.** The kinetic store of the moving object falls. Energy is transferred to the thermal store of the object and the obstacle, and to the surroundings by heating and sound radiation. The object may stop or bounce back.
-3. **An object accelerated by a constant force.** Energy is transferred from the chemical store of the fuel (or electrical work done by a motor) to the kinetic store of the object, and a smaller amount to the thermal store of the surroundings because of friction and air resistance.
-4. **A vehicle slowing down.** The kinetic store of the vehicle falls. Friction at the brakes does work, transferring energy to the thermal store of the brakes, the wheels and the surrounding air. Some energy is transferred by sound radiation.
-5. **Bringing water to a boil in an electric kettle.** The current does work on the heating element. Energy moves to the thermal store of the water and the thermal store of the kettle and surroundings. The water's temperature rises to 100 °C and then its thermal store keeps rising during boiling, without a further rise in temperature.
+AQA names five situations. For each one, say which store goes down, which store goes up, and which pathway moves the energy.
 
-The last point is developed in note 4.3.2.3. Here the focus is on naming stores and pathways, not on doing the calculations again.
+**1. An object projected upwards (a ball thrown up).**
+1. The arm or a spring does work on the ball, so energy moves from a chemical or elastic potential store to the kinetic store of the ball.
+2. As the ball rises, the force of gravity does work against the motion. The kinetic store of the ball goes down and its gravitational potential store goes up.
+3. At the highest point the ball is not moving for an instant. Its kinetic store is zero and its gravitational potential store is as large as it gets (if we ignore air resistance).
+
+**2. A moving object hitting an obstacle.**
+1. The moving object has energy in its kinetic store.
+2. When it hits the obstacle, it slows or stops, so its kinetic store goes down.
+3. Forces do work during the impact. Energy moves to the thermal store of the object and the obstacle, and to the surroundings by heating and sound radiation. Some energy may go into deforming (squashing) the object.
+
+**3. An object accelerated by a constant force.**
+1. A constant force pushes or pulls the object, so the force does work on it.
+2. Energy moves from the chemical store of the fuel (or from electrical work done by a motor) to the kinetic store of the object.
+3. Some energy is transferred to the thermal store of the surroundings because of friction and air resistance.
+
+**4. A vehicle slowing down.**
+1. The kinetic store of the vehicle goes down.
+2. Friction at the brakes does work, so energy moves to the thermal store of the brakes, the wheels and the road.
+3. Energy also moves to the thermal store of the surrounding air, and a little by sound radiation.
+
+**5. Water boiling in an electric kettle.**
+1. A current flows through the heating element, so work is done when a current flows. Energy moves from the electrical supply to the thermal store of the element.
+2. Energy moves by heating to the thermal store of the water and the thermal store of the kettle.
+3. The water's temperature rises to 100 °C. During boiling the temperature stays at 100 °C, but the thermal store of the water still goes up as liquid turns to steam.
 
 ### Calculating energy changes
 
-AQA asks you to calculate the change in energy when a system changes by heating, by work done by forces, and by work done when a current flows.
+AQA asks you to calculate the energy change when a system changes in three ways.
 
-- **Heating:** energy transferred to a thermal store is found from $\Delta E = m c \Delta\theta$ (specific heat capacity, covered in note 4.1.1.3).
-- **Work done by forces:** $W = F s$, where $F$ is the force in newtons and $s$ is the distance in metres along the line of the force. One joule of work done transfers one joule of energy.
-- **Work done when a current flows:** energy is transferred at a rate given by power $P = E / t$, so $E = P t$. The power of an electrical device is $P = V I$ (covered in 4.2.4.1).
+**By heating.** Use the specific heat capacity equation:
 
-AQA also asks you to show, on a common scale, how the overall energy in a system is redistributed. A **bar chart of energy stores** or a **Sankey diagram** does this. The total bar length stays the same before and after the change. The useful output and the wasted output are drawn together, so the total never shrinks.
+$$\Delta E = m c \Delta\theta$$
 
-> **Remember:** in a closed system the total energy before a change equals the total energy after the change. In an open system, energy can spread into the surroundings, but it is still stored somewhere; it has not disappeared.
+Here $\Delta E$ is the energy transferred to the thermal store in joules (J), $m$ is the mass in kilograms (kg), $c$ is the specific heat capacity in joules per kilogram per degree Celsius (J/kg °C) and $\Delta\theta$ is the temperature change in degrees Celsius (°C). This equation is given on the Physics equation sheet, so you must select it and use it. It is explained fully in note 4.1.1.3.
+
+**By work done by forces.** Use:
+
+$$W = F s$$
+
+Here $W$ is the work done in joules (J), $F$ is the force in newtons (N) and $s$ is the distance the object moves in metres (m), along the direction of the force. You must **recall** this equation. Doing 1 J of work transfers 1 J of energy.
+
+**By work done when a current flows.** Energy is transferred at a rate called power:
+
+$$P = \frac{E}{t} \qquad \text{so} \qquad E = P t$$
+
+Here $P$ is the power in watts (W), $E$ is the energy transferred in joules (J) and $t$ is the time in seconds (s). You must recall $P = E/t$; $E = Pt$ is on the equation sheet. The power of an electrical device is also $P = V I$ (see 4.2.4.1).
+
+For every calculation:
+1. Write the equation.
+2. Rearrange it if you need the answer to be the subject.
+3. Put in the numbers with their units.
+4. Work out the answer.
+5. Write the unit.
+
+### Showing how energy is shared out
+
+A **bar chart of energy stores** or a **Sankey diagram** shows how the total energy is shared before and after a change. In a bar chart, the total length of the bars is the same before and after, because the total energy does not change. The useful part and the wasted part are drawn together, so nothing goes missing.
+
+In a **closed system**, no energy enters or leaves, so the total energy before equals the total energy after. In an open system, energy can spread to the surroundings, but it is still stored there. **Dissipated energy** is the name for energy that has spread out in the surroundings, usually in the thermal store, where it is hard to use again.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
 | System | An object, or a group of objects, that we choose to study |
-| Energy store | A way in which energy can be held, such as kinetic, thermal or chemical |
+| Surroundings | Everything outside the system |
+| Energy store | A way energy can be held, such as kinetic, thermal or chemical |
 | Transfer pathway | A process that moves energy from one store to another, such as heating or work done by forces |
 | Work done | Energy transferred when a force moves an object through a distance |
-| Surroundings | Everything outside the system being studied |
-| Conservation of energy | Energy cannot be created or destroyed, only transferred between stores |
-| Dissipated energy | Energy stored in a less useful way, often in the thermal store of the surroundings |
-| Joule | The unit of energy, equal to the energy transferred by a force of 1 N moving an object 1 m |
+| Joule (J) | The unit of energy; 1 J is the work done by a 1 N force moving an object 1 m |
+| Conservation of energy | Energy cannot be created or destroyed, only transferred |
+| Dissipated energy | Energy spread out into the surroundings, usually in the thermal store |
+| Closed system | A system where no energy enters or leaves |
 
 ## Worked examples
 
-**Worked example 1. A falling ball.** A ball of mass $2.0\ \text{kg}$ is dropped from rest from a height of $5.0\ \text{m}$. Air resistance is negligible. Take $g = 9.8\ \text{N/kg}$.
+**Worked example 1 (2 marks).** A box is pushed across a floor with a constant force of $25\ \text{N}$ for a distance of $4.0\ \text{m}$. Calculate the work done by the pushing force.
 
-1. Energy in the gravitational potential store at the top:
-$$E_p = m g h = 2.0 \times 9.8 \times 5.0 = 98\ \text{J}$$
-2. As the ball falls, work is done by gravity and all $98\ \text{J}$ transfers to the kinetic store. Just before it hits the ground, the kinetic store is $98\ \text{J}$.
-3. Find the speed just before impact. Rearrange $E_k = \frac{1}{2} m v^2$:
-$$v = \sqrt{\frac{2 E_k}{m}} = \sqrt{\frac{2 \times 98}{2.0}} = \sqrt{98} = 9.9\ \text{m/s}$$
-4. The kinetic store is then transferred to the thermal store of the ground and ball by heating and sound radiation as the ball stops.
+1. Write the equation: $W = F s$.
+2. Substitute the numbers with units: $W = 25\ \text{N} \times 4.0\ \text{m}$.
+3. Answer: $W = 100\ \text{J}$ (1 mark for the substitution, 1 mark for the answer with the unit).
 
-**Worked example 2. Heating water.** An electric kettle transfers $5.0 \times 10^5\ \text{J}$ of energy to $1.5\ \text{kg}$ of water. The specific heat capacity of water is $4200\ \text{J/kg °C}$.
+**Worked example 2 (2 marks).** A constant force does 300 J of work on a box that moves 12 m. Calculate the force.
 
-1. Work done by the current is transferred to the thermal store of the water: $\Delta E = m c \Delta\theta$.
-2. Rearrange for the temperature rise:
-$$\Delta\theta = \frac{\Delta E}{m c} = \frac{5.0 \times 10^5}{1.5 \times 4200} = 79\ °\text{C}$$
-3. The water rises by $79\ °\text{C}$ (from $20\ °\text{C}$ to $99\ °\text{C}$). In practice the water is not the only thing heated: the kettle, the air and the element also gain thermal energy, so the rise is a little less.
+1. Write the equation: $W = F s$.
+2. Rearrange for the force: $F = \dfrac{W}{s}$.
+3. Substitute: $F = \dfrac{300\ \text{J}}{12\ \text{m}} = 25\ \text{N}$ (1 mark for the rearrangement or substitution, 1 mark for 25 N).
 
-**Worked example 3. Work done by a force.** A constant force of $25\ \text{N}$ pushes a box $4.0\ \text{m}$ across the floor. There is friction.
+**Worked example 3 (3 marks).** A car of mass 1200 kg brakes from 20 m/s to a stop. Its kinetic store falls by $2.4 \times 10^5\ \text{J}$. Describe where this energy goes.
 
-1. Work done by the pushing force: $W = F s = 25 \times 4.0 = 100\ \text{J}$.
-2. If the box speeds up and gains $60\ \text{J}$ in its kinetic store, the other $40\ \text{J}$ is transferred to the thermal store of the box and floor by friction, and a small amount by sound.
-3. The total energy after the push equals the $100\ \text{J}$ of work done by the force. Energy is redistributed, not created or destroyed.
-
-**Worked example 4 (exam style, 3 marks).** Describe the energy store changes when a moving car brakes to a stop.
-
-- The kinetic store of the car decreases as it slows down (1 mark).
-- Friction between the brake pads and the discs does work, transferring energy to the thermal store of the brakes and wheels (1 mark).
+- The kinetic store of the car decreases as the car slows down (1 mark).
+- Friction between the brake pads and the brake discs does work, transferring energy to the thermal store of the brakes and wheels (1 mark).
 - Energy is also transferred to the thermal store of the surrounding air and the road, and a little by sound radiation (1 mark).
+
+**Worked example 4 (3 marks).** A ball is thrown straight up into the air. Describe the energy changes from the moment it leaves the hand to the highest point. Ignore air resistance.
+
+- The chemical store of the thrower's arm transfers energy to the kinetic store of the ball by work done by the force of the arm (1 mark).
+- As the ball rises, the force of gravity does work against the motion, so the kinetic store of the ball decreases and its gravitational potential store increases (1 mark).
+- At the highest point the ball is momentarily at rest, so its kinetic store is zero and its gravitational potential store is at its maximum (1 mark).
+
+**Worked example 5 (4 marks).** A kettle transfers 480,000 J of energy in 240 s. Calculate the power of the kettle. The kettle heats 1.5 kg of water. Calculate the temperature rise of the water. The specific heat capacity of water is $4200\ \text{J/kg °C}$. Assume all the energy goes to the water.
+
+1. Power: $P = \dfrac{E}{t} = \dfrac{480\,000\ \text{J}}{240\ \text{s}} = 2000\ \text{W}$ (1 mark for the substitution, 1 mark for the answer with the unit).
+2. Temperature rise: $\Delta E = m c \Delta\theta$, so $\Delta\theta = \dfrac{\Delta E}{m c}$ (1 mark).
+3. $\Delta\theta = \dfrac{480\,000}{1.5 \times 4200} = \dfrac{480\,000}{6300} = 76\ °\text{C}$ (1 mark).
+
+In practice the rise is a little less, because the kettle and the air also gain thermal energy.
 
 ## Exam technique and mark-scheme wording
 
-AQA 8463 uses short-answer questions (1, 2 and 3 marks) on this topic and larger extended-response questions (4 and 6 marks) that ask you to describe a sequence of energy changes or to evaluate an energy claim. There is no single long essay mark scheme here, but 6-mark questions often allow marks for a clear logical chain.
+Questions on this sub-point are short answers (1 to 3 marks) and longer "describe the energy changes" questions (4 to 6 marks).
 
-- **1 mark:** State one store, one pathway, a definition, or a simple fact. Example: "Name the store that increases when a ball is lifted." Answer: "The gravitational potential store."
-- **2 marks:** Give two separate points from the mark scheme, one mark each. Example: "Describe the energy changes when an electric kettle heats water." Answer: "Work is done by the current (1 mark); energy is transferred to the thermal store of the water (1 mark)."
-- **3 marks:** Give an ordered sequence or a point with a reason. Example: "Describe the energy transfers when a ball is thrown upwards." Answer: "Chemical store of the arm transfers to the kinetic store of the ball (1 mark); as the ball rises its speed falls and its gravitational potential store increases (1 mark); at the highest point the kinetic store is momentarily zero and the gravitational potential store is maximum (1 mark)."
-- **4 marks:** A calculation plus an explanation, or a method with two stages. Write the equation, substitute with units, give the answer with the unit, then explain the store change.
-- **6 marks:** An extended answer that describes several stages of a process in order, names the stores and pathways at each stage, and finishes with the conservation statement ("total energy is conserved; energy is transferred to the surroundings and dissipated"). Use connectives such as "first", "as a result", "then", "so the total energy in the closed system stays the same". Marks are given for each correct stage in the chain.
+- **1 mark:** name one store, one pathway, a definition, or a simple fact. Example: "Name the store that increases when a ball is lifted." Answer: "The gravitational potential store."
+- **2 marks:** give two separate points. Example: "Describe the energy changes when a kettle heats water." Answer: "Work is done by the current (1 mark); energy is transferred to the thermal store of the water (1 mark)."
+- **3 marks:** give an ordered chain of store changes with the pathway. Example: "Chemical store of the arm to kinetic store of the ball (1 mark); kinetic store falls and gravitational potential store rises as the ball rises (1 mark); kinetic store is zero at the highest point (1 mark)."
+- **4 marks:** a calculation plus an explanation, or a two-stage calculation. Always show equation, substitution and answer with the unit.
+- **6 marks:** describe several stages of a process in order. Name the store that falls, the store that rises and the pathway at each stage. Finish with conservation: "total energy is conserved; some energy is transferred to the surroundings and dissipated". Connectives such as "first", "as a result", "then" help the examiner follow the chain.
+- For calculations, use the layout **equation → substitution → answer with unit**. Write $W = F s$ and $P = E / t$ from memory.
 
-For calculations, use this mark-scheme layout: **equation → substitution → answer with unit**. Write $E_k = \frac{1}{2} m v^2$ and $E_p = m g h$ from memory. The value $g = 9.8\ \text{N/kg}$ will be given in the question.
+Watch the command words. "State" needs a short fact. "Describe" needs what happens, in order. "Explain" needs a reason or a cause, often using "because" or "so".
 
 ## Common examiner mistakes
 
-- Calling a pathway a store. "Kinetic energy moves into the object" is wrong; say "energy is transferred to the kinetic store of the object".
-- Saying energy is "used up", "lost" or "destroyed". Energy is transferred to the surroundings and dissipated; it always still exists.
-- Naming stores by objects, such as "electrical store" or "heat store". Use the correct store names: chemical, thermal, kinetic, gravitational potential, elastic potential, nuclear, electrostatic, magnetic.
-- Forgetting the energy transferred to the surroundings. A moving car does not transfer all its kinetic energy to its own kinetic store; much goes to the thermal store of the brake pads and air.
-- Missing the pathway. Marks are often for the pathway (heating, work done, current, radiation), not only the store.
-- Using non-SI units. Convert grams to kilograms, centimetres to metres and minutes to seconds before substituting.
-- Confusing the thermal store of the water with its temperature. Temperature measures how hot it is; the thermal store measures the total energy of its particles.
-- In free-response answers, writing a list of words without a clear chain. A 6-mark answer needs an ordered explanation of what causes each transfer.
+- **Mistake:** "Kinetic energy moves into the object." **Correct version:** "Energy is transferred to the kinetic store of the object." Name the store, not the energy type that moves.
+- **Mistake:** "The energy is used up." **Correct version:** "The energy is transferred to the thermal store of the surroundings and dissipated." Energy is never used up.
+- **Mistake:** "The electrical store of the battery." **Correct version:** "The chemical store of the battery." Electrical is a pathway (work done when a current flows), not a store.
+- **Mistake:** Naming a store by an object, such as "the heat of the water". **Correct version:** "The thermal store of the water."
+- **Mistake:** Describing only the store and not the pathway. **Correct version:** Name both, for example "energy is transferred to the thermal store of the brakes by work done by friction".
+- **Mistake:** Writing "the car lost all its energy when it stopped". **Correct version:** "The car's kinetic store became zero, but the energy transferred to the thermal store of the brakes, road and air."
+- **Mistake:** Using centimetres or minutes in a calculation. **Correct version:** Convert to metres and seconds first.
+- **Mistake:** Confusing a bar chart total before and after a change. **Correct version:** The total bar length must be the same, because energy is conserved; only the share in each store changes.
 
 ## Self-check quiz
 
 1. State what is meant by a system.
 2. Name the four energy transfer pathways.
-3. A ball is dropped from a height. Name the store that decreases and the store that increases as it falls.
+3. A ball is dropped from a height. Name the store that decreases and the store that increases as it falls, and state the pathway.
 4. A moving car brakes to a stop. Name two stores that gain energy and state the pathway that transfers the energy.
-5. Calculate the kinetic energy of a $0.50\ \text{kg}$ ball moving at $6.0\ \text{m/s}$.
+5. Calculate the kinetic energy of a $0.50\ \text{kg}$ ball moving at $6.0\ \text{m/s}$. Use $E_k = \frac{1}{2} m v^2$.
 6. A box is pushed with a constant force of $40\ \text{N}$ for $3.0\ \text{m}$. Calculate the work done.
 7. Explain why a bar chart of the energy stores before and after a change must have the same total length.
 8. Describe, in three stages, the energy store changes when an electric kettle brings water to the boil.
@@ -147,11 +207,11 @@ channel: Freesciencelessons
 
 ## Self-check answers
 
-1. A system is an object or a group of objects chosen to be studied.
+1. A system is an object, or a group of objects, chosen to be studied.
 2. Heating; work done by forces (mechanical); work done when a current flows (electrical); radiation.
-3. The gravitational potential store decreases; the kinetic store increases (energy is transferred by the force of gravity doing work).
-4. The thermal store of the brakes and wheels, and the thermal store of the surroundings (air and road). The pathway is work done by friction (heating), plus a little sound radiation.
-5. $E_k = \frac{1}{2} m v^2 = 0.5 \times 0.50 \times 6.0^2 = 0.5 \times 0.50 \times 36 = 9.0\ \text{J}$.
-6. $W = F s = 40 \times 3.0 = 120\ \text{J}$.
-7. Energy cannot be created or destroyed. The total energy stored before the change equals the total energy stored afterwards, even though some of it is now in less useful stores in the surroundings.
-8. The current does work on the element, transferring energy electrically (1 mark). Energy transfers to the thermal store of the water by heating (1 mark). Some energy also transfers to the thermal store of the kettle and surroundings (1 mark).
+3. The gravitational potential store decreases and the kinetic store increases. The pathway is work done by the force of gravity. (2 marks)
+4. The thermal store of the brakes and wheels, and the thermal store of the surroundings (air and road). The pathway is work done by friction, plus a little sound radiation. (2 marks)
+5. $E_k = \frac{1}{2} m v^2 = 0.5 \times 0.50 \times 6.0^2 = 0.5 \times 0.50 \times 36 = 9.0\ \text{J}$. (2 marks)
+6. $W = F s = 40\ \text{N} \times 3.0\ \text{m} = 120\ \text{J}$. (2 marks)
+7. Energy cannot be created or destroyed. The total energy before the change equals the total energy after it, even though some energy is now in less useful stores in the surroundings. (2 marks)
+8. Work is done by the current on the element, transferring energy to the thermal store of the element and then to the thermal store of the water by heating (1 mark). Some energy transfers to the thermal store of the kettle and surroundings (1 mark). The temperature reaches 100 °C and stays constant while the water boils, but the thermal store of the water keeps increasing as liquid turns to steam (1 mark).

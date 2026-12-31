@@ -2,24 +2,51 @@
 
 ## What you need to know
 
-**Power** is the rate at which energy is transferred, or the rate at which work is done. "Rate" means "per second", so power tells you how much energy is transferred every second.
+### Start here: what is power?
+
+Two students climb the same stairs. One runs up in 10 seconds. The other walks up in 30 seconds. They both do the same amount of work against gravity, because they lift the same weight through the same height. But the first student does it faster.
+
+We need a word for "how fast energy is transferred". That word is **power**.
+
+**Power** is the rate at which energy is transferred, or the rate at which work is done. "Rate" means "per second". So power tells you how many joules of energy are transferred every second.
+
+Think of it like filling a bath. The total water is the energy. The power is how fast the tap is running. A fast tap (high power) fills the bath in a short time. A slow tap (low power) takes a long time but can still fill the same bath.
+
+Power is measured in **watts** (W).
+
+$$1\ \text{W} = 1\ \text{J/s}$$
+
+One watt is one joule of energy transferred every second.
 
 ### The equations
 
-$$P = \frac{E}{t} \qquad P = \frac{W}{t}$$
+$$P = \frac{E}{t} \qquad \text{and} \qquad P = \frac{W}{t}$$
 
-- $P$ is power in watts, W
-- $E$ is energy transferred in joules, J
-- $W$ is work done in joules, J
-- $t$ is time in seconds, s
+| Symbol | Meaning | Unit |
+| --- | --- | --- |
+| $P$ | power | watt, W |
+| $E$ | energy transferred | joule, J |
+| $W$ | work done | joule, J |
+| $t$ | time | second, s |
 
-The two equations say exactly the same thing: energy transferred and work done are both measured in joules. Use $P = E / t$ when the question talks about energy transfer (for example a heater or a lamp) and $P = W / t$ when it talks about work done (for example a motor lifting a load).
+The two equations say the same thing. Energy transferred and work done are both measured in joules. Use $P = E / t$ when the question is about energy transfer (for example a heater or a lamp). Use $P = W / t$ when it is about work done (for example a motor lifting a load).
 
-An energy transfer of **1 joule per second** is equal to a power of **1 watt**: $1\ \text{W} = 1\ \text{J/s}$.
+You must **recall** both equations. You should also be able to use:
 
-AQA requires you to **recall and apply** both equations. You should also be able to use $E = P t$ (energy transferred = power × time), which is on the equation sheet.
+$$E = P t$$
 
-### Units of power
+which is **given on the Physics equation sheet**. Rearranging for time gives:
+
+$$t = \frac{E}{P}$$
+
+The method for every calculation:
+1. Write the equation.
+2. Rearrange it so the quantity you want is alone.
+3. Put in the numbers with their units.
+4. Work out the answer.
+5. Write the unit.
+
+### Units of power and time
 
 | Unit | Meaning |
 | --- | --- |
@@ -27,109 +54,116 @@ AQA requires you to **recall and apply** both equations. You should also be able
 | Kilowatt (kW) | 1000 W |
 | Megawatt (MW) | 1 000 000 W |
 
-So $2.5\ \text{kW} = 2500\ \text{W}$ and $0.60\ \text{MW} = 600\,000\ \text{W}$. Always convert to watts before using $P = E / t$ unless you keep the energy in the matching unit.
+So $2.5\ \text{kW} = 2500\ \text{W}$ and $0.60\ \text{MW} = 600\,000\ \text{W}$.
 
-Time must be in **seconds**. If a question gives minutes, multiply by 60; if it gives hours, multiply by 3600.
+Time must be in **seconds** in the equations. If a question gives minutes, multiply by 60. If it gives hours, multiply by 3600. For example, 5 minutes is $5 \times 60 = 300\ \text{s}$.
 
-### What power means in practice
+### Power is not the same as energy
 
-Two electric motors can both lift the same weight through the same height. Both do the **same work** $W = F s$, so both transfer the same amount of energy from the chemical or electrical store to the gravitational potential store of the weight. But if one motor does it in 4 s and the other takes 10 s:
+Power is about **how fast** energy is transferred. Energy is about **how much** is transferred in total.
 
-- the faster motor transfers the same energy in a shorter time;
-- so its power is higher: $P = W / t$ gives a larger value for the smaller $t$.
+A low-power device that runs for a long time can transfer more energy than a high-power device that runs for a short time. For example:
+- a 100 W lamp left on for 10 hours transfers $100 \times 36\,000 = 3.6 \times 10^6\ \text{J}$;
+- a 2000 W kettle used for 2 minutes transfers $2000 \times 120 = 2.4 \times 10^5\ \text{J}$.
 
-Power is about **how fast** the energy is transferred, not **how much**. A low-power device running for a long time can transfer more energy than a high-power device running briefly. For example a $100\ \text{W}$ lamp left on for 10 hours transfers $100 \times 36\,000 = 3.6 \times 10^6\ \text{J}$, while a $2000\ \text{W}$ kettle used for 2 minutes transfers $2000 \times 120 = 2.4 \times 10^5\ \text{J}$.
-
-### Rearranging the equation
-
-You must be able to rearrange $P = E / t$:
-
-- For energy transferred: $E = P t$ (or $W = P t$ for work done).
-- For time: $t = E / P$ (or $t = W / P$).
-
-When rearranging, remember to convert $E$ into joules and $P$ into watts before dividing.
+The kettle has a much higher power, but the lamp transfers more energy in total because it is on for much longer.
 
 ### Power and work done
 
-If a force $F$ moves an object a distance $s$ in a time $t$, the work done is $W = F s$ and the power is
+If a force $F$ moves an object a distance $s$ in a time $t$, the work done is $W = F s$. So the power is:
 
 $$P = \frac{W}{t} = \frac{F s}{t}$$
 
-For a motor lifting a load, the driving force equals the weight of the load, $F = m g$, so the useful work done per second is
+For a motor lifting a load, the force needed is the weight of the load, $F = m g$. The useful work done is the gain in gravitational potential energy, $W = m g h$, where $h$ is the height lifted. So the useful power output is:
 
 $$P = \frac{m g h}{t}$$
 
-where $h$ is the height lifted. This combines with $E_p = m g h$ from note 4.1.1.2.
+Here $m$ is the mass in kg, $g$ is the gravitational field strength in N/kg (9.8 N/kg on Earth unless the question gives another value), $h$ is the height in m and $t$ is the time in s.
+
+### Kilowatt-hours
+
+Electricity bills use a unit of energy called the **kilowatt-hour** (kWh). One kilowatt-hour is the energy transferred when a 1 kW appliance runs for 1 hour.
+
+$$1\ \text{kWh} = 1000\ \text{W} \times 3600\ \text{s} = 3\,600\,000\ \text{J} = 3.6 \times 10^6\ \text{J}$$
+
+So you can calculate energy in kWh using $E = P t$ with power in kW and time in hours. This is a unit of energy, not power.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Power | The rate at which energy is transferred or work is done |
-| Watt | The unit of power; 1 W = 1 J/s |
+| Power | The rate at which energy is transferred, or work is done |
+| Watt (W) | The unit of power; 1 W = 1 J/s |
 | Rate | A quantity per unit time, for example energy transferred per second |
 | Work done | Energy transferred when a force moves an object through a distance |
-| Kilowatt-hour | A unit of energy equal to 3.6 million joules; used on electricity bills |
-| Energy transferred | The total energy moved from one store to another, measured in joules |
+| Joule (J) | The unit of energy and of work done |
+| Energy transferred | The total energy moved from one store to another, in joules |
+| Kilowatt-hour (kWh) | The energy transferred by a 1 kW appliance in 1 hour; $3.6 \times 10^6\ \text{J}$ |
+| Gravitational field strength ($g$) | The force of gravity per kilogram, about 9.8 N/kg on Earth |
 
 ## Worked examples
 
-**Worked example 1. Power of a motor.** A motor lifts a $50\ \text{kg}$ load through a height of $3.0\ \text{m}$ in $6.0\ \text{s}$. Take $g = 9.8\ \text{N/kg}$.
+**Worked example 1 (2 marks).** A machine transfers $4500\ \text{J}$ of energy in $15\ \text{s}$. Calculate its power.
 
-1. Work done against gravity: $W = m g h = 50 \times 9.8 \times 3.0 = 1470\ \text{J}$.
-2. Power: $P = \frac{W}{t} = \frac{1470}{6.0} = 245\ \text{W}$.
+1. Write the equation: $P = E / t$.
+2. Substitute: $P = \dfrac{4500\ \text{J}}{15\ \text{s}}$ (1 mark).
+3. Answer: $P = 300\ \text{W}$ (1 mark).
 
-**Worked example 2. Rearranging for time.** A $2.0\ \text{kW}$ electric heater transfers $600\,000\ \text{J}$ of energy to a room. Calculate the time.
+**Worked example 2 (3 marks).** A $2.0\ \text{kW}$ electric heater transfers $600\,000\ \text{J}$ of energy to a room. Calculate the time the heater is on for, in seconds and in minutes.
 
-1. Convert power to watts: $2.0\ \text{kW} = 2000\ \text{W}$.
-2. $t = \frac{E}{P} = \frac{600\,000}{2000} = 300\ \text{s}$ (5 minutes).
+1. Convert to watts: $2.0\ \text{kW} = 2000\ \text{W}$.
+2. Write the equation and rearrange: $E = P t$, so $t = \dfrac{E}{P}$ (1 mark).
+3. Substitute: $t = \dfrac{600\,000\ \text{J}}{2000\ \text{W}} = 300\ \text{s}$ (1 mark).
+4. In minutes: $300 / 60 = 5.0\ \text{minutes}$ (1 mark).
 
-**Worked example 3. Comparing two motors.** Motor A lifts a $20\ \text{kg}$ load through $2.0\ \text{m}$ in $8.0\ \text{s}$. Motor B lifts the same load through the same height in $4.0\ \text{s}$.
+**Worked example 3 (2 marks).** A $60\ \text{W}$ lamp is switched on for $5$ minutes. Calculate the energy transferred.
+
+1. Convert time to seconds: $t = 5 \times 60 = 300\ \text{s}$.
+2. Write the equation: $E = P t$.
+3. Substitute: $E = 60\ \text{W} \times 300\ \text{s}$ (1 mark).
+4. Answer: $E = 18\,000\ \text{J}$ (18 kJ) (1 mark).
+
+**Worked example 4 (4 marks).** A motor lifts a $50\ \text{kg}$ load through a height of $3.0\ \text{m}$ in $6.0\ \text{s}$. Take $g = 9.8\ \text{N/kg}$. Calculate the useful power output of the motor.
+
+1. Write the equation for the work done against gravity: $W = m g h$ (1 mark).
+2. Substitute: $W = 50\ \text{kg} \times 9.8\ \text{N/kg} \times 3.0\ \text{m} = 1470\ \text{J}$ (1 mark).
+3. Write the power equation: $P = \dfrac{W}{t}$ (1 mark).
+4. Substitute: $P = \dfrac{1470\ \text{J}}{6.0\ \text{s}} = 245\ \text{W}$ (1 mark).
+
+**Worked example 5 (3 marks).** Motor A lifts a $20\ \text{kg}$ load through $2.0\ \text{m}$ in $8.0\ \text{s}$. Motor B lifts the same load through the same height in $4.0\ \text{s}$. Take $g = 9.8\ \text{N/kg}$. Compare the power of the two motors.
 
 1. Work done by each motor: $W = m g h = 20 \times 9.8 \times 2.0 = 392\ \text{J}$.
-2. Power of A: $P_A = 392 / 8.0 = 49\ \text{W}$.
-3. Power of B: $P_B = 392 / 4.0 = 98\ \text{W}$.
-4. Motor B is twice as powerful because it transfers the same energy in half the time.
+2. Power of A: $P_A = \dfrac{392}{8.0} = 49\ \text{W}$ (1 mark). Power of B: $P_B = \dfrac{392}{4.0} = 98\ \text{W}$ (1 mark).
+3. Motor B is twice as powerful, because it transfers the same energy in half the time (1 mark).
 
-**Worked example 4. Energy transferred from power.** A $750\ \text{W}$ electric drill runs for $45\ \text{s}$. Calculate the energy transferred.
+**Worked example 6 (3 marks).** A $2000\ \text{W}$ kettle is used for a total of $5$ hours in a month. Electricity costs 30p per kWh. Calculate the energy used in kWh and the cost.
 
-$$E = P t = 750 \times 45 = 33\,750\ \text{J} = 3.4 \times 10^4\ \text{J}$$
-
-**Worked example 5. Using a kilowatt-hour.** A $2000\ \text{W}$ kettle is used for a total of $5$ hours in a month. The electricity costs 30p per kWh. Calculate the energy used in kWh and the cost.
-
-1. Convert power to kW: $2000\ \text{W} = 2.0\ \text{kW}$.
-2. Energy used: $E = P t = 2.0 \times 5 = 10\ \text{kWh}$.
-3. Cost: $10 \times 30\text{p} = 300\text{p} = £3.00$.
-
-Note that 1 kWh is the energy transferred by a 1000 W appliance in 3600 s, so $1\ \text{kWh} = 1000 \times 3600 = 3\,600\,000\ \text{J} = 3.6\ \text{MJ}$.
-
-**Worked example 6 (exam style, 4 marks).** An electric motor lifts a $12\ \text{kg}$ load through $1.5\ \text{m}$ in $5.0\ \text{s}$. Calculate the power of the motor. Take $g = 9.8\ \text{N/kg}$.
-
-- Work done: $W = m g h = 12 \times 9.8 \times 1.5 = 176.4\ \text{J}$ (2 marks)
-- Power: $P = W / t = 176.4 / 5.0 = 35\ \text{W}$ (2 marks, including the unit)
+1. Convert power: $2000\ \text{W} = 2.0\ \text{kW}$.
+2. Energy: $E = P t = 2.0\ \text{kW} \times 5\ \text{h} = 10\ \text{kWh}$ (1 mark).
+3. Cost: $10 \times 30\text{p} = 300\text{p}$ (1 mark), which is £3.00 (1 mark).
 
 ## Exam technique and mark-scheme wording
 
-AQA 8463 examines power with 1–3 mark recall and calculation questions and 4–6 mark questions that combine power with work done, energy transfers or comparison of devices.
+Questions on power are usually 1 to 3 mark recall and calculation questions, and 4 to 6 mark questions that combine power with work done or compare two devices.
 
-- **1 mark:** State the definition of power, a unit, or a simple recall. Example: "Define power." Answer: "The rate of energy transfer (or work done) — energy transferred per second."
-- **2 marks:** Two correct points, or a calculation with one step. Example: "A lamp transfers 300 J in 20 s. Calculate its power." Answer: "$P = 300 / 20$ (1 mark) $= 15\ \text{W}$ (1 mark)."
-- **3 marks:** A calculation with a unit and correct significant figures, or a comparison with a reason. Example: "Explain why motor A is more powerful than motor B." Answer: "Both do the same work / lift the same weight through the same height (1 mark); motor A does it in a shorter time (1 mark); power is work done per second, so A has greater power (1 mark)."
-- **4 marks:** A multi-step calculation such as $W = m g h$ then $P = W / t$, or $P = E / t$ with a conversion. Mark scheme: correct equation (1), substitution (1), answer (1), unit (1).
-- **6 marks:** An extended comparison or explanation: for example, compare the power of two machines, calculate the energy each transfers in a given time, and explain which is better for a job and why. Marks for the calculation of work done, calculation of power for each, correct units, clear comparison sentence, and reference to the definition of power as energy transferred per second.
+- **1 mark:** state the definition, a unit, or a simple recall. Example: "Define power." Answer: "The rate of energy transfer (or work done): energy transferred per second."
+- **2 marks:** two correct points, or a one-step calculation. Example: "A lamp transfers 300 J in 20 s. Calculate its power." Answer: "$P = 300 / 20$ (1 mark) $= 15\ \text{W}$ (1 mark)."
+- **3 marks:** a calculation with the correct unit, or a comparison with a reason. Example: "Explain why motor A is more powerful than motor B." Answer: "Both do the same work (1 mark); motor A does it in a shorter time (1 mark); power is work done per second, so A has greater power (1 mark)."
+- **4 marks:** a multi-step calculation such as $W = m g h$ then $P = W / t$, or $P = E / t$ with a unit conversion. Marks for: correct equation (1), substitution (1), answer (1), unit (1).
+- **6 marks:** an extended comparison or explanation: calculate the energy each machine transfers in a given time, calculate the power or compare the values, and explain which is better for a job and why. Include the definition of power as energy transferred per second.
 
-Equations to recall: $P = E / t$ and $P = W / t$. Given on the equation sheet: $E = P t$, $W = F s$ and $W = m g$ (weight). Use $g = 9.8\ \text{N/kg}$ unless the question gives another value.
+Equations to **recall**: $P = E / t$ and $P = W / t$. Given on the equation sheet: $E = P t$, $W = F s$ and $W = m g$. Use $g = 9.8\ \text{N/kg}$ unless the question gives another value.
 
 ## Common examiner mistakes
 
-- Confusing power with energy. "Power is the amount of energy" is wrong. Power is the energy transferred each second.
-- Using minutes or hours directly in $P = E / t$. Convert to seconds first.
-- Leaving the power in kW when the energy is in joules, or the other way round. Convert to W first.
-- Writing the wrong unit for power (J instead of W, or W/s).
-- Forgetting to include the unit with the final answer.
-- Dividing the time by the energy instead of the energy by the time.
-- Not showing the working. Even with a wrong final value, the equation and substitution can earn marks.
-- In comparison questions, saying one motor is "stronger" without explaining that it transfers the same energy in less time.
+- **Mistake:** "Power is the amount of energy." **Correct version:** "Power is the rate of energy transfer: the energy transferred each second."
+- **Mistake:** Using minutes or hours directly in $P = E / t$. **Correct version:** Convert the time to seconds first.
+- **Mistake:** Mixing units: power in kW with energy in J. **Correct version:** Convert the power to watts first, or keep the energy in kWh with the power in kW.
+- **Mistake:** Writing J or W/s as the unit of power. **Correct version:** The unit of power is the watt (W).
+- **Mistake:** Dividing the time by the energy. **Correct version:** Power is energy divided by time: $P = E / t$.
+- **Mistake:** Leaving the unit off the final answer. **Correct version:** Every answer needs the correct unit, for example 300 W.
+- **Mistake:** Saying one motor is "stronger" with no reason. **Correct version:** "It transfers the same energy in a shorter time, so its power is higher."
+- **Mistake:** Calling a kWh a unit of power. **Correct version:** The kWh is a unit of energy; the kW is a unit of power.
 
 ## Self-check quiz
 
@@ -161,6 +195,6 @@ channel: Cognito
 3. $P = E / t = 4500 / 15 = 300\ \text{W}$.
 4. $t = 5 \times 60 = 300\ \text{s}$. $E = P t = 60 \times 300 = 18\,000\ \text{J}$ (18 kJ).
 5. $t = E / P = 3600 / 120 = 30\ \text{s}$.
-6. Both cranes do the same work (same force and same height). Crane 1 does it in a shorter time, so it transfers the same energy faster. Power is work done per second, so crane 1 is more powerful.
-7. $t = E / P = 750\,000 / 2500 = 300\ \text{s} = 5.0\ \text{minutes}$.
+6. Both cranes do the same work, because they lift the same load through the same height. Crane 1 does it in a shorter time, so it transfers the same energy faster. Power is work done per second, so crane 1 is more powerful.
+7. Convert: $2.5\ \text{kW} = 2500\ \text{W}$. $t = E / P = 750\,000 / 2500 = 300\ \text{s} = 5.0\ \text{minutes}$.
 8. $W = m g h = 25 \times 9.8 \times 4.0 = 980\ \text{J}$. $P = W / t = 980 / 10 = 98\ \text{W}$.

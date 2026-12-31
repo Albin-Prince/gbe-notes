@@ -2,67 +2,121 @@
 
 ## What you need to know
 
-This spec point asks you to calculate the energy stored in three situations: a moving object (kinetic store), a stretched spring (elastic potential store) and an object raised above the ground (gravitational potential store). You must know the equations, the unit of every quantity, and how to rearrange each equation.
+This sub-point is about three energy stores and the equations that measure how much energy is in each one:
+
+- a **moving object**: the kinetic store
+- an **object that has been lifted**: the gravitational potential store
+- a **stretched or squashed spring**: the elastic potential store
+
+For each one you must know the equation, what every symbol means, its unit, and how to rearrange the equation. In exams you can be asked for the energy, the mass, the speed or the height, so you must be able to change the subject of each equation.
+
+The method is always the same:
+1. Write the equation.
+2. Rearrange it so the quantity you want is alone on one side.
+3. Put in the numbers with their units.
+4. Work out the answer.
+5. Write the unit, and round to 2 or 3 significant figures.
 
 ### Kinetic energy
 
-A moving object has energy in its **kinetic store**. The equation is:
+Anything that is moving has energy in its **kinetic store**. A cricket ball moving fast can do a lot of damage; a slow ball of the same mass cannot. So kinetic energy depends on both the mass and the speed.
 
 $$E_k = \frac{1}{2} m v^2$$
 
-- $E_k$ is the kinetic energy in joules, J
-- $m$ is the mass in kilograms, kg
-- $v$ is the speed in metres per second, m/s
+| Symbol | Meaning | Unit |
+| --- | --- | --- |
+| $E_k$ | kinetic energy | joule, J |
+| $m$ | mass | kilogram, kg |
+| $v$ | speed | metre per second, m/s |
 
-AQA requires you to **recall and apply** this equation.
+You must **recall** this equation (it is not on the equation sheet).
 
-Notice that speed is **squared**. This has two important consequences:
+The speed is **squared**, the mass is not. Two results follow:
 
-- If the speed doubles, the kinetic energy becomes **four times** larger ($2^2 = 4$).
-- If the speed triples, the kinetic energy becomes **nine times** larger ($3^2 = 9$).
+- If the speed doubles, the kinetic energy becomes $2^2 = 4$ times larger.
+- If the speed triples, the kinetic energy becomes $3^2 = 9$ times larger.
+- If the mass doubles at the same speed, the kinetic energy only doubles.
 
-The mass is not squared: doubling the mass only doubles the kinetic energy. A heavy object moving slowly can have less kinetic energy than a light object moving quickly.
+Rearrange it for speed:
+
+$$v^2 = \frac{2 E_k}{m} \qquad \Rightarrow \qquad v = \sqrt{\frac{2 E_k}{m}}$$
+
+Rearrange it for mass:
+
+$$m = \frac{2 E_k}{v^2}$$
 
 ### Gravitational potential energy
 
-Lifting an object does work against gravity, so energy is transferred to its **gravitational potential store**. The equation is:
+Lifting an object does work against the force of gravity. Energy moves to the **gravitational potential store** of the object. The higher the object, and the heavier it is, the more energy is stored.
 
 $$E_p = m g h$$
 
-- $E_p$ is the gravitational potential energy in joules, J
-- $m$ is the mass in kilograms, kg
-- $g$ is the gravitational field strength in newtons per kilogram, N/kg
-- $h$ is the height lifted in metres, m
+| Symbol | Meaning | Unit |
+| --- | --- | --- |
+| $E_p$ | gravitational potential energy | joule, J |
+| $m$ | mass | kilogram, kg |
+| $g$ | gravitational field strength | newton per kilogram, N/kg |
+| $h$ | height lifted | metre, m |
 
-AQA requires you to **recall and apply** this equation. The value of $g$ is always given in the question. Near the Earth's surface, $g = 9.8\ \text{N/kg}$ (the exam may round this to $10\ \text{N/kg}$; always use the value given).
+You must **recall** this equation.
 
-The equation compares the energy at the end of the lift with the energy at the start. It does not matter where you choose the zero height to be; only the change in height matters. Lifting an object twice as high doubles its gain in gravitational potential energy.
+Near the Earth's surface $g = 9.8\ \text{N/kg}$. The exam paper may tell you to use $g = 9.8\ \text{N/kg}$ or $g = 10\ \text{N/kg}$; always use the value given in the question. Gravitational field strength is the force of gravity on each kilogram: 9.8 N of force on every 1 kg.
+
+The equation uses the **change in height**, so only the lift matters. If a book is lifted 2 m it gains twice the energy it gains when lifted 1 m. Rearrange for height:
+
+$$h = \frac{E_p}{m g}$$
+
+Rearrange for mass:
+
+$$m = \frac{E_p}{g h}$$
 
 ### Elastic potential energy
 
-Stretching or squashing a spring does work, transferring energy to its **elastic potential store**. The equation is:
+Stretching or squashing a spring does work on it, so energy moves to its **elastic potential store**. The stretched spring can then do work on something else when it is released.
 
 $$E_e = \frac{1}{2} k e^2$$
 
-- $E_e$ is the elastic potential energy in joules, J
-- $k$ is the spring constant in newtons per metre, N/m
-- $e$ is the extension in metres, m
+| Symbol | Meaning | Unit |
+| --- | --- | --- |
+| $E_e$ | elastic potential energy | joule, J |
+| $k$ | spring constant | newton per metre, N/m |
+| $e$ | extension | metre, m |
 
-This equation is **given on the Physics equation sheet**; you do not have to recall it, but you must be able to select and apply it.
+This equation is **given on the Physics equation sheet**. You do not have to recall it, but you must select it and use it.
 
-The equation only works if the **limit of proportionality has not been exceeded**. This means the spring is still obeying Hooke's law ($F = k e$), so the force is proportional to the extension. Above that point, the spring stretches non-linearly and the equation does not give the stored energy.
+The **spring constant** $k$ tells you how stiff the spring is: it is the force needed to stretch it by 1 metre. A stiff spring has a large $k$.
 
-The extension is squared, so doubling the extension makes the stored energy **four times** larger. The extension must be in metres. If a spring is stretched from $10\ \text{cm}$ to $18\ \text{cm}$, the extension is $8\ \text{cm} = 0.08\ \text{m}$, not $18\ \text{cm}$.
+The **extension** $e$ is the extra length, not the total length. If a spring is 10 cm long and is stretched to 18 cm, the extension is $18 - 10 = 8\ \text{cm} = 0.08\ \text{m}$.
 
-You will also need $F = k e$, where $F$ is the force in newtons. If a question gives the force for a given extension, find the spring constant first with $k = F / e$.
+The equation only works if the **limit of proportionality** has not been passed. Up to that point the extension is proportional to the force, so the spring obeys Hooke's law:
 
-### Linking the stores
+$$F = k e$$
 
-Worked examples often chain the equations together. A dropped object transfers energy from its gravitational potential store to its kinetic store, so
+| Symbol | Meaning | Unit |
+| --- | --- | --- |
+| $F$ | force (the weight hung on the spring, or the force stretching it) | newton, N |
+| $k$ | spring constant | newton per metre, N/m |
+| $e$ | extension | metre, m |
 
-$$E_k = E_p \quad\Rightarrow\quad \frac{1}{2} m v^2 = m g h \quad\Rightarrow\quad v = \sqrt{2 g h}$$
+You must recall $F = k e$. If you are given the force and the extension, find the spring constant first:
 
-The mass cancels, so a heavy and a light object dropped from the same height reach the ground at the same speed if air resistance is negligible. The speed depends only on the height and on $g$. This is the theory behind the required practical that investigates the transfer from the gravitational potential store to the kinetic store (AT 1).
+$$k = \frac{F}{e}$$
+
+Then use $E_e = \frac{1}{2} k e^2$. Note that the extension is squared, so doubling the extension makes the stored energy four times larger.
+
+### Linking the stores: a dropped object
+
+When an object is dropped, energy moves from its gravitational potential store to its kinetic store. If we ignore air resistance, all the energy transfers, so
+
+$$E_k = E_p \qquad \Rightarrow \qquad \frac{1}{2} m v^2 = m g h$$
+
+Cancel the mass $m$ from both sides:
+
+$$\frac{1}{2} v^2 = g h \qquad \Rightarrow \qquad v = \sqrt{2 g h}$$
+
+This shows that the mass does not affect the speed. A heavy ball and a light ball dropped from the same height reach the ground at the same speed if air resistance is negligible. Only the energy stored is different.
+
+This idea is used in a practical that investigates the transfer from the gravitational potential store to the kinetic store: an object falls through a measured height, and its speed is measured. The experiment shows that the gain in kinetic energy is close to the loss in gravitational potential energy.
 
 ## Key terms
 
@@ -71,71 +125,82 @@ The mass cancels, so a heavy and a light object dropped from the same height rea
 | Kinetic energy | Energy stored in a moving object because of its mass and speed |
 | Gravitational potential energy | Energy stored in an object because of its height above a chosen level |
 | Elastic potential energy | Energy stored in a stretched or squashed elastic object |
-| Spring constant | The force needed to stretch a spring by 1 m, measured in N/m |
-| Extension | The increase in length of a spring, measured in metres |
+| Gravitational field strength ($g$) | The force of gravity per kilogram, about 9.8 N/kg on Earth |
+| Spring constant ($k$) | The force needed to stretch a spring by 1 m, in N/m |
+| Extension ($e$) | The increase in length of a spring, in metres |
 | Limit of proportionality | The point beyond which extension is no longer proportional to force |
-| Gravitational field strength | The force per unit mass on an object, about 9.8 N/kg on Earth |
-| Joule | The unit of energy; 1 J = 1 N m |
+| Joule (J) | The unit of energy; 1 J = 1 N m |
+| Significant figures | The number of digits kept in an answer; usually 2 or 3 |
 
 ## Worked examples
 
-**Worked example 1. Kinetic energy of a ball.** A ball of mass $0.25\ \text{kg}$ is kicked along the ground at $12\ \text{m/s}$. Calculate its kinetic energy.
+**Worked example 1 (2 marks).** A ball of mass $0.25\ \text{kg}$ is kicked along the ground at $12\ \text{m/s}$. Calculate its kinetic energy.
 
-$$E_k = \frac{1}{2} m v^2 = \frac{1}{2} \times 0.25 \times 12^2 = 0.5 \times 0.25 \times 144 = 18\ \text{J}$$
+1. Write the equation: $E_k = \frac{1}{2} m v^2$.
+2. Substitute: $E_k = \frac{1}{2} \times 0.25\ \text{kg} \times (12\ \text{m/s})^2$.
+3. Work out: $E_k = 0.5 \times 0.25 \times 144 = 18\ \text{J}$.
+(1 mark for the substitution, 1 mark for 18 J with the unit.)
 
-**Worked example 2. Rearranging for speed.** A cyclist and bicycle have a total mass of $80\ \text{kg}$ and $720\ \text{J}$ of energy in their kinetic store. Calculate the speed.
+**Worked example 2 (3 marks).** A cyclist and bicycle have a total mass of $80\ \text{kg}$ and $720\ \text{J}$ of energy in their kinetic store. Calculate their speed.
 
-$$E_k = \frac{1}{2} m v^2 \quad\Rightarrow\quad v = \sqrt{\frac{2 E_k}{m}} = \sqrt{\frac{2 \times 720}{80}} = \sqrt{18} = 4.2\ \text{m/s}$$
+1. Write the equation: $E_k = \frac{1}{2} m v^2$.
+2. Rearrange for speed: $v^2 = \dfrac{2 E_k}{m}$, so $v = \sqrt{\dfrac{2 E_k}{m}}$.
+3. Substitute: $v = \sqrt{\dfrac{2 \times 720\ \text{J}}{80\ \text{kg}}} = \sqrt{18}$.
+4. Answer: $v = 4.2\ \text{m/s}$ (1 mark for the rearrangement, 1 mark for the substitution, 1 mark for 4.2 m/s).
 
-**Worked example 3. Gravitational potential energy.** A hiker of mass $75\ \text{kg}$ climbs $12\ \text{m}$ up a hill. Take $g = 9.8\ \text{N/kg}$.
+**Worked example 3 (2 marks).** A hiker of mass $75\ \text{kg}$ climbs $12\ \text{m}$ up a hill. Take $g = 9.8\ \text{N/kg}$. Calculate the gain in gravitational potential energy.
 
-$$E_p = m g h = 75 \times 9.8 \times 12 = 8820\ \text{J} = 8.8 \times 10^3\ \text{J}$$
+1. Write the equation: $E_p = m g h$.
+2. Substitute: $E_p = 75\ \text{kg} \times 9.8\ \text{N/kg} \times 12\ \text{m}$.
+3. Answer: $E_p = 8820\ \text{J} = 8.8 \times 10^3\ \text{J}$ (1 mark for the substitution, 1 mark for the answer with the unit).
 
-If the hiker stopped at half the height, the gain would be half: $4.4 \times 10^3\ \text{J}$.
-
-**Worked example 4. Elastic potential energy.** A spring has a spring constant of $200\ \text{N/m}$ and is stretched by $5.0\ \text{cm}$.
+**Worked example 4 (3 marks).** A spring with spring constant $200\ \text{N/m}$ is stretched by $5.0\ \text{cm}$. Calculate the energy stored in its elastic potential store.
 
 1. Convert the extension to metres: $e = 5.0\ \text{cm} = 0.050\ \text{m}$.
-2. $E_e = \frac{1}{2} k e^2 = 0.5 \times 200 \times 0.050^2 = 0.5 \times 200 \times 0.0025 = 0.25\ \text{J}$.
-3. The force needed for this extension is $F = k e = 200 \times 0.050 = 10\ \text{N}$.
+2. Write the equation: $E_e = \frac{1}{2} k e^2$.
+3. Substitute: $E_e = 0.5 \times 200\ \text{N/m} \times (0.050\ \text{m})^2 = 0.5 \times 200 \times 0.0025$.
+4. Answer: $E_e = 0.25\ \text{J}$ (1 mark for converting to metres, 1 mark for the substitution, 1 mark for 0.25 J).
 
-**Worked example 5. Dropped object.** A stone is dropped from a bridge $20\ \text{m}$ above the water. Ignore air resistance. Take $g = 9.8\ \text{N/kg}$.
+**Worked example 5 (4 marks).** A spring stretches by $6.0\ \text{cm}$ when a force of $12\ \text{N}$ is applied. Calculate its spring constant and the energy stored.
 
-1. Energy in the gravitational potential store that is transferred: $E_p = m g h$.
-2. All of it moves to the kinetic store, so $\frac{1}{2} m v^2 = m g h$.
-3. The mass cancels: $v = \sqrt{2 g h} = \sqrt{2 \times 9.8 \times 20} = \sqrt{392} = 20\ \text{m/s}$ (to 2 significant figures).
+1. Convert: $e = 6.0\ \text{cm} = 0.060\ \text{m}$.
+2. Write the equation: $F = k e$. Rearrange: $k = \dfrac{F}{e}$.
+3. Substitute: $k = \dfrac{12\ \text{N}}{0.060\ \text{m}} = 200\ \text{N/m}$ (1 mark for the rearrangement, 1 mark for 200 N/m).
+4. Energy: $E_e = \frac{1}{2} k e^2 = 0.5 \times 200 \times (0.060)^2$ (1 mark).
+5. $E_e = 0.5 \times 200 \times 0.0036 = 0.36\ \text{J}$ (1 mark).
 
-**Worked example 6 (exam style, 4 marks).** A spring of spring constant $150\ \text{N/m}$ is compressed by $0.040\ \text{m}$. Calculate the energy stored, and explain what happens to this energy when the spring is released.
+**Worked example 6 (4 marks).** A stone is dropped from a bridge $20\ \text{m}$ above the water. Ignore air resistance. Take $g = 9.8\ \text{N/kg}$. Calculate the speed of the stone just before it hits the water.
 
-- $E_e = \frac{1}{2} k e^2 = 0.5 \times 150 \times 0.040^2$ (1 mark)
-- $E_e = 0.12\ \text{J}$ (1 mark)
-- When released, the spring does work on the object, transferring $0.12\ \text{J}$ to the object's kinetic store (1 mark)
-- Some energy is transferred to the thermal store of the spring and surroundings by internal friction and sound (1 mark).
+1. Energy transferred from the gravitational potential store: $E_p = m g h$.
+2. All of it moves to the kinetic store: $E_k = E_p$, so $\frac{1}{2} m v^2 = m g h$ (1 mark).
+3. Cancel the mass: $v = \sqrt{2 g h}$ (1 mark).
+4. Substitute: $v = \sqrt{2 \times 9.8 \times 20} = \sqrt{392}$ (1 mark).
+5. Answer: $v = 20\ \text{m/s}$ to 2 significant figures (1 mark).
 
 ## Exam technique and mark-scheme wording
 
-AQA 8463 uses 1–3 mark recall and calculation questions on this point and 4–6 mark questions that link a calculation to an energy transfer or a practical.
+Questions on this sub-point are usually 1 to 3 mark recall and calculation questions, and 4 to 6 mark questions that chain a calculation to an energy transfer or a practical.
 
-- **1 mark:** State an equation, name a unit, or give a quantity. Example: "State the unit of spring constant." Answer: "N/m (newtons per metre)."
-- **2 marks:** A two-step calculation, or the substitution plus the answer. Example: "Calculate $E_p$ for a $2.0\ \text{kg}$ mass lifted $3.0\ \text{m}$ ($g = 9.8\ \text{N/kg}$)." Answer: "$E_p = 2.0 \times 9.8 \times 3.0$ (1 mark) $= 59\ \text{J}$ (1 mark)."
-- **3 marks:** A calculation that needs rearranging, or an explanation with a reason. Always show the rearranged equation, the substitution and the answer with unit.
-- **4 marks:** A calculation plus an explanation, such as "calculate the speed at the bottom and explain why the mass does not affect it". Marks: equation (1), substitution (1), answer with unit (1), explanation (1).
-- **6 marks:** A multi-step energy chain, for example a bungee jumper or a pendulum. Marks are earned for each stage: the store at the start, the equation for that store, the store at the next stage, the calculation, and the statement that energy is conserved (and dissipated to the surroundings so the real speed is lower than the calculation).
+- **1 mark:** state an equation, a unit, or a quantity. Example: "State the unit of the spring constant." Answer: "N/m (newton per metre)."
+- **2 marks:** a two-step calculation, or substitution plus the answer. Example: "$E_p = 2.0 \times 9.8 \times 3.0$ (1 mark) $= 59\ \text{J}$ (1 mark)."
+- **3 marks:** a calculation that needs rearranging. Show the rearranged equation, the substitution and the answer with the unit.
+- **4 marks:** a calculation plus an explanation, such as "calculate the speed at the bottom and explain why the mass does not affect it". Marks: equation (1), substitution (1), answer with unit (1), explanation (1).
+- **6 marks:** a multi-step energy chain, for example a pendulum or a bungee jumper. Marks are given for each stage: the store at the start, the equation for that store, the next store, the calculation, and the conservation statement, including that in real life some energy is dissipated to the surroundings so the real speed is lower.
+- For a "show that" question, write the value from your calculation and compare it with the value in the question to the same number of significant figures.
 
-Equations you must recall: $E_k = \frac{1}{2} m v^2$, $E_p = m g h$ and $F = k e$. Equation given on the equation sheet: $E_e = \frac{1}{2} k e^2$. The value of $g$ is given in the question.
+Equations to **recall**: $E_k = \frac{1}{2} m v^2$, $E_p = m g h$, $F = k e$. Equation **given on the equation sheet**: $E_e = \frac{1}{2} k e^2$. The value of $g$ is given in the question.
 
 ## Common examiner mistakes
 
-- Forgetting to square the speed or the extension, or squaring the mass by mistake.
-- Forgetting the factor of $\frac{1}{2}$ in kinetic energy and elastic potential energy.
-- Using centimetres for the extension or the height. Convert to metres first.
-- Using grams instead of kilograms for the mass.
-- Mixing up $k$ (spring constant, N/m) with the force $F$ (N). If the question gives the force, use $k = F / e$ first.
-- Using the total length of the spring instead of the extension in $E_e = \frac{1}{2} k e^2$.
-- Applying the elastic equation beyond the limit of proportionality.
-- Giving the answer with the wrong unit (N for energy, or J for the spring constant).
-- Saying that a heavier object falling from the same height lands faster. With negligible air resistance the speed is the same, $v = \sqrt{2 g h}$; only the energy and momentum are larger.
-- Writing the final answer to too many significant figures. Give 2 or 3, and include the unit.
+- **Mistake:** Forgetting to square the speed or the extension. **Correct version:** Square the speed or the extension, not the mass or the force.
+- **Mistake:** Forgetting the $\frac{1}{2}$ in kinetic energy and elastic potential energy. **Correct version:** Use $E_k = \frac{1}{2} m v^2$ and $E_e = \frac{1}{2} k e^2$.
+- **Mistake:** Using centimetres for the extension or height. **Correct version:** Convert to metres first, for example $5.0\ \text{cm} = 0.050\ \text{m}$.
+- **Mistake:** Using grams for the mass. **Correct version:** Convert to kilograms, for example $250\ \text{g} = 0.25\ \text{kg}$.
+- **Mistake:** Using the total length of a spring as the extension. **Correct version:** Extension = new length minus original length.
+- **Mistake:** Using the force as $k$. **Correct version:** $k$ is the spring constant in N/m. If you are given the force, find $k = F / e$ first.
+- **Mistake:** Applying $E_e = \frac{1}{2} k e^2$ beyond the limit of proportionality. **Correct version:** The equation only works while the extension is proportional to the force.
+- **Mistake:** Saying a heavier object dropped from the same height lands faster. **Correct version:** With negligible air resistance the speed is the same, $v = \sqrt{2 g h}$. Only the energy is larger.
+- **Mistake:** Giving an answer with no unit or the wrong unit, such as N for energy. **Correct version:** Energy is measured in joules (J).
 
 ## Self-check quiz
 
@@ -168,5 +233,5 @@ channel: Freesciencelessons
 4. $E_p = m g h = 1.2 \times 9.8 \times 1.5 = 17.6\ \text{J}$ (about 18 J).
 5. $E_e = \frac{1}{2} k e^2 = 0.5 \times 80 \times 0.10^2 = 0.40\ \text{J}$.
 6. $k = F / e = 12 / 0.060 = 200\ \text{N/m}$. $E_e = \frac{1}{2} \times 200 \times 0.060^2 = 0.36\ \text{J}$.
-7. Below the limit of proportionality the extension is proportional to the force, so $F = k e$ and the force-extension graph is a straight line through the origin. Above it the graph curves and the stored energy is no longer given by $\frac{1}{2} k e^2$.
-8. $\frac{1}{2} m v^2 = m g h$, so $v = \sqrt{2 g h} = \sqrt{2 \times 9.8 \times 45} = \sqrt{882} = 30\ \text{m/s}$ (to 2 significant figures).
+7. Below the limit of proportionality the extension is proportional to the force, so the force–extension graph is a straight line through the origin. Above it the graph curves, and the stored energy is not given by $\frac{1}{2} k e^2$.
+8. $\frac{1}{2} m v^2 = m g h$, so $v = \sqrt{2 g h} = \sqrt{2 \times 9.8 \times 45} = \sqrt{882} = 30\ \text{m/s}$ to 2 significant figures.
