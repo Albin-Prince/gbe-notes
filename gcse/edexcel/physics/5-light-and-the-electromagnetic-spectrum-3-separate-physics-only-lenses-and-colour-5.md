@@ -220,7 +220,6 @@ A blue book is seen in red light. Explain the colour of the book.
 7. A green object is seen in blue light. What colour does it appear, and why?
 8. What are the three primary colours of light, and what colour do you get by mixing red and blue light?
 
-
 ```youtube
 id: 0O3NdG0uWM4
 title: GCSE Physics - How Lenses Work - Convex & Concave Lenses | Real & Virtual Images (2027/28 exams)

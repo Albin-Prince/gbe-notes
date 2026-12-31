@@ -179,7 +179,6 @@ The gravitational field strength on the planet is **12 N/kg**.
 7. Explain why the same object has a different weight on the Moon and on Earth, but the same mass.
 8. An astronaut has a mass of 80 kg. Calculate the astronaut's weight on Jupiter, where $g = 24.8\text{ N/kg}$.
 
-
 ```youtube
 id: W2aBVbcHr_k
 title: GCSE Physics Revision "Gravity and Weight"

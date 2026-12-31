@@ -194,7 +194,6 @@ A factory needs to measure the thickness of paper as it moves between rollers. A
 7. Complete the equation: $^{238}_{92}\text{U} \rightarrow ^{234}_{90}\text{Th} + \text{?}$
 8. What happens to the atomic number when a nucleus emits a beta particle?
 
-
 ```youtube
 id: 1ui5YnYkYpc
 title: GCSE Physics - Alpha, Beta & Gamma Radiation | How Ionising & Penetrating They Are (2027/28 exams)

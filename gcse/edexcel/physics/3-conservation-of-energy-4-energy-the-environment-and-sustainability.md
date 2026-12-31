@@ -208,7 +208,6 @@ Because less gas is burned for the same useful heat, the household releases less
 7. Explain why recycling metals such as aluminium saves energy.
 8. Explain why using less energy is described as the best way to reduce environmental impact.
 
-
 ```youtube
 id: patAsiGEfGc
 title: GCSE Physics - Wind & Solar Power - How they Work | Pros & Cons (2027/28 exams)

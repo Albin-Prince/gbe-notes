@@ -207,7 +207,6 @@ Explain why an ammeter is connected in series with a component, but a voltmeter 
 7. Why is an ammeter connected in series rather than in parallel?
 8. In a parallel circuit, 0.80 A flows into a junction. One branch carries 0.30 A. What current flows in the other branch? Give a reason for your answer.
 
-
 ```youtube
 id: XMhOKC34tvs
 title: GCSE Physics - Charge / Current / Time (2027/28 exams)

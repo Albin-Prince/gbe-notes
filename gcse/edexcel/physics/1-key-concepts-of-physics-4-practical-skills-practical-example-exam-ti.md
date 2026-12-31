@@ -210,7 +210,6 @@ They are precise, because the results are close together (1 mark). They are not 
 7. A student records the times 2.4 s, 2.5 s, 2.4 s, 3.9 s and 2.5 s. Identify the anomaly and calculate the mean of the other results.
 8. What does a straight line through the origin on a graph show?
 
-
 ```youtube
 id: tqUEriXGELI
 title: ERRORS & UNCERTAINTIES - GCSE Science & A-level Physics Practical Skills

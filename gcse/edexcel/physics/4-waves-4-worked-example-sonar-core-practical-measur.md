@@ -183,7 +183,6 @@ When sound reaches a boundary, it can be reflected, absorbed or transmitted. Whe
 7. On a stretched string, the distance between two neighbouring nodes is 0.15 m. State the wavelength.
 8. Explain why a data logger with two microphones is more suitable than a stopwatch for measuring the speed of sound in air.
 
-
 ```youtube
 id: ae-b9h8bEIY
 title: Echo Sounding and Sonar - GCSE Physics

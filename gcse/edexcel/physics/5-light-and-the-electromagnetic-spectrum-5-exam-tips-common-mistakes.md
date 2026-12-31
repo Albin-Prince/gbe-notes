@@ -4,6 +4,8 @@
 
 This note is a revision lesson for the whole of Topic 5: Light and the Electromagnetic Spectrum. It brings together the physics of reflection, refraction, total internal reflection, lenses, colour, the electromagnetic spectrum and thermal radiation. It explains each idea again from the start, then shows where marks are gained and lost.
 
+**Everyday analogy for the whole chapter:** light entering glass is like a car leaving a fast road for a slow road at an angle. The car slows down and its path bends towards the straight-ahead line. When it returns to the fast road, it speeds up and bends away again.
+
 ### Part 1: Light rays — reflection and refraction
 
 Light is a **transverse electromagnetic wave**. It travels in straight lines called **rays** in any one material.
@@ -177,7 +179,6 @@ The graph shows two curves of intensity against wavelength for a black body, one
 6. Give the electromagnetic spectrum in order from longest to shortest wavelength.
 7. Give one use and one hazard of ultraviolet radiation.
 8. Explain why matt black water containers cool faster than shiny silver ones.
-
 
 ```youtube
 id: zx0UIMA2-bA

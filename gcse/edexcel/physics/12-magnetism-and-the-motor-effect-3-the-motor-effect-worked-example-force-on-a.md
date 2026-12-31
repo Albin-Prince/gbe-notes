@@ -184,7 +184,6 @@ An alternating current flows through the coil in the magnetic field of the perma
 8. How does Newton's third law apply to the force on the wire and the magnet?
 9. Explain how the motor effect makes a loudspeaker cone vibrate.
 
-
 ```youtube
 id: GNLhSKZh-jM
 title: GCSE Physics Revision "The Motor Effect"

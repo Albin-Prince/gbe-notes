@@ -194,7 +194,6 @@ A skydiver is falling at a constant velocity of 50 m/s before opening the parach
 7. A suitcase has a mass of 18 kg. Calculate its weight on the Earth, where $g = 9.8\text{ N/kg}$.
 8. A 0.50 kg ball is kicked with a resultant force of 12 N. Calculate its acceleration.
 
-
 ```youtube
 id: D8XOm4swxOU
 title: GCSE Physics - Newton's 1st & 2nd Laws | Circular Motion | Inertia (2027/28 exams)

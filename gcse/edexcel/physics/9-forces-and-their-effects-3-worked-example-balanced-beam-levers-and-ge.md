@@ -186,7 +186,6 @@ A moment is measured in newton metres (N m). Work done ($W = F \times s$) is mea
 7. A small gear drives a large gear. State what happens to the speed and to the turning force of the large gear.
 8. A uniform metre rule is pivoted at its 50 cm mark. Explain why the rule's own weight does not have a moment about the pivot, and state how this changes if the pivot is moved to the 30 cm mark.
 
-
 ```youtube
 id: RW2N-oPcM9g
 title: GCSE Physics Revision "Balanced Moments" (Triple)

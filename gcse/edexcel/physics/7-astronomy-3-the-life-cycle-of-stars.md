@@ -173,7 +173,6 @@ A star that starts with much more mass than the Sun follows a different path:
 7. Which elements are made only in supernovae?
 8. Why is the Sun not expected to become a black hole?
 
-
 ```youtube
 id: V0Y1JlVuin4
 title: GCSE Physics Revision  "Lifecycle of Stars" (Triple)

@@ -4,6 +4,8 @@
 
 This note explains the physics of Topic 9 (Forces and Their Effects) again from the start, and at each step it shows the mistakes that candidates make most often and the correct version. Read it as a lesson, not as a list: each "trap" comes with the physics that explains why it is wrong.
 
+**Everyday analogy for the whole chapter:** an interaction pair is like two ice skaters pushing against each other's hands. Both skaters move apart. Each push is the same size and acts on a different skater, so the two forces do not cancel.
+
 ### 1. Forces, contact forces and interaction pairs
 
 A **force** is a push or a pull, measured in newtons (N). A force can change an object's shape, speed or direction, or make it turn.
@@ -177,7 +179,6 @@ Friction between sliding surfaces transfers energy by heating to the surrounding
 6. A 50 N force is applied to a spanner 0.20 m from the pivot at 90° to the spanner. Calculate the moment. The force is then applied at 60° to the spanner instead. State and explain what happens to the moment. (4 marks)
 7. A lever has its pivot at one end. The effort is applied 1.5 m from the pivot and the load of 300 N acts 0.50 m from the pivot. Calculate the effort needed to balance the load. (3 marks)
 8. A gear with 20 teeth drives a gear with 80 teeth. State the direction and speed of the driven gear compared with the driving gear. (2 marks)
-
 
 ```youtube
 id: pqbPcLTz-tE

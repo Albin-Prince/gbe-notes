@@ -199,7 +199,6 @@ Explain the shape of the $I$–$V$ graph for a filament lamp. (3 marks)
 7. Describe the shape of the $I$–$V$ graph for a filament lamp and explain why it has this shape.
 8. Why is a thermistor useful in a thermostat? Use the words "resistance" and "temperature" in your answer.
 
-
 ```youtube
 id: BbizKa6eywo
 title: GCSE Physics - Voltage, Current & Resistance | V = IR Equation | IV Graphs (2027/28 exams)

@@ -193,7 +193,6 @@ Explain why the National Grid uses step-up transformers at power stations before
 7. A step-up transformer raises the voltage of a supply. State and explain what happens to the current, assuming 100% efficiency.
 8. Explain why the National Grid transmits electricity at very high voltage.
 
-
 ```youtube
 id: IxqUjM8cOcU
 title: GCSE Physics - Transformer Calculations (2026/27 exams)

@@ -175,7 +175,6 @@ Explain why a source of alpha radiation is more dangerous if it gets inside the 
 7. Explain how a film badge helps to keep a worker safe.
 8. Why is lead used as shielding for a gamma source rather than paper?
 
-
 ```youtube
 id: Z7394DMkfQs
 title: GCSE Physics Revision "Background Radiation" (Triple)

@@ -161,7 +161,6 @@ Different materials absorb, transmit, reflect or refract waves by different amou
 7. Sound in air hits a glass window. State what happens to the energy of the sound wave at the window.
 8. A light wave in glass has a frequency of $5.0 \times 10^{14}\text{ Hz}$ and a wavelength of $0.40\;\mu\text{m}$. Calculate its speed in the glass.
 
-
 ```youtube
 id: wO49W5lsP0s
 title: GCSE Physics Revision "Refraction of Waves"

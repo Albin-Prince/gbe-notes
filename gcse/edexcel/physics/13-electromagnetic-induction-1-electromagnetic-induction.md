@@ -188,7 +188,6 @@ A coil is placed next to a second coil. The current in the first coil is switche
 7. How does the induced current show that energy is conserved?
 8. State the Separate Physics application of induction used at power stations.
 
-
 ```youtube
 id: pkzY7QfTowM
 title: GCSE Physics - Generator Effect / Electromagnetic Induction (2026/27 exams)

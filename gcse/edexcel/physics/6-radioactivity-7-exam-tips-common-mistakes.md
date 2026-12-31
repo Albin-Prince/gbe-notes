@@ -192,7 +192,6 @@ Compare nuclear fission and nuclear fusion as energy sources. Give one advantage
 7. Why is alpha radiation more dangerous inside the body than outside?
 8. What is the job of the control rods in a nuclear reactor?
 
-
 ```youtube
 id: F_Y1-JieCrg
 title: GCSE Physics Revision "Radioactivity"

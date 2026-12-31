@@ -179,7 +179,6 @@ The remaining 350 W is dissipated to the thermal store of the motor and the surr
 7. An electric drill has a total power input of 800 W and a useful power output of 480 W. Calculate (a) the efficiency and (b) the power wasted.
 8. Explain why the efficiency of any real machine can never be greater than 100%.
 
-
 ```youtube
 id: NI5jaeBrIgQ
 title: GCSE Physics Revision "Efficiency"

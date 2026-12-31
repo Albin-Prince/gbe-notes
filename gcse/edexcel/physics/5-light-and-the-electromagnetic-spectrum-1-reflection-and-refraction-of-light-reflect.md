@@ -203,7 +203,6 @@ $$\lambda = 4.0 \times 10^{-7}\text{ m} = 400\text{ nm}$$
 7. Light of frequency $6.0 \times 10^{14}\text{ Hz}$ travels in glass at $2.0 \times 10^8\text{ m/s}$. Calculate its wavelength in the glass.
 8. Explain why a swimming pool looks shallower than it really is.
 
-
 ```youtube
 id: WDBtOeXUdWQ
 title: GCSE Physics - Reflection

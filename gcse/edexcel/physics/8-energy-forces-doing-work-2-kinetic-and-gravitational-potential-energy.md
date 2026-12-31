@@ -166,7 +166,6 @@ A ball of mass 0.50 kg is dropped from a height of 2.0 m. Air resistance is igno
 7. Describe the energy transfer when a pendulum swings from its highest point down to its lowest point.
 8. Explain why a real ball dropped from a height hits the ground more slowly than the equation $m g \Delta h = \frac{1}{2} m v^2$ predicts.
 
-
 ```youtube
 id: -zy9eWzmGe4
 title: GCSE Physics Revision "Kinetic Energy"

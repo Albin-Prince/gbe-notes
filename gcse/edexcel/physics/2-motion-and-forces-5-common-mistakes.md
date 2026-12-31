@@ -182,7 +182,6 @@ A 0.50 kg ball moves to the right at 8.0 m/s. It hits a wall and rebounds to the
 7. A car doubles its speed from 20 m/s to 40 m/s. Explain what happens to the thinking distance and to the braking distance.
 8. A 0.50 kg ball moving right at 8.0 m/s rebounds left at 6.0 m/s in 0.20 s. Calculate the change in momentum and the force on the ball.
 
-
 ```youtube
 id: XQtLZHcP3F8
 title: FORCES & MOTION - GCSE Physics

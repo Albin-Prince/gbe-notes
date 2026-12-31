@@ -175,16 +175,15 @@ Atmospheric pressure at sea level is $1.0 \times 10^5\ \text{Pa}$. Calculate the
 7. A force of 8.0 N acts on an area of 2.0 $\text{cm}^2$. Calculate the pressure in pascals.
 8. Atmospheric pressure is $1.0 \times 10^5\ \text{Pa}$. Calculate the force on a window of area 0.20 $\text{m}^2$ and explain why the glass does not break.
 
-
 ```youtube
-id: P08-lYPy1hI
-title: GCSE Physics Revision "Pressure in Fluids" (Triple)
-channel: Freesciencelessons
+id: sfnsuS0-o58
+title: GCSE Physics - Pressure - Equation & How it Works (2027/28 exams)
+channel: Cognito
 ```
 
 ```youtube
-id: OIpvOIb3GAg
-title: GCSE Physics - Liquid Pressure & Upthrust - Calculating Liquid Pressure | How it Varies With Depth
+id: s8C2RktZtbM
+title: GCSE Physics - Atmospheric Pressure
 channel: Cognito
 ```
 

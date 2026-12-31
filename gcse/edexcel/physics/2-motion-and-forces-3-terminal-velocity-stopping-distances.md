@@ -188,7 +188,6 @@ A 1200 kg car travelling at 20 m/s brakes and stops in 40 m. Calculate the decel
 7. A car braking at full force stops in 30 m from 15 m/s. Estimate its braking distance from 30 m/s and explain your answer.
 8. A 1200 kg car at 20 m/s brakes and stops in 40 m. Calculate the deceleration and the braking force.
 
-
 ```youtube
 id: k3AYX5INJ_4
 title: GCSE Physics - Terminal Velocity - What Affects Air Resistance | Resultant Force & Acceleration

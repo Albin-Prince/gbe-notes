@@ -194,7 +194,6 @@ Using the **signal generator frequency** is better than timing waves by hand: a 
 7. Give the unit of: (a) amplitude, (b) frequency, (c) wave speed.
 8. In a ripple tank, the distance across 5 complete waves is $0.60\text{ m}$. The signal generator frequency is $8.0\text{ Hz}$. Calculate the wave speed.
 
-
 ```youtube
 id: 0f5iYCNCnow
 title: GCSE Physics Revision "Transverse and Longitudinal Waves"

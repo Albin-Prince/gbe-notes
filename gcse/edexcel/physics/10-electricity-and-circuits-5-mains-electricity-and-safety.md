@@ -191,7 +191,6 @@ Explain why a switch should be fitted in the live wire and not in the neutral wi
 7. State one hazard of mains electricity and one way to reduce it.
 8. What does RCD stand for, and how does it protect a user?
 
-
 ```youtube
 id: fbu3o9wavHk
 title: GCSE Physics Revision "Mains Electricity"

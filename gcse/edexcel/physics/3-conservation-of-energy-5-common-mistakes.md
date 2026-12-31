@@ -222,7 +222,6 @@ Watch out: $240 / 180 = 1.33 = 133\%$ is impossible, because energy cannot be cr
 7. A crane lifts a 200 kg load 5.0 m in 25 s. Take $g = 9.8\text{ N/kg}$. Calculate the work done and the power output.
 8. Explain why nuclear power is classed as non-renewable even though it does not release carbon dioxide during normal operation.
 
-
 ```youtube
 id: LFIP9wqYgIM
 title: ENERGY - GCSE Physics

@@ -223,7 +223,6 @@ Work done = $17\,640\text{ J}$ (or $1.8 \times 10^4\text{ J}$ to 2 significant f
 7. Explain why the efficiency of a machine can never be greater than 100%.
 8. A Sankey diagram shows an input of 400 J. The useful output is 160 J. How much energy is wasted, and what happens to it?
 
-
 ```youtube
 id: JHEmPZ-YnrU
 title: GCSE Physics Revision "Work Done by a Force"

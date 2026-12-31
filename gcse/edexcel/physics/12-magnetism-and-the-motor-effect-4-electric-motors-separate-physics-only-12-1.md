@@ -165,7 +165,6 @@ Efficiency $= 0.70$ or $70\%$ (1 mark for the working, 1 mark for the answer as 
 7. Describe the energy transfers in an electric motor.
 8. This note is written for Separate Physics students. Which statement number is Separate only?
 
-
 ```youtube
 id: fiQ38p6vb8o
 title: GCSE Physics Revision "The Electric Motor"

@@ -194,7 +194,6 @@ A graph of corrected count rate against time starts at 800 counts per minute. Th
 7. A corrected count rate falls from 500 cpm to 125 cpm in 24 minutes. What is the half-life?
 8. Why do medical tracer isotopes need a short half-life?
 
-
 ```youtube
 id: v7_9DoCLRKk
 title: GCSE Physics - Nuclear Decay Equations - Alpha, Beta & Gamma Radiation (2027/28 exams)

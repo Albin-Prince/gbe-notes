@@ -233,7 +233,6 @@ The prefix nano means $10^{-9}$, not $10^{9}$, because a nanometre is very small
 7. A student says "repeating the experiment makes the result more accurate". Explain why this is wrong.
 8. Round 100 ÷ 9.0 to 2 significant figures, with its unit (m/s).
 
-
 ```youtube
 id: OiMzUk5tMWk
 title: 16 Exam Mistakes You Need To Stop Making!

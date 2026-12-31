@@ -161,7 +161,6 @@ A negatively charged metal object is connected to the ground by a copper wire. E
 7. How does an electrostatic smoke precipitator remove dust from waste gas?
 8. How do an anti-static mat and a wrist strap protect a computer chip?
 
-
 ```youtube
 id: 5obbfXg_MH4
 title: GCSE Physics Revision "Static Electricity (Triple)"

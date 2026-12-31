@@ -190,7 +190,6 @@ $$E = Q V = 50\text{ C} \times 9.0\text{ V} = 450\text{ J}$$
 7. A charge of 200 C flows through a heater connected to a 6.0 V supply. Calculate the energy transferred.
 8. A 3.0 kW kettle and a 100 W lamp are each switched on for 60 s. Calculate the energy each transfers, and state how many times more energy the kettle transfers.
 
-
 ```youtube
 id: EDT0DPhaaMY
 title: GCSE Physics Revision "Calculating Power"

@@ -209,7 +209,6 @@ Describe what happens after a positron is emitted inside the body during a PET s
 7. Describe the difference between external and internal radiotherapy.
 8. Give one advantage of internal radiotherapy over external radiotherapy.
 
-
 ```youtube
 id: qlvKhMJibPY
 title: GCSE Physics - Using Radiation in Medicine - Radiotherapy | Medical Tracers (2027/28 exams)

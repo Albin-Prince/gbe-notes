@@ -186,7 +186,6 @@ Two identical lamps are connected to a 6.0 V battery: first in series, then in p
 7. Calculate the total resistance of a $3.0\ \Omega$ resistor and a $6.0\ \Omega$ resistor in parallel.
 8. Explain why lamps in a house are wired in parallel, not in series.
 
-
 ```youtube
 id: Hk4JEB5DITw
 title: GCSE Physics - Series Circuits (2027/28 exams)

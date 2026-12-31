@@ -161,7 +161,6 @@ A student walks across a carpet and then brings a finger near a metal door handl
 7. Explain, in terms of electric fields, why a charged balloon attracts a neutral wall.
 8. Explain, in terms of electric fields, why lightning happens.
 
-
 ```youtube
 id: rPbx_XrrKLQ
 title: GCSE Physics Revision "Electric Fields (Triple)"

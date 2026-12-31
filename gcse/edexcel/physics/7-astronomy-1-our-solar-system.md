@@ -159,7 +159,6 @@ The planets do not make their own light. We see them because they reflect light 
 7. Which type of star is the Sun?
 8. State one difference between an asteroid and a comet.
 
-
 ```youtube
 id: mndRVjMovQk
 title: GCSE Physics Revision "The Solar System" (Triple)

@@ -201,17 +201,16 @@ Energy is transferred from the kinetic store of the car (1 mark) to the thermal 
 7. State what is meant by a closed system and by conservation of energy.
 8. Describe the energy transfer when a moving car brakes and stops. Use the correct store names.
 
-
 ```youtube
-id: EDT0DPhaaMY
-title: GCSE Physics Revision "Calculating Power"
-channel: Freesciencelessons
+id: JGwcDCeYRYo
+title: GCSE Physics - Energy Stores, Transferring Energy & Work Done
+channel: Cognito
 ```
 
 ```youtube
-id: Pf5EHVxc4XI
-title: GCSE Physics - Power & Work Done - Equations | Calculations (2027/28 exams)
-channel: Cognito
+id: PY80j_iNT9Y
+title: GCSE Physics Revision "Work done and Energy Transfer"
+channel: Freesciencelessons
 ```
 
 ## Self-check answers

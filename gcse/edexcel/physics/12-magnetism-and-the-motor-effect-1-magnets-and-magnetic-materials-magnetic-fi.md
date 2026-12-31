@@ -191,7 +191,6 @@ The Earth's core acts like a giant bar magnet (1 mark). The Earth's magnetic sou
 8. Describe the first two steps of plotting a magnetic field with a plotting compass.
 9. Why does a compass needle point towards the geographic North Pole of the Earth?
 
-
 ```youtube
 id: FodEDHaEY68
 title: GCSE Physics Revision "Magnetic Fields"

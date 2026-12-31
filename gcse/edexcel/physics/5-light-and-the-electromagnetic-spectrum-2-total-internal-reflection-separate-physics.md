@@ -224,7 +224,6 @@ Explain why gamma rays are used to sterilise medical equipment but not to take p
 7. A radio station broadcasts at $9.1 \times 10^7\text{ Hz}$. Calculate the wavelength in a vacuum.
 8. Why does an X-ray telescope have to be placed in space?
 
-
 ```youtube
 id: F6OA_jvnwus
 title: Refraction & TIR - A-level & GCSE Physics (full version)

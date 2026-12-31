@@ -206,7 +206,6 @@ Answer:
 7. Explain why the two forces in an interaction pair do not cancel each other out.
 8. A car is moving to the right. The driving force is 500 N to the right and the total drag is 800 N to the left. State the direction of the resultant force and describe what happens to the car.
 
-
 ```youtube
 id: xxK8N23nx9M
 title: GCSE Physics Revision "Contact and Non-contact Forces"

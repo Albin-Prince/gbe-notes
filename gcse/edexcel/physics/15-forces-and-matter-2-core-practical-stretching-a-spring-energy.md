@@ -191,7 +191,6 @@ On a force–extension graph, a spring obeys Hooke's law up to a force of 20 N a
 7. On a force–extension graph, the straight part goes through the origin and reaches 12 N at 0.030 m. Calculate the energy stored at this point.
 8. Give two ways to reduce the uncertainty in the spring extension readings.
 
-
 ```youtube
 id: jQAt3e6Bz7U
 title: GCSE Physics Revision "Required Practical 6: Stretching a Spring"

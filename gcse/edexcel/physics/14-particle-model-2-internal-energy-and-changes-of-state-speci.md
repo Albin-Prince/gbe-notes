@@ -246,7 +246,6 @@ The energy supplied is used to break the forces between the particles / increase
 7. Explain, in terms of particles, why the temperature stays constant during melting.
 8. Explain how loft insulation reduces energy transfer from a house (2 marks).
 
-
 ```youtube
 id: Hs5x0-IU2F4
 title: GCSE Physics Revision "Specific Heat Capacity"

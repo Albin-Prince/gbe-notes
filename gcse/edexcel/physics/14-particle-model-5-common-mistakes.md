@@ -231,7 +231,6 @@ The particles do not expand; they stay the same size (1 mark). When heated, the 
 8. A gas at $2.0 \times 10^5\ \text{Pa}$ occupies $300\ \text{cm}^3$. It expands to $600\ \text{cm}^3$ at constant temperature. Calculate its new pressure.
 9. Why does a bicycle pump become warm when used quickly?
 
-
 ```youtube
 id: IyHJZIn9JuQ
 title: PARTICLES - GCSE Physics

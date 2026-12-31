@@ -4,6 +4,8 @@
 
 **These statements are Separate Physics only:** 4.8P, 4.9P and 4.12P–4.16P. If you are entered for Combined Science, you do not need this content for your exam, but it helps you understand waves.
 
+**Everyday analogy:** a reflection is like a ball bouncing off a smooth wall. The angle it comes in at (measured from a line drawn straight out of the wall) is the same as the angle it bounces off at. A rough wall scatters the bounce in many directions, just as diffuse reflection scatters light.
+
 ### The law of reflection
 
 When a wave reflects, it bounces off a boundary. For light and other waves, the **law of reflection** says:
@@ -164,7 +166,6 @@ Humans hear sounds with frequencies between about **20 Hz and 20 000 Hz**. The e
 6. State the frequency range of human hearing. Which sound waves are called infrasound?
 7. A yacht's sonar sends an ultrasound pulse to the seabed and receives the echo 0.40 s later. The speed of sound in seawater is 1500 m/s. Calculate the depth of water.
 8. A sound of frequency 680 Hz crosses from air (speed 340 m/s) into a solid (speed 3400 m/s). Explain what happens to the frequency and the wavelength.
-
 
 ```youtube
 id: N_07EkzEhVQ

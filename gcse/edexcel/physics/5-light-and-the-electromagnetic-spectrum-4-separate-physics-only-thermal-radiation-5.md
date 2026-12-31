@@ -214,7 +214,6 @@ A vacuum flask keeps a hot drink warm for many hours. Explain how its silvered i
 7. In the core practical on surfaces and thermal radiation, name the independent variable, the dependent variable and two control variables.
 8. The temperature of water in a shiny container falls from $85.0^\circ\text{C}$ to $75.0^\circ\text{C}$ in 5.0 minutes. Calculate the average rate of cooling.
 
-
 ```youtube
 id: SvVQAg_oA2A
 title: GCSE Physics Revision "Black Body Radiation" (Triple)

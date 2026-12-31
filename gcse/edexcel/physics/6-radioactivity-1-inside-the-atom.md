@@ -28,7 +28,7 @@ The nucleus contains two types of particle: **protons** and **neutrons**. Togeth
 The charges balance in a normal, neutral atom:
 
 - Number of protons = number of electrons
-- Number of protons = number of neutrons (in a stable atom)
+- Number of neutrons is roughly equal to the number of protons in light stable atoms (for example 6 and 6 in carbon-12). Heavy stable atoms have a few more neutrons than protons.
 
 The total charge is then zero: the positive protons cancel the negative electrons. If an atom gains or loses electrons it becomes an **ion** (a charged atom), but the nucleus does not change.
 
@@ -175,7 +175,6 @@ A nucleus is written $^{226}_{88}\text{Ra}$. State the number of protons, neutro
 6. A nucleus is written $^{14}_{6}\text{C}$. How many neutrons does it contain?
 7. What is a nucleon?
 8. Why do some nuclei give out radiation?
-
 
 ```youtube
 id: dftq9xGXcf8

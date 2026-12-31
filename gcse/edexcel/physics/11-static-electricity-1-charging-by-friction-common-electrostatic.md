@@ -158,7 +158,6 @@ Questions on this topic are usually **Describe** or **Explain** questions worth 
 7. Explain how charge builds up in a thundercloud.
 8. A rod gains $5.0 \times 10^{10}$ electrons. The charge on one electron is $1.6 \times 10^{-19}\text{ C}$. Calculate the charge on the rod.
 
-
 ```youtube
 id: d7_dMHwqpgM
 title: GCSE Physics - Static Electricity | Build-up of Charge on Insulating Materials (2027/28 exams)

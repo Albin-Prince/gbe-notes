@@ -190,7 +190,6 @@ A 60 kg driver travelling at 15 m/s is stopped in 0.050 s without an airbag, and
 7. Explain how a crumple zone reduces the force on passengers in a crash.
 8. Describe the core practical to investigate how acceleration depends on force. State the control variables and the expected shape of the graph.
 
-
 ```youtube
 id: mjeOuh0G-gw
 title: GCSE Physics - Momentum (Part 1 of 2) | Conservation of Momentum (2027/28 exams)

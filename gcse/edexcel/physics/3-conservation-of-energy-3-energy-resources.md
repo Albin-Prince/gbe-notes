@@ -190,7 +190,6 @@ Maximum output = $125\,000\text{ W}$ (about 125 kW, or $1.2 \times 10^5\text{ W}
 7. A tidal barrage costs billions of pounds to build. Give one environmental disadvantage of a tidal barrage.
 8. Explain why a country that uses a lot of solar and wind power still needs other power stations.
 
-
 ```youtube
 id: N5mHKqcit9I
 title: GCSE Physics - Energy Resources - Renewables & Non-renewables | Uses | Sources of Electricity

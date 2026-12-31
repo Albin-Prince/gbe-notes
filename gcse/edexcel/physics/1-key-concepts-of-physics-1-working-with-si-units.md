@@ -200,7 +200,6 @@ A box pushes down on a floor with a force of 200 N. The area of contact is 2.0 m
 7. A pressure of 200 N/m² is written in pascals. Write 200 N/m² in Pa.
 8. Explain why a number without a unit has no meaning in physics.
 
-
 ```youtube
 id: 7i7OlEJ-n5c
 title: SI Units and Derived Units - GCSE Physics

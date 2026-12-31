@@ -183,7 +183,6 @@ Spring A has $k = 50\ \text{N/m}$ and spring B has $k = 200\ \text{N/m}$. The sa
 7. Describe what happens to the force–extension graph after the limit of proportionality.
 8. Spring X has $k = 100\ \text{N/m}$ and spring Y has $k = 400\ \text{N/m}$. Which is stiffer, and how many times further does X stretch than Y for the same force?
 
-
 ```youtube
 id: abWi5y6bJ9k
 title: GCSE Physics - Elasticity, Spring Constant & Hooke's Law | Force Extension Graphs (2027/28 exams)

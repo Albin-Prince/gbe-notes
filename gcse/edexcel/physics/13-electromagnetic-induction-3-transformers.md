@@ -202,7 +202,6 @@ A student connects a transformer to a battery. Explain why the lamp on the secon
 7. A step-up transformer changes 11 kV to 400 kV. State what happens to the current, and why.
 8. State the efficiency equation for a transformer, in words.
 
-
 ```youtube
 id: M9ytpIMB5d8
 title: GCSE Physics Revision "Transformers" (Triple)

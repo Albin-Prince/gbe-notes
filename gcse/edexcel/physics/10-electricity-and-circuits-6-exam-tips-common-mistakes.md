@@ -14,6 +14,8 @@ Questions on this topic fall into five types:
 
 This note explains the physics behind the most common exam tips, so that you can answer each type with confidence.
 
+**Everyday analogy for the whole chapter:** current is like the flow of water in a pipe, potential difference is like the push from a pump, and resistance is like a narrow section of pipe. The pump pushes the water round the circuit; a narrow section slows the flow for a given push.
+
 ### 2. The equation map for this chapter
 
 | Quantity | Symbol | Unit | Equation |
@@ -246,7 +248,6 @@ A hairdryer has a plastic case with no earth wire. Explain why this is safe. (2 
 6. On a $V$–$I$ graph, a straight line through the origin passes through the point $I = 0.20\text{ A}$, $V = 2.0\text{ V}$. Calculate the resistance and state how you know it is a constant resistance.
 7. A 60 W lamp is connected to the 230 V mains. Calculate the current it draws. Give your answer to 2 significant figures.
 8. Explain, in three steps, why the resistance of a filament lamp increases as the current through it increases.
-
 
 ```youtube
 id: g94-GZIqOgc

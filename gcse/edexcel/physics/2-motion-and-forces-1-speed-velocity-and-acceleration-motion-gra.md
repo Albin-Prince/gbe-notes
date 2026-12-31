@@ -193,7 +193,6 @@ A van braking at 4.0 m/s² slows from 24 m/s to rest. Calculate its stopping dis
 7. A van slows from 30 m/s to 10 m/s in 4.0 s. Calculate its acceleration and state whether it is decelerating.
 8. A van braking at 4.0 m/s² slows from 24 m/s to rest. Use an equation of motion to calculate the stopping distance.
 
-
 ```youtube
 id: NZvMXcIztuU
 title: GCSE Physics - Speed, Velocity, Distance & Displacement | Scalar & Vector Quantities (2027/28 exams)

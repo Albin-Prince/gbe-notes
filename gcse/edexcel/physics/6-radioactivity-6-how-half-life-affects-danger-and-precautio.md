@@ -217,7 +217,6 @@ Explain why hydrogen nuclei must be at extremely high temperature and pressure f
 7. Why does fusion need extremely high temperatures?
 8. A source has a half-life of 3 hours and an activity of 800 Bq. What is its activity after 12 hours?
 
-
 ```youtube
 id: wj9BzGFao8k
 title: GCSE Physics Revision "Half Life"

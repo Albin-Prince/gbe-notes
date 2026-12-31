@@ -181,7 +181,6 @@ A spring of spring constant 250 N/m is stretched by 0.080 m inside its elastic l
 7. A block floats in water. Its weight is 5.0 N. State the upthrust on the block and calculate the mass of water displaced ($g = 9.8\ \text{N/kg}$).
 8. A spring has a spring constant of 300 N/m and is stretched by 0.040 m. Calculate the force applied and the energy stored.
 
-
 ```youtube
 id: OIpvOIb3GAg
 title: GCSE Physics - Liquid Pressure & Upthrust - Calculating Liquid Pressure | How it Varies With Depth

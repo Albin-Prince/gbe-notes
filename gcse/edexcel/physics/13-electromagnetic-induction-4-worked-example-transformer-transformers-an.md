@@ -205,7 +205,6 @@ Transmitting at 400 kV wastes about 250 times less energy than at 25 kV, because
 7. Give the assumption made when using $V_p I_p = V_s I_s$.
 8. Explain why the Grid still uses high-voltage transmission even though transformers are not 100% efficient.
 
-
 ```youtube
 id: _16o6j6YlXY
 title: GCSE Physics Revision  "Transformer Calculations" (Triple)

@@ -219,7 +219,6 @@ A small generator gives a peak output p.d. of 6.0 V when its coil turns at 25 re
 7. Describe how a microphone changes sound into an electrical signal.
 8. Explain how a loudspeaker produces sound from a varying current.
 
-
 ```youtube
 id: k1IivkRjd1U
 title: GCSE Physics Revision  "The Alternator and Dynamo" (Triple)

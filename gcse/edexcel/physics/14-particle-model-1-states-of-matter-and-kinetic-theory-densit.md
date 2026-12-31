@@ -223,7 +223,6 @@ In a gas the particles are far apart with large empty spaces between them, so th
 7. Explain why a gas can be compressed easily but a liquid cannot.
 8. Name the change of state when a solid turns straight into a gas.
 
-
 ```youtube
 id: zjkBMk5d3tM
 title: GCSE Physics - Particle Theory & States of Matter | Solids, Liquids & Gases (2027/28 exams)

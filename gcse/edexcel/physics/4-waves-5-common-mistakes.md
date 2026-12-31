@@ -4,6 +4,8 @@
 
 This note teaches the whole of Topic 4 by looking at the mistakes that students make most often. Each mistake is explained, put right, and checked with a short example. If you understand why each one is wrong, you understand waves.
 
+**Everyday analogy for the whole chapter:** a wave is like a stadium wave in a crowd. People stand up and sit down as the wave passes, but nobody moves to a different seat. The wave carries energy along the stand, not the people.
+
 ### Mistake 1: "Waves carry matter from place to place"
 
 **Why it is wrong:** the particles of the medium only vibrate about their rest positions. They pass the energy on to the next particle and then move back. The wave (the pattern and the energy) travels, but the matter does not.
@@ -175,7 +177,6 @@ This note teaches the whole of Topic 4 by looking at the mistakes that students 
 6. A ship receives a sonar echo after 0.080 s. The speed of sound in seawater is 1500 m/s. Calculate the distance to the seabed.
 7. A ray of light hits a mirror at 25° to the surface. State the angle of incidence.
 8. Two sound waves have the same amplitude but different frequencies. State how they sound different.
-
 
 ```youtube
 id: MA-JL6CySgc

@@ -207,7 +207,6 @@ The forces are in opposite directions, so subtract: $6.0\text{ N} - 4.0\text{ N}
 7. Work out $12.34 \times 2.1$ and give the answer to 2 significant figures.
 8. A sprinter runs 200 m in 25 s. Calculate the average speed to 2 significant figures.
 
-
 ```youtube
 id: P1lSWWUkMdQ
 title: GCSE Physics Revision "Scalar and Vector Quantities"

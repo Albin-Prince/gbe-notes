@@ -154,7 +154,6 @@ A car is being refuelled. Explain why the car is earthed before the fuel nozzle 
 7. Describe the electric field between two oppositely charged parallel plates.
 8. Why does a spark jump across the air between a charged object and the ground?
 
-
 ```youtube
 id: d7_dMHwqpgM
 title: GCSE Physics - Static Electricity | Build-up of Charge on Insulating Materials (2027/28 exams)

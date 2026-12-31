@@ -198,7 +198,6 @@ Friction is not always unwanted: brakes rely on friction, and tyres need grip on
 7. Explain how lubrication reduces the energy wasted in a machine. (2 marks)
 8. Describe how to find the resultant of two forces acting at 70° to each other. (4 marks)
 
-
 ```youtube
 id: Ry5-WEiTUs4
 title: GCSE Physics - Resolving Vectors & Scale Drawing | How to Find Resultant Forces (2027/28 exams)

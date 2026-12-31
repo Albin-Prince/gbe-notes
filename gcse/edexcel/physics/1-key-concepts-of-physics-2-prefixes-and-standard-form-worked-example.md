@@ -209,7 +209,6 @@ Check: 450 g in 500 cm³ is 0.9 g/cm³, and 0.9 g/cm³ = 900 kg/m³.
 7. Work out $(4.0 \times 10^{5}) \times (3.0 \times 10^{2})$ in standard form.
 8. A floor has an area of 2.0 m². Write this area in cm², in standard form.
 
-
 ```youtube
 id: ou8agUN1yMQ
 title: Prefixes - GCSE Physics

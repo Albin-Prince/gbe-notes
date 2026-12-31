@@ -208,10 +208,9 @@ A wooden block has a mass of 2.4 kg and a volume of $0.0040\ \text{m}^3$. It is 
 7. A stone has a weight in air of 5.0 N. When it is lowered into water, a newton meter reads 3.8 N. Calculate the upthrust on the stone.
 8. A block has a mass of 0.60 kg and a volume of $0.00040\ \text{m}^3$. The density of water is $1000\ \text{kg/m}^3$. Show whether the block floats or sinks.
 
-
 ```youtube
-id: s8C2RktZtbM
-title: GCSE Physics - Atmospheric Pressure
+id: OIpvOIb3GAg
+title: GCSE Physics - Liquid Pressure & Upthrust - Calculating Liquid Pressure | How it Varies With Depth
 channel: Cognito
 ```
 

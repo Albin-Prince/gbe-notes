@@ -158,7 +158,6 @@ The magnet does not move; the commutator is the split ring that rotates with the
 8. Why does the force on a wire increase when it is turned from parallel to the field to right angles to the field?
 9. Explain the job of the split-ring commutator in a motor (Separate Physics only).
 
-
 ```youtube
 id: sb6sUVhUXjQ
 title: MAGNETISM - GCSE Physics

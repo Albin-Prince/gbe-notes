@@ -158,7 +158,6 @@ For a long time, scientists had two competing theories for how the universe bega
 7. Why is the CMB radiation evidence for the Big Bang theory?
 8. Explain why red-shift does not mean that the Earth is at the centre of the universe.
 
-
 ```youtube
 id: C90DOE87TYc
 title: GCSE Physics Revision  "Red-Shift" (Triple)

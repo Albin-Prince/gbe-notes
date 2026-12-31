@@ -179,7 +179,6 @@ Pushing the handle down does work on the air because a force moves through a dis
 7. Explain why air in a bicycle pump becomes warm when it is compressed quickly.
 8. State one thing that stays constant during the volume change in 14.18P.
 
-
 ```youtube
 id: NxD7L4B7fRE
 title: GCSE Physics - Pressure & Volume | pV = Constant Equation (2027/28 exams)

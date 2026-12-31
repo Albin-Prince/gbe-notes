@@ -195,7 +195,6 @@ The weight of the astronaut on Mars is **259 N**.
 7. State one use of a satellite in a polar orbit.
 8. Describe the first two steps of how the Solar System formed from a nebula.
 
-
 ```youtube
 id: okMA18ppu98
 title: GCSE Physics Revision "Orbital Motion" (Triple)

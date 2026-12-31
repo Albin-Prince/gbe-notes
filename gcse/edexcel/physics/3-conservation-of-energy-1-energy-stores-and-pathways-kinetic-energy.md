@@ -226,7 +226,6 @@ Energy stored = $0.050\text{ J}$. (1 mark for converting to metres, 1 mark for s
 7. A spring with spring constant 200 N/m is stretched by 8.0 cm. Calculate the energy stored in its elastic potential store.
 8. A car doubles its speed. State by what factor its kinetic energy changes, and explain why.
 
-
 ```youtube
 id: JGwcDCeYRYo
 title: GCSE Physics - Energy Stores, Transferring Energy & Work Done

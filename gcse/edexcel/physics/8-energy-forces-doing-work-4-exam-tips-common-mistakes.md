@@ -173,7 +173,6 @@ An electric motor is supplied with 1500 J of energy. It transfers 1200 J to the 
 7. Explain why the upward force on a bag being carried along a flat corridor does no work on the bag.
 8. Explain what is meant by dissipation and why dissipated energy is described as wasted.
 
-
 ```youtube
 id: jSycRyhYZ6U
 title: Work done, Kinetic energy & GPE - GCSE & A-level Physics (full version)

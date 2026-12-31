@@ -196,7 +196,6 @@ A gas in a sealed container pushes on a wall with a total force of 24 N. The are
 7. What does the temperature of a substance measure in terms of its particles?
 8. A 1.5 kW heater supplies 315 000 J to a tank of water. How long was it switched on for?
 
-
 ```youtube
 id: LUHGFLR2p8k
 title: GCSE Physics - Specific Heat Capacity | Internal Energy & Temperature (2027/28 exams)

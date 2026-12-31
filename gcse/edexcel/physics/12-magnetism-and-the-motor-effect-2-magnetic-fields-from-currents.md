@@ -171,7 +171,6 @@ Soft iron is easily magnetised when the current flows, so it makes the field str
 8. Give one use of an electromagnet and explain why an electromagnet is better than a permanent magnet for that use.
 9. What is the direction of the conventional current in a metal wire compared with the flow of electrons?
 
-
 ```youtube
 id: LTfP8yPAVFw
 title: GCSE Physics - Electromagnetism - Wires | Coils | Solenoids | Electromagnets (2027/28 exams)
