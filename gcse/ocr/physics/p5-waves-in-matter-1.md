@@ -8,11 +8,6 @@ A **wave** is a way of moving **energy** from one place to another without movin
 
 **Analogy:** think of a stadium full of people doing "the wave". Each person stands up and sits down on the spot, but the wave of standing-up people runs all the way round the stadium. Nobody carries their chair to the next seat. The "wave" moves, the people only move a little up and down.
 
-Two everyday proofs that waves carry energy and not matter:
-
-- A sound wave from a loudspeaker carries energy to your ear, but no air travels from the speaker to your ear.
-- A water wave carries energy towards the beach, but the water itself just bobs up and down. A floating ball rises and falls but does not travel in with the wave.
-
 ### 2. Transverse and longitudinal waves
 
 Waves are sorted by the direction in which the particles (or fields) vibrate compared with the direction the energy travels.
@@ -59,8 +54,6 @@ The **wave speed** is the distance a wave travels in one second. It is measured 
 $$v = f \lambda$$
 
 where $v$ is wave speed in m/s, $f$ is frequency in Hz and $\lambda$ is wavelength in m.
-
-**Why it works:** each complete wave is one wavelength long, and $f$ complete waves pass a point every second. So the wave moves $f \times \lambda$ metres in one second.
 
 The wave equation can be rearranged to find either of the other two quantities:
 
@@ -137,8 +130,6 @@ You can use the wave equation if you measure the frequency and the wavelength. T
 | Frequency ($f$) | The number of complete waves passing a point each second, in hertz (Hz). |
 | Period ($T$) | The time for one complete wave to pass a point, in seconds. |
 | Wave speed ($v$) | The distance a wave travels each second, in metres per second (m/s). |
-| Hertz (Hz) | The unit of frequency; 1 Hz = one wave per second. |
-| Normal | A line drawn at 90° to a surface at the point where a ray meets it (used for reflection and refraction angles). |
 
 ## Worked examples
 
@@ -152,17 +143,7 @@ You can use the wave equation if you measure the frequency and the wavelength. T
 
 **Answer:** $20\ \text{m/s}$.
 
-### Example 2: time to travel a distance (2 marks)
-
-**Question:** The wave in Example 1 travels towards a boat $300\ \text{m}$ away. How long does it take to reach the boat?
-
-**Model answer:**
-1. Rearrange $v = \frac{s}{t}$ to give $t = \frac{s}{v}$. (1 mark)
-2. Substitute: $t = \frac{300\ \text{m}}{20\ \text{m/s}} = 15\ \text{s}$. (1 mark)
-
-**Answer:** $15\ \text{s}$.
-
-### Example 3: converting units (3 marks)
+### Example 2: converting units (3 marks)
 
 **Question:** A wave has a frequency of $250\ \text{kHz}$ and a wavelength of $12\ \text{cm}$. Calculate its speed in m/s.
 
@@ -173,7 +154,7 @@ You can use the wave equation if you measure the frequency and the wavelength. T
 
 **Answer:** $30{,}000\ \text{m/s}$ (or $3.0 \times 10^4\ \text{m/s}$).
 
-### Example 4: period and frequency (2 marks)
+### Example 3: period and frequency (2 marks)
 
 **Question:** A wave has a period of $0.005\ \text{s}$. Calculate its frequency.
 
@@ -181,7 +162,7 @@ You can use the wave equation if you measure the frequency and the wavelength. T
 1. Use $f = \frac{1}{T}$. (1 mark)
 2. $f = \frac{1}{0.005\ \text{s}} = 200\ \text{Hz}$. (1 mark)
 
-### Example 5: reading wavelength from a pattern (3 marks)
+### Example 4: reading wavelength from a pattern (3 marks)
 
 **Question:** In the string practical, 5 complete loops measure $2.50\ \text{m}$ in total. The signal generator is set to $20\ \text{Hz}$. Calculate the wave speed.
 

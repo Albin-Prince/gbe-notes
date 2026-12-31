@@ -60,8 +60,7 @@ $$\rho = \frac{m}{V}$$
 where $\rho$ (the Greek letter "rho") is density in kilograms per cubic metre ($\text{kg/m}^3$), $m$ is mass in kilograms (kg) and $V$ is volume in cubic metres ($\text{m}^3$).
 
 - Smaller units are often used in the lab: mass in grams (g) and volume in cubic centimetres ($\text{cm}^3$) give density in $\text{g/cm}^3$.
-- Conversion: $1\ \text{g/cm}^3 = 1000\ \text{kg/m}^3$.
-- Conversion: $1\ \text{m}^3 = 1{,}000{,}000\ \text{cm}^3$, so $1\ \text{cm}^3 = 1 \times 10^{-6}\ \text{m}^3$.
+- Conversions: $1\ \text{g/cm}^3 = 1000\ \text{kg/m}^3$, and $1\ \text{cm}^3 = 1 \times 10^{-6}\ \text{m}^3$.
 
 **Worked example: density**
 
@@ -71,8 +70,6 @@ A metal block has a mass of $54\ \text{g}$ and a volume of $20\ \text{cm}^3$. Fi
 2. Substitute with units: $\rho = \frac{54\ \text{g}}{20\ \text{cm}^3}$.
 3. Calculate: $\rho = 2.7\ \text{g/cm}^3$.
 4. In $\text{kg/m}^3$: $2.7 \times 1000 = 2700\ \text{kg/m}^3$.
-
-The block is made of aluminium.
 
 ### 5. Core practical: measuring density
 
@@ -177,15 +174,6 @@ Explain why the temperature of ice stays at $0\ ^\circ\text{C}$ while it melts, 
 2. The energy is used to overcome the forces between the particles, not to increase their kinetic energy. (1 mark)
 3. So the average kinetic energy of the particles does not rise, and the temperature stays constant. (1 mark)
 
-### Example 4: particle explanation of a property of solids (2 marks)
-
-Use the particle model to explain why a solid keeps a fixed shape.
-
-**Model answer:**
-
-1. The particles in a solid are held in a regular pattern and can only vibrate about fixed positions. (1 mark)
-2. They cannot slide past each other, so the solid cannot flow and keeps its shape. (1 mark)
-
 ## Exam technique and mark-scheme wording
 
 - **Command words.** *State* means give a short answer with no reason. *Describe* means say what happens. *Explain* means give a reason, usually with particles. *Calculate* means show the equation, the substitution with units and the answer with its unit.
@@ -205,7 +193,6 @@ Use the particle model to explain why a solid keeps a fixed shape.
 5. **Reading the top of the meniscus or from above.** Wrong. Read the bottom of the meniscus at eye level; reading from above gives a volume that is too high.
 6. **Forgetting to subtract the initial water volume.** Wrong. The volume of an irregular solid is $V_2 - V_1$, the rise in water level.
 7. **Weighing a wet stone.** Wrong. Dry the solid first, or the extra water makes the mass and the density too high.
-8. **Mixing up mass and weight.** Wrong. Mass is a measure of the amount of matter in kilograms. Weight is a force in newtons.
 
 ## Self-check quiz
 

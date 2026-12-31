@@ -59,12 +59,6 @@ In order of increasing frequency, decreasing wavelength and increasing energy:
 
 **Ionising radiation** (ultraviolet, X-rays and gamma rays) carries enough energy to knock electrons out of atoms and damage living cells. That is why it can cause cancer. The higher the frequency, the higher the energy.
 
-EM waves just beyond the violet end of the visible spectrum are called **ultraviolet**; just beyond the red end is **infrared**.
-
-**Why a microwave oven cooks food but not the plate:** microwaves are absorbed strongly by water and fat molecules in food, making them vibrate and heat up. Dry china absorbs little, so it stays cooler.
-
-**Combined Science link:** J250 P4.1–P4.2 covers the shared wave behaviour and the EM spectrum, including uses and dangers.
-
 ### 3. Sound waves
 
 **Sound** is a longitudinal wave made by vibrations passing through a **medium** (a material such as air, water or a solid). **Separate Physics only** for most of this section.
@@ -136,8 +130,6 @@ Surfaces give out (emit) and take in (absorb) infrared radiation by different am
 | Electromagnetic spectrum | The family of transverse waves made of electric and magnetic fields: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma. |
 | Ionising radiation | Radiation with enough energy to remove electrons from atoms and damage cells. |
 | Ultrasound | Sound with a frequency above 20 kHz, too high for humans to hear. |
-| Echo | A reflected sound wave that returns to the detector. |
-| Medium | The material (solid, liquid or gas) that a wave travels through. |
 | Absorption | A wave's energy being soaked up by a material. |
 | Transmission | A wave passing through a material. |
 | Infrared radiation | EM radiation beyond the red end of the visible spectrum; felt as heat. |

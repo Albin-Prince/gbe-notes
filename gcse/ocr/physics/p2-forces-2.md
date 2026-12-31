@@ -6,8 +6,6 @@
 
 A **force** is a push or a pull. Forces are measured in newtons (N) and are vectors, so they have a size and a direction. A force can change an object's speed, change its direction or change its shape.
 
-Forces come in two types:
-
 - **Contact forces** act when objects touch: friction, air resistance (drag), normal contact force (the push from a surface), tension in a rope.
 - **Non-contact forces** act without touching: gravity (weight), magnetic force and electrostatic force.
 
@@ -27,12 +25,7 @@ $$F = m a$$
 
 where $F$ is the resultant force in newtons (N), $m$ is the mass in kilograms (kg) and $a$ is the acceleration in $\text{m/s}^2$.
 
-- One newton is the force that gives a 1 kg mass an acceleration of $1\ \text{m/s}^2$.
 - A bigger resultant force gives a bigger acceleration. A bigger mass gives a smaller acceleration for the same force.
-
-**Worked example:** a trolley of mass $2.5\ \text{kg}$ has a resultant force of $10\ \text{N}$ on it.
-
-$$a = \frac{F}{m} = \frac{10\ \text{N}}{2.5\ \text{kg}} = 4\ \text{m/s}^2$$
 
 ### Newton's third law
 
@@ -60,8 +53,6 @@ When an object falls, two main forces act on it: its weight downwards and air re
 1. At the start the object is at rest, so drag is zero. The resultant force is its weight, so it accelerates downwards.
 2. As it speeds up, the drag increases.
 3. When the drag equals the weight, the resultant force becomes zero, so the acceleration becomes zero. The object now falls at a steady speed called the **terminal velocity**.
-
-If a parachute opens, the drag suddenly increases, so the resultant force is upwards and the object slows down; the drag then falls until it balances the weight again, at a new, lower terminal velocity. Gravity has not stopped acting: the weight is still there, but it is balanced by the drag.
 
 ### Resultant forces and free-body diagrams
 
@@ -150,12 +141,9 @@ where $p$ is momentum in $\text{kg m/s}$, $m$ is mass in kg and $v$ is velocity 
 | Mass | The amount of matter in an object, in kg; the same everywhere. |
 | Weight | The force of gravity on an object, in N; $W = mg$. |
 | Terminal velocity | The steady speed a falling object reaches when drag equals weight. |
-| Free-body diagram | A diagram showing only the forces acting on one object. |
 | Extension | The increase in length of a spring, in m. |
 | Hooke's law | Extension is proportional to force up to the elastic limit ($F = kx$). |
 | Spring constant | The stiffness of a spring, $k$ in N/m; the gradient of a force–extension graph. |
-| Elastic limit | The point past which a spring does not return to its original length. |
-| Momentum | Mass $\times$ velocity, in $\text{kg m/s}$; a vector (HT). |
 
 ## Worked examples
 
@@ -193,24 +181,19 @@ where $p$ is momentum in $\text{kg m/s}$, $m$ is mass in kg and $v$ is velocity 
 ## Exam technique and mark-scheme wording
 
 - **Always find the resultant force first.** Many questions give two or more forces; the mark is for subtracting or adding them before using $F = ma$.
-- **Name the law or principle.** "By Newton's third law" and "by conservation of momentum" earn marks. For the third law, say the forces act on different objects.
 - **Do not confuse mass and weight.** Mass is in kg and does not change; weight is in N and is calculated with $W = mg$. Use $g = 9.8\ \text{N/kg}$ unless the question gives another value.
 - **For extension, subtract the original length.** Show the subtraction. A common mark is for converting cm to m before using $F = kx$.
 - **Show the equation and substitution.** OCR gives marks for the equation, correct substitution with units and the answer with its unit.
 - **Terminal velocity explanations** need this chain: speed increases → drag increases → drag equals weight → resultant force is zero → acceleration is zero → constant speed.
-- **Momentum questions (HT)** should start by stating which direction is positive. Give the direction with the final answer.
 - **For "describe the practical" questions**, use numbered steps with the variables and at least one control.
 
 ## Common examiner mistakes
 
 1. **Using the applied force instead of the resultant force in $F = ma$.** Subtract friction or other opposing forces first.
 2. **Using mass in grams in $W = mg$ or $F = ma$.** Convert grams to kilograms by dividing by 1000.
-3. **Writing that gravity stops acting at terminal velocity.** Gravity still acts; the drag has grown until it balances the weight, so the resultant force is zero.
 4. **Saying action–reaction forces cancel out.** They act on different objects, so they cannot cancel on the same object.
 5. **Using the full length of a spring as the extension.** Extension is the new length minus the original length.
-6. **Forgetting to convert cm to m.** $3.5\ \text{cm} = 0.035\ \text{m}$; using 3.5 gives a spring constant 100 times too small.
 7. **Computing the gradient of a curved force–extension graph at the end.** The spring constant comes from the gradient of the straight part through the origin.
-8. **Ignoring direction in momentum questions.** Use negative values for velocities in the opposite direction; the answer must state a direction.
 
 ## Self-check quiz
 

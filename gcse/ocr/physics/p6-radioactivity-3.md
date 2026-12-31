@@ -42,12 +42,6 @@ Each job needs a radiation that can do the job well and be safe. The table links
 3. If the sheet gets thicker, more radiation is absorbed, so the count rate falls.
 4. The rollers are adjusted so the sheet returns to the correct thickness.
 
-**How a medical tracer works:**
-
-1. A small amount of a short-half-life gamma emitter is put into the patient (swallowed or injected).
-2. As it moves round the body the gamma rays pass out of the body.
-3. A detector outside the body maps where the radiation is strongest, showing how an organ is working.
-
 ### 3. Contamination and irradiation
 
 These two words are easy to mix up, but they mean different things.
@@ -70,8 +64,6 @@ For example: radioactive dust on the hands is contamination. A patient having an
 ### 4. Nuclear fission
 
 **Nuclear fission** is the splitting of a large, unstable nucleus into two smaller nuclei. Energy is released, and two or three **neutrons** are thrown out at the same time.
-
-Analogy: a nucleus is a very full mousetrap. A neutron is the mouse. The neutron sets off the trap: the nucleus splits, energy bursts out, and a couple of new "mice" (neutrons) fly off ready to spring more traps.
 
 1. A neutron is absorbed by a large unstable nucleus, such as uranium-235.
 2. The nucleus splits into two smaller nuclei (fission fragments).
@@ -110,8 +102,6 @@ A typical equation, using the hydrogen isotopes deuterium and tritium, is:
 
 $${}^{2}_{1}\text{H} + {}^{3}_{1}\text{H} \rightarrow {}^{4}_{2}\text{He} + {}^{1}_{0}\text{n} + \text{energy}$$
 
-Check the balance: mass numbers $2 + 3 = 4 + 1 = 5$, and atomic numbers $1 + 1 = 2$.
-
 **Why fusion is hard to use on Earth:** both nuclei are positive, so they **repel** each other. To make them collide and join, they must be at millions of degrees (hotter than the centre of the Sun) and at enormous pressure, so the fuel has to be held in a strong magnetic field or by lasers. Keeping the fuel that hot takes more energy than the fusion gives out at present, so there is not yet a working fusion power station.
 
 **Advantages of fusion:** it releases more energy per kilogram of fuel than fission; the fuel (hydrogen from water) is plentiful; it produces very little long-lived radioactive waste. Fusion is not yet a power source because the extreme temperature and pressure are hard to make and control, and the equipment is very expensive.
@@ -142,7 +132,6 @@ Check the balance: mass numbers $2 + 3 = 4 + 1 = 5$, and atomic numbers $1 + 1 =
 | Control rods | Rods that absorb neutrons so the chain reaction runs at a steady rate |
 | Coolant | A fluid that carries thermal energy away from the reactor core |
 | Nuclear fusion | The joining of two small nuclei into a heavier nucleus, releasing energy |
-| Nucleon number | The number of protons plus neutrons in a nucleus (the mass number) |
 
 ## Worked examples
 
@@ -191,11 +180,9 @@ The fragment is $^{89}_{36}\text{Kr}$.
 
 ## Exam technique and mark-scheme wording
 
-- **Command words.** "State" needs a short fact ("irradiated"). "Explain why" needs a point plus a reason. "Compare" needs both sides ("fission splits, whereas fusion joins"). "Evaluate" needs advantages and disadvantages and a judgement.
 - **Use the correct word.** Write "ionises" (not "burns" or "melts") for how radiation damages cells. Write "contaminated" only when radioactive atoms are on or in the person.
 - **Mark-scheme wording for uses.** For a tracer, "gamma" plus "short half-life" earns two marks. For a smoke alarm, "alpha is strongly ionising" and "stopped by air/case" earns the marks. For a thickness gauge, name a radiation that is partly absorbed (beta for thin materials, gamma for thick metal).
 - **Do not accept** "the radiation is safe" on its own; say why it is safe (stopped by skin, air, case, or lead). Do not accept "fusion joins" as an answer to a question about fission. Do not accept "irradiation makes you radioactive" — that is only true for contamination.
-- **6-mark extended answers.** Plan two points for fission and two for fusion, add one advantage and one disadvantage of each, then finish with a judgement. Aim for four or five linked sentences, not a list of bullet points.
 - **Equations.** In any nuclear equation, check the mass numbers and the atomic numbers separately. Show both sums; they must balance.
 
 ## Common examiner mistakes
@@ -205,9 +192,7 @@ The fragment is $^{89}_{36}\text{Kr}$.
 3. **Saying alpha is "safe".** Alpha is safe outside the body only because it is stopped by skin or paper. Inside the body it is the most dangerous type.
 4. **Choosing gamma for a smoke alarm.** A smoke alarm needs an alpha source, because alpha is strongly ionising and is stopped by a few centimetres of air.
 5. **Choosing beta for a thick metal gauge.** Thick metal absorbs beta completely. Gamma is used for thick metal; beta for thin paper or plastic.
-6. **Saying fission is joining nuclei.** Fission splits a large nucleus. Fusion joins two small nuclei.
 7. **Swapping moderator and control rods.** The moderator slows neutrons. The control rods absorb neutrons.
-8. **Saying fusion powers today's stations.** Fusion powers stars. Current nuclear power stations use fission, and fusion is not yet a working power source.
 
 ## Self-check quiz
 

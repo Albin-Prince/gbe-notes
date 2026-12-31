@@ -33,15 +33,11 @@ $$v = \frac{s}{t}$$
 
 where $s$ is distance in metres (m), $t$ is time in seconds (s) and $v$ is speed in metres per second (m/s). You can rearrange it to $s = v t$ or $t = \frac{s}{v}$.
 
-Typical speeds: a person walking is about $1.5\ \text{m/s}$; a car on a town road is about $14\ \text{m/s}$; sound in air is about $330\ \text{m/s}$.
-
 **Unit conversions you must know:**
 
 - kilometres to metres: multiply by 1000. So $2.4\ \text{km} = 2400\ \text{m}$.
 - minutes to seconds: multiply by 60. So $5\ \text{min} = 300\ \text{s}$.
 - km/h to m/s: divide by 3.6. So $72\ \text{km/h} = \frac{72}{3.6} = 20\ \text{m/s}$.
-
-Why divide by 3.6? Because $1\ \text{km/h} = \frac{1000\ \text{m}}{3600\ \text{s}} = \frac{1}{3.6}\ \text{m/s}$.
 
 ### Acceleration
 
@@ -139,7 +135,6 @@ where $s$ is distance in m. Rearrange it to $s = \frac{v^2 - u^2}{2a}$ or $a = \
 | Distance–time graph | A graph whose gradient gives the speed. |
 | Velocity–time graph | A graph whose gradient gives the acceleration and whose area gives the distance. |
 | Light gate | A sensor that times how long an object blocks a beam of light. |
-| Tangent | A straight line that touches a curve at one point, used to find the gradient at that point. |
 
 ## Worked examples
 

@@ -17,8 +17,6 @@ The same physics notes are used by two OCR Gateway qualifications. Read the firs
 | OCR GCSE Physics A (Gateway) **J249** | Separate Physics. You study physics only, with the full physics content. | P1 to P8: Matter, Forces, Electricity, Magnetism and Magnetic Fields, Waves in Matter, Radioactivity, Energy, Global Challenges |
 | OCR GCSE Combined Science A (Gateway) **J250** | Combined Science. You study biology, chemistry and physics. The physics part is a smaller set of topics. | P1 Matter, P2 Forces, P3 Electricity and magnetism, P4 Waves and radioactivity, P5 Energy, P6 Global challenges |
 
-The J250 mapping, topic by topic:
-
 | J249 Separate Physics | J250 Combined Science |
 | --- | --- |
 | P1 Matter | P1 Matter |
@@ -45,7 +43,7 @@ So a Combined Science student covers the same ideas in P1, P2 and P7, and a shar
 | P7 Energy | P7.1–P7.3 | Where does energy go, and how do we measure and save it? |
 | P8 Global Challenges | P8.1–P8.3 | How does physics help with travel, energy supply and space? |
 
-Each topic has three consecutive notes: **Core content 1**, **Key detail 2** and **Exam application 3**. Core content 1 teaches the first half of the topic from zero. Key detail 2 teaches the rest. Exam application 3 brings the ideas together through exam-style questions, graphs and calculations.
+Each topic is taught in three consecutive notes. The note titles show what each one covers: the first note teaches the first part of the topic from zero, the second teaches the next part, and the third brings the ideas together through exam-style questions, graphs and calculations.
 
 ### How you are examined
 
@@ -98,22 +96,7 @@ Here are the words you will need to judge a method:
 
 Physics uses numbers with units. A number without a unit is almost meaningless: 5 m is very different from 5 cm. Learn the units in this table.
 
-| Quantity | Unit | Symbol |
-| --- | --- | --- |
-| Length, distance | metre | m |
-| Mass | kilogram | kg |
-| Time | second | s |
-| Force | newton | N |
-| Energy, work | joule | J |
-| Power | watt | W |
-| Speed, velocity | metre per second | m/s |
-| Acceleration | metre per second squared | m/s² |
-| Density | kilogram per cubic metre | kg/m³ |
-| Charge | coulomb | C |
-| Current | ampere | A |
-| Potential difference | volt | V |
-| Resistance | ohm | Ω |
-| Frequency | hertz | Hz |
+The main units are: length and distance in metres (m), mass in kilograms (kg), time in seconds (s), force in newtons (N), energy and work in joules (J), power in watts (W), speed and velocity in metres per second (m/s), acceleration in metres per second squared (m/s²), density in kilograms per cubic metre (kg/m³), charge in coulombs (C), current in amperes (A), potential difference in volts (V), resistance in ohms (Ω) and frequency in hertz (Hz).
 
 Always convert to the units the equation needs before you substitute:
 

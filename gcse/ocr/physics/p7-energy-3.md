@@ -157,16 +157,7 @@ An electric kettle is supplied with $600{,}000\ \text{J}$ of electrical energy. 
 4. Wasted energy $= 600{,}000 - 480{,}000 = 120{,}000\ \text{J}$. (1 mark)
 5. The wasted energy is transferred to the surroundings by heating and sound.
 
-### Example 3: efficiency using power
-
-A power station supplies $25\ \text{kW}$ of fuel power and produces $7.5\ \text{kW}$ of useful electrical power. Calculate the efficiency as a percentage.
-
-**Model answer:**
-1. The units match (both kW), so no conversion is needed: $\text{efficiency} = \frac{7.5\ \text{kW}}{25\ \text{kW}}$. (1 mark)
-2. $\text{efficiency} = 0.30$. (1 mark)
-3. $\text{efficiency} = 0.30 \times 100\% = 30\%$. (1 mark)
-
-### Example 4: finding the total input from an efficiency
+### Example 3: finding the total input from an efficiency
 
 A lamp is 20% efficient. In 1 second it transfers $12\ \text{J}$ of useful light energy. Calculate the total electrical energy supplied in that second and the energy wasted.
 
@@ -176,7 +167,7 @@ A lamp is 20% efficient. In 1 second it transfers $12\ \text{J}$ of useful light
 3. $\text{total} = \frac{12\ \text{J}}{0.20} = 60\ \text{J}$. (1 mark)
 4. Wasted $= 60\ \text{J} - 12\ \text{J} = 48\ \text{J}$. (1 mark)
 
-### Example 5: reading cooling data
+### Example 4: reading cooling data
 
 In the cooling practical, water in an uninsulated beaker falls from $70\ ^\circ\text{C}$ to $40\ ^\circ\text{C}$ in 10 minutes. Water in an insulated beaker falls from $70\ ^\circ\text{C}$ to $55\ ^\circ\text{C}$ in the same time. Calculate the rate of cooling for each beaker.
 
@@ -187,9 +178,7 @@ In the cooling practical, water in an uninsulated beaker falls from $70\ ^\circ\
 
 ## Exam technique and mark-scheme wording
 
-- **Command words.** "Calculate" means show the formula, substitution and answer with a unit. "Give your answer in kW" means convert at the end (divide watts by 1000). "Determine" means use data from a table or graph. "Explain" means give a reason with physics, not just a fact. "Evaluate" means give both sides (benefits and drawbacks) and a conclusion.
 - **Efficiency marks.** The mark scheme rewards $\frac{\text{useful}}{\text{total}}$ with numbers substituted, then the answer as a decimal or percentage. A wrong unit on efficiency loses the mark — efficiency has **no unit**.
-- **Power unit wording.** "W" or "watts" is allowed; "J/s" is also accepted. Do not accept "joules" for power.
 - **Wasted energy.** Accepted wording: "transferred to the surroundings by heating" or "dissipated to the thermal energy store of the surroundings". Do not accept "energy is lost" or "energy is destroyed".
 - **Insulation answers (2–3 marks).** Name the mechanism, then explain: "the insulation has a low thermal conductivity, so energy is transferred by conduction more slowly to the outside". For thickening: "a thicker layer means energy takes longer to pass through". For payback: "insulation reduces energy bills so the cost is paid back over time".
 - **Cooling practical questions.** State the independent and dependent variables exactly as they are in the method, quote a control variable, and give one specific improvement ("use a lid to reduce evaporation", "use a data logger to measure temperature continuously").

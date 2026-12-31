@@ -70,8 +70,6 @@ where $p$ is pressure in pascals (Pa), $F$ is the force in newtons (N) and $A$ i
 - The same force on a smaller area gives a much bigger pressure. A sharp knife has a tiny edge; a drawing pin has a sharp point.
 - A large area gives a smaller pressure. Wide tractor tyres and snowshoes stop a vehicle sinking into soft ground.
 
-**Separate Physics only:** Pressure in fluids is examined in J249 Physics and is not required for Combined Science.
-
 **Unit conversion:** $1\ \text{cm}^2 = 1 \times 10^{-4}\ \text{m}^2$ (divide by 10 000). So $20\ \text{cm}^2 = 0.0020\ \text{m}^2$.
 
 ### Pressure in a fluid

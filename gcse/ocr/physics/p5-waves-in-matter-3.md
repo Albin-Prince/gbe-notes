@@ -77,13 +77,24 @@ This practical checks the behaviour of light rays passing through a surface and 
 | 30 | 19 | 0.50 | 0.33 |
 | 40 | 25 | 0.64 | 0.42 |
 
-**Conclusion:** as the angle of incidence increases, the angle of refraction also increases, but the ray is always bent towards the normal inside the denser block (the angle of refraction is smaller). The ratio $\frac{\sin i}{\sin r}$ stays roughly constant for a given material.
+**Graph:** plot $\sin r$ on the y-axis against $\sin i$ on the x-axis. The points lie on a straight line through the origin, which shows that $\sin i$ is directly proportional to $\sin r$. The ratio $\frac{\sin i}{\sin r}$ stays roughly constant for a given material, and equals the refractive index $n$ of the block.
+
+**Conclusion:** as the angle of incidence increases, the angle of refraction also increases, but the ray is always bent towards the normal inside the denser block (the angle of refraction is smaller).
 
 #### Part B: focal length of a convex lens
 1. Place a convex lens on a paper screen in a dark room and shine a ray box with three parallel rays through it.
 2. Move a screen along the axis until the rays meet in a sharp point. Measure the distance from the centre of the lens to the screen; this is the focal length.
-3. Alternatively, hold the lens in front of a window and move a screen until a clear image of the window (or a distant tree) is sharp. Measure lens-to-screen distance = focal length.
-4. Repeat and find a mean.
+3. Repeat the reading three times and find the mean. There is no graph for Part B; the mean of the readings is the best estimate of the focal length.
+
+**Results table (Part B)**
+
+| Distance from lens to screen / cm | Focal length / cm |
+| --- | --- |
+| 15.1 | 15.1 |
+| 14.9 | 14.9 |
+| 15.0 | 15.0 |
+
+Mean focal length = $\frac{15.1 + 14.9 + 15.0}{3} = 15.0\ \text{cm}$.
 
 **Evaluation:** the main errors are measuring angles by eye and the thickness of the block (which makes the ray shift sideways). Improvements: use a sharp thin ray, draw large angles, and measure the focal length in a darkened room so the point is easier to see. **Hazards:** the ray box lamp gets hot, and glass blocks have sharp edges — handle with care.
 
@@ -138,8 +149,6 @@ A coloured object can look black if the light shining on it contains none of the
 1. Use $\text{magnification} = \frac{\text{image height}}{\text{object height}}$. (1 mark)
 2. $\text{magnification} = \frac{6.0\ \text{cm}}{2.0\ \text{cm}} = 3.0$. (1 mark)
 
-**Answer:** magnification = 3 (no unit).
-
 ### Example 2: object height from magnification (2 marks)
 
 **Question:** A camera lens has a magnification of 0.25. The image on the sensor is $1.5\ \text{cm}$ tall. Calculate the height of the object.
@@ -185,7 +194,6 @@ A coloured object can look black if the light shining on it contains none of the
 5. **Dividing object height by image height.** Magnification = image height ÷ object height.
 6. **Saying a prism splits light because it reflects the colours.** The colours refract (bend) by different amounts; red bends least, violet most.
 7. **Saying a red object gives out red light.** It reflects red light and absorbs the other colours. A red object in green light looks black.
-8. **Mixing up the colour mixes.** Red + green = yellow, red + blue = magenta, green + blue = cyan, and all three = white.
 
 ## Self-check quiz
 

@@ -84,7 +84,7 @@ An LED must be connected the right way round, and with a resistor in series to l
 
 **Direct current (DC)** flows in one direction only. Cells and batteries supply DC.
 
-**Alternating current (AC)** repeatedly changes direction. Mains electricity in the UK is AC at **50 Hz** (it changes direction 50 times each second), and the live wire is at about **230 V** to earth (potential difference).
+**Alternating current (AC)** repeatedly changes direction. Mains electricity in the UK is AC at **50 Hz** (50 cycles each second, so it reverses direction 100 times each second), and the live wire is at about **230 V** to earth (potential difference).
 
 A three-core mains cable has three wires:
 
@@ -182,7 +182,7 @@ A metal-cased washing machine has an earth wire and a fuse. The live wire inside
 3. **Using kW without converting.** Correct: $2.0\ \text{kW} = 2000\ \text{W}$.
 4. **Saying the earth wire carries current all the time.** Correct: it only carries current if a fault connects the live wire to the metal case.
 5. **Saying the fuse protects the appliance by making it work better.** Correct: the fuse melts and breaks the circuit when the current is too large.
-6. **Saying AC "flows both ways at once".** Correct: AC repeatedly changes direction; in the UK it changes direction 50 times per second.
+6. **Saying AC "flows both ways at once".** Correct: AC repeatedly changes direction; UK mains is 50 Hz, which means 50 cycles per second, so it reverses direction 100 times per second.
 7. **Confusing the brown and blue wires.** Correct: brown is live (about 230 V), blue is neutral (near 0 V), green-and-yellow is earth.
 8. **Saying a diode "resists current".** Correct: a diode allows current in one direction only; in reverse bias the current is almost zero.
 
