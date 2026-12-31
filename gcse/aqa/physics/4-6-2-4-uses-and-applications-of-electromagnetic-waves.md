@@ -2,9 +2,25 @@
 
 ## What you need to know
 
-Electromagnetic (EM) waves transfer **energy** (and information) from a **source** to an **absorber** (see 4.6.2.1). Each group of EM waves has its own range of **wavelength** and **frequency**, and those properties decide how the wave interacts with matter. That is why a particular type of EM wave is chosen for a particular job.
+### Start here: what an electromagnetic wave is
 
-The specification lists these practical applications:
+Radio waves, microwaves, light and X-rays are all the same kind of thing: **electromagnetic (EM) waves**. An EM wave carries **energy** (and often information) from a **source** to an **absorber**. For example, a TV transmitter is the source and your TV aerial is the absorber. EM waves need no material to travel through: they can pass through a **vacuum** (empty space), which is how sunlight reaches the Earth.
+
+An EM wave is a **transverse** wave: the vibration goes from side to side, at right angles to the direction the wave travels. Every EM wave has a **wavelength** (the distance from one wave crest to the next, measured in metres) and a **frequency** (the number of waves that pass a point each second, measured in hertz, Hz). Wavelength and frequency are linked: a wave with a **longer wavelength** has a **lower frequency**, and a wave with a **shorter wavelength** has a **higher frequency**.
+
+**Analogy.** Think of the EM spectrum as a row of paintbrushes. A wide brush (long wavelength, low frequency) can cover a whole wall quickly. A very fine brush (short wavelength, high frequency) can paint tiny details. Each job below needs the right "brush": the wave whose wavelength and frequency make it do the job well.
+
+### The key idea: the wave must suit the job
+
+A type of EM wave is chosen for a job because of what it does when it meets matter:
+
+- It can be **reflected** (bounced back), like light from a mirror or microwaves from the metal walls of an oven.
+- It can be **absorbed** (taken in), like microwaves taken in by the water in food.
+- It can be **transmitted** (passed through), like X-rays passing through the soft tissue of your arm.
+- It can be **refracted** (bent), like visible light passing through a lens.
+- It may be **ionising**. This means the wave carries enough energy to knock electrons out of atoms. This can damage cells, change genes and cause cancer. X-rays and gamma rays are ionising; radio waves are not.
+
+### The uses you must know
 
 | EM wave | Uses named in the specification |
 | --- | --- |
@@ -15,85 +31,83 @@ The specification lists these practical applications:
 | Ultraviolet | Energy efficient lamps, sun tanning |
 | X-rays and gamma rays | Medical imaging and treatments |
 
-For the **Separate Physics Higher tier only** you must also be able to **give brief explanations of why each type of EM wave is suitable** for its application. The reasons all come from the wave's frequency, wavelength and how it is absorbed, reflected, transmitted or refracted by different materials (4.6.2.2 and 4.6.2.3).
+For **Higher tier (Separate Physics)**, you must also be able to give brief explanations of **why** each wave is suitable. The reasons come from the wave's frequency, wavelength and how it is absorbed, reflected or transmitted.
 
 ### Radio waves — television and radio
 
-Radio waves have the **longest wavelength** and **lowest frequency** of the EM spectrum (wavelengths of metres and longer). They are also **produced by oscillations in electrical circuits** (Higher tier), and when radio waves are **absorbed** they can create an **alternating current with the same frequency** as the wave (Higher tier).
+Radio waves have the **longest wavelength** and the **lowest frequency** in the EM spectrum. Their wavelengths are metres or longer. They are made by **oscillations in electrical circuits** (a back-and-forth current): this is Higher tier content.
 
-**Why radio waves are suitable (HT):**
+**Why radio waves are suitable (Higher tier):**
 
-- Their long wavelength means they **diffract** (spread around) hills and buildings, so a transmitter can reach a wide area, and they can pass through walls.
-- The aerial of a TV or radio **absorbs** the radio wave and the wave induces an **alternating current** in the aerial with the **same frequency** as the wave. The receiver turns that into sound or pictures.
-- Radio waves are low energy and **not ionising**, so they are safe for broadcasting into homes.
+1. Their **long wavelength** lets them **diffract** (spread out around) hills and buildings. This means one transmitter can reach a wide area, and the waves pass through walls to reach aerials indoors.
+2. When the waves are **absorbed** by an aerial, they make an **alternating current** in the aerial with the **same frequency** as the wave. The TV or radio turns that current into pictures or sound.
+3. Radio waves are low energy and **not ionising**, so they are safe to broadcast into homes.
 
 ### Microwaves — satellite communications and cooking food
 
-Microwaves sit between radio waves and infrared. They have shorter wavelengths than radio waves (about $1\ \text{mm}$ to $1\ \text{m}$) but longer wavelengths than infrared.
+Microwaves sit between radio waves and infrared. Their wavelengths run from about 1 mm to 1 m: shorter than radio waves, longer than infrared.
 
-**Why microwaves are suitable (HT):**
+**Why microwaves are suitable (Higher tier):**
 
-- **Satellite communications:** microwaves have a short enough wavelength to travel in straight beams between a ground dish and a satellite, and they can **pass through the Earth's atmosphere** (and cloud) with little absorption. The receiving dish absorbs the microwaves and the signal is converted back to an electrical signal. Microwaves cover long distances and carry high-frequency signals (more information per second than radio waves).
-- **Cooking food:** microwaves are **absorbed by water molecules in the food**. The absorbed energy is transferred to the **internal (thermal) energy store** of the food, so the food gets hot and cooks. Microwaves pass through glass and plastic containers without being absorbed much, but are reflected by the metal walls of the oven so they stay inside the oven. Microwaves do **not** need the food to be heated from the outside in by conduction, so the food cooks more quickly than with infrared alone.
+- **Satellite communications:** microwaves have a short enough wavelength to be sent in a straight beam from a ground dish up to a satellite. They pass through the Earth's atmosphere and clouds with little absorption, so the signal is not lost on the way. The receiving dish absorbs the microwave signal and turns it back into an electrical signal. Microwaves carry more information per second than radio waves because their frequency is higher.
+- **Cooking food:** microwaves are **absorbed by water molecules in the food**. The absorbed energy is transferred to the food's **internal (thermal) energy store**, so the food gets hot and cooks. Microwaves pass through glass and plastic containers, and the metal walls of the oven **reflect** them back inside so they keep being absorbed.
 
 ### Infrared — electrical heaters, cooking food and infrared cameras
 
-Infrared radiation lies between microwaves and visible light. All objects **emit** infrared (see 4.6.3.1), and surfaces **absorb** infrared and become warmer.
+Infrared radiation lies between microwaves and visible light. Every object emits infrared, and surfaces absorb it and become warmer (see 4.6.3.1).
 
-**Why infrared is suitable (HT):**
+**Why infrared is suitable (Higher tier):**
 
-- **Electrical heaters:** the hot heating element emits infrared radiation. The radiation travels at the speed of light and is **absorbed by the surfaces** of objects and people in the room, transferring energy to their thermal energy stores and warming them directly. The air between the heater and a person does not need to be heated first.
-- **Cooking food:** infrared is absorbed by the **surface** of the food and heats it strongly. That is why grills and toasters cook the outside of food first and give it a browned surface.
-- **Infrared cameras:** because every object emits infrared, an infrared camera can detect the infrared **emitted** by objects. Warmer objects emit more infrared per second than cooler ones, so the camera can show warm people or engines as bright images even in **total darkness**, when there is no visible light.
+- **Electrical heaters:** the hot element emits infrared radiation. The radiation travels at the speed of light and is absorbed by the surfaces of objects and people in the room, warming them directly. The air in between does not need to be heated first.
+- **Cooking food:** infrared is absorbed strongly by the **surface** of the food, so grills and toasters cook and brown the outside first.
+- **Infrared cameras:** because every object emits infrared, a camera can detect the infrared given out by objects. Hotter objects emit more infrared per second than cooler ones, so warm people or engines show up bright in the image. This works even in **total darkness**, when there is no visible light.
 
 ### Visible light — fibre optic communications
 
-Visible light is the narrow band of EM waves that our eyes can see, between infrared and ultraviolet.
+Visible light is the narrow band of EM waves our eyes can see, between infrared and ultraviolet.
 
-**Why visible light is suitable (HT):**
+**Why visible light is suitable (Higher tier):**
 
-- Visible light can travel along a **glass optical fibre**: at each boundary between the glass and the air outside the fibre, the light is **reflected** back into the fibre. A pulse of light can travel many kilometres along the inside of a thin glass fibre with very little loss of energy.
-- The light is **transmitted** along the fibre as pulses (short flash = 1, short flash = 0 in digital signals) and is detected at the other end. Visible light has a much **higher frequency** than radio or microwaves, so one fibre can carry a very large number of signals at once.
-- An optical fibre is thin and flexible, which makes it practical for telephone and internet cables.
+- Visible light can travel along a very thin glass **optical fibre**. At each boundary between the glass and the air outside, the light is **reflected** back inside the fibre. This repeated reflection lets a pulse of light travel many kilometres with very little loss.
+- Information is sent as pulses of light: a short flash can mean 1 and no flash can mean 0. At the other end a detector turns the light back into an electrical signal.
+- Visible light has a far **higher frequency** than radio waves or microwaves, so one fibre can carry a huge number of signals at the same time. The fibre is also thin and flexible, which makes it practical to install.
 
 ### Ultraviolet — energy efficient lamps and sun tanning
 
-Ultraviolet (UV) lies just beyond violet light. It has a shorter wavelength and a higher frequency than visible light.
+Ultraviolet (UV) lies just beyond violet light and has a shorter wavelength and higher frequency than visible light.
 
-**Why ultraviolet is suitable (HT):**
+**Why ultraviolet is suitable (Higher tier):**
 
-- **Energy efficient lamps:** an electrical discharge inside the lamp produces **ultraviolet radiation**. The UV is absorbed by a **phosphor coating** on the inside of the lamp, and the coating re-emits the energy as **visible light**. UV radiation is not emitted as the useful light (a small amount of UV can escape), so the lamp gives more visible light for the same energy input than a filament lamp that wastes energy heating its surroundings.
-- **Sun tanning:** UV radiation is absorbed by the skin and causes the skin to tan (produce more pigment). UV waves carry more energy than visible light, so they can damage skin cells. Too much UV can cause skin to **age prematurely** and **increase the risk of skin cancer** (4.6.2.3).
+- **Energy efficient lamps:** an electrical discharge inside the lamp produces ultraviolet radiation. A **phosphor coating** on the inside of the tube absorbs the UV and re-emits the energy as **visible light**. That gives more useful light for the same energy input than a filament lamp, which wastes most of its energy as heat.
+- **Sun tanning:** UV is absorbed by the skin and causes the skin to tan. UV waves carry more energy than visible light, so they can damage skin cells. Too much UV can make skin age prematurely and **increase the risk of skin cancer** (4.6.2.3).
 
 ### X-rays and gamma rays — medical imaging and treatments
 
-X-rays and gamma rays have the **shortest wavelengths** and **highest frequencies** of the EM spectrum. Both are **ionising radiation**: they carry enough energy to remove electrons from atoms, which can **mutate genes** and cause **cancer**. Their use is controlled carefully, with the smallest dose that gives the information or treatment needed.
+X-rays and gamma rays have the **shortest wavelengths** and the **highest frequencies** of the EM spectrum. Both are **ionising radiation**. They can remove electrons from atoms, which can mutate genes and cause cancer. Their use is controlled carefully, with the smallest dose that gives the information or treatment needed.
 
-**Why X-rays and gamma rays are suitable (HT):**
+**Why X-rays and gamma rays are suitable (Higher tier):**
 
-- **Medical imaging (X-rays):** X-rays can **pass through soft body tissue** (skin, muscle) because these are less dense, but they are **absorbed more** by **dense materials** such as **bone and teeth**. The X-rays that pass through strike a detector, while the bone blocks more of them, so a **shadow image** of the bones or teeth is formed. X-rays can also pass through the body to image a chest or a broken bone without any surgery.
-- **Medical imaging (gamma rays):** a **medical tracer** containing a gamma-emitting isotope is put into the body. The gamma rays escape the body (they are very penetrating) and are detected outside the body by a gamma camera, producing an image of an organ or a tumour.
-- **Medical treatments (gamma rays and X-rays):** a **radiotherapy** beam of gamma rays or X-rays is aimed at a tumour from several directions. The beams cross at the tumour, so the tumour gets a **large dose** of ionising radiation that **kills the cancer cells**, while the healthy tissue along each single beam gets a smaller dose and is killed less. Gamma rays are chosen because they are very **penetrating**, so they can reach tumours deep inside the body.
-- **Why high frequency matters:** higher-frequency EM waves carry more energy, which lets them penetrate skin or be absorbed by cells and damage them. That is useful for medical imaging and for killing cancer cells, and it is also the reason they are hazardous.
+- **Medical imaging with X-rays:** X-rays pass through soft tissue such as skin and muscle, but are **absorbed more** by dense materials such as bone and teeth. X-rays that pass through reach a detector, while the bone blocks more of them, so a **shadow image** of the bone forms. This lets doctors see a broken bone without surgery.
+- **Medical imaging with gamma rays:** a **medical tracer** containing a gamma-emitting isotope is put into the body. Gamma rays are very penetrating, so they escape the body and are detected by a gamma camera outside it. This gives an image of an organ or a tumour.
+- **Medical treatment (radiotherapy):** a beam of gamma rays or X-rays is aimed at a tumour from several directions. All the beams cross at the tumour, so it gets a large dose that kills the cancer cells. Healthy tissue along each single beam gets a smaller dose. Gamma rays are chosen because they are very penetrating and can reach tumours deep inside the body.
+- **Why high frequency matters:** higher-frequency EM waves carry more energy. That energy lets them penetrate tissue or damage cells, which is useful for imaging and for killing cancer cells. It is also the reason they are hazardous.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Electromagnetic wave | A transverse wave made of oscillating electric and magnetic fields that transfers energy and can travel through a vacuum. |
-| Application | A practical use of an electromagnetic wave, such as communication, cooking, lighting or medical imaging. |
-| Radio waves | EM waves with the longest wavelength and lowest frequency, produced by oscillations in electrical circuits; used for television and radio. |
-| Microwaves | EM waves between radio waves and infrared; used for satellite communications and cooking food. |
-| Infrared radiation | EM waves between microwaves and visible light, emitted by all objects and absorbed by surfaces; used in heaters, cooking and infrared cameras. |
-| Visible light | The narrow band of EM waves that eyes can detect; used in fibre optic communications. |
-| Ultraviolet | EM waves just beyond violet light with shorter wavelength and higher frequency than visible light; used in energy efficient lamps and sun tanning. |
-| X-rays | High-frequency, short-wavelength EM waves that pass through soft tissue but are absorbed by dense bone; used in medical imaging. |
-| Gamma rays | EM waves with the shortest wavelength and highest frequency, originating from changes in the nucleus; used in medical imaging and treatments. |
-| Fibre optic | A thin flexible glass fibre down which pulses of visible light travel by repeated reflection to carry communication signals. |
-| Medical imaging | Producing pictures of the inside of the body, for example an X-ray shadow of bones or a gamma camera image of a tracer. |
+| Electromagnetic (EM) wave | A transverse wave carrying energy; it can travel through a vacuum. |
+| Wavelength | The distance between two matching points on a wave (for example crest to crest), in metres. |
+| Frequency | The number of waves passing a point each second, in hertz (Hz). |
+| Transmit | To pass through a material. |
+| Absorb | To take in energy from a wave. |
+| Reflect | To bounce off a surface. |
+| Refract | To change direction when passing from one material to another. |
+| Ionising radiation | Radiation with enough energy to remove electrons from atoms, which can damage cells and cause cancer. |
+| Fibre optic | A thin glass fibre that carries information as pulses of visible light by repeated internal reflection. |
+| Medical tracer | A small amount of a gamma-emitting isotope taken into the body so a gamma camera can image an organ. |
 | Radiotherapy | Treatment that aims ionising radiation at a tumour to kill cancer cells. |
-| Ionising radiation | Radiation with enough energy to remove electrons from atoms, which can damage cells, mutate genes and cause cancer. |
-| Energy efficient lamp | A lamp that produces ultraviolet light which a phosphor coating turns into visible light with little energy wasted as heat. |
+| Energy efficient lamp | A lamp that makes ultraviolet, which a phosphor coating turns into visible light. |
 
 ## Worked examples
 
@@ -101,59 +115,73 @@ X-rays and gamma rays have the **shortest wavelengths** and **highest frequencie
 
 **Question.** State the type of electromagnetic wave used for satellite communications and give one reason why it is suitable.
 
-**Answer.** Microwaves (1). They can pass through the Earth's atmosphere (1), so a signal can travel between a satellite and a ground dish. (Also accept: they have a short enough wavelength to be focused into a beam; they are absorbed by a dish aerial, generating a signal.)
+**Answer.** Microwaves (1). They can pass through the Earth's atmosphere (1), so a signal can travel between a satellite and a ground dish. (Also allow: they have a short enough wavelength to be sent in a beam; they are absorbed by a dish aerial, making a signal.)
 
 ### Worked example 2 (explain, 3 marks)
 
 **Question.** Explain why microwaves are used to cook food.
 
-**Answer.** Microwaves are absorbed by the **water molecules in the food** (1). The absorbed energy is transferred to the **internal energy store** of the food, so its temperature rises and it cooks (1). The microwaves are reflected by the metal walls of the oven so they stay inside and are absorbed many times, and they pass through the glass or plastic container (1).
+**Answer.** Microwaves are absorbed by the **water molecules in the food** (1). The absorbed energy is transferred to the food's **internal energy store**, so its temperature rises and it cooks (1). The metal walls of the oven reflect the microwaves back inside, so the energy is kept in the oven and absorbed again (1).
 
 ### Worked example 3 (calculation, 3 marks)
 
 **Question.** A microwave oven uses microwaves with a frequency of $2.45 \times 10^{9}\ \text{Hz}$. The speed of electromagnetic waves in air is $3.0 \times 10^{8}\ \text{m/s}$. Calculate the wavelength of these microwaves. Give the unit.
 
-**Answer.** Use the wave equation $v = f\lambda$ (recall):
+**Answer.** Use the wave equation $v = f\lambda$ (recall). Here $v$ = speed in m/s, $f$ = frequency in Hz and $\lambda$ = wavelength in m.
 
-$$\lambda = \frac{v}{f} = \frac{3.0 \times 10^{8}\ \text{m/s}}{2.45 \times 10^{9}\ \text{Hz}} = 0.122\ \text{m} = 12\ \text{cm}$$
+Step 1: rearrange for $\lambda$:
 
-1 mark for correct substitution, 1 mark for the answer, 1 mark for the unit m (or cm). Microwaves really do have wavelengths of a few centimetres, which is why they fit through the window of the oven door without being blocked (the holes in the metal mesh are too small to let microwaves out).
+$$\lambda = \frac{v}{f}$$
+
+Step 2: substitute the numbers:
+
+$$\lambda = \frac{3.0 \times 10^{8}\ \text{m/s}}{2.45 \times 10^{9}\ \text{Hz}} = 0.122\ \text{m}$$
+
+Step 3: write the unit: $\lambda = 0.12\ \text{m}$ (about 12 cm) (1 mark for substitution, 1 mark for the answer, 1 mark for the unit m). This is why microwaves fit through the mesh in the oven door: the holes are much smaller than the wavelength, so the microwaves cannot pass through them.
 
 ### Worked example 4 (explain, 4 marks)
 
 **Question.** Explain why X-rays are suitable for taking images of broken bones in a hospital.
 
-**Answer.** X-rays have a high frequency and short wavelength (1), so they are transmitted through soft tissue such as skin and muscle (1). They are absorbed more strongly by dense materials such as bone (1), so fewer X-rays reach the detector behind the bone, producing a shadow image of the bone on the detector (1).
-
-### Worked example 5 (exam-style, 4 marks)
-
-**Question.** Explain why an infrared camera can produce a picture of a person in a completely dark room, while an ordinary camera cannot.
-
-**Answer.** An infrared camera detects infrared radiation rather than visible light (1). All objects, including people, emit infrared radiation, and a warm person emits more infrared per second than the cooler background (1). The camera detects this infrared radiation and turns it into an image (1), so no visible light is needed to see the person. An ordinary camera needs visible light to be reflected from the person into the camera, and there is none in the dark (1).
+**Answer.** X-rays have a high frequency and a short wavelength (1), so they are transmitted through soft tissue such as skin and muscle (1). They are absorbed more strongly by dense materials such as bone (1). Fewer X-rays reach the detector behind the bone, so a shadow image of the bone is formed (1).
 
 ## Exam technique and mark-scheme wording
 
-This sub-point is assessed in **Paper 1** (Section 4.6 Waves). GCSE Physics Paper 1 is 1 hour 45 minutes, 100 marks and worth 50% of the GCSE. Questions usually ask you to name the EM wave used for an application (1 mark) or explain why it is suitable (Higher tier, 2–4 marks). Sometimes a calculation on the wave equation $v = f\lambda$ is attached.
+This sub-point is assessed in **Paper 1** (Waves). Questions usually ask you to name the EM wave used for an application (1 mark) or to explain why it is suitable (Higher tier, 2–4 marks). A calculation using $v = f\lambda$ can be attached.
 
-- **1 mark — state or name.** "State the type of electromagnetic wave used in fibre optic communications." Model answer: "visible light". "Name the type of electromagnetic wave used for satellite communications." Model answer: "microwaves". Learn the pairings from the specification table exactly: radio → television and radio; microwaves → satellite communications and cooking food; infrared → electrical heaters, cooking food and infrared cameras; visible light → fibre optic communications; ultraviolet → energy efficient lamps and sun tanning; X-rays and gamma rays → medical imaging and treatments.
-- **2 marks — wave + one reason.** "State the type of EM wave used for infrared cameras and give one reason why it is suitable." Model answer: "infrared (1); all objects emit infrared, so the camera can detect warm objects even in the dark (1)." Always give the **wave** and a reason that refers to a **property** (wavelength, frequency, how it is absorbed/reflected/transmitted, or whether it is ionising).
-- **3 marks — explain with a chain.** "Explain why ultraviolet is used in energy efficient lamps." Model answer: "the lamp produces ultraviolet radiation (1); the ultraviolet is absorbed by a phosphor coating on the lamp (1); the coating re-emits the energy as visible light (1)." A 3-mark explanation needs three linked steps: source/input wave → interaction with material → useful output.
-- **4 marks — explain in a context.** "Explain why gamma rays are used in radiotherapy." Model answer: "gamma rays are very penetrating (1) and can reach a tumour deep inside the body (1); they are ionising (1); they kill cancer cells, and several beams crossing at the tumour give it a large dose while healthy tissue gets a smaller dose (1)."
-- **6 marks — extended response.** A level 3 (5–6 mark) answer chooses two different applications, names the EM wave for each, and explains the suitability with a property of the wave. For example, compare **microwaves for cooking** with **infrared for grilling**. A strong answer: states microwaves are absorbed by water in the food and transfer energy to the food's thermal store, so it heats through and cooks quickly; states infrared is absorbed at the surface, so it browns the outside of food; and links both to the fact that all EM waves transfer energy from a source to an absorber without transferring matter. Use paragraphs and avoid repeating the same point.
+- **1 mark — state or name.** "State the type of electromagnetic wave used in fibre optic communications." Answer: "visible light". "Name the type of electromagnetic wave used for satellite communications." Answer: "microwaves". Learn the specification pairings exactly: radio → television and radio; microwaves → satellite communications and cooking food; infrared → electrical heaters, cooking food, infrared cameras; visible light → fibre optic communications; ultraviolet → energy efficient lamps and sun tanning; X-rays and gamma rays → medical imaging and treatments.
+- **2 marks — wave + one reason.** Give the wave (1) and a reason linked to a **property**: wavelength, frequency, how it is absorbed, reflected or transmitted, or whether it is ionising (1).
+- **3 marks — explain with a chain.** Each mark needs a linked step: the wave is produced or arrives (1) → how it interacts with the material (1) → the useful result (1). For example, for energy efficient lamps: the lamp produces ultraviolet (1); the ultraviolet is absorbed by the phosphor coating (1); the coating re-emits the energy as visible light (1).
+- **4 marks — explain in a context.** For radiotherapy: gamma rays are very penetrating (1) and can reach a tumour deep inside the body (1); they are ionising (1); they kill cancer cells, and beams crossing at the tumour give it a large dose while healthy tissue gets a smaller dose (1).
+- **6 marks — extended response.** A level 3 answer compares two applications: it names the wave for each and explains the suitability using a property of the wave. For example, microwaves are absorbed by water inside the food so it heats through quickly, while infrared is absorbed at the surface so it browns the outside. Use paragraphs and link both to the idea that EM waves transfer energy from a source to an absorber without transferring matter.
 
-**Equations:** $v = f\lambda$ must be **recalled** (wave equation). The speed of EM waves in a vacuum or air is $3.0 \times 10^{8}\ \text{m/s}$ (given in questions). No other equation is needed for 4.6.2.4.
+**Equations.** $v = f\lambda$ (wave equation) must be **recalled**, and the speed of EM waves in air or a vacuum is $3.0 \times 10^{8}\ \text{m/s}$ (given in questions). No other equation is needed for 4.6.2.4.
 
 ## Common examiner mistakes
 
-- Mixing up **microwaves and infrared for cooking**. Both cook food, but microwaves are absorbed by water inside the food, while infrared is absorbed by the surface of the food.
-- Writing that microwaves "cook food from the inside out" without explaining that they are **absorbed by water molecules** and transfer energy to the food's thermal store.
-- Naming the **wrong wave**: satellite communications is **microwaves** (not radio waves or gamma rays); fibre optic communications is **visible light** (not infrared or ultraviolet); energy efficient lamps is **ultraviolet** (not visible light on its own).
-- Saying an infrared camera "sees heat" as if heat were a substance. Say it detects the **infrared radiation emitted** by objects.
-- Saying X-rays are "blocked by bone" without saying they are **absorbed more** by dense bone while passing through soft tissue.
-- Claiming radio waves are ionising or dangerous in the way X-rays are. Radio waves are low frequency and non-ionising; X-rays and gamma rays are ionising.
-- Explaining ultraviolet lamps by saying "ultraviolet is visible light". Ultraviolet is not visible: it is absorbed by the phosphor coating, which then emits visible light.
-- Giving a use with no reason on a Higher-tier "explain why it is suitable" question. A reason must link a **property of the wave** (wavelength, frequency, penetration, absorption or reflection) to the job it does.
-- Confusing which waves are named for medical **imaging** (X-rays and gamma rays) with those for **treatment** (gamma rays and X-rays kill cancer cells in radiotherapy). Both appear in the specification as "medical imaging and treatments".
+Mistake: Saying microwaves and infrared are the same for cooking.
+Correct version: Both cook food, but microwaves are absorbed by water inside the food, while infrared is absorbed by the surface of the food.
+
+Mistake: Writing that microwaves "cook food from the inside out" with no explanation.
+Correct version: Microwaves are absorbed by water molecules in the food and transfer energy to its internal store, so the food heats up.
+
+Mistake: Naming the wrong wave for an application.
+Correct version: Satellite communications = microwaves; fibre optic communications = visible light; energy efficient lamps = ultraviolet; medical imaging = X-rays and gamma rays.
+
+Mistake: Saying an infrared camera "sees heat" as if heat were a substance.
+Correct version: An infrared camera detects the infrared radiation emitted by objects; warmer objects emit more per second.
+
+Mistake: Saying X-rays are "blocked by bone" without saying why an image forms.
+Correct version: X-rays are transmitted through soft tissue but absorbed more by dense bone, so a shadow image forms on the detector.
+
+Mistake: Saying radio waves are dangerous like X-rays.
+Correct version: Radio waves have low frequency and are not ionising; X-rays and gamma rays are ionising.
+
+Mistake: Saying "ultraviolet is visible light" for an energy efficient lamp.
+Correct version: Ultraviolet is not visible; it is absorbed by the phosphor coating, which emits visible light.
+
+Mistake: Giving a use with no reason on a "why is it suitable" question.
+Correct version: Link a property of the wave (wavelength, frequency, absorption, penetration) to the job it does.
 
 ## Self-check quiz
 
@@ -163,7 +191,7 @@ This sub-point is assessed in **Paper 1** (Section 4.6 Waves). GCSE Physics Pape
 4. Explain why microwaves are suitable for satellite communications. (2 marks)
 5. Explain why X-rays can be used to image a broken bone. (4 marks)
 6. Explain why an infrared camera can take a picture in complete darkness. (3 marks)
-7. A microwave oven uses radiation, and a grill uses radiation, to cook food. State the type of radiation each one uses, and describe one difference in how they heat the food. (3 marks)
+7. A microwave oven and a grill both cook food. State the type of radiation each one uses, and describe one difference in how they heat the food. (3 marks)
 8. Explain why ultraviolet radiation is useful for sun tanning but also hazardous. (3 marks)
 
 ```youtube

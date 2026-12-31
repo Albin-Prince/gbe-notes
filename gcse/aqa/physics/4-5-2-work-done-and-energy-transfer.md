@@ -2,137 +2,165 @@
 
 ## What you need to know
 
-In physics, **work** has a precise meaning. When a force causes an object to move through a distance, **work is done on the object**. So a force does work on an object when the force causes a **displacement** of the object.
+### What "work done" means in physics
 
-Everyday English uses "work" differently ("I did a lot of work at school today"). In physics, if you hold a heavy box still, you do **no work** on it, because there is no displacement — even though your arms get tired. Work is done only when the force and the movement are along the same line.
+In everyday English, "work" means anything you do. In physics it has a strict meaning. When a **force** (a push or a pull) makes an object move through a **distance** in the same direction as the force, we say **work is done** on the object.
+
+Think of it like paying for something. A force is the "push" you spend, and the distance it moves the object is how far your push reaches. The energy "paid" is the work done.
+
+**Two things must both be true for work to be done:**
+1. A force acts on the object.
+2. The object moves in the direction of the force (a **displacement**).
+
+If you hold a heavy box still, your arms get tired, but the box does not move. So you do **no work** on the box in physics. If you carry a box horizontally at constant speed, gravity pulls down but the box never moves down, so the weight does no work.
 
 ### The work equation
 
+$$\text{work done} = \text{force} \times \text{distance}$$
+
 $$W = F s$$
 
-where
-- $W$ is work done in **joules (J)**,
-- $F$ is the force in **newtons (N)**,
-- $s$ is the distance moved **along the line of action of the force**, in **metres (m)**.
+| Symbol | Means | Unit |
+| --- | --- | --- |
+| $W$ | work done (energy transferred) | joules (J) |
+| $F$ | force acting along the direction of motion | newtons (N) |
+| $s$ | distance moved along the line of action of the force | metres (m) |
 
-This equation must be **recalled** — it is not on the equation sheet.
+**Rearranged forms:**
+$$F = \frac{W}{s} \qquad s = \frac{W}{F}$$
 
-One joule of work is done when a force of one newton causes a displacement of one metre. So
+You must **recall** $W = F s$: it is not on the equation sheet.
 
-$$1\\ \\text{joule} = 1\\ \\text{newton-metre} \\qquad (1\\ \\text{J} = 1\\ \\text{N m})$$
+The unit of work is the **joule (J)**. One joule is the work done when a force of $1\ \text{N}$ moves an object $1\ \text{m}$ along the force. That also equals one newton-metre ($1\ \text{N m}$). The two names are the same size; in an energy question, write the answer in J.
 
-You must be able to convert between newton-metres and joules: they are the same size unit, just given different names. Write the answer as joules (J) in an energy question.
-
-**Important:** the distance $s$ must be measured **along the line of action of the force** — the direction in which the force acts. If you lift a box straight up, the force (your pull, equal to the box's weight) acts upwards and the distance is the height lifted upwards. If you carry a box horizontally at constant speed, the upward force does no work because the box does not move upwards; the work done comes from the horizontal force overcoming friction.
+**Numbered method for any work calculation:**
+1. Write the equation $W = F s$.
+2. Rearrange it if the question asks for $F$ or $s$.
+3. Convert any distance in cm to m ($1\ \text{cm} = 0.01\ \text{m}$).
+4. Substitute the numbers with units.
+5. Work out the answer and write the unit (J).
 
 ### Energy transfer when work is done
 
-Doing work is a way of **transferring energy**. When work is done on an object:
+Doing work is a way to move energy from one **store** to another. The work done tells you how much energy is transferred.
 
-- **Lifting** an object stores energy in its **gravitational potential** store. Work done by the lifting force = energy transferred to the gravitational potential store ($W = m g h$ when the force equals the weight).
-- **Speeding up** an object stores energy in its **kinetic** store.
-- **Stretching** a spring (where the force is along the extension) stores energy in its **elastic potential** store.
-- Pushing an object **against friction**: work is done against the frictional forces acting on the object, and this causes a **rise in the temperature** of the object (and the surface). The energy is transferred to the **thermal** store of the object and its surroundings.
+1. **Lifting** an object: the lifting force does work and energy moves to the **gravitational potential store**. If the object rises at constant speed, the lifting force equals the weight ($F = m g$), so $W = m g h$.
+2. **Speeding up** an object: a force along the motion does work and energy moves to the **kinetic store** of the object.
+3. **Stretching** a spring: the force does work along the extension and energy moves to the **elastic potential store**.
+4. **Pushing against friction**: work is done against friction, and energy moves to the **thermal store** of the object and the surface. Their temperature rises.
 
-For example, when a car brakes, the braking force (friction between the brake pads and the wheels) does work against the car's motion. The kinetic energy of the car is transferred to the thermal store of the brakes, wheels, tyres and surrounding air, so the brakes get hot.
+For example, when a car brakes, the friction from the brakes does work against the motion. The kinetic energy of the car falls, and the brakes, wheels and air gain energy in their thermal store, so the brake discs get hot. Energy is never "used up"; it is transferred.
 
-### Calculating work done by a force at an angle (important idea)
+### Forces at an angle
 
-If a force acts at an angle to the motion, only the **component of the force along the line of motion** does work. A force that acts at $90^\\circ$ to the displacement does no work at all (for example the normal contact force from the ground on a box sliding along the ground, or the tension in a string swinging a ball in a horizontal circle). In calculations at GCSE you will mainly use forces acting along the line of motion.
+Only the part of a force along the direction of motion does work. If a force acts at $90^\circ$ to the motion, it does **no work**. For example, the upward normal force from the floor on a box sliding along the floor does no work, because the box does not move upwards. At GCSE you will mostly use forces along the line of motion.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Work done | The energy transferred when a force causes an object to move through a distance; measured in joules (J). |
-| Joule (J) | The unit of work done and energy; $1\\ \\text{J} = 1\\ \\text{N m}$. |
-| Displacement | The distance moved in the direction of the force (a vector). |
-| Newton-metre (N m) | The unit of work done, equal to one joule. |
-| Line of action | The straight line along which a force acts; the distance must be measured along this line. |
-| Energy transfer | When work is done, energy moves from one store to another (e.g. kinetic to thermal in braking). |
-| Frictional force | A contact force opposing motion; work done against friction raises the temperature of the object. |
+| Work done | The energy transferred when a force moves an object through a distance in the direction of the force; in joules (J). |
+| Force | A push or a pull; measured in newtons (N). |
+| Displacement | The distance moved in the direction of the force. |
+| Joule (J) | The unit of work done and energy; $1\ \text{J} = 1\ \text{N m}$. |
+| Newton-metre (N m) | The unit of work done, the same size as one joule. |
+| Line of action | The straight line along which a force acts; the distance is measured along this line. |
+| Energy store | Where energy is kept, e.g. kinetic, gravitational potential, elastic, thermal. |
+| Friction | A contact force that opposes motion; work done against friction warms the surfaces. |
 
 ## Worked examples
 
 ### Worked example 1: pushing a box
 
-A student pushes a box across the floor with a horizontal force of $25\\ \\text{N}$ and moves it $0.60\\ \\text{m}$ along the floor. Calculate the work done by the student.
+A student pushes a box across the floor with a horizontal force of $25\ \text{N}$ and moves it $0.60\ \text{m}$. Calculate the work done.
 
-$$W = F s = 25 \\times 0.60 = 15\\ \\text{J}$$
+- Equation: $W = F s$ (1 mark)
+- Substitute: $W = 25 \times 0.60$ (1 mark)
+- Answer: $W = 15\ \text{J}$ (1 mark)
 
-The work done is **$15\\ \\text{J}$** (which equals $15\\ \\text{N m}$).
+### Worked example 2: lifting a box at constant speed
 
-### Worked example 2: lifting a box (work done against gravity)
+A box of mass $5.0\ \text{kg}$ is lifted straight up by $1.2\ \text{m}$ at constant speed. Take $g = 9.8\ \text{N/kg}$.
 
-A box of mass $5.0\\ \\text{kg}$ is lifted straight up by $1.2\\ \\text{m}$ at a constant speed. Take $g = 9.8\\ \\text{N/kg}$.
+1. Write the equation: $W = F s$.
+2. Find the force. Lifting at constant speed means the lifting force equals the weight: $F = m g$.
+3. Substitute: $F = 5.0 \times 9.8 = 49\ \text{N}$ (1 mark).
+4. Substitute into the work equation: $W = 49 \times 1.2 = 58.8\ \text{J}$ (1 mark).
+5. Answer with unit: **$58.8\ \text{J}$** (about $59\ \text{J}$) (1 mark).
 
-**Step 1:** Find the upward force needed to lift at constant speed. It equals the weight of the box:
+The same number comes from $E_p = m g h = 5.0 \times 9.8 \times 1.2 = 58.8\ \text{J}$. The work done equals the energy stored in the gravitational potential store.
 
-$$F = W = m g = 5.0 \\times 9.8 = 49\\ \\text{N}$$
+### Worked example 3: braking a car
 
-**Step 2:** Calculate the work done:
+A car of mass $1200\ \text{kg}$ brakes with a braking force of $3600\ \text{N}$ and stops in $20\ \text{m}$. Calculate the work done and describe the energy transfer.
 
-$$W = F s = 49 \\times 1.2 = 58.8\\ \\text{J}$$
+- $W = F s = 3600 \times 20 = 72\,000\ \text{J} = 72\ \text{kJ}$ (1 mark).
+- Energy transfer: work is done by the braking force against the motion (1 mark); kinetic energy of the car falls (1 mark); the energy moves to the thermal store of the brakes, wheels and air, so they get hotter (1 mark).
 
-So the work done is **$58.8\\ \\text{J}$** (about $59\\ \\text{J}$). This equals the energy transferred to the gravitational potential store of the box: $\\Delta E_p = m g h = 5.0 \\times 9.8 \\times 1.2 = 58.8\\ \\text{J}$.
+### Worked example 4: finding a force from work done
 
-### Worked example 3: braking a car (work done against friction)
+A crane does $29\,400\ \text{J}$ of work lifting a load through $15\ \text{m}$ at constant speed. Calculate the weight of the load.
 
-A car of mass $1200\\ \\text{kg}$ brakes with a braking force of $3600\\ \\text{N}$ and comes to rest in $20\\ \\text{m}$. Calculate the work done by the braking force and describe the energy transfer.
-
-$$W = F s = 3600 \\times 20 = 72\\,000\\ \\text{J} = 72\\ \\text{kJ}$$
-
-The braking force does **$72\\,000\\ \\text{J}$** of work against the car's motion. The car's kinetic energy decreases by $72\\,000\\ \\text{J}$, and the same amount of energy is transferred to the **thermal store** of the brake pads, brake discs, wheels, tyres and surrounding air. Their temperature rises, which is why brakes get very hot.
-
-### Worked example 4 (exam-style, 4 marks)
-
-A crane lifts a load of mass $200\\ \\text{kg}$ through a height of $15\\ \\text{m}$ at constant speed. Calculate the work done by the crane. Take $g = 9.8\\ \\text{N/kg}$. Give your answer in kJ.
-
-**Mark-scheme answer:**
-- Weight of the load $= m g = 200 \\times 9.8 = 1960\\ \\text{N}$. (1)
-- $W = F s$ (1)
-- $W = 1960 \\times 15 = 29\\,400\\ \\text{J}$ (1)
-- $= 29.4\\ \\text{kJ}$ (1)
-
-(The force doing the lifting is the tension in the cable, which equals the weight because the load moves at constant speed. The work done is transferred to the gravitational potential store of the load.)
+1. Start with $W = F s$.
+2. Rearrange for the force: $F = W / s$.
+3. Substitute: $F = 29\,400 / 15 = 1960\ \text{N}$.
+4. Answer: the weight is **$1960\ \text{N}$**. The cable tension equals the weight because the load moves at constant speed.
 
 ## Exam technique and mark-scheme wording
 
-- **1 mark:** "State the equation that links work done, force and distance." Answer: $W = F s$ (work done = force × distance along the line of action). "What is the unit of work done?" Answer: joule (J).
-- **2 marks:** "Calculate the work done." Mark scheme: $W = F s$ (1); answer with unit, e.g. $15\\ \\text{J}$ (1). For lifting: find weight first ($F = mg$), then $W = F s$.
-- **2-3 marks (energy transfer):** "Describe the energy transfer when a car brakes to a stop." Mark scheme: work is done by the friction (braking) force (1); kinetic energy of the car decreases (1); energy is transferred to the thermal store of the brakes/wheels/surroundings, so their temperature rises (1).
-- **4 marks:** "Explain why a box pushed along a rough floor gets warm." Mark scheme: a force is applied and the box moves through a distance, so work is done (1); friction opposes the motion (1); work is done against friction (1); energy is transferred to the thermal store of the box and floor, raising their temperature (1).
-- **6 marks:** For "Describe an experiment to measure the work done in lifting different masses", structure:
-  1. Measure the mass of each object with a balance.
-  2. Calculate the weight $W = mg$.
-  3. Measure the vertical height lifted with a metre rule, in metres.
-  4. Lift at constant speed (so the lifting force equals the weight).
-  5. Calculate work done $= F s = m g h$ for each mass/height.
-  6. Repeat and compare; plot work done against height (straight line through origin) to show proportionality.
+- **1 mark:** "State the equation that links work done, force and distance." Answer: $W = F s$. "State the unit of work done." Answer: joule (J), or newton-metre (N m).
+- **2 marks:** "Calculate the work done." Mark scheme: $W = F s$ (1); correct answer with unit (1).
+- **3 marks (lifting):** mark scheme: weight $F = m g$ (1); $W = F s$ (1); answer in J (1). The lifting force equals the weight only if the object moves at constant speed; if it accelerates, the lifting force is larger than the weight.
+- **3 marks (energy transfer):** "Describe the energy transfer when a car brakes." Mark scheme: work done by the friction/braking force (1); kinetic energy decreases (1); energy moves to the thermal store of the brakes/wheels/air, raising temperature (1).
+- **4 marks:** "Explain why a box pushed along a rough floor gets warm." Mark scheme: force moves the box through a distance, so work is done (1); friction opposes the motion (1); work is done against friction (1); energy moves to the thermal store, so temperature rises (1).
+- **6-mark practical style:** "Describe how to measure the work done lifting different masses."
+  1. Measure the mass with a balance.
+  2. Calculate the weight, $W = m g$.
+  3. Measure the height lifted with a metre rule in metres.
+  4. Lift at constant speed so the lifting force equals the weight.
+  5. Calculate work done $= m g h$.
+  6. Repeat and plot work done against height; a straight line through the origin shows work done is proportional to height.
 
-**Equations:** $W = F s$ is a **recall** equation (not on the equation sheet). $W = m g h$ combines $W = m g$ and $W = F s$. $1\\ \\text{J} = 1\\ \\text{N m}$ must be remembered.
+**Wording that earns marks:** "work is done **against friction**"; "energy is transferred to the **thermal store**"; "the distance must be **along the line of action** of the force". Do not write "energy is lost" or "used up".
+
+**Equations:** $W = F s$ is a **recall** equation. $W = m g h$ combines $W = F s$ with $W = m g$. Remember $1\ \text{J} = 1\ \text{N m}$.
 
 ## Common examiner mistakes
 
-1. Mixing up work and power: work is measured in joules, power in watts.
-2. Using the distance travelled in any direction rather than the distance moved **along the line of action** of the force.
-3. Forgetting to find the force first when lifting an object: the lifting force equals the weight, $F = m g$, not just the mass.
-4. Not converting centimetres to metres (e.g. $25\\ \\text{cm}$ must be $0.25\\ \\text{m}$).
-5. Writing the answer in N m when asked for joules, or leaving the unit out.
-6. Saying "work is done because the object is moving" without naming the force causing the displacement.
-7. Forgetting the temperature rise when work is done against friction; saying "energy disappears" rather than "transferred to the thermal store".
-8. Writing $W = F/a$ or $F = W s$ — rearranging the equation wrongly.
+**Mistake:** Using the distance travelled in any direction instead of the distance along the line of action of the force.
+**Correct version:** Use the distance moved in the direction of the force. A force at $90^\circ$ to the motion does no work.
+
+**Mistake:** Forgetting to find the force when lifting a load, and using the mass instead.
+**Correct version:** Find the weight first, $F = m g$, then use $W = F s$.
+
+**Mistake:** Leaving a distance in centimetres.
+**Correct version:** Convert to metres: $25\ \text{cm} = 0.25\ \text{m}$.
+
+**Mistake:** Writing the unit of work as N m when the question asks for joules, or leaving the unit out.
+**Correct version:** Write J (joules). $1\ \text{J} = 1\ \text{N m}$.
+
+**Mistake:** Mixing up work and power.
+**Correct version:** Work is measured in joules (J); power is the rate of doing work and is measured in watts (W).
+
+**Mistake:** Saying "work is done because the object is moving" without naming the force.
+**Correct version:** Name the force that causes the displacement, for example the pushing force or the braking force.
+
+**Mistake:** Saying "energy disappears" when work is done against friction.
+**Correct version:** Energy is transferred to the thermal store of the object and the surroundings, so their temperature rises.
+
+**Mistake:** Rearranging wrongly, for example $W = F/a$ or $F = W s$.
+**Correct version:** $W = F s$, so $F = W/s$ and $s = W/F$.
 
 ## Self-check quiz
 
 1. State what is meant by work done.
-2. Write the equation linking work done, force and distance, with units.
-3. How many joules are equal to one newton-metre?
-4. Calculate the work done when a force of $40\\ \\text{N}$ moves an object $3.0\\ \\text{m}$ along the direction of the force.
-5. A book of mass $2.0\\ \\text{kg}$ is lifted by $0.80\\ \\text{m}$ at constant speed ($g = 9.8\\ \\text{N/kg}$). Calculate the work done.
-6. A braking force of $500\\ \\text{N}$ acts on a bicycle over $8.0\\ \\text{m}$. Calculate the work done and state what happens to the energy.
+2. Write the equation linking work done, force and distance, and give the unit of each quantity.
+3. How many joules equal one newton-metre?
+4. Calculate the work done when a force of $40\ \text{N}$ moves an object $3.0\ \text{m}$ along the direction of the force.
+5. A book of mass $2.0\ \text{kg}$ is lifted by $0.80\ \text{m}$ at constant speed ($g = 9.8\ \text{N/kg}$). Calculate the work done.
+6. A braking force of $500\ \text{N}$ acts on a bicycle over $8.0\ \text{m}$. Calculate the work done and state what happens to the energy.
 7. Explain why carrying a heavy bag horizontally at steady speed does no work against gravity.
-8. Explain why work done against friction raises the temperature of an object.
+8. A crane does $4800\ \text{J}$ of work lifting a load through $4.0\ \text{m}$ at constant speed. Calculate the weight of the load.
 
 ```youtube
 id: JHEmPZ-YnrU
@@ -148,11 +176,11 @@ channel: Freesciencelessons
 
 ## Self-check answers
 
-1. Work is done on an object when a force causes the object to move through a distance in the direction of the force (a force causes a displacement).
-2. $W = F s$, where $W$ is work done in joules (J), $F$ is force in newtons (N) and $s$ is distance moved along the line of action of the force in metres (m).
-3. $1\\ \\text{J} = 1\\ \\text{N m}$ (one joule equals one newton-metre).
-4. $W = F s = 40 \\times 3.0 = 120\\ \\text{J}$.
-5. $F = m g = 2.0 \\times 9.8 = 19.6\\ \\text{N}$; $W = F s = 19.6 \\times 0.80 = 15.68\\ \\text{J} \\approx 15.7\\ \\text{J}$.
-6. $W = F s = 500 \\times 8.0 = 4000\\ \\text{J} = 4.0\\ \\text{kJ}$. The kinetic energy of the bicycle decreases; the energy is transferred to the thermal store of the brakes, wheels and surroundings, raising their temperature.
-7. Gravity acts vertically downwards but the bag moves horizontally; there is no displacement in the direction of the weight (the force is at $90^\\circ$ to the motion), so the weight does no work.
-8. Work done against friction transfers energy from the moving object to the thermal store of the object and the surface; the particles gain energy and vibrate more, so the temperature rises.
+1. Work is done when a force moves an object through a distance in the direction of the force (a force causes a displacement).
+2. $W = F s$: $W$ is work done in joules (J), $F$ is force in newtons (N), $s$ is distance along the line of action of the force in metres (m).
+3. $1\ \text{J} = 1\ \text{N m}$.
+4. $W = F s = 40 \times 3.0 = 120\ \text{J}$. (2 marks)
+5. $F = m g = 2.0 \times 9.8 = 19.6\ \text{N}$; $W = F s = 19.6 \times 0.80 = 15.68\ \text{J} \approx 15.7\ \text{J}$. (3 marks)
+6. $W = F s = 500 \times 8.0 = 4000\ \text{J} = 4.0\ \text{kJ}$. The kinetic energy of the bicycle falls; the energy moves to the thermal store of the brakes, wheels and air. (3 marks)
+7. The weight acts vertically downwards, but the bag moves horizontally. There is no displacement in the direction of the weight, so the weight does no work.
+8. Rearrange: $F = W / s = 4800 / 4.0 = 1200\ \text{N}$. (2 marks)

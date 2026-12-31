@@ -2,48 +2,74 @@
 
 ## What you need to know
 
-This page covers where electromagnetic (EM) waves come from, how radio waves are produced and detected in circuits, and the **hazards** of ultraviolet, X-rays and gamma rays. Parts marked **(HT only)** are for Higher tier students only; the hazards of ultraviolet, X-rays and gamma rays and radiation dose are for all students.
+### Start here: where electromagnetic waves come from
 
-### (HT only) Radio waves and electrical circuits
-
-**(HT only) Radio waves can be produced by oscillations in electrical circuits.** When an alternating current flows in a wire or aerial, the electrons in the aerial oscillate back and forth. This oscillating charge produces oscillating electric and magnetic fields that spread out as radio waves. The frequency of the radio wave is the same as the frequency of the alternating current in the circuit. This is how a radio transmitter works: an alternating current of the chosen frequency is fed to an aerial, and the aerial radiates radio waves of that frequency.
-
-**(HT only) When radio waves are absorbed they may create an alternating current with the same frequency as the radio wave itself, so radio waves can themselves induce oscillations in an electrical circuit.** A radio wave arriving at a receiving aerial makes the electrons in the aerial oscillate at the frequency of the wave, creating a small alternating current (an induced a.c.) in the aerial circuit with the same frequency as the radio wave. A tuned circuit in the receiver selects the frequency of the station you want and the signal is amplified and turned into sound in the loudspeaker. So the chain for radio is:
-
-$$\text{oscillating current in transmitter aerial} \rightarrow \text{radio wave} \rightarrow \text{oscillating current in receiver aerial}$$
-
-The frequency of the current in the receiver is the **same** as the frequency of the radio wave that induced it.
-
-### Where EM waves come from
+Everything around you is made of **atoms**, and every atom has **electrons** around a tiny **nucleus** at the centre. When something inside an atom changes, it can give out an **electromagnetic (EM) wave**.
 
 **Changes in atoms and the nuclei of atoms can result in electromagnetic waves being generated or absorbed over a wide frequency range.**
 
-- **Changes in atoms** (for example electrons changing energy levels in an atom, or moving in a heated object) produce waves such as **infrared, visible light and ultraviolet**.
-- **Changes in the nucleus of an atom** produce **gamma rays**. Gamma rays originate from changes in the nucleus of an atom, so they are emitted during radioactive decay and nuclear reactions.
-- **X-rays** are produced in X-ray tubes when fast electrons are stopped by a metal target (changes in electron energy), and gamma rays from nuclear changes.
+- **Changes in atoms** (for example electrons changing energy levels, or moving in a heated object) produce waves such as **infrared, visible light and ultraviolet**.
+- **Changes in the nucleus of an atom** produce **gamma rays**. Gamma rays come from radioactive decay and nuclear reactions.
+- **X-rays** are produced in X-ray tubes when fast electrons are stopped by a metal target (a change in electron energy).
 
-A wide range of frequencies can be generated or absorbed because different materials and different changes in atoms emit and absorb different amounts of energy, which corresponds to different EM wave frequencies.
+Different changes involve different amounts of energy, so a wide range of frequencies can be generated or absorbed.
+
+### (HT only) Radio waves and electrical circuits
+
+**(HT only) Radio waves can be produced by oscillations in electrical circuits.**
+
+**Think of a radio aerial as a loudspeaker for electrons.** An alternating current is a current that keeps changing direction. When an alternating current flows in an aerial, the electrons in the aerial move back and forth (they **oscillate**). An oscillating charge produces oscillating electric and magnetic fields, and these spread out as a radio wave. The frequency of the radio wave is the **same** as the frequency of the alternating current.
+
+**How a transmitter works, step by step:**
+
+1. An alternating current of the chosen frequency is fed to the aerial.
+2. The current makes the electrons in the aerial oscillate.
+3. The oscillating charges produce oscillating electric and magnetic fields.
+4. These fields spread out as a radio wave with the same frequency as the alternating current.
+
+**(HT only) When radio waves are absorbed, they may create an alternating current with the same frequency as the radio wave itself. So radio waves can induce oscillations in an electrical circuit.**
+
+**How a receiver works, step by step:**
+
+1. A radio wave arrives at the receiving aerial and is absorbed by it.
+2. It makes the electrons in the aerial oscillate at the frequency of the wave.
+3. This creates a small alternating current (**induced a.c.**) in the aerial circuit.
+4. The frequency of that current is the **same** as the frequency of the radio wave.
+5. A tuned circuit selects the station you want; the signal is amplified and turned into sound by the loudspeaker.
+
+So the chain is:
+
+$$\text{oscillating current in transmitter aerial} \rightarrow \text{radio wave} \rightarrow \text{oscillating current in receiver aerial}$$
 
 ### Hazards of ultraviolet, X-rays and gamma rays
 
 **Ultraviolet waves, X-rays and gamma rays can have hazardous effects on human body tissue. The effects depend on the type of radiation and the size of the dose.**
 
-- **Ultraviolet (UV):** UV waves can cause the skin to **age prematurely** (wrinkles, sunburn) and **increase the risk of skin cancer** (including malignant melanoma). UV also damages the eyes (sunburn of the cornea, cataracts). UV has lower energy than X-rays and gamma rays but it is still harmful in large doses.
-- **X-rays and gamma rays:** these are **ionising radiation**. Ionising means that the radiation has enough energy to knock electrons out of atoms and molecules, which can damage DNA (genes) in cells. Damage to genes can cause **mutation of genes and cancer**. X-rays and gamma rays can also cause burns and radiation sickness in large doses. X-rays and gamma rays have the highest frequencies and shortest wavelengths in the EM spectrum, so they carry the most energy per photon and penetrate deep into the body.
+- **Ultraviolet (UV):** UV can make the skin **age prematurely** (wrinkles, sunburn) and **increase the risk of skin cancer**, including malignant melanoma. UV also damages the eyes (sunburn of the cornea, cataracts). UV has less energy than X-rays and gamma rays, but is still harmful in large doses.
+- **X-rays and gamma rays:** these are **ionising radiation**. **Ionising** means the radiation has enough energy to knock electrons out of atoms and molecules. This can damage **DNA (genes)** in cells, and damage to genes can cause **mutation of genes and cancer**. X-rays and gamma rays can also cause burns and radiation sickness in large doses. They have the highest frequencies and shortest wavelengths in the EM spectrum, so they carry the most energy and penetrate deep into the body.
 
 **What the effects depend on:**
 
-- the **type of radiation** — X-rays, gamma rays and UV are hazardous, while radio waves and visible light are generally not, at normal intensities;
-- the **size of the dose** — a larger dose means more energy absorbed and a greater risk;
-- the part of the body exposed, and how long the exposure lasts.
+1. The **type of radiation** — UV, X-rays and gamma rays are hazardous; radio waves and visible light are generally not, at normal intensities.
+2. The **size of the dose** — a larger dose means more energy absorbed and a greater risk.
+3. The **part of the body** exposed, and how long the exposure lasts.
 
 ### Radiation dose
 
-**Radiation dose (in sieverts) is a measure of the risk of harm resulting from an exposure of the body to the radiation.** The unit is the **sievert (Sv)**. The doses people receive are usually very small, so millisieverts (mSv) are often used:
+**Radiation dose (in sieverts) is a measure of the risk of harm resulting from an exposure of the body to the radiation.** The unit is the **sievert (Sv)**. Doses are usually very small, so **millisieverts (mSv)** are often used:
 
 $$1000\ \text{millisieverts (mSv)} = 1\ \text{sievert (Sv)}$$
 
-You do **not** need to recall the unit of radiation dose (the specification says "students will not be required to recall the unit of radiation dose") — but you should understand that **dose is a measure of risk** and be able to compare doses given in data. For example:
+You do **not** need to recall the unit of radiation dose, but you must understand that **dose is a measure of risk**.
+
+**Converting units (numbered method):**
+
+1. Write the link: $1\ \text{Sv} = 1000\ \text{mSv}$.
+2. To change **mSv to Sv**, divide by 1000.
+3. To change **Sv to mSv**, multiply by 1000.
+4. Write the answer with its unit.
+
+Typical doses:
 
 | Exposure | Typical dose / mSv |
 | --- | --- |
@@ -52,13 +78,13 @@ You do **not** need to recall the unit of radiation dose (the specification says
 | A CT scan of the abdomen | about 8 mSv |
 | Natural background radiation per year (UK average) | about 2.7 mSv |
 
-**Drawing conclusions from data:** when you are given data about radiation exposure, look for these conclusions:
+**Drawing conclusions from data:**
 
-1. **The higher the dose (in mSv or Sv), the greater the risk** of harm (cancer, cell damage).
-2. **Different types of radiation with the same dose carry similar risk** because the sievert takes the type of radiation into account (but the effects also depend on the parts of the body exposed).
-3. **Many medical doses are small compared with natural background radiation**, so the **benefit** of a needed scan or treatment (finding a disease early) is usually much greater than the small extra risk.
-4. **Risk is not the same as certainty:** a dose increases the probability of cancer, it does not mean the person will definitely get cancer. Effects may take many years to appear.
-5. **Compare like with like:** convert all doses to the same unit (for example all in mSv), and remember $1\ \text{Sv} = 1000\ \text{mSv}$, so $2\ \text{Sv} = 2000\ \text{mSv}$.
+1. **The higher the dose, the greater the risk** of harm.
+2. Different types of radiation with the **same dose** carry similar risk, because the sievert takes the type of radiation into account (the part of the body exposed also matters).
+3. Many medical doses are **small compared with natural background radiation**, so the **benefit** of a needed scan or treatment (finding a disease early) is usually much greater than the small extra risk.
+4. **Risk is not certainty:** a dose increases the probability of cancer; it does not mean the person will definitely get cancer.
+5. **Compare like with like:** convert all doses to the same unit before comparing them.
 
 **How people are protected:** medical staff stand behind lead screens, wear lead aprons and film badges, limit the time of exposure and keep as far away as possible; X-ray images are only taken when needed.
 
@@ -71,7 +97,7 @@ You do **not** need to recall the unit of radiation dose (the specification says
 | Radiation dose | A measure of the risk of harm to the body from absorbing radiation; measured in sieverts (Sv). |
 | Sievert (Sv) | The unit of radiation dose; $1\ \text{Sv} = 1000\ \text{mSv}$. Not required to be recalled. |
 | Millisievert (mSv) | One thousandth of a sievert, used for everyday radiation doses. |
-| Ultraviolet (UV) | EM radiation with a frequency above visible violet; it can cause skin to age prematurely and increase the risk of skin cancer. |
+| Ultraviolet (UV) | EM radiation with a frequency above visible violet; it can make skin age prematurely and increase the risk of skin cancer. |
 | Gamma ray | High frequency EM radiation that originates from changes in the nucleus of an atom. |
 | X-ray | High frequency EM radiation used for medical imaging; X-rays are ionising radiation. |
 | Radio wave | EM wave with the longest wavelength and lowest frequency; produced by oscillations in electrical circuits (HT). |
@@ -96,7 +122,7 @@ You do **not** need to recall the unit of radiation dose (the specification says
 
 Use the data to compare the risk from the two scans. Explain why a doctor might still order a CT scan.
 
-**Answer.** The CT scan gives a much larger radiation dose than the chest X-ray: $8.0 \div 0.02 = 400$ times larger (1). The CT scan therefore produces the same risk of cancer with far fewer scans (about 12 scans compared with 5000), so its individual risk is much higher (1). As with any radiation dose, the higher the dose, the greater the risk of harm (1). A doctor might still order the CT scan because the benefit of finding a serious condition such as cancer early is likely to be much greater than the small extra risk from the scan (1).
+**Answer.** The CT scan gives a much larger radiation dose than the chest X-ray: $8.0 \div 0.02 = 400$ times larger (1). The CT scan therefore produces the same risk of cancer with far fewer scans (about 12 compared with 5000), so its individual risk is much higher (1). The higher the dose, the greater the risk of harm (1). A doctor might still order the CT scan because the benefit of finding a serious condition early is likely to be much greater than the small extra risk from the scan (1).
 
 ### Worked example 3 (explaining hazards, 4 marks)
 
@@ -112,25 +138,39 @@ Use the data to compare the risk from the two scans. Explain why a doctor might 
 
 ## Exam technique and mark-scheme wording
 
-This topic is assessed in **Paper 1** (Section 4.6 Waves). For GCSE Physics, Paper 1 is 1 hour 45 minutes, 100 marks and worth 50% of the GCSE. In Combined Science: Trilogy, the Physics Paper 1 is 1 hour 15 minutes and worth 70 marks. The hazards of UV, X-rays and gamma rays and radiation dose apply to all students; the details of radio waves in circuits and atoms/nuclei generating EM waves are (HT only).
+This topic is assessed in **Paper 1** (Section 4.6 Waves). For GCSE Physics, Paper 1 is 1 hour 45 minutes, 100 marks and worth 50% of the GCSE. In Combined Science: Trilogy, the Physics Paper 1 is 1 hour 15 minutes and worth 70 marks. The hazards of UV, X-rays and gamma rays and radiation dose apply to all students; radio waves in circuits, and atoms/nuclei generating EM waves, are (HT only).
 
-- **1 mark — state or recall.** "State which type of electromagnetic wave originates from changes in the nucleus of an atom." Model answer: "gamma rays". "State one harmful effect of ultraviolet radiation on the skin." Model answer: "premature ageing of the skin" or "increases the risk of skin cancer". "State the unit of radiation dose." Model answer: "sievert (Sv)" (or mSv).
+- **1 mark — state or recall.** "State which type of electromagnetic wave originates from changes in the nucleus of an atom." Model answer: "gamma rays". "State one harmful effect of ultraviolet radiation on the skin." Model answer: "premature ageing of the skin" or "increases the risk of skin cancer". "State the unit of radiation dose." Model answer: "sievert (Sv)" or "mSv".
 - **2 marks — description or explanation.** "Explain why X-rays and gamma rays can cause cancer." Model answer: "they are ionising radiation (1), so they can damage DNA/genes and cause mutations (1)". "State how radiation dose is related to risk." Model answer: "the higher the dose, the greater the risk of harm (1); dose is a measure of the risk of harm from exposure (1)".
 - **3 marks — process description.** "Describe how radio waves are produced by an aerial." Model answer: "an alternating current in the aerial makes electrons oscillate (1); the oscillating charges produce oscillating electric and magnetic fields (1); these spread out as radio waves with the same frequency as the alternating current (1)". Accept similar wording for reception: the wave makes electrons in the aerial oscillate, inducing an alternating current with the same frequency as the wave.
-- **4 marks — data question.** "Use the data in the table to compare the risks from two scans and explain why a doctor might still order the higher-dose scan." Mark scheme expects: compare the doses (1); higher dose means higher risk (1); state the numbers from the table to support the comparison (1); explain the benefit (finding disease early) outweighs the risk (1). Always quote numbers and units from the table.
-- **6 marks — extended response.** A six-mark question might ask: "Describe the hazards of ultraviolet, X-rays and gamma rays to the human body. Explain how radiation dose is related to risk, and how the risks can be reduced." A level 3 answer covers: UV causes skin to age prematurely and increases skin cancer risk; X-rays and gamma rays are ionising and can mutate genes and cause cancer; the effects depend on type and size of dose; sievert measures risk and $1000\ \text{mSv} = 1\ \text{Sv}$; a higher dose means greater risk; small doses are compared with background; protection (lead aprons, limiting exposure time, distance, only scanning when needed) reduces risk. Use correct units and compare the risks with the benefits.
+- **4 marks — data question.** "Use the data in the table to compare the risks from two scans and explain why a doctor might still order the higher-dose scan." Mark scheme expects: compare the doses (1); higher dose means higher risk (1); quote numbers from the table (1); the benefit (finding disease early) outweighs the risk (1). Always quote numbers and units.
+- **6 marks — extended response.** "Describe the hazards of ultraviolet, X-rays and gamma rays to the human body. Explain how radiation dose is related to risk, and how the risks can be reduced." A level 3 answer covers: UV causes skin to age prematurely and increases skin cancer risk; X-rays and gamma rays are ionising and can mutate genes and cause cancer; the effects depend on type and size of dose; the sievert measures risk and $1000\ \text{mSv} = 1\ \text{Sv}$; higher dose means greater risk; small doses are compared with background; protection (lead aprons, limiting exposure time, distance, only scanning when needed) reduces risk.
 
 ## Common examiner mistakes
 
-- Confusing radiation **dose** (measured in sieverts, a measure of risk of harm) with **activity** (measured in becquerels, decays per second). The unit in this sub-point is the sievert.
-- Forgetting the conversion: $1\ \text{Sv} = 1000\ \text{mSv}$. To change mSv to Sv divide by 1000; to change Sv to mSv multiply by 1000.
-- Saying UV is ionising radiation. UV is hazardous (premature skin ageing, skin cancer risk) but the specification says **X-rays and gamma rays** are ionising radiation that can mutate genes and cause cancer.
-- Saying gamma rays come from electrons in atoms. **Gamma rays originate from changes in the nucleus** of an atom.
-- Saying that the radiation type is the only thing that matters. The effects depend on the **type of radiation and the size of the dose** (and which part of the body is exposed).
-- Writing that a radiation dose guarantees cancer. Risk is a probability; higher dose means higher risk, not certainty.
-- Confusing radio waves and the a.c. in the circuit: the frequency of the induced alternating current is the **same** as the frequency of the radio wave.
-- Forgetting to say that radio waves are produced by oscillations in **electrical circuits** (HT), or that when absorbed they may create an alternating current in the circuit.
-- In data questions, failing to quote values from the table or forgetting units.
+**Mistake:** Confusing radiation **dose** (in sieverts, a measure of risk) with **activity** (in becquerels, decays per second).
+**Correct version:** The unit in this sub-point is the sievert (Sv). Dose measures risk of harm.
+
+**Mistake:** Converting the wrong way between mSv and Sv.
+**Correct version:** $1\ \text{Sv} = 1000\ \text{mSv}$. Divide by 1000 to change mSv to Sv; multiply by 1000 to change Sv to mSv.
+
+**Mistake:** Saying ultraviolet is ionising radiation.
+**Correct version:** X-rays and gamma rays are ionising radiation that can mutate genes and cause cancer. UV is hazardous (skin ageing, skin cancer risk) but is not the ionising example in the specification.
+
+**Mistake:** Saying gamma rays come from electrons in atoms.
+**Correct version:** Gamma rays originate from changes in the **nucleus** of an atom.
+
+**Mistake:** Saying the type of radiation is the only thing that matters.
+**Correct version:** The effects depend on the **type of radiation and the size of the dose** (and the part of the body exposed).
+
+**Mistake:** Writing that a radiation dose guarantees cancer.
+**Correct version:** Risk is a probability. A higher dose means a higher risk, not certainty.
+
+**Mistake:** Saying the induced current has a different frequency from the radio wave.
+**Correct version:** The frequency of the induced alternating current is the **same** as the frequency of the radio wave.
+
+**Mistake:** Forgetting to say that radio waves come from oscillations in **electrical circuits** (HT), or to quote numbers from a data table.
+**Correct version:** State the oscillating current in the aerial and the same-frequency induced current, and quote the table values with units.
 
 ## Self-check quiz
 
@@ -144,8 +184,8 @@ This topic is assessed in **Paper 1** (Section 4.6 Waves). For GCSE Physics, Pap
 8. A chest X-ray gives a dose of $0.02\ \text{mSv}$ and a CT scan gives a dose of $8.0\ \text{mSv}$. Use the data to explain why the risk from a CT scan is greater, and why a doctor may still order it. (4 marks)
 
 ```youtube
-id: _5xzIfB_cbM
-title: GCSE Physics - Why Radiation is Harmful - Irradiation | Contamination (2027/28 exams)
+id: a272XhMzzCI
+title: GCSE Physics - Radio Waves - Different Types | How They're Used for Communication (2027/28 exams)
 channel: Cognito
 ```
 
@@ -164,4 +204,4 @@ channel: Cognito
 5. They are ionising radiation (1), so they can damage DNA (genes) in cells and cause mutations that may lead to cancer (1).
 6. (HT only) An alternating current in the circuit makes charges/electrons in the aerial oscillate (1). This radiates oscillating electric and magnetic fields as a radio wave with the same frequency as the alternating current (1).
 7. (HT only) The radio wave is absorbed by the receiving aerial and makes the electrons in it oscillate (1), inducing an alternating current with the same frequency as the radio wave (1).
-8. The CT scan gives a much larger dose ($8.0\ \text{mSv}$ compared with $0.02\ \text{mSv}$, about 400 times larger) (1). The higher the dose, the greater the risk of harm from ionising radiation (1). A doctor may still order the CT scan because the benefit of finding a serious condition early is much greater than the small extra risk (1). The dosimetry table shows many medical doses are small compared with background radiation (1).
+8. The CT scan gives a much larger dose ($8.0\ \text{mSv}$ compared with $0.02\ \text{mSv}$, 400 times larger) (1). The higher the dose, the greater the risk of harm from ionising radiation (1). A doctor may still order the CT scan because the benefit of finding a serious condition early is much greater than the small extra risk (1). Many medical doses are small compared with natural background radiation (1).

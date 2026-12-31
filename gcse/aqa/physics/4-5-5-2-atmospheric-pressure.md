@@ -2,134 +2,195 @@
 
 ## What you need to know
 
-The **atmosphere** is a thin layer of air around the Earth (thin compared with the size of the Earth — like the skin of an apple). The **air** is a mixture of gases (mainly nitrogen and oxygen) made of tiny, fast-moving molecules. The atmosphere is held around the Earth by gravity, and it **gets less dense with increasing altitude** (height above sea level): near the ground the air molecules are packed fairly closely, but high up there are far fewer molecules in each cubic metre.
+### Separate Physics only
+
+This sub-point is for **Separate Physics only**. It is examined on Paper 2 of GCSE Physics 8463. Combined Science students do not study it. It builds on pressure from 4.5.5.1, so the equation $p = F/A$ is used again here.
+
+### Start here: what is air?
+
+Air is matter, so it is made of tiny particles. The particles are called **molecules** (the smallest piece of a compound or element that can exist on its own). Dry air is mostly nitrogen and oxygen, with small amounts of other gases. The molecules move very fast in random directions.
+
+The **atmosphere** is the thin layer of air around the Earth. It is thin compared with the size of the Earth: if the Earth were an apple, the atmosphere would be about as thick as the apple's skin. Gravity holds the air near the Earth's surface. The atmosphere is **less dense** at higher **altitude** (height above sea level): high up there are far fewer molecules in each cubic metre.
 
 ### What causes atmospheric pressure?
 
-**Air molecules colliding with a surface create atmospheric pressure.** Each collision exerts a tiny force on the surface. There are enormous numbers of collisions every second, and together they produce a steady force pushing inwards (at right angles to the surface). Atmospheric pressure is this force per unit area:
+Think of a busy corridor. Imagine thousands of people running in random directions and bouncing off a closed door. Each person gives the door a tiny push. Alone, one push does almost nothing. But there are so many pushes every second that together they make a strong, steady push on the door.
 
-$$p = \\frac{F}{A}$$
+Air molecules do the same thing to any surface:
 
-Atmospheric pressure at sea level is about $101\\,000\\ \\text{Pa}$ (about $100\\ \\text{kPa}$, roughly $100\\,000\\ \\text{N/m}^2$). That is a very large pressure: the air pushes on every square metre of a surface with a force of about $100\\,000\\ \\text{N}$ (roughly the weight of ten tonnes). You do not feel crushed because the pressure inside your body is about the same, and air pushes equally on both sides of a window or a sheet of paper, so the forces cancel.
+1. Air molecules move quickly in random directions.
+2. They collide with any surface that is in their way.
+3. Each collision gives a tiny force on the surface at right angles (normal) to it.
+4. There are enormous numbers of collisions every second, so the forces add up to a steady total force.
+5. **Atmospheric pressure** is this force per unit area.
 
-### Why atmospheric pressure changes with height
+$$p = \frac{F}{A}$$
 
-The atmosphere is pulled down by gravity, so the air has weight. The pressure at a point is due to the **weight of the air above it**.
+| Symbol | Quantity | Unit |
+| --- | --- | --- |
+| $p$ | pressure | pascal (Pa), which is newtons per square metre (N/m²) |
+| $F$ | force (here the force from the air collisions) | newton (N) |
+| $A$ | area of the surface | square metre (m²) |
 
-- **As the height of a surface above ground level increases, the number of air molecules above that surface decreases**, so the weight of air above it decreases.
-- Therefore there is always less air above a surface at a higher height than at a lower height.
-- So **atmospheric pressure decreases as height increases**.
+The equation can be rearranged to find a force or an area:
 
-In other words: at sea level there is a tall column of air pressing down, so the pressure is high; at the top of a mountain there is a shorter column of air above you, so the pressure is lower. Because pressure also depends on the number of molecules per unit volume (which decreases as the air gets less dense), there are also fewer collisions per second on a surface at high altitude.
+$$F = p A \qquad \text{and} \qquad A = \frac{F}{p}$$
 
-### Simple model of the atmosphere and atmospheric pressure
+So $1\ \text{Pa} = 1\ \text{N/m}^2$.
 
-Imagine the atmosphere as a stack of many thin layers of air molecules. Each layer has weight and presses down on the layers below, and the air molecules in every layer move in random directions and collide with surfaces and with each other:
+At sea level, atmospheric pressure is about **101,000 Pa** (about 100 kPa). That means the air pushes on every square metre of surface with a force of about 101,000 N — roughly the weight of ten small cars on every square metre. You are not crushed because the fluids inside your body push outwards with about the same pressure. For the same reason, air pushes equally on both sides of a sheet of paper or a window, so the two forces cancel.
 
-- The molecules colliding with a surface cause the pressure.
-- The deeper you are in the atmosphere (closer to sea level), the more layers of air are above you, so the greater the weight of air above you and the higher the pressure.
-- High up, there are fewer layers above, so the pressure is lower.
+### Why atmospheric pressure falls as you go higher
+
+Air has **weight**, because gravity pulls every air molecule towards the Earth. The pressure at a point comes from the weight of the air above that point.
+
+1. Gravity pulls the air molecules down towards the Earth.
+2. Each layer of air presses on the layers below it.
+3. So the pressure at a point is due to the weight of the air above it.
+4. At sea level, there is a tall column of air above you, so the pressure is high.
+5. On a mountain top, there is a much shorter column of air above you, so there is less weight of air above and the pressure is lower.
+6. The air is also less dense high up, so there are fewer molecules per cubic metre and fewer collisions with a surface each second.
+
+So **atmospheric pressure decreases as height above the ground increases**.
+
+### A simple model of the atmosphere
+
+Imagine the atmosphere as a stack of many thin layers of air.
+
+- Each layer is made of air molecules moving in random directions and colliding with each other and with surfaces.
+- Each layer has weight and presses down on the layers below it.
+- The deeper you are in the stack (the closer to sea level), the more layers are above you, so the greater the weight of air above you and the higher the pressure.
+- High up there are fewer layers above, so the pressure is lower.
 
 ### Effects you can see
 
-- **Aircraft and mountains:** your ears "pop" as the pressure inside your ear adjusts to the lower outside pressure at altitude. Crisp packets and sealed plastic bottles swell at high altitude because the pressure inside stays high while the lower outside pressure no longer balances it.
-- **Suction cups and drinking straws:** when you suck air out of a straw, the pressure in your mouth falls below atmospheric pressure, and the higher atmospheric pressure pushes the liquid up the straw. A suction cup is held on a window by atmospheric pressure pushing it against the glass.
-- **Weather:** atmospheric pressure changes from day to day; high pressure usually brings clear, calm weather and low pressure brings wind and rain.
+- **Ears popping:** your ears pop in a lift or a plane because the pressure inside your ear adjusts to the lower pressure outside.
+- **Crisp packets and sealed bottles:** they swell at high altitude. The pressure of the air trapped inside stays at the higher sea-level value, but the outside pressure falls, so the inside pressure is now greater than the outside pressure.
+- **Straws and suction cups:** when you suck air out of a straw, the pressure in your mouth falls below atmospheric pressure, and the higher atmospheric pressure pushes the liquid up the straw. A suction cup is held on a window by atmospheric pressure pushing it against the glass.
+- **Weather:** atmospheric pressure changes from day to day. High pressure usually brings clear, calm weather; low pressure usually brings wind and rain.
+
+### Working with the equation: the 5-step method
+
+1. Write the equation: $p = F/A$.
+2. Rearrange for the quantity you want: $F = pA$ or $A = F/p$.
+3. Substitute the numbers, with units.
+4. Work out the answer.
+5. Write the unit (N, Pa or m²).
+
+### Thinking about pressure differences
+
+Air pushes on both sides of a window, a door or a bottle. The two pushes cancel if the pressures are equal. A **resultant force** appears only when the pressure on one side is greater than the pressure on the other side. Find the **pressure difference** first, then multiply by the area:
+
+$$F = \Delta p \times A$$
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Atmosphere | The thin layer of air (mixture of gases) around the Earth, held by gravity. |
-| Air molecules | The tiny particles (mainly nitrogen and oxygen) that make up air and move rapidly in random directions. |
-| Atmospheric pressure | The force per unit area exerted when air molecules collide with a surface; about $101\\,000\\ \\text{Pa}$ at sea level. |
+| Atmosphere | The thin layer of air (a mixture of gases) around the Earth, held by gravity. |
+| Air molecules | The tiny particles (mainly nitrogen and oxygen) that make up air and move quickly in random directions. |
+| Atmospheric pressure | The force per unit area on a surface caused by air molecules colliding with it; about 101,000 Pa at sea level. |
 | Altitude | Height above sea level. |
-| Pascal (Pa) | The unit of pressure; $1\\ \\text{Pa} = 1\\ \\text{N/m}^2$. |
-| Density of air | The mass of air per unit volume; it decreases as altitude increases. |
-| Weight of air | The gravitational force on the air above a surface; it produces atmospheric pressure. |
+| Pascal (Pa) | The unit of pressure; $1\ \text{Pa} = 1\ \text{N/m}^2$. |
+| Density | Mass per unit volume. The density of air decreases as altitude increases. |
+| Pressure difference | The difference between the pressure on one side of a surface and the pressure on the other side. |
+| Resultant force | The single force that has the same effect as all the forces acting on an object together. |
 
 ## Worked examples
 
-### Worked example 1: force from atmospheric pressure
+### Worked example 1: force from atmospheric pressure (3 marks)
 
-A flat roof of area $20\\ \\text{m}^2$ is exposed to atmospheric pressure of $101\\,000\\ \\text{Pa}$. Calculate the force the atmosphere exerts on the roof.
+A flat roof has an area of $20\ \text{m}^2$. Atmospheric pressure is $101{,}000\ \text{Pa}$. Calculate the force the atmosphere exerts on the roof.
 
-Rearrange $p = F/A$:
+**Step 1.** Write the equation: $p = F/A$. (1 mark)
 
-$$F = p A = 101\\,000 \\times 20 = 2\\,020\\,000\\ \\text{N}$$
+**Step 2.** Rearrange for force: $F = pA$. (1 mark)
 
-The atmosphere exerts a force of about **$2.02 \\times 10^6\\ \\text{N}$** ($2.02\\ \\text{MN}$) on the roof. The roof does not collapse because there is an equal and opposite upward force from the air inside the building (and the structure is designed to support the load).
+**Step 3.** Substitute: $F = 101{,}000 \times 20 = 2{,}020{,}000\ \text{N}$. (1 mark)
 
-### Worked example 2: pressure difference on a window
+The atmosphere pushes down on the roof with a force of about **$2.02 \times 10^6\ \text{N}$** (2.02 MN). The roof does not collapse because the air inside the building pushes up with an equal and opposite force.
 
-On a stormy day the air pressure outside a window is $99\\,000\\ \\text{Pa}$ and the pressure inside a sealed room is $101\\,000\\ \\text{Pa}$. The window has an area of $1.5\\ \\text{m}^2$. Calculate the resultant force on the window caused by the pressure difference, and state its direction.
+### Worked example 2: pressure difference on a window (4 marks)
 
-**Step 1:** Pressure difference:
+On a stormy day, the air pressure outside a window is 99,000 Pa and the pressure inside a sealed room is 101,000 Pa. The window has an area of $1.5\ \text{m}^2$. Calculate the resultant force on the window and state its direction.
 
-$$\\Delta p = 101\\,000 - 99\\,000 = 2000\\ \\text{Pa}$$
+**Step 1.** Pressure difference: $\Delta p = 101{,}000 - 99{,}000 = 2000\ \text{Pa}$. (1 mark)
 
-**Step 2:** Resultant force:
+**Step 2.** Rearrange $p = F/A$ for force: $F = \Delta p \times A$. (1 mark)
 
-$$F = \\Delta p \\times A = 2000 \\times 1.5 = 3000\\ \\text{N}$$
+**Step 3.** Substitute: $F = 2000 \times 1.5 = 3000\ \text{N}$. (1 mark)
 
-The resultant force is **$3000\\ \\text{N}$** acting outwards (from the higher pressure inside to the lower pressure outside).
+**Step 4.** The higher pressure is inside, so the force acts **outwards**, from inside to outside. (1 mark)
 
-### Worked example 3 (exam-style, 4 marks)
+### Worked example 3: why pressure is lower on a mountain (4 marks)
 
 Explain, in terms of air molecules, why atmospheric pressure at the top of Mount Everest is much lower than at sea level.
 
-**Mark-scheme answer:**
-- Atmospheric pressure is caused by air molecules colliding with a surface, each collision exerting a small force. (1)
-- At the top of Mount Everest, there is a smaller height of air above the surface, so there is less air (fewer molecules / less weight of air) above it than at sea level. (1)
-- The atmosphere is also less dense at high altitude, so there are fewer molecules per unit volume and fewer collisions with a surface each second. (1)
-- Therefore the force per unit area on the surface is smaller, so the atmospheric pressure is lower. (1)
+- Air molecules colliding with a surface cause the pressure; each collision gives a small force. (1 mark)
+- At the top of the mountain there is less air (fewer molecules / less weight of air) above the surface than at sea level. (1 mark)
+- The air is also less dense high up, so there are fewer molecules per cubic metre and fewer collisions with a surface each second. (1 mark)
+- So the force per unit area on the surface is smaller, so the pressure is lower. (1 mark)
 
-### Worked example 4 (exam-style, 3 marks)
+### Worked example 4: a sealed bottle on a mountain (3 marks)
 
-A sealed plastic bottle is taken from sea level to the top of a mountain. Explain why the bottle becomes harder to squeeze and may bulge outwards.
+A sealed plastic bottle is taken from sea level to the top of a mountain. Explain why the bottle may bulge outwards.
 
-**Mark-scheme answer:**
-- Atmospheric pressure is lower at the top of the mountain because there is less air above. (1)
-- The pressure of the air trapped inside the sealed bottle stays the same (roughly sea-level pressure). (1)
-- The inside pressure is now greater than the outside pressure, so there is a resultant outward force on the walls of the bottle and it bulges outwards. (1)
+- Atmospheric pressure is lower at the top of the mountain because there is less air above. (1 mark)
+- The pressure of the air trapped inside the sealed bottle is still close to sea-level pressure. (1 mark)
+- So the inside pressure is greater than the outside pressure, giving a resultant outward force on the walls of the bottle, so it bulges. (1 mark)
 
 ## Exam technique and mark-scheme wording
 
-- **1 mark:** "State what causes atmospheric pressure." Answer: air molecules colliding with a surface (collisions of air molecules with a surface). "What happens to atmospheric pressure as height above the ground increases?" Answer: it decreases.
-- **2 marks:** "Explain why atmospheric pressure decreases with height." Mark scheme: there are fewer air molecules (less air / a shorter column of air / less weight of air) above a surface at a greater height (1); so fewer collisions with a surface / less force per unit area, hence lower pressure (1).
-- **3 marks:** "Describe a simple model of the Earth's atmosphere." Mark scheme: a thin layer of air around the Earth (1); made of molecules moving randomly and colliding with each other and surfaces (1); the air is less dense at higher altitude / pulled towards the Earth by gravity (1).
-- **4 marks:** "Explain why the atmospheric pressure is lower at the top of a mountain than at sea level." Mark scheme: the air above the mountain is less tall (less air / fewer molecules above) (1); air molecules colliding with a surface cause the pressure (1); fewer molecules per unit volume and fewer collisions per second (1); so less force per unit area (lower pressure) (1).
-- **6 marks:** For "Explain the atmosphere and atmospheric pressure using a simple model", structure:
+- **1 mark:** "State what causes atmospheric pressure." Answer: air molecules colliding with a surface. "What happens to atmospheric pressure as height above the ground increases?" Answer: it decreases.
+- **2 marks:** "Explain why atmospheric pressure decreases with height." Mark scheme: there are fewer air molecules (less air / a shorter column of air / less weight of air) above a surface at a greater height (1); so fewer collisions with the surface per second and less force per unit area, so lower pressure (1).
+- **3 marks:** "Describe a simple model of the Earth's atmosphere." Mark scheme: a thin layer of air around the Earth (1); made of molecules moving randomly and colliding with each other and with surfaces (1); the air is less dense at higher altitude and is held by gravity (1).
+- **4 marks:** "Explain why the atmospheric pressure is lower at the top of a mountain than at sea level." Mark scheme: air molecules colliding with a surface cause the pressure (1); less air / fewer molecules above the surface at the top of the mountain (1); air is less dense, so fewer collisions per second (1); so less force per unit area (lower pressure) (1).
+- **6-mark answer structure ("Explain the atmosphere and atmospheric pressure using a simple model"):**
   1. The atmosphere is a thin layer of air around the Earth, held by gravity.
   2. Air is made of molecules moving quickly and randomly.
   3. Collisions of air molecules with a surface exert a force; pressure is force per unit area.
   4. The weight of the air above a surface contributes to the pressure, so pressure is highest at sea level.
-  5. The atmosphere gets less dense with height, so there are fewer molecules above a high surface and fewer collisions per second.
-  6. Therefore atmospheric pressure decreases with increasing height.
+  5. The atmosphere is less dense with height, so there are fewer molecules above a high surface and fewer collisions per second.
+  6. Therefore atmospheric pressure decreases as height increases.
 
-**Equations:** $p = F/A$ (recall from 4.5.5.1) is used to calculate forces from atmospheric pressure. There is no separate equation for atmospheric pressure; you must be able to describe the model and explain the variation with height.
+**Equation:** $p = F/A$ is a **recall** equation from 4.5.5.1. There is no separate equation for atmospheric pressure. Marks come from describing the model and explaining how pressure changes with height.
 
 ## Common examiner mistakes
 
-1. Saying "there is no air" or "no gravity" at high altitude — there is still air, just much less of it and at lower density.
-2. Forgetting to link pressure to **collisions** of air molecules with the surface; marks are often for "air molecules colliding with a surface".
-3. Claiming atmospheric pressure pushes only downwards — it acts **normally (at right angles)** to any surface, in all directions.
-4. Writing that the atmosphere "gets thinner so the pressure goes up" (the wrong way round).
-5. Confusing atmospheric pressure with the pressure of a liquid column or thinking $p = h \\rho g$ is needed to explain atmospheric pressure.
-6. Forgetting that a resultant force on a window needs a **pressure difference** (inside minus outside), not just the pressure on one side.
-7. Using "atmospheric pressure is 100 Pa" — it is about $100\\,000\\ \\text{Pa}$ ($100\\ \\text{kPa}$).
-8. In calculations, using the full atmospheric pressure to find the net force on an object that has air on both sides; only the difference in pressure produces a net force.
+**Mistake:** Saying "there is no air" or "no gravity" at high altitude.
+**Correct version:** There is still air high up, but it is much less dense (fewer molecules per cubic metre), and gravity still acts on it.
+
+**Mistake:** Writing about atmospheric pressure without mentioning collisions of air molecules with a surface.
+**Correct version:** Say that air molecules collide with the surface, and that each collision gives a small force; pressure is the total force per unit area.
+
+**Mistake:** Saying atmospheric pressure pushes only downwards.
+**Correct version:** Air pushes on a surface at right angles (normal) to it, and it pushes on all sides of an object.
+
+**Mistake:** Writing that the atmosphere "gets thinner, so the pressure goes up".
+**Correct version:** The atmosphere gets less dense with height, so there is less weight of air above, so the pressure goes down.
+
+**Mistake:** Using $p = h \rho g$ to explain atmospheric pressure.
+**Correct version:** Describe the atmosphere as a model of air molecules colliding with surfaces (and the weight of air above), as the specification asks.
+
+**Mistake:** Using the full atmospheric pressure to find the net force on a window or a bottle.
+**Correct version:** Air pushes on both sides, so first find the pressure difference (inside minus outside); the resultant force is the pressure difference times the area.
+
+**Mistake:** Using "atmospheric pressure is 100 Pa".
+**Correct version:** Atmospheric pressure at sea level is about 101,000 Pa (about 100 kPa).
+
+**Mistake:** Confusing pressure (Pa or N/m²) with force (N).
+**Correct version:** Pressure is force per unit area; multiply pressure by area to get force.
 
 ## Self-check quiz
 
-1. What causes atmospheric pressure?
+1. State what causes atmospheric pressure.
 2. State what happens to atmospheric pressure as height above sea level increases.
-3. Explain why the atmosphere gets less dense with increasing altitude.
-4. Explain, in terms of air molecules, why atmospheric pressure is lower at the top of a mountain than at sea level.
-5. The atmospheric pressure on a flat roof of area $12\\ \\text{m}^2$ is $100\\,000\\ \\text{Pa}$. Calculate the force exerted by the atmosphere on the roof.
-6. Why does a sealed crisp packet swell when it is taken up a mountain?
-7. Give one everyday example where atmospheric pressure is useful.
-8. A window of area $2.0\\ \\text{m}^2$ has air pressure $101\\,000\\ \\text{Pa}$ on the inside and $100\\,000\\ \\text{Pa}$ on the outside. Calculate the resultant force on the window and state its direction.
+3. Explain why the air is less dense at high altitude.
+4. A flat roof has an area of $12\ \text{m}^2$. Atmospheric pressure is 100,000 Pa. Calculate the force the atmosphere exerts on the roof.
+5. Why does a sealed crisp packet swell when it is taken up a mountain?
+6. Give one everyday example where atmospheric pressure is useful.
+7. A window of area $2.0\ \text{m}^2$ has air pressure 101,000 Pa on the inside and 100,000 Pa on the outside. Calculate the resultant force on the window and state its direction.
+8. Explain, in terms of air molecules, why atmospheric pressure is lower at the top of a mountain than at sea level.
 
 ```youtube
 id: s8C2RktZtbM
@@ -139,11 +200,11 @@ channel: Cognito
 
 ## Self-check answers
 
-1. Atmospheric pressure is caused by air molecules colliding with a surface. Each collision exerts a small force, and the total force per unit area on the surface is the atmospheric pressure.
+1. Atmospheric pressure is caused by air molecules colliding with a surface. Each collision gives a small force, and the total force per unit area on the surface is the atmospheric pressure.
 2. It decreases as height increases.
-3. Gravity pulls the air molecules towards the Earth, so there are fewer molecules packed into each cubic metre at higher altitude; the atmosphere is held close to the Earth's surface and becomes less dense with height.
-4. At the top of the mountain there is a smaller height of air above the surface, so there is less air (fewer molecules and less weight of air) above it than at sea level. The air is also less dense, so there are fewer collisions with a surface each second. This gives a smaller force per unit area, so the pressure is lower.
-5. $F = p A = 100\\,000 \\times 12 = 1\\,200\\,000\\ \\text{N}$ ($1.2 \\times 10^6\\ \\text{N}$). (This force is balanced by the upward force from the air inside the building.)
-6. The pressure inside the sealed packet stays at the higher sea-level value, but the atmospheric pressure outside falls at altitude, so the inside pressure is greater than the outside pressure and gives a resultant outward force on the packet, making it swell.
-7. Any one: a drinking straw (atmospheric pressure pushes the drink up the straw), a suction cup (held against a surface by atmospheric pressure), a rubber sucker, lifting a drink with a straw, drinking through a straw, using a syringe. (Also: a vacuum cleaner works because of atmospheric pressure pushing air in.)
-8. $\\Delta p = 101\\,000 - 100\\,000 = 1000\\ \\text{Pa}$; $F = \\Delta p \\times A = 1000 \\times 2.0 = 2000\\ \\text{N}$ acting outwards (from inside to outside).
+3. Gravity pulls air molecules towards the Earth, so fewer molecules are packed into each cubic metre at higher altitude; the atmosphere is held close to the Earth's surface and becomes less dense with height.
+4. Rearrange $p = F/A$: $F = pA = 100{,}000 \times 12 = 1{,}200{,}000\ \text{N}$ ($1.2 \times 10^6\ \text{N}$). (This force is balanced by the upward force from the air inside the building.)
+5. The pressure of the air trapped inside the sealed packet stays near its sea-level value, but the atmospheric pressure outside falls at altitude. So the inside pressure is greater than the outside pressure, giving a resultant outward force on the packet, so it swells.
+6. Any one: a drinking straw (atmospheric pressure pushes the drink up the straw), a suction cup (held against glass by atmospheric pressure), a rubber sucker, a syringe, a vacuum cleaner (atmospheric pressure pushes air in).
+7. Pressure difference $\Delta p = 101{,}000 - 100{,}000 = 1000\ \text{Pa}$. $F = \Delta p \times A = 1000 \times 2.0 = 2000\ \text{N}$ acting outwards (from inside to outside).
+8. At the top of the mountain there is less air (fewer molecules) above the surface than at sea level. The air is also less dense, so there are fewer collisions with the surface each second. Each collision gives a small force, so there is a smaller force per unit area on the surface, so the pressure is lower.

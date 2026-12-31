@@ -2,147 +2,183 @@
 
 ## What you need to know
 
-### The law of conservation of momentum
+**Higher tier only.** This sub-point is for Higher tier students in GCSE Physics and Combined Science: Trilogy. Foundation tier students do not need it.
 
-**In a closed system, the total momentum before an event is equal to the total momentum after the event.** This is called **conservation of momentum**.
+**Tier note:** all students at Higher tier must be able to **describe and explain** events using momentum. **Completing calculations** about an event is **Separate Physics only**. The calculations are taught below so you can see the idea clearly; Combined Science students should focus on the explanations.
 
-A **closed system** means no external forces act on the objects involved (no momentum is added from outside or lost to the surroundings), so momentum cannot be created or destroyed — it is only transferred between the objects.
+### Start from zero: momentum before and after an event
 
-An "event" is something like:
+In 4.5.7.1 you met **momentum**: $p = m v$, where $m$ is mass in kg and $v$ is velocity in m/s. Momentum has a direction, so it is a **vector**.
 
-- a **collision** (two cars crash, a snooker ball hits another ball, a trolley runs into a stationary trolley);
-- an **explosion** or separation (a gun is fired, rocket fuel is ejected, two trolleys push apart by a spring, a person jumps off a skateboard).
+Now think about two things pushing or hitting each other. In physics this is called an **event**. Examples are:
 
-In every case:
+- a **collision**: two cars crash, one snooker ball hits another, a trolley runs into a stationary trolley;
+- an **explosion** or separation: a gun is fired, a rocket pushes gas out of its engine, two trolleys are pushed apart by a spring, a person jumps off a skateboard.
 
-$$\\text{total momentum before} = \\text{total momentum after}$$
+Here is the key idea. **In a closed system, the total momentum before an event equals the total momentum after the event.** This is called **conservation of momentum**.
 
-$$\\sum (m v)_{\\text{before}} = \\sum (m v)_{\\text{after}}$$
+A **closed system** means no outside force acts on the objects in the event. No momentum comes in from outside and none leaks away to the surroundings.
 
-**Direction matters.** Momentum is a vector, so choose one direction as positive (for example "to the right is positive") and write momentum in the opposite direction as negative. If the total momentum before is zero, the total momentum after must also be zero.
+### An everyday picture
 
-### Using momentum as a model
+Imagine two friends, Alex and Sam, passing money to each other. Alex gives Sam £5. Alex has £5 less and Sam has £5 more. The total amount of money held by the two friends has not changed. Momentum works in the same way: when one object loses momentum, another object gains the same amount, so the total stays the same.
 
-You should be able to use the concept of momentum as a model to:
+### Writing it as an equation
 
-- **describe and explain examples of momentum in an event, such as a collision** — for example, in a crash between a moving car and a stationary car, the moving car loses momentum while the stationary car gains the same amount of momentum, so the total stays the same. The heavier and faster the vehicle, the more momentum it brings and the larger the forces in the crash.
-- **(Physics only) complete calculations involving an event, such as the collision of two objects.**
+$$\text{total momentum before} = \text{total momentum after}$$
 
-### Collisions: objects sticking together
+$$m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2$$
 
-If two objects collide and **stick together** (or move off together as one object), the total mass after the event is the sum of the two masses, and the total momentum after is $(m_1 + m_2) v_{\\text{total}}$. Setting this equal to the total momentum before gives one equation with one unknown.
+Here $u$ stands for the velocity **before** the event and $v$ for the velocity **after** it. The numbers 1 and 2 label the two objects.
+
+Keep it simpler in your head: **add up $m \times v$ for every object before the event. Add up $m \times v$ for every object after the event. These two totals are equal.**
+
+### Direction matters: choose a sign
+
+Because momentum is a vector, pick one direction as **positive** before you start. For example: "to the right is positive". Then:
+
+- velocity to the right is positive;
+- velocity to the left is a **negative** number.
+
+Example: taking right as positive, an object moving left at 4.0 m/s has $v = -4.0\ \text{m/s}$.
+
+Plan the steps for every conservation question:
+
+1. Choose a positive direction and write it down (for example, right is positive).
+2. Write down the mass and velocity (with signs) of **each** object before the event.
+3. Work out the total momentum before: $p_{\text{before}} = m_1 u_1 + m_2 u_2$.
+4. Write down the total momentum after. If the objects stick together, use the combined mass $m_1 + m_2$ and one unknown velocity $v$.
+5. Set total momentum before equal to total momentum after and solve for the unknown.
+6. Write the answer with its unit, and its direction if the question asks.
+
+### Objects that stick together
+
+If two objects collide and move off together, they act as one object with mass $m_1 + m_2$:
+
+$$m_1 u_1 + m_2 u_2 = (m_1 + m_2) v$$
+
+This gives one equation with one unknown, so it is easy to solve.
 
 ### Explosions and recoil
 
-If two objects start **at rest** (total momentum $= 0$) and then push apart, they move in **opposite directions** with momenta equal in size:
+If two objects start at rest and then push apart, the total momentum before is **zero**. So the total momentum after must also be zero:
 
 $$0 = m_1 v_1 + m_2 v_2$$
 
-For example, when a gun is fired, the bullet moves forwards with momentum $mv$ and the gun recoils backwards with the same size of momentum. Because the gun has a much larger mass than the bullet, its recoil speed is much smaller. A rocket works in the same way: it pushes hot gases backwards (giving them momentum backwards), and the rocket gains the same amount of momentum forwards. The heavier the gases or the faster they are ejected, the faster the rocket goes.
+That means the two objects move in **opposite directions** with momenta equal in size.
 
-### Elastic-type bounce (momentum is still conserved)
+- When a gun is fired, the bullet moves forwards with momentum $m v$ and the gun kicks backwards with the same size of momentum. This backward movement is called **recoil**. Because the gun is much heavier than the bullet, the gun moves back much more slowly.
+- A rocket pushes hot gas backwards. The gas has momentum backwards, so the rocket gains the same amount of momentum forwards. No air is needed to push against: the rocket moves by conservation of momentum.
 
-Momentum is conserved in **all** collisions in a closed system, whether the objects stick together, bounce apart, or whether kinetic energy is lost to sound and thermal stores. (Kinetic energy is not always conserved — that is why we use momentum to solve collision problems.)
+### Bouncing collisions
+
+Momentum is conserved in **every** collision in a closed system, whether the objects stick together or bounce apart. Kinetic energy is **not** always conserved: in every real collision some energy is transferred to sound and to the thermal store of the surroundings. That is why momentum is the reliable tool for collision problems.
+
+### Using momentum as a model to explain events
+
+When you describe a crash using momentum:
+
+1. State that momentum is mass × velocity.
+2. Say how much momentum each object has before the event, and in which direction.
+3. Explain that the moving object loses momentum and the other object gains the same amount.
+4. State that the total momentum stays the same (conserved) in a closed system.
+5. Link to force: the bigger the change in momentum, and the shorter the time it takes, the bigger the force in the crash (see 4.5.7.3).
+
+For example, a car moving at 20 m/s hits a stationary car and they move off together. The moving car loses momentum, the stationary car gains the same momentum, and the total is unchanged.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
 | Conservation of momentum | In a closed system, the total momentum before an event equals the total momentum after the event. |
-| Closed system | A system in which no external forces act, so no momentum enters or leaves. |
+| Closed system | A system in which no outside force acts, so no momentum enters or leaves. |
 | Event | A collision, explosion or separation in which objects interact. |
-| Total momentum | The vector sum of the momenta of all the objects, taking directions into account. |
-| Recoil | The backward movement of an object (such as a gun or a rocket) when something is pushed out forwards. |
-| Collision | An event where two or more objects move towards each other and interact. |
+| Collision | An event where moving objects hit each other. |
+| Explosion | An event where objects start together at rest and push apart (for example a gun being fired). |
+| Recoil | The backward movement of an object when something is pushed forwards out of it. |
+| Total momentum | The sum of the momenta of all the objects, with signs for direction. |
+| Combined mass | The mass $m_1 + m_2$ of two objects that stick together and move as one. |
+| Sign convention | Your choice of which direction counts as positive (for example, right is positive). |
 
 ## Worked examples
 
-### Worked example 1: collision and sticking together
+### Worked example 1: two trolleys stick together (3 marks)
 
-A trolley of mass $2.0\\ \\text{kg}$ moves at $3.0\\ \\text{m/s}$ to the right and collides with a stationary trolley of mass $1.0\\ \\text{kg}$. The trolleys stick together. Calculate their velocity after the collision.
+A 2.0 kg trolley moves right at 3.0 m/s and hits a stationary 1.0 kg trolley. They stick together. Calculate their velocity after the collision. Take right as positive.
 
-**Step 1:** Total momentum before (take right as positive):
+1. Momentum before: $p_{\text{before}} = (2.0 \times 3.0) + (1.0 \times 0) = 6.0\ \text{kg m/s}$ (1 mark).
+2. Momentum after: combined mass $= 3.0\ \text{kg}$, so $p_{\text{after}} = 3.0 \times v$ (1 mark).
+3. Conservation: $3.0 v = 6.0$, so $v = \dfrac{6.0}{3.0} = 2.0\ \text{m/s}$ to the right (1 mark).
 
-$$p_{\\text{before}} = m_1 v_1 + m_2 v_2 = 2.0 \\times 3.0 + 1.0 \\times 0 = 6.0\\ \\text{kg m/s}$$
+### Worked example 2: head-on collision with signs (3 marks)
 
-**Step 2:** Total momentum after (combined mass $= 2.0 + 1.0 = 3.0\\ \\text{kg}$, velocity $v$):
+A 2.0 kg trolley moves right at 4.0 m/s and hits a 3.0 kg trolley moving left at 2.0 m/s. They stick together. Calculate their common velocity. Take right as positive.
 
-$$p_{\\text{after}} = 3.0 \\times v$$
+1. Velocities with signs: $u_1 = +4.0\ \text{m/s}$, $u_2 = -2.0\ \text{m/s}$.
+2. Momentum before: $p_{\text{before}} = (2.0 \times 4.0) + (3.0 \times -2.0) = 8.0 - 6.0 = 2.0\ \text{kg m/s}$ (1 mark).
+3. After: combined mass $= 5.0\ \text{kg}$, so $5.0 v = 2.0$ (1 mark).
+4. $v = \dfrac{2.0}{5.0} = 0.40\ \text{m/s}$. The answer is positive, so the trolleys move 0.40 m/s to the right (1 mark).
 
-**Step 3:** By conservation of momentum $p_{\\text{before}} = p_{\\text{after}}$:
+### Worked example 3: an explosion (rocket) (3 marks)
 
-$$3.0 v = 6.0 \\Rightarrow v = 2.0\\ \\text{m/s}$$
+A stationary model rocket pushes out 0.90 kg of gas at 20 m/s downwards. The rocket has mass 0.10 kg. Calculate its velocity immediately afterwards. Take upwards as positive.
 
-The trolleys move off together at **$2.0\\ \\text{m/s}$ to the right**.
+1. Total momentum before $= 0$, because the rocket is at rest.
+2. Momentum after: $0 = (0.90 \times -20) + (0.10 \times v_{\text{rocket}})$ (1 mark).
+3. $0 = -18 + 0.10 v_{\text{rocket}}$, so $0.10 v_{\text{rocket}} = 18$ (1 mark).
+4. $v_{\text{rocket}} = \dfrac{18}{0.10} = 180\ \text{m/s}$ upwards (1 mark).
 
-### Worked example 2: head-on collision
+The rocket is much lighter than the gas, so it moves much faster.
 
-A $2.0\\ \\text{kg}$ trolley moving right at $4.0\\ \\text{m/s}$ collides with a $3.0\\ \\text{kg}$ trolley moving left at $2.0\\ \\text{m/s}$. They stick together. Calculate their common velocity after the collision and state its direction.
+### Worked example 4: a gun firing (explanation, 3 marks)
 
-Take right as positive.
+A rifle of mass 4.0 kg fires a bullet of mass 0.020 kg at 300 m/s forwards. Explain why the rifle moves backwards.
 
-$$p_{\\text{before}} = (2.0 \\times 4.0) + (3.0 \\times -2.0) = 8.0 - 6.0 = 2.0\\ \\text{kg m/s}$$
-
-After: combined mass $= 5.0\\ \\text{kg}$.
-
-$$5.0 v = 2.0 \\Rightarrow v = 0.40\\ \\text{m/s}$$
-
-The combined trolleys move at **$0.40\\ \\text{m/s}$ to the right** (positive sign), because the total momentum before was to the right.
-
-### Worked example 3: explosion (rocket)
-
-A stationary $0.10\\ \\text{kg}$ model rocket pushes out $0.90\\ \\text{kg}$ of gas at $20\\ \\text{m/s}$ downwards. Calculate the velocity of the rocket immediately afterwards.
-
-Total momentum before $= 0$ (rocket is at rest). Take upwards as positive; the gas moves downwards at $-20\\ \\text{m/s}$.
-
-$$p_{\\text{after}} = m_{\\text{gas}} v_{\\text{gas}} + m_{\\text{rocket}} v_{\\text{rocket}}$$
-
-$$0 = 0.90 \\times (-20) + 0.10 \\times v_{\\text{rocket}}$$
-
-$$0 = -18 + 0.10 v_{\\text{rocket}} \\Rightarrow 0.10 v_{\\text{rocket}} = 18 \\Rightarrow v_{\\text{rocket}} = 180\\ \\text{m/s}$$
-
-The rocket moves **upwards at $180\\ \\text{m/s}$** (much faster than the gas, because its mass is much smaller).
-
-### Worked example 4: a ball bouncing off a wall (exam-style, 3 marks)
-
-A $0.20\\ \\text{kg}$ ball hits a wall horizontally at $8.0\\ \\text{m/s}$ and bounces straight back at $6.0\\ \\text{m/s}$. The wall does not move. Explain what happens to the momentum.
-
-**Mark-scheme answer:**
-- Taking towards the wall as positive: momentum before $= 0.20 \\times 8.0 = 1.6\\ \\text{kg m/s}$. (1)
-- Momentum after $= 0.20 \\times (-6.0) = -1.2\\ \\text{kg m/s}$ (i.e. $1.2\\ \\text{kg m/s}$ away from the wall). (1)
-- The ball's momentum changes by $1.6 - (-1.2) = 2.8\\ \\text{kg m/s}$ (a change of $2.8\\ \\text{kg m/s}$ away from the wall). The wall gains the same momentum; because the Earth (with the wall) is so massive, its velocity change is negligible, so total momentum is conserved. (1)
+- Before firing, both are at rest, so the total momentum is zero (1 mark).
+- The bullet gains momentum forwards: $p = 0.020 \times 300 = 6.0\ \text{kg m/s}$ (1 mark).
+- By conservation of momentum, the rifle gains 6.0 kg m/s backwards, so it recoils; its speed is only $6.0 / 4.0 = 1.5\ \text{m/s}$ because its mass is much larger (1 mark).
 
 ## Exam technique and mark-scheme wording
 
-- **1 mark:** "State the law of conservation of momentum." Answer: in a closed system, the total momentum before an event equals the total momentum after the event.
-- **2 marks:** "Calculate the total momentum before the collision." Mark scheme: $p = m_1 v_1 + m_2 v_2$ with the correct signs for direction (1); answer with unit and direction (1).
-- **3 marks:** "Calculate the velocity of the trolleys after they collide and stick together." Mark scheme: total momentum before = total momentum after (1); $(m_1 + m_2) v = m_1 u_1 + m_2 u_2$ (1); answer with unit and direction (1).
-- **4 marks:** "Explain why a rocket moves forwards when gas is pushed backwards out of the engine." Mark scheme: before launch the total momentum is zero (1); the gas is given momentum backwards (1); by conservation of momentum the rocket gains an equal momentum forwards (in a closed system) (1); because the rocket has a much larger mass than the ejected gas its speed is smaller / the total momentum remains zero (1).
-- **4 marks:** "Explain, using momentum, why a head-on crash between two cars is more dangerous than a crash into a stationary car." Mark scheme: momentum $= m v$ (1); in a head-on crash both cars have momentum in opposite directions, so the total is the vector sum (1); the change in momentum of each car is larger when it is brought to rest or reversed, so a larger force acts on each car during the short collision time (1); larger force means greater injury/damage (1).
+This is Higher tier content for GCSE Physics and Combined Science, in Paper 2 (Forces). Calculations are Separate Physics only.
 
-**Equations:** $p = m v$ (recall). Conservation: $\\sum m v$ before $= \\sum m v$ after. **Calculations are required for Separate Physics students only; Combined Science (Higher tier) students need to describe and explain events using momentum.**
+- **1 mark:** "State the law of conservation of momentum." Answer: in a closed system, the total momentum before an event equals the total momentum after the event.
+- **2 marks:** "Explain what is meant by a closed system." Answer: no external (outside) forces act on the system (1 mark); so no momentum is transferred into or out of the system (1 mark).
+- **2 marks (Combined, explain):** "Explain what happens to the momentum of the two cars." Mark scheme: total momentum before = total momentum after / momentum is conserved (1 mark); momentum lost by the moving car = momentum gained by the stationary car (1 mark).
+- **3 marks (Separate, calculate):** total momentum before = total momentum after (1 mark); correct substitution, including signs for direction (1 mark); correct answer with unit and direction (1 mark).
+- **4 marks:** "Explain why a rocket moves forwards when gas is pushed backwards." Mark scheme: total momentum before launching is zero (1 mark); the gas is given momentum backwards (1 mark); by conservation of momentum the rocket gains an equal amount of momentum forwards (1 mark); the rocket's mass is much larger, so its speed is smaller / total momentum stays zero (1 mark).
+
+**Equations:** $p = m v$ is a recall equation. The conservation statement is $\sum m v$ before $= \sum m v$ after. There is no separate equation-sheet equation for this sub-point.
 
 ## Common examiner mistakes
 
-1. Forgetting to treat momentum in opposite directions as negative — losing the sign and adding everything.
-2. Forgetting that after a collision where the objects stick, the **combined mass** is $m_1 + m_2$.
-3. Mixing up before and after: putting the unknown velocity on the wrong side of the equation.
-4. Claiming "kinetic energy is always conserved in collisions" — momentum is always conserved in a closed system, kinetic energy is not (some is transferred to sound and thermal stores).
-5. Giving a velocity without a direction when the answer is a vector.
-6. For an explosion, using a non-zero total momentum before the event (if the objects start at rest the total is zero).
-7. Using gun recoil or rocket motion as "a force pushes the rocket forwards" instead of explaining it through conservation of momentum (the forward momentum comes from ejecting the gas backwards).
-8. Converting mass wrongly, e.g. forgetting to add the two masses together.
+- **Mistake:** Adding momenta without any signs when objects move in opposite directions.
+  **Correct version:** Choose one direction as positive and write velocity in the opposite direction as negative.
+- **Mistake:** Forgetting that objects that stick together have the combined mass $m_1 + m_2$.
+  **Correct version:** Momentum after $= (m_1 + m_2) v$.
+- **Mistake:** Using the wrong sign for the unknown velocity and then getting confused about its direction.
+  **Correct version:** Solve for $v$, then read the direction from the sign: positive means your chosen positive direction.
+- **Mistake:** Writing "kinetic energy is conserved in all collisions".
+  **Correct version:** Momentum is conserved in a closed system; kinetic energy is not always conserved because some energy is transferred to sound and thermal stores.
+- **Mistake:** Giving an explosion a non-zero total momentum before, when the objects start at rest.
+  **Correct version:** If the objects start at rest, total momentum before $= 0$, so the total after is also $0$.
+- **Mistake:** Explaining a rocket as "the gas pushes on the air".
+  **Correct version:** The rocket pushes gas backwards; the gas gains momentum backwards, so the rocket gains momentum forwards. No air is needed.
+- **Mistake:** Giving a velocity answer with no unit or no direction.
+  **Correct version:** Give the value with m/s and state the direction.
+- **Mistake:** Mixing up before and after in the equation, for example putting the combined mass on the "before" side.
+  **Correct version:** Total momentum **before** $=$ total momentum **after**. Write both sides separately, then set them equal.
 
 ## Self-check quiz
 
 1. State the law of conservation of momentum.
 2. What is meant by a closed system?
-3. A $1.5\\ \\text{kg}$ trolley moving at $4.0\\ \\text{m/s}$ collides with a stationary $0.50\\ \\text{kg}$ trolley and they stick together. Calculate their velocity after the collision.
-4. A $3.0\\ \\text{kg}$ trolley moving right at $2.0\\ \\text{m/s}$ collides with a $1.0\\ \\text{kg}$ trolley moving left at $4.0\\ \\text{m/s}$. They stick together. Calculate their velocity after the collision (take right as positive).
-5. A stationary trolley system pushes apart: a $1.0\\ \\text{kg}$ trolley moves left at $2.0\\ \\text{m/s}$. If the other trolley has a mass of $2.0\\ \\text{kg}$, calculate its velocity.
-6. State what happens to the total momentum of a system when an explosion happens inside a closed system.
+3. A 1.5 kg trolley moving at 4.0 m/s hits a stationary 0.50 kg trolley and they stick together. Calculate their velocity after the collision.
+4. A 3.0 kg trolley moving right at 2.0 m/s hits a 1.0 kg trolley moving left at 4.0 m/s. They stick together. Calculate their velocity after the collision. Take right as positive.
+5. Two stationary trolleys are pushed apart by a spring. A 1.0 kg trolley moves left at 2.0 m/s. The other trolley has mass 2.0 kg. Calculate its velocity.
+6. What happens to the total momentum of a system when an explosion happens inside a closed system?
 7. Explain, using momentum, why a rocket accelerates in space where there is no air to push against.
-8. A $0.50\\ \\text{kg}$ ball moving right at $6.0\\ \\text{m/s}$ hits a wall and bounces back to the left at $4.0\\ \\text{m/s}$. Calculate the ball's change in momentum (take right as positive).
+8. A 0.50 kg ball moving right at 6.0 m/s hits a wall and bounces back to the left at 4.0 m/s. Calculate the ball's change in momentum. Take right as positive.
 
 ```youtube
 id: YEHcQD6Hij8
@@ -158,11 +194,11 @@ channel: Cognito
 
 ## Self-check answers
 
-1. In a closed system, the total momentum before an event equals the total momentum after the event.
-2. A system in which no external forces act, so no momentum enters or leaves the system.
-3. Total momentum before $= 1.5 \\times 4.0 + 0.50 \\times 0 = 6.0\\ \\text{kg m/s}$. After: $(1.5 + 0.50) v = 2.0 v = 6.0$, so $v = 3.0\\ \\text{m/s}$ (in the original direction).
-4. Before: $(3.0 \\times 2.0) + (1.0 \\times -4.0) = 6.0 - 4.0 = 2.0\\ \\text{kg m/s}$. After: $(3.0 + 1.0) v = 4.0 v = 2.0$, so $v = 0.50\\ \\text{m/s}$ to the right.
-5. Total momentum before $= 0$. After: $(1.0 \\times -2.0) + 2.0 v = 0 \\Rightarrow 2.0 v = 2.0 \\Rightarrow v = 1.0\\ \\text{m/s}$ to the right. (Total momentum is zero.)
-6. It stays the same. The total momentum is conserved (if the system is closed and initially at rest, the total momentum after the explosion is also zero).
-7. The rocket pushes hot gases backwards out of its engines, giving the gas momentum backwards. By conservation of momentum, the rocket gains an equal amount of momentum forwards. Because the rocket's mass is much greater than the gas, the rocket's forward speed is much smaller than the gas speed, but it still accelerates.
-8. Before: $0.50 \\times 6.0 = 3.0\\ \\text{kg m/s}$. After: $0.50 \\times (-4.0) = -2.0\\ \\text{kg m/s}$. Change $= -2.0 - 3.0 = -5.0\\ \\text{kg m/s}$ (a change of $5.0\\ \\text{kg m/s}$ to the left).
+1. In a closed system, the total momentum before an event equals the total momentum after the event. (1 mark)
+2. A system in which no outside forces act, so no momentum enters or leaves the system. (1 mark)
+3. Before: $p = 1.5 \times 4.0 + 0.50 \times 0 = 6.0\ \text{kg m/s}$. After: $(1.5 + 0.50) v = 2.0 v = 6.0$, so $v = 3.0\ \text{m/s}$ in the original direction. (3 marks)
+4. Before: $(3.0 \times 2.0) + (1.0 \times -4.0) = 6.0 - 4.0 = 2.0\ \text{kg m/s}$. After: $(3.0 + 1.0) v = 4.0 v = 2.0$, so $v = 0.50\ \text{m/s}$ to the right. (3 marks)
+5. Total momentum before $= 0$. After: $(1.0 \times -2.0) + (2.0 \times v) = 0$, so $2.0 v = 2.0$ and $v = 1.0\ \text{m/s}$ to the right. (2 marks)
+6. It stays the same. Momentum is conserved, so if the system starts at rest the total momentum after the explosion is also zero. (1 mark)
+7. The rocket pushes hot gas backwards, so the gas gains momentum backwards (1 mark). By conservation of momentum the rocket gains an equal amount of momentum forwards (1 mark). The rocket's mass is much larger than the gas, so its forward speed is smaller than the gas speed, but it still moves forwards and accelerates (1 mark).
+8. Before: $0.50 \times 6.0 = 3.0\ \text{kg m/s}$. After: $0.50 \times (-4.0) = -2.0\ \text{kg m/s}$. Change $= -2.0 - 3.0 = -5.0\ \text{kg m/s}$, which is a change of 5.0 kg m/s to the left. (2 marks)

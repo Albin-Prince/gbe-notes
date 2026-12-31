@@ -2,165 +2,201 @@
 
 ## What you need to know
 
-A **fluid** is a substance that can flow — so a fluid can be either a **liquid** or a **gas**. Pressure acts in fluids, and it is defined as the force acting normally (at right angles) per unit area.
+**Separate Physics only:** this topic is for GCSE Physics (8463) and not for Combined Science. The ideas labelled **Higher tier** are for Higher tier papers only.
 
-The **pressure in fluids causes a force normal (at right angles) to any surface**. This is why a gas pushes outwards on the walls of its container, and why water pushes at right angles on the walls and bottom of a tank.
+### Fluids and pressure
 
-### Pressure at a surface
+A **fluid** is anything that can flow: a **liquid** or a **gas**. In a fluid, particles are always moving and pushing on things they touch.
 
-The pressure at the surface of a fluid (or the pressure a solid exerts on a surface) can be calculated using the equation:
+**Pressure** is how much force pushes on each unit of area. The pressure in a fluid pushes **at right angles** (normal) to any surface. So a gas pushes straight outwards on the walls of its container, and water pushes at right angles on the walls and bottom of a tank.
 
-$$p = \\frac{F}{A}$$
+Think of a crowd of people pushing on a door: each person pushes at right angles to the door, and the harder they push or the smaller the door, the harder it is to hold.
 
-where
-- $p$ is the pressure in **pascals (Pa)**,
-- $F$ is the force **normal to the surface** in **newtons (N)**,
-- $A$ is the area of that surface in **square metres (m²)**.
+### Pressure at a surface: $p = F/A$
 
-You must **recall and apply** $p = F/A$ — it is not on the equation sheet. One pascal is one newton per square metre: $1\\ \\text{Pa} = 1\\ \\text{N/m}^2$.
+$$p = \frac{F}{A}$$
 
-The same force spread over a **smaller area** gives a **higher pressure**. This explains:
-- a sharp knife or a drawing pin (small area → high pressure → easy to cut or push in);
-- snowshoes or wide tractor tyres (large area → low pressure → do not sink into soft ground);
-- a woman in stiletto heels making dents in a wooden floor while an elephant in flat feet does not.
+| Symbol | Means | Unit |
+| --- | --- | --- |
+| $p$ | pressure | pascals (Pa) |
+| $F$ | force **normal** (at right angles) to the surface | newtons (N) |
+| $A$ | area of the surface in contact | square metres (m²) |
 
-Remember to convert areas from cm² to m²: $1\\ \\text{m}^2 = 10\\,000\\ \\text{cm}^2$, so $1\\ \\text{cm}^2 = 1 \\times 10^{-4}\\ \\text{m}^2$. When calculating the area of a rectangle on a surface, use $A = \\text{length} \\times \\text{width}$; for the circular contact area of a cylinder use $A = \\pi r^2$ (the radius, not the diameter).
+**Rearranged forms:**
+$$F = p A \qquad A = \frac{F}{p}$$
 
-### Pressure in a column of liquid (Higher tier only)
+You must **recall and apply** $p = F/A$: it is not on the equation sheet. One pascal is one newton per square metre: $1\ \text{Pa} = 1\ \text{N/m}^2$.
 
-The pressure due to a column of liquid can be calculated using the equation:
+**Numbered method:**
+1. Write $p = F/A$ and rearrange if needed.
+2. Convert the area to m² if it is in cm² ($1\ \text{m}^2 = 10\,000\ \text{cm}^2$).
+3. For a rectangle, area = length × width; for a circle, area = $\pi r^2$ (use the radius, not the diameter).
+4. Substitute the numbers with units.
+5. Write the answer in Pa.
 
-$$p = h \\rho g$$
+The same force over a **smaller area** gives a **higher pressure**. This explains:
 
-where
-- $p$ is the pressure in **pascals (Pa)**,
-- $h$ is the height (depth) of the column of liquid in **metres (m)**,
-- $\\rho$ is the **density** of the liquid in **kilograms per cubic metre (kg/m³)**,
-- $g$ is the gravitational field strength in **newtons per kilogram (N/kg)** (given in the question, usually $9.8\\ \\text{N/kg}$).
+- a sharp knife or drawing pin: tiny area gives very high pressure, so it cuts or pushes in easily;
+- snowshoes or wide tractor tyres: large area gives low pressure, so they do not sink into soft ground;
+- stiletto heels dent a floor while an elephant does not: the heel has a much smaller area, so the pressure is much higher.
 
-This equation is **given on the Physics equation sheet** (you do not have to recall it, but you must use it with units in metres, kg/m³ and N/kg).
+### Pressure in a column of liquid (Higher tier)
 
-The equation tells you that the pressure in a liquid:
-- **increases with the height (depth) of the column of liquid above the point** — the deeper you go, the more liquid above you pushing down, so the greater the pressure;
-- **increases with the density of the liquid** — a denser liquid (more mass in each cubic metre) has more weight above the point, so the greater the pressure.
+The pressure due to a column of liquid comes from the weight of liquid above the point:
 
-The pressure depends only on depth, density and $g$ — **not** on the shape or width of the container. This is why water comes out of a hole near the bottom of a bottle faster than from a hole near the top.
+$$p = h \rho g$$
 
-**Pressure difference between two depths:** calculate the pressure at each depth with $p = h \\rho g$ and subtract, or use the difference in depth $\\Delta h$ directly:
+| Symbol | Means | Unit |
+| --- | --- | --- |
+| $p$ | pressure due to the liquid | pascals (Pa) |
+| $h$ | height (depth) of the liquid column | metres (m) |
+| $\rho$ | density of the liquid | kilograms per cubic metre (kg/m³) |
+| $g$ | gravitational field strength | newtons per kilogram (N/kg) |
 
-$$\\Delta p = \\Delta h \\rho g$$
+This equation is **given on the equation sheet**. $g$ is usually given in the question as $9.8\ \text{N/kg}$.
 
-### Upthrust and floating/sinking (Higher tier only)
+**Rearranged forms:**
+$$h = \frac{p}{\rho g} \qquad \rho = \frac{p}{h g}$$
 
-A partially (or totally) submerged object experiences a **greater pressure on its bottom surface than on its top surface**, because the bottom surface is deeper in the liquid. Pressure acts at right angles to each surface, so the force on the bottom acts upwards and the force on the top acts downwards. Since the bottom pressure is greater, the upward force is greater than the downward force. This creates a **resultant force upwards**, called **upthrust**.
+What the equation tells you:
 
-The factors that influence floating and sinking:
-- An object **floats** when the upthrust equals its weight (the object may be partially submerged; the part below the surface displaces enough liquid to provide that upthrust).
-- An object **sinks** when its weight is greater than the maximum upthrust the liquid can give (it displaces its own volume of liquid but the upthrust is still less than its weight).
-- An object floats if its overall **density is less than the density of the liquid**; it sinks if its density is greater than the liquid's density. A large ship made of steel floats because its hollow hull gives it an overall density less than water, and it displaces a large volume of water. A piece of steel sinks because its density is about 7800 kg/m³, much greater than water (1000 kg/m³).
+1. **Deeper means more pressure.** As $h$ increases, $p$ increases. There is more liquid above the point, so more weight pushing down.
+2. **Denser means more pressure.** As $\rho$ increases, $p$ increases, because each cubic metre of liquid has more mass.
+3. **Shape and width do not matter.** Only depth, density and $g$ matter. This is why water spurts out faster from a hole near the bottom of a bottle than from a hole near the top.
+
+For the pressure **difference** between two depths, use the difference in depth:
+$$\Delta p = \Delta h \rho g$$
+
+### Upthrust, floating and sinking (Higher tier)
+
+When an object is in a liquid, its **bottom surface is deeper than its top surface**. Pressure in a liquid increases with depth, so:
+
+1. The pressure on the bottom is greater than the pressure on the top.
+2. Pressure pushes at right angles to each surface: upwards on the bottom, downwards on the top.
+3. So the upward force on the bottom is larger than the downward force on the top.
+4. The **resultant upward force** is called **upthrust**.
+
+Upthrust equals the weight of liquid displaced (pushed out of the way) by the object.
+
+- An object **floats** when the upthrust can equal its weight. This happens when the object's overall **density is less than the liquid's density**. A steel ship floats because its hollow hull holds air, so the overall density is less than water's.
+- An object **sinks** when its weight is greater than the greatest upthrust the liquid can give. This happens when its density is greater than the liquid's density. Solid steel has a density of about $7800\ \text{kg/m}^3$, much more than water's $1000\ \text{kg/m}^3$, so a steel ball sinks.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Fluid | A liquid or a gas — a substance that can flow. |
-| Pressure | The force acting normally (at right angles) per unit area: $p = F/A$; measured in pascals (Pa). |
-| Pascal (Pa) | The unit of pressure; $1\\ \\text{Pa} = 1\\ \\text{N/m}^2$. |
-| Normal (normal contact) | At right angles ($90^\\circ$) to a surface. |
-| Density ($\\rho$) | Mass per unit volume, in kg/m³; $p = h \\rho g$ uses the density of the liquid. |
-| Depth / height of column ($h$) | The vertical distance from the surface of the liquid down to the point, in metres. |
-| Upthrust | The resultant upward force on a submerged or partially submerged object caused by the greater pressure on its bottom surface. |
-| Floating | The object is supported because upthrust equals its weight (overall density less than the liquid). |
-| Sinking | The object's weight is greater than the upthrust (overall density greater than the liquid). |
+| Fluid | A liquid or a gas: a substance that can flow. |
+| Pressure | The force acting normally (at right angles) per unit area: $p = F/A$, in pascals (Pa). |
+| Pascal (Pa) | The unit of pressure; $1\ \text{Pa} = 1\ \text{N/m}^2$. |
+| Normal | At right angles ($90^\circ$) to a surface. |
+| Density ($\rho$) | Mass per unit volume, in kg/m³. |
+| Depth ($h$) | The vertical distance from the liquid surface down to the point, in metres. |
+| Upthrust | The resultant upward force on an object in a fluid, caused by greater pressure on its bottom surface. |
+| Floats | Upthrust equals weight; the object's overall density is less than the liquid's. |
+| Sinks | Weight is greater than the upthrust; the object's density is greater than the liquid's. |
 
 ## Worked examples
 
-### Worked example 1: pressure from a force and area
+### Worked example 1: pressure from force and area
 
-A box of weight $200\\ \\text{N}$ rests on the floor on a base of area $0.050\\ \\text{m}^2$. Calculate the pressure the box exerts on the floor.
+A box of weight $200\ \text{N}$ rests on a floor on a base of area $0.050\ \text{m}^2$. Calculate the pressure on the floor.
 
-$$p = \\frac{F}{A} = \\frac{200}{0.050} = 4000\\ \\text{Pa}$$
+1. $p = F / A$.
+2. Substitute: $p = 200 / 0.050$ (1 mark).
+3. Answer: $p = 4000\ \text{Pa}$ ($4.0\ \text{kPa}$) (1 mark).
 
-The pressure is **$4000\\ \\text{Pa}$** ($4.0\\ \\text{kPa}$).
+### Worked example 2: rearranging for the force
 
-### Worked example 2: pressure at a depth (Higher)
+The pressure on a small window of a submarine is $20\,000\ \text{Pa}$. The window has an area of $0.0040\ \text{m}^2$. Calculate the force on the window.
 
-Calculate the pressure due to water at a depth of $2.0\\ \\text{m}$ below the surface. The density of water is $\\rho = 1000\\ \\text{kg/m}^3$ and $g = 9.8\\ \\text{N/kg}$.
+1. Start with $p = F / A$.
+2. Rearrange: $F = p A$.
+3. Substitute: $F = 20\,000 \times 0.0040$.
+4. Answer: $F = 80\ \text{N}$ (1 mark).
 
-$$p = h \\rho g = 2.0 \\times 1000 \\times 9.8 = 19\\,600\\ \\text{Pa}$$
+### Worked example 3: pressure at a depth (Higher tier)
 
-The pressure due to the water is **$19\\,600\\ \\text{Pa}$** (about $19.6\\ \\text{kPa}$).
+Calculate the pressure due to water at a depth of $2.0\ \text{m}$ below the surface. Water density $\rho = 1000\ \text{kg/m}^3$, $g = 9.8\ \text{N/kg}$.
 
-### Worked example 3: pressure difference between two depths (Higher)
+1. $p = h \rho g$.
+2. Substitute with $h$ in metres: $p = 2.0 \times 1000 \times 9.8$ (1 mark).
+3. Answer: $p = 19\,600\ \text{Pa}$ (about $19.6\ \text{kPa}$) (1 mark).
 
-A diver is at a depth of $5.0\\ \\text{m}$ and then descends to $12.0\\ \\text{m}$ in sea water (density $1030\\ \\text{kg/m}^3$, $g = 9.8\\ \\text{N/kg}$). Calculate the increase in pressure on the diver due to the water.
+### Worked example 4: pressure difference for a diver (Higher tier)
 
-The increase in depth is $\\Delta h = 12.0 - 5.0 = 7.0\\ \\text{m}$.
+A diver goes from a depth of $5.0\ \text{m}$ to $12.0\ \text{m}$ in sea water ($\rho = 1030\ \text{kg/m}^3$, $g = 9.8\ \text{N/kg}$). Calculate the increase in pressure due to the water.
 
-$$\\Delta p = \\Delta h \\rho g = 7.0 \\times 1030 \\times 9.8 = 70\\,658\\ \\text{Pa} \\approx 70\\,700\\ \\text{Pa}$$
+1. Change in depth: $\Delta h = 12.0 - 5.0 = 7.0\ \text{m}$ (1 mark).
+2. Use $\Delta p = \Delta h \rho g$.
+3. Substitute: $\Delta p = 7.0 \times 1030 \times 9.8$ (1 mark).
+4. Answer: $\Delta p = 70\,658\ \text{Pa} \approx 70\,700\ \text{Pa}$ (about $70.7\ \text{kPa}$) (1 mark).
 
-The pressure on the diver increases by about **$70\\,700\\ \\text{Pa}$** (about $70.7\\ \\text{kPa}$).
+### Worked example 5: pressure difference and upthrust (Higher tier)
 
-### Worked example 4: pressure difference and upthrust
+A metal cube with side $0.10\ \text{m}$ is fully in water. Its top is $0.20\ \text{m}$ below the surface and its bottom is $0.30\ \text{m}$ below ($\rho = 1000\ \text{kg/m}^3$, $g = 9.8\ \text{N/kg}$). Calculate the upthrust.
 
-A metal cube of side $0.10\\ \\text{m}$ is fully submerged in water so that its top surface is $0.20\\ \\text{m}$ below the surface. ($\\rho = 1000\\ \\text{kg/m}^3$, $g = 9.8\\ \\text{N/kg}$.)
+1. Pressure on the top: $p_{\text{top}} = 0.20 \times 1000 \times 9.8 = 1960\ \text{Pa}$.
+2. Pressure on the bottom: $p_{\text{bottom}} = 0.30 \times 1000 \times 9.8 = 2940\ \text{Pa}$.
+3. Pressure difference: $\Delta p = 2940 - 1960 = 980\ \text{Pa}$.
+4. Face area: $A = 0.10 \times 0.10 = 0.010\ \text{m}^2$.
+5. Upthrust: $F = \Delta p \times A = 980 \times 0.010 = 9.8\ \text{N}$ upwards (1 mark).
 
-**a)** Calculate the pressure on the top surface.
+### Worked example 6: why a steel block sinks (4 marks)
 
-$$p_{\\text{top}} = h \\rho g = 0.20 \\times 1000 \\times 9.8 = 1960\\ \\text{Pa}$$
+Explain, in terms of pressure and upthrust, why a steel block sinks in water.
 
-**b)** Calculate the pressure on the bottom surface (depth $0.30\\ \\text{m}$).
-
-$$p_{\\text{bottom}} = 0.30 \\times 1000 \\times 9.8 = 2940\\ \\text{Pa}$$
-
-**c)** The pressure on the bottom is greater, so there is a resultant upward force (upthrust). The difference in pressure is $2940 - 1960 = 980\\ \\text{Pa}$. The face area is $0.10 \\times 0.10 = 0.010\\ \\text{m}^2$, so the upthrust (difference in force) is $F = pA = 980 \\times 0.010 = 9.8\\ \\text{N}$ upwards.
-
-### Worked example 5 (exam-style, 4 marks)
-
-A steel block is placed in water. The steel has a density of $7800\\ \\text{kg/m}^3$. Explain, in terms of pressure and upthrust, why the block sinks.
-
-**Mark-scheme answer:**
-- Pressure in the water increases with depth, so the pressure on the bottom of the block is greater than the pressure on the top. (1)
-- This gives a resultant upward force called upthrust (the bottom face is pushed up more than the top face is pushed down). (1)
-- The upthrust equals the weight of water displaced; the block's weight is greater than this upthrust because steel is much denser than water. (1)
-- So there is a resultant downward force and the block sinks (an object sinks when its weight is greater than the upthrust / its density is greater than the liquid's density). (1)
+- Pressure in water increases with depth, so the pressure on the bottom of the block is greater than on the top (1 mark).
+- This gives a resultant upward force called upthrust (1 mark).
+- The upthrust equals the weight of water displaced, which is less than the block's weight because steel is much denser than water (1 mark).
+- So there is a resultant downward force and the block sinks (1 mark).
 
 ## Exam technique and mark-scheme wording
 
-- **1 mark:** "State the equation for pressure." Answer: $p = F/A$ (pressure = force normal to a surface ÷ area of that surface). "State the unit of pressure." Answer: pascal (Pa).
-- **2 marks:** "Explain why a drawing pin has a sharp point." Mark scheme: the point has a very small area (1); the force gives a very high pressure, so it pierces the surface easily (1).
-- **2-3 mark calculation:** "Calculate the pressure." Mark scheme: $p = F/A$ (1); substitute with area converted to m² (1); answer in Pa (1).
-- **3 marks (HT):** "Calculate the pressure at depth $h$." Mark scheme: $p = h \\rho g$ (1); substitute with $h$ in m and $\\rho$ in kg/m³ (1); answer in Pa (1).
-- **4 marks (HT):** "Explain why a helium balloon/wooden block floats/a diver feels more pressure deeper down." Mark scheme: pressure increases with depth (1) because there is more liquid (greater weight of liquid) above the point (1); pressure is also greater for a denser liquid (1); pressure acts normally on surfaces, so upthrust on an immersed object comes from the greater pressure on its lower surface (1).
-- **6 marks (HT):** For "Explain upthrust and why an object floats or sinks", structure:
-  1. Pressure in a liquid increases with depth ($p = h \\rho g$).
-  2. So the bottom surface of a submerged object feels a greater pressure than the top surface.
-  3. Pressure acts at right angles (normal) to each surface, producing a larger upward force on the bottom than the downward force on the top.
-  4. The resultant upward force is called upthrust.
-  5. The object floats when its weight equals the upthrust (overall density less than the liquid): the upthrust = weight of liquid displaced.
-  6. The object sinks when its weight is greater than the upthrust (density of object greater than density of liquid).
+- **1 mark:** "State the equation for pressure." Answer: $p = F / A$ (force normal to a surface ÷ area). "State the unit of pressure." Answer: pascal (Pa).
+- **2 marks:** "Explain why a drawing pin has a sharp point." Mark scheme: the point has a very small area (1); the force gives a very high pressure, so it pushes into the surface easily (1).
+- **2–3 marks (calculation):** "Calculate the pressure." Mark scheme: $p = F / A$ (1); substitute with area in m² (1); answer in Pa (1).
+- **3 marks (Higher):** "Calculate the pressure at depth $h$." Mark scheme: $p = h \rho g$ (1); substitute with $h$ in m and $\rho$ in kg/m³ (1); answer in Pa (1).
+- **4 marks (Higher):** "Explain why pressure increases with depth." Mark scheme: there is more liquid above the point (1); so there is a greater weight of liquid pushing down (1); pressure acts at right angles (1); so the pressure at the point is greater (1).
+- **6 marks (Higher):** "Explain upthrust and why an object floats or sinks." Use the chain: pressure increases with depth; the bottom surface feels more pressure than the top; pressure acts at right angles to each surface; the upward force on the bottom is larger than the downward force on the top; the resultant upward force is upthrust; an object floats when upthrust equals its weight (overall density less than the liquid) and sinks when its weight is greater than the upthrust (density greater than the liquid).
 
-**Equations:** $p = F/A$ is **recall**; $p = h \\rho g$ is **given on the equation sheet**. Pressure is in pascals; $1\\ \\text{Pa} = 1\\ \\text{N/m}^2$.
+**Wording that earns marks:** "force **normal** to the surface"; "the pressure on the bottom is greater than on the top, so the resultant upward force is upthrust". Do not say "upthrust is caused by the object pushing down on the water".
+
+**Equations:** $p = F / A$ is a **recall** equation; $p = h \rho g$ is **given on the equation sheet**. Pressure is in pascals; $1\ \text{Pa} = 1\ \text{N/m}^2$.
 
 ## Common examiner mistakes
 
-1. Using the force at an angle rather than the force **normal** (at right angles) to the surface.
-2. Forgetting to convert cm² to m² (divide by $10\\,000$) or millimetres to metres.
-3. Using the diameter instead of the radius when finding the area of a circular surface.
-4. Forgetting to convert depth to metres or density to kg/m³ in $p = h \\rho g$.
-5. Thinking pressure depends on the total amount/width of liquid — it depends only on depth, density and $g$.
-6. Writing the pressure unit as N or N m instead of Pa (N/m²).
-7. Saying "upthrust is caused by the object pushing down on the water" or that upthrust is just "the buoyancy force from the top" — explain it by the greater pressure on the bottom surface.
-8. Claiming a heavy steel ship sinks because steel is denser than water; the shape (hollow hull, air inside) gives the ship an overall density less than water.
+**Mistake:** Using the force at an angle instead of the force normal to the surface.
+**Correct version:** Use the force acting at right angles to the surface in $p = F / A$.
+
+**Mistake:** Leaving the area in cm² or the depth in cm.
+**Correct version:** Convert: $1\ \text{cm}^2 = 1 \times 10^{-4}\ \text{m}^2$ (divide by 10 000); $1\ \text{cm} = 0.01\ \text{m}$.
+
+**Mistake:** Using the diameter instead of the radius to find the area of a circular surface.
+**Correct version:** Area $= \pi r^2$, using the radius $r$ (half the diameter).
+
+**Mistake:** Writing the pressure unit as N or N m.
+**Correct version:** Pressure is in pascals (Pa), where $1\ \text{Pa} = 1\ \text{N/m}^2$.
+
+**Mistake:** Thinking pressure in a liquid depends on the total amount or width of liquid.
+**Correct version:** Pressure depends only on depth, density and $g$ ($p = h \rho g$), not on the shape or width of the container.
+
+**Mistake:** Saying a ship floats because its steel is light.
+**Correct version:** The hollow hull holds air, so the overall density of the ship is less than the density of water; it displaces a large volume of water so the upthrust equals its weight.
+
+**Mistake:** Explaining upthrust as "the water pushes the object up from the top".
+**Correct version:** Upthrust is the resultant force from the greater pressure on the bottom surface compared with the top surface.
+
+**Mistake:** Saying pressure pushes sideways only.
+**Correct version:** Pressure in a fluid acts at right angles (normal) to any surface it touches, so it pushes outwards on all walls and the bottom.
 
 ## Self-check quiz
 
 1. State the equation relating pressure, force and area, with units.
-2. A force of $60\\ \\text{N}$ acts normally on an area of $0.030\\ \\text{m}^2$. Calculate the pressure.
+2. A force of $60\ \text{N}$ acts normally on an area of $0.030\ \text{m}^2$. Calculate the pressure.
 3. Explain why a wide tyre stops a tractor sinking into soft mud.
-4. (Higher) Calculate the pressure due to water ($\\rho = 1000\\ \\text{kg/m}^3$) at a depth of $3.5\\ \\text{m}$ ($g = 9.8\\ \\text{N/kg}$).
+4. (Higher) Calculate the pressure due to water ($\rho = 1000\ \text{kg/m}^3$) at a depth of $3.5\ \text{m}$ ($g = 9.8\ \text{N/kg}$).
 5. (Higher) Explain why pressure in a liquid increases with depth.
-6. (Higher) A diver goes from $4.0\\ \\text{m}$ to $9.0\\ \\text{m}$ depth in sea water ($\\rho = 1030\\ \\text{kg/m}^3$, $g = 9.8\\ \\text{N/kg}$). Calculate the increase in pressure due to the water.
+6. (Higher) A diver goes from $4.0\ \text{m}$ to $9.0\ \text{m}$ depth in sea water ($\rho = 1030\ \text{kg/m}^3$, $g = 9.8\ \text{N/kg}$). Calculate the increase in pressure due to the water.
 7. (Higher) Describe how upthrust arises on a submerged object.
 8. (Higher) Explain why a solid steel ball sinks but a steel ship floats.
 
@@ -178,11 +214,11 @@ channel: Cognito
 
 ## Self-check answers
 
-1. $p = F/A$: pressure in pascals (Pa), force normal to the surface in newtons (N), area in square metres (m²). $1\\ \\text{Pa} = 1\\ \\text{N/m}^2$.
-2. $p = F/A = 60 / 0.030 = 2000\\ \\text{Pa}$.
-3. The wide tyre has a large contact area with the mud, so the tractor's weight produces a lower pressure on the mud. The mud pushes back with the same pressure, and low pressure means the tyre does not press far into the mud.
-4. $p = h \\rho g = 3.5 \\times 1000 \\times 9.8 = 34\\,300\\ \\text{Pa}$ (34.3 kPa).
-5. In a liquid, pressure at a point is due to the weight of liquid above that point. The deeper the point, the taller the column of liquid above it (greater height $h$), the greater the weight of liquid pressing down, so the greater the pressure ($p = h \\rho g$).
-6. $\\Delta h = 9.0 - 4.0 = 5.0\\ \\text{m}$; $\\Delta p = \\Delta h \\rho g = 5.0 \\times 1030 \\times 9.8 = 50\\,470\\ \\text{Pa} \\approx 50\\,500\\ \\text{Pa}$.
-7. Pressure in a fluid increases with depth. The bottom surface of a submerged object is deeper than the top, so the pressure on the bottom is greater than on the top. Pressure acts at right angles to each surface, so the upward force on the bottom is greater than the downward force on the top. The resultant upward force is upthrust.
-8. The steel ball is solid, so its overall density ($7800\\ \\text{kg/m}^3$) is much greater than the density of water ($1000\\ \\text{kg/m}^3$). The upthrust (weight of water displaced) is less than the ball's weight, so it has a resultant downward force and sinks. The ship has a hollow hull full of air, so its overall density (steel + air) is less than water's; it displaces a large volume of water and the upthrust equals its weight, so it floats.
+1. $p = F / A$: pressure in pascals (Pa), force normal to the surface in newtons (N), area in square metres (m²). $1\ \text{Pa} = 1\ \text{N/m}^2$.
+2. $p = F / A = 60 / 0.030 = 2000\ \text{Pa}$. (2 marks)
+3. The wide tyre has a large contact area with the mud, so the weight gives a low pressure on the mud. Low pressure means the tyre does not press far into the soft mud.
+4. $p = h \rho g = 3.5 \times 1000 \times 9.8 = 34\,300\ \text{Pa}$ ($34.3\ \text{kPa}$). (2 marks)
+5. The pressure comes from the weight of liquid above the point. Deeper points have a taller column of liquid above them, so a greater weight pushes down and the pressure is greater.
+6. $\Delta h = 9.0 - 4.0 = 5.0\ \text{m}$; $\Delta p = \Delta h \rho g = 5.0 \times 1030 \times 9.8 = 50\,470\ \text{Pa} \approx 50\,500\ \text{Pa}$. (3 marks)
+7. Pressure increases with depth, so the pressure on the bottom of the object is greater than on the top. Pressure acts at right angles to each surface, so the upward force on the bottom is larger than the downward force on the top. The resultant upward force is upthrust.
+8. The solid steel ball has overall density about $7800\ \text{kg/m}^3$, much greater than water ($1000\ \text{kg/m}^3$), so the upthrust is less than its weight and it sinks. The ship has a hollow hull full of air, so its overall density is less than water's; it displaces a large volume of water and the upthrust equals its weight, so it floats.
