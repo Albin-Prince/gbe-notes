@@ -164,17 +164,6 @@ which is Pythagoras' theorem. So the cosine rule agrees with Pythagoras for righ
 7. Explain how the cosine rule becomes Pythagoras' theorem when angle $A = 90^\circ$.
 8. A triangle has sides $a = 12\text{ cm}$, $b = 10\text{ cm}$ and angle $C = 40^\circ$. Work out side $c$, correct to 1 decimal place.
 
-## Self-check answers
-
-1. $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$. (B1.)
-2. $a^2 = b^2 + c^2 - 2bc\cos A$. (B1.)
-3. $\frac{b}{\sin 70^\circ} = \frac{7}{\sin 50^\circ}$, so $b = \frac{7\sin 70^\circ}{\sin 50^\circ} = 8.588\dots \approx 8.6\text{ cm}$. (M1, A1.)
-4. $a^2 = 8^2 + 10^2 - 2 \times 8 \times 10 \times \cos 65^\circ = 64 + 100 - 160 \times 0.4226\dots = 164 - 67.62\dots = 96.38\dots$, so $a = \sqrt{96.38\dots} = 9.817\dots \approx 9.82\text{ cm}$. (M1, A1.)
-5. Let $A$ be the angle opposite $9$. $\cos A = \frac{5^2 + 7^2 - 9^2}{2 \times 5 \times 7} = \frac{25 + 49 - 81}{70} = \frac{-7}{70} = -0.1$, so $A = \cos^{-1}(-0.1) = 95.739\dots \approx 95.7^\circ$. (M1, A1.)
-6. $\frac{\sin B}{5} = \frac{\sin 60^\circ}{6}$, so $\sin B = \frac{5\sin 60^\circ}{6} = 0.7217\dots$, so $B = \sin^{-1}(0.7217\dots) = 46.194\dots \approx 46.2^\circ$. (M1, A1.)
-7. When $A = 90^\circ$, $\cos A = \cos 90^\circ = 0$, so $-2bc\cos A = 0$ and the rule becomes $a^2 = b^2 + c^2$, which is Pythagoras' theorem. (B1, B1.)
-8. $c^2 = 12^2 + 10^2 - 2 \times 12 \times 10 \times \cos 40^\circ = 144 + 100 - 240 \times 0.7660\dots = 244 - 183.85\dots = 60.15\dots$, so $c = \sqrt{60.15\dots} = 7.755\dots \approx 7.8\text{ cm}$. (M1, A1.)
-
 ```youtube
 id: 7xeLeDulY60
 title: The Sine Rule - GCSE Higher Maths
@@ -186,3 +175,15 @@ id: pfjSlf0yKQY
 title: The Cosine Rule - GCSE Higher Maths
 channel: 1st Class Maths
 ```
+
+## Self-check answers
+
+1. $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$. (B1.)
+2. $a^2 = b^2 + c^2 - 2bc\cos A$. (B1.)
+3. $\frac{b}{\sin 70^\circ} = \frac{7}{\sin 50^\circ}$, so $b = \frac{7\sin 70^\circ}{\sin 50^\circ} = 8.588\dots \approx 8.6\text{ cm}$. (M1, A1.)
+4. $a^2 = 8^2 + 10^2 - 2 \times 8 \times 10 \times \cos 65^\circ = 64 + 100 - 160 \times 0.4226\dots = 164 - 67.62\dots = 96.38\dots$, so $a = \sqrt{96.38\dots} = 9.817\dots \approx 9.82\text{ cm}$. (M1, A1.)
+5. Let $A$ be the angle opposite $9$. $\cos A = \frac{5^2 + 7^2 - 9^2}{2 \times 5 \times 7} = \frac{25 + 49 - 81}{70} = \frac{-7}{70} = -0.1$, so $A = \cos^{-1}(-0.1) = 95.739\dots \approx 95.7^\circ$. (M1, A1.)
+6. $\frac{\sin B}{5} = \frac{\sin 60^\circ}{6}$, so $\sin B = \frac{5\sin 60^\circ}{6} = 0.7217\dots$, so $B = \sin^{-1}(0.7217\dots) = 46.194\dots \approx 46.2^\circ$. (M1, A1.)
+7. When $A = 90^\circ$, $\cos A = \cos 90^\circ = 0$, so $-2bc\cos A = 0$ and the rule becomes $a^2 = b^2 + c^2$, which is Pythagoras' theorem. (B1, B1.)
+8. $c^2 = 12^2 + 10^2 - 2 \times 12 \times 10 \times \cos 40^\circ = 144 + 100 - 240 \times 0.7660\dots = 244 - 183.85\dots = 60.15\dots$, so $c = \sqrt{60.15\dots} = 7.755\dots \approx 7.8\text{ cm}$. (M1, A1.)
+

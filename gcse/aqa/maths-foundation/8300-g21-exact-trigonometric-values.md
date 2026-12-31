@@ -122,17 +122,6 @@ Both forms are exact and both are acceptable unless the question asks for a part
 7. Write down the value of $\tan 90^\circ$.
 8. Work out the exact value of $4\cos 45^\circ$.
 
-## Self-check answers
-
-1. $\frac{1}{2}$. (B1.)
-2. $\frac{1}{2}$. (B1.)
-3. $1$. (B1.)
-4. $\frac{1}{\sqrt{2}} \times \frac{1}{\sqrt{2}} = \frac{1}{2}$. (B1, B1.)
-5. $\frac{\sqrt{3}}{2} + \frac{\sqrt{3}}{2} = \sqrt{3}$. (B1 for each value, A1 for $\sqrt{3}$.)
-6. $\sin 60^\circ = \frac{x}{6}$, so $x = 6\sin 60^\circ = 6 \times \frac{\sqrt{3}}{2} = 3\sqrt{3}\text{ cm}$. (M1, A1.)
-7. Undefined. (B1.)
-8. $4 \times \frac{1}{\sqrt{2}} = \frac{4}{\sqrt{2}} = 2\sqrt{2}$. (M1, A1; accept $\frac{4}{\sqrt{2}}$.)
-
 ```youtube
 id: WaXSOuFOFsE
 title: Exact Trig Values - GCSE Maths
@@ -144,3 +133,15 @@ id: UjgOR07zOzY
 title: Exact trigonometric values - Corbettmaths
 channel: corbettmaths
 ```
+
+## Self-check answers
+
+1. $\frac{1}{2}$. (B1.)
+2. $\frac{1}{2}$. (B1.)
+3. $1$. (B1.)
+4. $\frac{1}{\sqrt{2}} \times \frac{1}{\sqrt{2}} = \frac{1}{2}$. (B1, B1.)
+5. $\frac{\sqrt{3}}{2} + \frac{\sqrt{3}}{2} = \sqrt{3}$. (B1 for each value, A1 for $\sqrt{3}$.)
+6. $\sin 60^\circ = \frac{x}{6}$, so $x = 6\sin 60^\circ = 6 \times \frac{\sqrt{3}}{2} = 3\sqrt{3}\text{ cm}$. (M1, A1.)
+7. Undefined. (B1.)
+8. $4 \times \frac{1}{\sqrt{2}} = \frac{4}{\sqrt{2}} = 2\sqrt{2}$. (M1, A1; accept $\frac{4}{\sqrt{2}}$.)
+

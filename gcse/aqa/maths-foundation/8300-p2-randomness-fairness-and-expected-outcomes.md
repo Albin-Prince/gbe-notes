@@ -114,17 +114,6 @@ Expected for each colour $= \frac{1}{4} \times 200 = 50$. *(M1)* Red is 78, well
 7. A quality inspector tests 500 items from a machine and finds 15 faulty. Estimate the probability that the next item is faulty.
 8. A fair coin is flipped 200 times. What is the expected number of heads?
 
-## Self-check answers
-
-1. $\frac{1}{8} \times 400 = 50$. *(B1, M1, A1)*
-2. $P(\text{red}) = \frac{4}{10} = \frac{2}{5}$. Expected $= \frac{2}{5} \times 150 = 60$. *(B1 for $\frac{2}{5}$, A1 for 60)*
-3. Numbers greater than 4 are 5 and 6, so $P = \frac{2}{6} = \frac{1}{3}$. Expected $= \frac{1}{3} \times 60 = 20$. *(M1, A1)*
-4. No. 13 heads out of 20 is close enough to the expected 10 for a fair coin. Small samples vary because of randomness. *(B1 for no, B1 for explanation)*
-5. $\frac{1}{5} \times 300 = 60$. 95 is much bigger than 60, so it looks biased. *(M1 for 60, A1 for 60, B1 for comment)*
-6. A random sample has no bias, and every member has an equal chance of being picked. Choosing people you know can introduce personal bias. *(2 marks)*
-7. $\frac{15}{500} = \frac{3}{100} = 0.03$. *(B1)*
-8. $\frac{1}{2} \times 200 = 100$. *(B1)*
-
 ```youtube
 id: gTJjSGH8zYs
 title: GCSE Maths - Probability: Expectation
@@ -136,3 +125,15 @@ id: yeOGbd1dFvE
 title: Probability: Expected Amount From Experimental Probabilities (Grade 3) - OnMaths GCSE Maths Revision
 channel: onmaths
 ```
+
+## Self-check answers
+
+1. $\frac{1}{8} \times 400 = 50$. *(B1, M1, A1)*
+2. $P(\text{red}) = \frac{4}{10} = \frac{2}{5}$. Expected $= \frac{2}{5} \times 150 = 60$. *(B1 for $\frac{2}{5}$, A1 for 60)*
+3. Numbers greater than 4 are 5 and 6, so $P = \frac{2}{6} = \frac{1}{3}$. Expected $= \frac{1}{3} \times 60 = 20$. *(M1, A1)*
+4. No. 13 heads out of 20 is close enough to the expected 10 for a fair coin. Small samples vary because of randomness. *(B1 for no, B1 for explanation)*
+5. $\frac{1}{5} \times 300 = 60$. 95 is much bigger than 60, so it looks biased. *(M1 for 60, A1 for 60, B1 for comment)*
+6. A random sample has no bias, and every member has an equal chance of being picked. Choosing people you know can introduce personal bias. *(2 marks)*
+7. $\frac{15}{500} = \frac{3}{100} = 0.03$. *(B1)*
+8. $\frac{1}{2} \times 200 = 100$. *(B1)*
+

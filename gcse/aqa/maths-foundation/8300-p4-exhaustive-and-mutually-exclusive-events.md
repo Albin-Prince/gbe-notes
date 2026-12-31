@@ -117,17 +117,6 @@ $P(\text{green}) = 1 - \left(\frac{1}{4} + \frac{1}{3}\right) = 1 - \frac{7}{12}
 7. The probability that a team wins is 0.45 and the probability it draws is 0.25. There are only three results: win, draw or lose. Work out $P(\text{lose})$.
 8. A and B are mutually exclusive and exhaustive. $P(A) = 2x$ and $P(B) = 3x$. Work out $x$ and $P(A)$.
 
-## Self-check answers
-
-1. $P(\text{not } A) = 1 - 0.62 = 0.38$. *(B1)*
-2. $P(A \text{ or } B) = 0.28 + 0.41 = 0.69$. *(B1)*
-3. $\frac{1}{3} + \frac{1}{4} = \frac{7}{12}$, so $P(\text{green}) = 1 - \frac{7}{12} = \frac{5}{12}$. *(M1 for $\frac{7}{12}$, A1 for $\frac{5}{12}$)*
-4. $1 - \frac{1}{6} = \frac{5}{6}$. *(B1)*
-5. Rolling a 6 is both even and greater than 4, so the events can happen together. They are not mutually exclusive. *(B1)*
-6. $P(\text{yellow}) = 1 - (0.4 + 0.35) = 1 - 0.75 = 0.25$. *(B1)*
-7. $P(\text{lose}) = 1 - (0.45 + 0.25) = 1 - 0.7 = 0.3$. *(B1)*
-8. $2x + 3x = 1$, so $5x = 1$ and $x = 0.2$. $P(A) = 2 \times 0.2 = 0.4$. *(M1 for $5x = 1$, A1 for $x = 0.2$, A1 for $P(A) = 0.4$)*
-
 ```youtube
 id: achhCbzYMdQ
 title: The OR Rule - Corbettmaths
@@ -139,3 +128,15 @@ id: y9T5ol65mSU
 title: Probability of Not Happening - Corbettmaths
 channel: corbettmaths
 ```
+
+## Self-check answers
+
+1. $P(\text{not } A) = 1 - 0.62 = 0.38$. *(B1)*
+2. $P(A \text{ or } B) = 0.28 + 0.41 = 0.69$. *(B1)*
+3. $\frac{1}{3} + \frac{1}{4} = \frac{7}{12}$, so $P(\text{green}) = 1 - \frac{7}{12} = \frac{5}{12}$. *(M1 for $\frac{7}{12}$, A1 for $\frac{5}{12}$)*
+4. $1 - \frac{1}{6} = \frac{5}{6}$. *(B1)*
+5. Rolling a 6 is both even and greater than 4, so the events can happen together. They are not mutually exclusive. *(B1)*
+6. $P(\text{yellow}) = 1 - (0.4 + 0.35) = 1 - 0.75 = 0.25$. *(B1)*
+7. $P(\text{lose}) = 1 - (0.45 + 0.25) = 1 - 0.7 = 0.3$. *(B1)*
+8. $2x + 3x = 1$, so $5x = 1$ and $x = 0.2$. $P(A) = 2 \times 0.2 = 0.4$. *(M1 for $5x = 1$, A1 for $x = 0.2$, A1 for $P(A) = 0.4$)*
+

@@ -137,17 +137,6 @@ Always match sides carefully: side $AB$ in the first triangle matches the side $
 7. Two similar shapes have corresponding lengths $5\text{ cm}$ and $2\text{ cm}$. The area of the larger shape is $50\text{ cm}^2$. Work out the area of the smaller shape.
 8. Explain why two triangles with the same angles are not always congruent.
 
-## Self-check answers
-
-1. SSS (three sides), SAS (two sides and the included angle), ASA (two angles and the included side), RHS (right angle, hypotenuse and one other side). (4 marks.)
-2. $12 \div 3 = 4$. (B1.)
-3. Scale factor $= 10 \div 4 = 2.5$. $DF = 7 \times 2.5 = 17.5\text{ cm}$. (M1 for scale factor, A1.)
-4. Length scale factor $= \frac{3}{2} = 1.5$. Area scale factor $= 1.5^2 = 2.25$. Area $= 18 \times 2.25 = 40.5\text{ cm}^2$. (M1 for $k^2$, A1.)
-5. The sides of the second triangle are exactly double those of the first ($6 \times 2 = 12$, $7 \times 2 = 14$, $10 \times 2 = 20$), so the triangles are similar, not congruent, because their sizes are different. (B1 for similar, B1 for the reason that sizes are different.)
-6. (a) Congruent, by SSS. (b) Congruent, by SAS. (2 marks.)
-7. Area scale factor from large to small $= \left(\frac{2}{5}\right)^2 = \frac{4}{25} = 0.16$. Smaller area $= 50 \times 0.16 = 8\text{ cm}^2$. (M1, A1.)
-8. Equal angles only show that the shapes have the same shape (similar). The side lengths could be different, so the triangles need not be the same size and are not necessarily congruent. (B1.)
-
 ```youtube
 id: PUDk7UL6u2I
 title: Similar Shapes - GCSE Maths
@@ -159,3 +148,15 @@ id: GlD88EpEJVo
 title: Similar Shapes: Areas
 channel: corbettmaths
 ```
+
+## Self-check answers
+
+1. SSS (three sides), SAS (two sides and the included angle), ASA (two angles and the included side), RHS (right angle, hypotenuse and one other side). (4 marks.)
+2. $12 \div 3 = 4$. (B1.)
+3. Scale factor $= 10 \div 4 = 2.5$. $DF = 7 \times 2.5 = 17.5\text{ cm}$. (M1 for scale factor, A1.)
+4. Length scale factor $= \frac{3}{2} = 1.5$. Area scale factor $= 1.5^2 = 2.25$. Area $= 18 \times 2.25 = 40.5\text{ cm}^2$. (M1 for $k^2$, A1.)
+5. The sides of the second triangle are exactly double those of the first ($6 \times 2 = 12$, $7 \times 2 = 14$, $10 \times 2 = 20$), so the triangles are similar, not congruent, because their sizes are different. (B1 for similar, B1 for the reason that sizes are different.)
+6. (a) Congruent, by SSS. (b) Congruent, by SAS. (2 marks.)
+7. Area scale factor from large to small $= \left(\frac{2}{5}\right)^2 = \frac{4}{25} = 0.16$. Smaller area $= 50 \times 0.16 = 8\text{ cm}^2$. (M1, A1.)
+8. Equal angles only show that the shapes have the same shape (similar). The side lengths could be different, so the triangles need not be the same size and are not necessarily congruent. (B1.)
+

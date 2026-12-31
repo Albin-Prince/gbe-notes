@@ -150,17 +150,6 @@ Using Pythagoras in three dimensions, such as finding the diagonal of a box, is 
 7. State the ratio you would use to find the opposite side when you know the hypotenuse and an angle.
 8. A right-angled triangle has hypotenuse $20\text{ cm}$ and one shorter side $12\text{ cm}$. Work out the other shorter side.
 
-## Self-check answers
-
-1. $c^2 = 6^2 + 8^2 = 36 + 64 = 100$, so $c = 10\text{ cm}$. (M1, A1.)
-2. $a^2 = 17^2 - 8^2 = 289 - 64 = 225$, so $a = 15\text{ cm}$. (M1, A1.)
-3. $5^2 + 12^2 = 25 + 144 = 169 = 13^2$, so the triangle is right-angled. (M1, B1.)
-4. $\cos 25^\circ = \frac{\text{adj}}{14}$, so $\text{adj} = 14\cos 25^\circ = 12.689\dots \approx 12.7\text{ cm}$. (M1 for cos, A1.)
-5. $\tan\theta = \frac{6}{9} = 0.666\dots$, so $\theta = \tan^{-1}(0.666\dots) = 33.690\dots \approx 33.7^\circ$. (M1, A1.)
-6. $\sin 50^\circ = \frac{10}{x}$, so $x = \frac{10}{\sin 50^\circ} = 13.054\dots \approx 13.1\text{ cm}$. (M1, A1.)
-7. $\sin$ (since $\sin = \frac{\text{opposite}}{\text{hypotenuse}}$). (B1.)
-8. $a^2 = 20^2 - 12^2 = 400 - 144 = 256$, so $a = 16\text{ cm}$. (M1, A1.)
-
 ```youtube
 id: lRDHqGqRNwg
 title: Trigonometry (SOHCAHTOA) - GCSE Maths
@@ -172,3 +161,15 @@ id: CnHgqfBSgco
 title: GCSE Maths - Pythagoras' Theorem And How To Use It (2026/27 exams)
 channel: Cognito
 ```
+
+## Self-check answers
+
+1. $c^2 = 6^2 + 8^2 = 36 + 64 = 100$, so $c = 10\text{ cm}$. (M1, A1.)
+2. $a^2 = 17^2 - 8^2 = 289 - 64 = 225$, so $a = 15\text{ cm}$. (M1, A1.)
+3. $5^2 + 12^2 = 25 + 144 = 169 = 13^2$, so the triangle is right-angled. (M1, B1.)
+4. $\cos 25^\circ = \frac{\text{adj}}{14}$, so $\text{adj} = 14\cos 25^\circ = 12.689\dots \approx 12.7\text{ cm}$. (M1 for cos, A1.)
+5. $\tan\theta = \frac{6}{9} = 0.666\dots$, so $\theta = \tan^{-1}(0.666\dots) = 33.690\dots \approx 33.7^\circ$. (M1, A1.)
+6. $\sin 50^\circ = \frac{10}{x}$, so $x = \frac{10}{\sin 50^\circ} = 13.054\dots \approx 13.1\text{ cm}$. (M1, A1.)
+7. $\sin$ (since $\sin = \frac{\text{opposite}}{\text{hypotenuse}}$). (B1.)
+8. $a^2 = 20^2 - 12^2 = 400 - 144 = 256$, so $a = 16\text{ cm}$. (M1, A1.)
+

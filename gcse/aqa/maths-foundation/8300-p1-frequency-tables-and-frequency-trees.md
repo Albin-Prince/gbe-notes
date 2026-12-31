@@ -129,17 +129,6 @@ Expected number $= 0.35 \times 200 = 70$. *(M1 for multiplying by 200, A1 for 70
 7. A spinner is spun 40 times. It lands on green 10 times. Is the relative frequency of green 0.25, 0.4 or 2.5?
 8. A frequency tree has a total of 90. The first split is 50 and 40. The 50 group splits into 20 and 30. What are the two missing frequencies if the 40 group splits into 15 and the rest?
 
-## Self-check answers
-
-1. $\frac{24}{80} = 0.3$. *(B1)*
-2. Total $= 15 + 9 + 6 = 30$. $P(B) = \frac{9}{30} = \frac{3}{10}$. *(B1 for 30, A1 for $\frac{3}{10}$)*
-3. Girls who walk $= 100 - 45 = 55$. *(B1)*
-4. $P(\text{walk}) = \frac{100}{180} = \frac{5}{9}$. *(M1 for $\frac{100}{180}$, A1 for $\frac{5}{9}$)*
-5. $x = 50 - 12 - 8 = 30$. *(M1, A1)*
-6. Water $= 150 - 60 - 55 = 35$. $P(\text{water}) = \frac{35}{150} = \frac{7}{30}$. *(B1 for 35, A1 for $\frac{7}{30}$)*
-7. $0.25$ (since $\frac{10}{40} = 0.25$). *(B1)*
-8. The 40 group splits into 15 and $40 - 15 = 25$. The missing frequencies are 15 and 25. *(B2)*
-
 ```youtube
 id: E3rVM0OgyJE
 title: Frequency Trees - Corbettmaths
@@ -151,3 +140,15 @@ id: DuDdWCxMiJg
 title: Two Way Tables & Frequency Trees | Grade 5 Crossover Series | GCSE Maths Tutor
 channel: The GCSE Maths Tutor
 ```
+
+## Self-check answers
+
+1. $\frac{24}{80} = 0.3$. *(B1)*
+2. Total $= 15 + 9 + 6 = 30$. $P(B) = \frac{9}{30} = \frac{3}{10}$. *(B1 for 30, A1 for $\frac{3}{10}$)*
+3. Girls who walk $= 100 - 45 = 55$. *(B1)*
+4. $P(\text{walk}) = \frac{100}{180} = \frac{5}{9}$. *(M1 for $\frac{100}{180}$, A1 for $\frac{5}{9}$)*
+5. $x = 50 - 12 - 8 = 30$. *(M1, A1)*
+6. Water $= 150 - 60 - 55 = 35$. $P(\text{water}) = \frac{35}{150} = \frac{7}{30}$. *(B1 for 35, A1 for $\frac{7}{30}$)*
+7. $0.25$ (since $\frac{10}{40} = 0.25$). *(B1)*
+8. The 40 group splits into 15 and $40 - 15 = 25$. The missing frequencies are 15 and 25. *(B2)*
+

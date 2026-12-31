@@ -132,17 +132,6 @@ $$\frac{\theta}{360} \times 2\pi \times 9 = 6\pi \quad\Rightarrow\quad \frac{\th
 7. A sector has angle $45^\circ$ and radius $4\text{ cm}$. Work out the area of the sector, in terms of $\pi$.
 8. A sector of angle $60^\circ$ has arc length $2\pi\text{ cm}$. Work out the radius of the circle.
 
-## Self-check answers
-
-1. $\frac{90}{360} \times 2\pi \times 6 = \frac{1}{4} \times 12\pi = 3\pi\text{ cm}$. (M1, A1.)
-2. $\frac{36}{360} \times \pi \times 10^2 = \frac{1}{10} \times 100\pi = 10\pi = 31.415\dots \approx 31.4\text{ cm}^2$. (M1, A1.)
-3. Arc $= \frac{120}{360} \times 2\pi \times 5 = \frac{10\pi}{3} = 10.471\dots\text{ cm}$. Perimeter $= 10.471\dots + 10 = 20.471\dots \approx 20.5\text{ cm}$. (M1 for arc, M1 for adding $2r$, A1.)
-4. $\frac{\theta}{360} \times 2\pi \times 15 = 5\pi$, so $\frac{\theta}{360} = \frac{5\pi}{30\pi} = \frac{1}{6}$, so $\theta = 60^\circ$. (M1, A1.)
-5. $\frac{\theta}{360} \times \pi \times 12^2 = 18\pi$, so $\frac{\theta}{360} = \frac{18}{144} = \frac{1}{8}$, so $\theta = 45^\circ$. (M1, A1.)
-6. Area $= \frac{1}{2} \times \pi \times 7^2 = 24.5\pi\text{ cm}^2$. Perimeter $= \pi \times 7 + 14 = 7\pi + 14 = 21.991\dots + 14 = 35.991\dots \approx 36.0\text{ cm}$. (M1, A1.)
-7. Area $= \frac{45}{360} \times \pi \times 4^2 = \frac{1}{8} \times 16\pi = 2\pi\text{ cm}^2$. (M1, A1.)
-8. $\frac{60}{360} \times 2\pi r = 2\pi$, so $\frac{1}{6} \times 2\pi r = 2\pi$, so $2r = 12$, so $r = 6\text{ cm}$. (M1, A1.)
-
 ```youtube
 id: Pyegtuzo5OU
 title: Sectors - GCSE Maths
@@ -154,3 +143,15 @@ id: XGhc_4ilUko
 title: Arc Length - Corbettmaths
 channel: corbettmaths
 ```
+
+## Self-check answers
+
+1. $\frac{90}{360} \times 2\pi \times 6 = \frac{1}{4} \times 12\pi = 3\pi\text{ cm}$. (M1, A1.)
+2. $\frac{36}{360} \times \pi \times 10^2 = \frac{1}{10} \times 100\pi = 10\pi = 31.415\dots \approx 31.4\text{ cm}^2$. (M1, A1.)
+3. Arc $= \frac{120}{360} \times 2\pi \times 5 = \frac{10\pi}{3} = 10.471\dots\text{ cm}$. Perimeter $= 10.471\dots + 10 = 20.471\dots \approx 20.5\text{ cm}$. (M1 for arc, M1 for adding $2r$, A1.)
+4. $\frac{\theta}{360} \times 2\pi \times 15 = 5\pi$, so $\frac{\theta}{360} = \frac{5\pi}{30\pi} = \frac{1}{6}$, so $\theta = 60^\circ$. (M1, A1.)
+5. $\frac{\theta}{360} \times \pi \times 12^2 = 18\pi$, so $\frac{\theta}{360} = \frac{18}{144} = \frac{1}{8}$, so $\theta = 45^\circ$. (M1, A1.)
+6. Area $= \frac{1}{2} \times \pi \times 7^2 = 24.5\pi\text{ cm}^2$. Perimeter $= \pi \times 7 + 14 = 7\pi + 14 = 21.991\dots + 14 = 35.991\dots \approx 36.0\text{ cm}$. (M1, A1.)
+7. Area $= \frac{45}{360} \times \pi \times 4^2 = \frac{1}{8} \times 16\pi = 2\pi\text{ cm}^2$. (M1, A1.)
+8. $\frac{60}{360} \times 2\pi r = 2\pi$, so $\frac{1}{6} \times 2\pi r = 2\pi$, so $2r = 12$, so $r = 6\text{ cm}$. (M1, A1.)
+

@@ -142,17 +142,6 @@ If the included angle is $90^\circ$, then $\sin 90^\circ = 1$ and the formula be
 7. Explain why the formula $\frac{1}{2}ab\sin C$ is the same as $\frac{1}{2} \times \text{base} \times \text{height}$ when $C = 90^\circ$.
 8. A triangle has area $24\text{ m}^2$ and two sides $8\text{ m}$ and $12\text{ m}$. Work out the acute angle between the sides.
 
-## Self-check answers
-
-1. $\text{Area} = \frac{1}{2}ab\sin C$, where $C$ is the angle between sides $a$ and $b$. (B1.)
-2. $\text{Area} = \frac{1}{2} \times 8 \times 5 \times \sin 40^\circ = 20 \times 0.6428\dots = 12.856\dots \approx 12.9\text{ cm}^2$. (M1, A1.)
-3. $\text{Area} = \frac{1}{2} \times 10 \times 7 \times \sin 130^\circ = 35 \times 0.7660\dots = 26.812\dots \approx 26.8\text{ cm}^2$. (M1, A1.)
-4. $18 = \frac{1}{2} \times 9 \times 8 \times \sin C = 36\sin C$, so $\sin C = 0.5$ and $C = 30^\circ$ (the acute angle). (M1, A1.)
-5. $\text{Area} = \frac{1}{2} \times 14 \times 9 \times \sin 50^\circ = 63 \times 0.7660\dots = 48.260\dots \approx 48.3\text{ cm}^2$. (M1, A1.)
-6. $30 = \frac{1}{2} \times 10 \times 12 \times \sin C = 60\sin C$, so $\sin C = 0.5$ and $C = 30^\circ$ or $150^\circ$. (M1, A1 for both.)
-7. When $C = 90^\circ$, $\sin C = 1$, so the formula becomes $\frac{1}{2}ab$. With a right angle between $a$ and $b$, one side is the base and the other is the height, so this is $\frac{1}{2} \times \text{base} \times \text{height}$. (B1, B1.)
-8. $24 = \frac{1}{2} \times 8 \times 12 \times \sin C = 48\sin C$, so $\sin C = 0.5$ and the acute angle is $30^\circ$. (M1, A1.)
-
 ```youtube
 id: eUJdseG2j40
 title: Area of a Triangle - 1/2 absin(C) - GCSE Higher Maths
@@ -164,3 +153,15 @@ id: hZHzchFkwh8
 title: Area Triangles using Sine - Corbettmaths
 channel: corbettmaths
 ```
+
+## Self-check answers
+
+1. $\text{Area} = \frac{1}{2}ab\sin C$, where $C$ is the angle between sides $a$ and $b$. (B1.)
+2. $\text{Area} = \frac{1}{2} \times 8 \times 5 \times \sin 40^\circ = 20 \times 0.6428\dots = 12.856\dots \approx 12.9\text{ cm}^2$. (M1, A1.)
+3. $\text{Area} = \frac{1}{2} \times 10 \times 7 \times \sin 130^\circ = 35 \times 0.7660\dots = 26.812\dots \approx 26.8\text{ cm}^2$. (M1, A1.)
+4. $18 = \frac{1}{2} \times 9 \times 8 \times \sin C = 36\sin C$, so $\sin C = 0.5$ and $C = 30^\circ$ (the acute angle). (M1, A1.)
+5. $\text{Area} = \frac{1}{2} \times 14 \times 9 \times \sin 50^\circ = 63 \times 0.7660\dots = 48.260\dots \approx 48.3\text{ cm}^2$. (M1, A1.)
+6. $30 = \frac{1}{2} \times 10 \times 12 \times \sin C = 60\sin C$, so $\sin C = 0.5$ and $C = 30^\circ$ or $150^\circ$. (M1, A1 for both.)
+7. When $C = 90^\circ$, $\sin C = 1$, so the formula becomes $\frac{1}{2}ab$. With a right angle between $a$ and $b$, one side is the base and the other is the height, so this is $\frac{1}{2} \times \text{base} \times \text{height}$. (B1, B1.)
+8. $24 = \frac{1}{2} \times 8 \times 12 \times \sin C = 48\sin C$, so $\sin C = 0.5$ and the acute angle is $30^\circ$. (M1, A1.)
+

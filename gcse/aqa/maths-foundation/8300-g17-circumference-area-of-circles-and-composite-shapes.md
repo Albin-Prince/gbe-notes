@@ -164,17 +164,6 @@ A **quarter circle** is one quarter of a circle.
 7. A running track is made from a rectangle $60\text{ m}$ by $20\text{ m}$ with a semicircle of diameter $20\text{ m}$ on each end. Work out the total area, correct to 3 significant figures.
 8. Explain why the perimeter of a semicircle is not just half of the circle's circumference.
 
-## Self-check answers
-
-1. $C = 2\pi r = 2 \times \pi \times 4 = 8\pi = 25.132\dots \approx 25.1\text{ cm}$. (M1 for $2\pi r$, A1 for $25.1$.)
-2. Radius $= 5\text{ m}$. $A = \pi \times 5^2 = 25\pi = 78.539\dots \approx 78.5\text{ m}^2$. (M1 for halving diameter and squaring, A1 for $78.5$.)
-3. $A = \pi r^2 = \pi \times 3^2 = 9\pi\text{ cm}^2$. (B1 for $9\pi$.)
-4. Curved edge $= \pi r = 8\pi = 25.132\dots$; straight edge $= 16\text{ cm}$. Perimeter $= 25.132\dots + 16 = 41.132\dots \approx 41.1\text{ cm}$. (M1 for $\pi r$, B1 for adding 16, A1 for $41.1$.)
-5. Rectangle area $= 60\text{ cm}^2$. Quarter circle area $= \frac{1}{4}\pi \times 6^2 = 9\pi = 28.274\dots\text{ cm}^2$. Shaded area $= 60 - 28.274\dots = 31.725\dots \approx 31.7\text{ cm}^2$. (M1 for quarter circle, M1 for subtraction, A1 for $31.7$.)
-6. $C = \pi d$, so $d = C \div \pi = 50 \div \pi = 15.915\dots \approx 15.9\text{ cm}$. (M1 for dividing by $\pi$, A1 for $15.9$.)
-7. Rectangle area $= 60 \times 20 = 1200\text{ m}^2$. Two semicircles of radius $10\text{ m}$ make one full circle: area $= \pi \times 10^2 = 100\pi = 314.159\dots\text{ m}^2$. Total $= 1200 + 314.159\dots = 1514.159\dots \approx 1510\text{ m}^2$. (M1 for circle, M1 for adding, A1 for $1510$.)
-8. The perimeter is the whole outside edge. Half of the circumference is only the curved edge. You must also add the straight diameter: $\pi r + 2r$. (B1 for mentioning the straight edge.)
-
 ```youtube
 id: d3qMfo5EBcU
 title: Area and Circumference - GCSE Maths
@@ -186,3 +175,15 @@ id: Of8p1SfOcR0
 title: Area of a Circle - Corbettmaths
 channel: corbettmaths
 ```
+
+## Self-check answers
+
+1. $C = 2\pi r = 2 \times \pi \times 4 = 8\pi = 25.132\dots \approx 25.1\text{ cm}$. (M1 for $2\pi r$, A1 for $25.1$.)
+2. Radius $= 5\text{ m}$. $A = \pi \times 5^2 = 25\pi = 78.539\dots \approx 78.5\text{ m}^2$. (M1 for halving diameter and squaring, A1 for $78.5$.)
+3. $A = \pi r^2 = \pi \times 3^2 = 9\pi\text{ cm}^2$. (B1 for $9\pi$.)
+4. Curved edge $= \pi r = 8\pi = 25.132\dots$; straight edge $= 16\text{ cm}$. Perimeter $= 25.132\dots + 16 = 41.132\dots \approx 41.1\text{ cm}$. (M1 for $\pi r$, B1 for adding 16, A1 for $41.1$.)
+5. Rectangle area $= 60\text{ cm}^2$. Quarter circle area $= \frac{1}{4}\pi \times 6^2 = 9\pi = 28.274\dots\text{ cm}^2$. Shaded area $= 60 - 28.274\dots = 31.725\dots \approx 31.7\text{ cm}^2$. (M1 for quarter circle, M1 for subtraction, A1 for $31.7$.)
+6. $C = \pi d$, so $d = C \div \pi = 50 \div \pi = 15.915\dots \approx 15.9\text{ cm}$. (M1 for dividing by $\pi$, A1 for $15.9$.)
+7. Rectangle area $= 60 \times 20 = 1200\text{ m}^2$. Two semicircles of radius $10\text{ m}$ make one full circle: area $= \pi \times 10^2 = 100\pi = 314.159\dots\text{ m}^2$. Total $= 1200 + 314.159\dots = 1514.159\dots \approx 1510\text{ m}^2$. (M1 for circle, M1 for adding, A1 for $1510$.)
+8. The perimeter is the whole outside edge. Half of the circumference is only the curved edge. You must also add the straight diameter: $\pi r + 2r$. (B1 for mentioning the straight edge.)
+

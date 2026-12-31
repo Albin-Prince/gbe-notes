@@ -126,17 +126,6 @@ Expected in 1000 rolls $= 0.18 \times 1000 = 180$. *(B1)*
 7. A quality check finds 18 faulty items in 300. Estimate the probability the next item is faulty.
 8. A biased spinner has relative frequency 0.2 for red. How many reds would you expect in 250 spins?
 
-## Self-check answers
-
-1. $\frac{1}{6} \times 240 = 40$. *(M1, A1)*
-2. $\frac{45}{150} = 0.3$. *(B1)*
-3. $0.35 = \frac{35}{100} = \frac{7}{20}$; $35\%$. *(B1 for fraction, B1 for percentage)*
-4. No strong evidence. 26 out of 100 is only a little above the expected 20, and small samples vary because of randomness. *(B1 for no, B1 for a sensible explanation)*
-5. $P(\text{blue}) = \frac{3}{10} = 0.3$. *(B1)*
-6. $\frac{280}{500} = 0.56$. *(B1)*
-7. $\frac{18}{300} = \frac{3}{50} = 0.06$. *(B1)*
-8. $0.2 \times 250 = 50$. *(B1)*
-
 ```youtube
 id: MS6lnCTgTSw
 title: Relative Frequency - Corbettmaths
@@ -148,3 +137,15 @@ id: QDnDtxDEHWg
 title: Probability and Relative Frequency
 channel: Maths Genie
 ```
+
+## Self-check answers
+
+1. $\frac{1}{6} \times 240 = 40$. *(M1, A1)*
+2. $\frac{45}{150} = 0.3$. *(B1)*
+3. $0.35 = \frac{35}{100} = \frac{7}{20}$; $35\%$. *(B1 for fraction, B1 for percentage)*
+4. No strong evidence. 26 out of 100 is only a little above the expected 20, and small samples vary because of randomness. *(B1 for no, B1 for a sensible explanation)*
+5. $P(\text{blue}) = \frac{3}{10} = 0.3$. *(B1)*
+6. $\frac{280}{500} = 0.56$. *(B1)*
+7. $\frac{18}{300} = \frac{3}{50} = 0.06$. *(B1)*
+8. $0.2 \times 250 = 50$. *(B1)*
+

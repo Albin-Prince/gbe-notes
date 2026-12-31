@@ -118,17 +118,6 @@ A sample of 8 is small. Randomness can easily produce 6 heads out of 8 even for 
 7. A spinner with 5 equal sectors is spun 500 times and lands on red 145 times. What is the relative frequency of red? Is this close to the theoretical probability?
 8. A factory produces 2% faulty products. In a sample of 200, how many faulty products would you expect?
 
-## Self-check answers
-
-1. $\frac{1}{2} \times 300 = 150$. *(B1)*
-2. $\frac{66}{100} = 0.66$. *(B1)*
-3. The sample of 10 is small, so randomness can produce 7 heads by chance. *(B1)*
-4. $\frac{1}{6} \times 60 = 10$. *(B1)*
-5. $\frac{100}{400} = 0.25$. This equals the theoretical probability $\frac{1}{4} = 0.25$, so it suggests the spinner is fair. *(B1 for 0.25, B1 for comment)*
-6. The relative frequency tends towards the theoretical probability. *(B1)*
-7. $\frac{145}{500} = 0.29$. The theoretical probability is $\frac{1}{5} = 0.2$. 0.29 is somewhat higher than 0.2, so the spinner may be biased towards red, though a larger sample would be better evidence. *(M1 for 0.29, A1 for 0.29, B1 for comparison)*
-8. $2\% \text{ of } 200 = 0.02 \times 200 = 4$. *(B1)*
-
 ```youtube
 id: 4R6Hy-u6wAs
 title: Probability - Relative Frequency (Video 1)
@@ -140,3 +129,15 @@ id: XUluwstX4gI
 title: Relative Frequency | GCSE Maths
 channel: GCSE Maths Rocket
 ```
+
+## Self-check answers
+
+1. $\frac{1}{2} \times 300 = 150$. *(B1)*
+2. $\frac{66}{100} = 0.66$. *(B1)*
+3. The sample of 10 is small, so randomness can produce 7 heads by chance. *(B1)*
+4. $\frac{1}{6} \times 60 = 10$. *(B1)*
+5. $\frac{100}{400} = 0.25$. This equals the theoretical probability $\frac{1}{4} = 0.25$, so it suggests the spinner is fair. *(B1 for 0.25, B1 for comment)*
+6. The relative frequency tends towards the theoretical probability. *(B1)*
+7. $\frac{145}{500} = 0.29$. The theoretical probability is $\frac{1}{5} = 0.2$. 0.29 is somewhat higher than 0.2, so the spinner may be biased towards red, though a larger sample would be better evidence. *(M1 for 0.29, A1 for 0.29, B1 for comparison)*
+8. $2\% \text{ of } 200 = 0.02 \times 200 = 4$. *(B1)*
+
