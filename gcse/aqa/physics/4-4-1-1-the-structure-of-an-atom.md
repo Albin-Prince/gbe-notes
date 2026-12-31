@@ -2,7 +2,11 @@
 
 ## What you need to know
 
-Everything is made of atoms, and atoms are extremely small. The radius of an atom is about $1 \times 10^{-10}\ \text{m}$. That is one ten-billionth of a metre, or 0.1 nanometres. A single atom is far too small to see, even with a normal school microscope. About ten million atoms laid side by side would fit across 1 mm.
+### Start here: everything is made of atoms
+
+Every material around you is built from extremely tiny particles called **atoms**. An atom is the smallest building block of an element. You cannot see an atom with a normal school microscope, because its radius is only about $1 \times 10^{-10}\ \text{m}$. That is one ten-billionth of a metre, or 0.1 nanometres. About ten million atoms laid side by side would fit across 1 mm.
+
+Think of an atom like a huge, mostly empty football stadium, with a tiny marble on the centre spot. Almost all of the stadium is empty space. Almost all of the "weight" is in the marble. An atom is built the same way: a tiny, heavy centre called the nucleus, and a lot of empty space around it where the electrons are.
 
 ### Inside the atom
 
@@ -19,10 +23,15 @@ The radius of a nucleus is less than $\frac{1}{10\ 000}$ of the radius of the at
 
 The electrons in an atom are arranged at different distances from the nucleus. Each distance corresponds to a different **energy level** (sometimes called a shell or energy shell). The electrons in the energy level closest to the nucleus have the lowest energy. Electrons in levels further from the nucleus have more energy.
 
-An electron can move between energy levels:
+Think of the energy levels like the steps of a ladder. An electron can stand on one step or another, but not halfway between two steps. To climb a step, it needs exactly the right amount of energy.
 
-- When an electron **absorbs electromagnetic radiation**, it gains energy and moves further from the nucleus, to a **higher energy level**. The radiation must carry the right amount of energy for the jump.
-- When an electron **emits electromagnetic radiation**, it loses energy and moves closer to the nucleus, to a **lower energy level**.
+How an electron moves between energy levels:
+
+1. An electron sits in an energy level with a fixed amount of energy.
+2. If the electron **absorbs electromagnetic radiation** whose energy matches the gap between two levels, it gains that energy.
+3. It moves further from the nucleus, to a **higher energy level**.
+4. When the electron **emits electromagnetic radiation**, it loses energy and moves closer to the nucleus, to a **lower energy level**.
+5. The radiation emitted has an energy equal to the gap between the two levels.
 
 Only the gaps between energy levels are allowed. An electron cannot gain or lose just any amount of energy; it must absorb or emit an amount that matches the difference between two levels. This is the starting point for explaining line spectra and many other ideas in physics.
 
@@ -62,9 +71,9 @@ A carbon-12 atom has 6 protons, 6 neutrons and 6 electrons. The mass of a proton
 
 **Step 1: mass of the nucleus**
 
-$$\text{mass of nucleus} = 6(1.673 \times 10^{-27}) + 6(1.675 \times 10^{-27}) = 6 \times 3.348 \times 10^{-27} = 2.0088 \times 10^{-26}\ \text{kg}$$
+$$\text{mass of nucleus} = 6(1.673 \times 10^{-27}) + 6(1.675 \times 10^{-27}) = 2.0088 \times 10^{-26}\ \text{kg}$$
 
-**Step 2: mass of the electrons**
+**Step 2: mass of the electrons** (1 mark for using the correct electron mass and multiplying by 6)
 
 $$\text{mass of electrons} = 6 \times 9.11 \times 10^{-31} = 5.466 \times 10^{-30}\ \text{kg}$$
 
@@ -72,25 +81,25 @@ $$\text{mass of electrons} = 6 \times 9.11 \times 10^{-31} = 5.466 \times 10^{-3
 
 $$2.0088 \times 10^{-26} + 0.0005466 \times 10^{-26} = 2.00935 \times 10^{-26}\ \text{kg}$$
 
-**Step 4: percentage in the nucleus**
+**Step 4: percentage in the nucleus** (1 mark for dividing nucleus mass by total mass and multiplying by 100)
 
 $$\frac{2.0088 \times 10^{-26}}{2.00935 \times 10^{-26}} \times 100 = 99.97\%$$
 
-**Answer:** about 99.97% of the mass of the atom is in the nucleus. Almost all of the mass is there because protons and neutrons are about 2 000 times heavier than electrons.
+**Answer:** about 99.97% of the mass of the atom is in the nucleus (1 mark). Almost all of the mass is there because protons and neutrons are about 2 000 times heavier than electrons.
 
 ### Worked example 2: how many atoms fit across 1 mm?
 
 A line of atoms is placed side by side so that they touch. Each atom has a radius of $1.0 \times 10^{-10}\ \text{m}$. Estimate how many atoms fit across a distance of 1.0 mm.
 
-**Step 1: convert the distance to metres**
+**Step 1: convert the distance to metres** (1 mark)
 
 $$1.0\ \text{mm} = 1.0 \times 10^{-3}\ \text{m}$$
 
-**Step 2: diameter of one atom**
+**Step 2: diameter of one atom** (1 mark for doubling the radius)
 
 $$\text{diameter} = 2 \times \text{radius} = 2 \times 1.0 \times 10^{-10} = 2.0 \times 10^{-10}\ \text{m}$$
 
-**Step 3: divide**
+**Step 3: divide** (1 mark for the correct answer with the power of ten)
 
 $$\text{number of atoms} = \frac{1.0 \times 10^{-3}}{2.0 \times 10^{-10}} = 5.0 \times 10^{6}$$
 
@@ -110,7 +119,7 @@ $$\text{number of atoms} = \frac{1.0 \times 10^{-3}}{2.0 \times 10^{-10}} = 5.0 
 
 $$\text{ratio} = \frac{1.0 \times 10^{-10}}{1.0 \times 10^{-14}} = 1.0 \times 10^{4}$$
 
-The atom is about 10 000 times wider than its nucleus, which is why the nucleus is often described as less than $\frac{1}{10\ 000}$ of the radius of the atom. (3 marks: substitute, evaluate, state answer as a ratio.)
+The atom is about 10 000 times wider than its nucleus (3 marks: substitute, evaluate, state answer as a ratio), which is why the nucleus is often described as less than $\frac{1}{10\ 000}$ of the radius of the atom.
 
 ## Exam technique and mark-scheme wording
 
@@ -134,14 +143,22 @@ Model sentences you can adapt:
 
 ## Common examiner mistakes
 
-- Saying that an atom is a solid sphere. The nucleus is tiny compared with the atom, so the atom is mostly empty space.
-- Forgetting that electrons are outside the nucleus. A common wrong answer places electrons inside the nucleus.
-- Writing that the nucleus is negatively charged. Protons are positive; neutrons are neutral; the nucleus is positive overall.
-- Saying that an electron gains or loses "heat" instead of absorbing or emitting electromagnetic radiation.
-- Getting the direction wrong: absorbing radiation moves an electron further from the nucleus (higher level); emitting moves it closer (lower level).
-- Stating that electrons orbit at any distance. Electrons occupy energy levels at particular distances (fixed energies).
-- Confusing the size of the atom with the size of the nucleus: $1 \times 10^{-10}\ \text{m}$ is the atom radius, not the nucleus radius.
-- Writing "the atom has equal numbers of protons and neutrons" instead of equal numbers of protons and electrons.
+- **Mistake:** An atom is a solid, tightly packed sphere.
+  **Correct version:** The nucleus is tiny compared with the atom, so the atom is mostly empty space.
+- **Mistake:** Electrons are inside the nucleus.
+  **Correct version:** Electrons occupy energy levels around the nucleus; only protons and neutrons are in the nucleus.
+- **Mistake:** The nucleus is negatively charged.
+  **Correct version:** Protons are positive and neutrons are neutral, so the nucleus is positive overall.
+- **Mistake:** An electron gains or loses "heat" when it changes energy level.
+  **Correct version:** An electron absorbs or emits electromagnetic radiation when it changes energy level.
+- **Mistake:** Absorbing radiation moves an electron closer to the nucleus.
+  **Correct version:** Absorbing radiation moves an electron further from the nucleus to a higher energy level; emitting moves it closer to a lower level.
+- **Mistake:** Electrons orbit at any distance they like.
+  **Correct version:** Electrons occupy fixed energy levels at particular distances, each with a fixed energy.
+- **Mistake:** $1 \times 10^{-10}\ \text{m}$ is the radius of the nucleus.
+  **Correct version:** $1 \times 10^{-10}\ \text{m}$ is the radius of the whole atom; the nucleus is less than 1/10 000 of that.
+- **Mistake:** A neutral atom has equal numbers of protons and neutrons.
+  **Correct version:** A neutral atom has equal numbers of protons and electrons; the number of neutrons can be different.
 
 ## Self-check quiz
 
@@ -173,6 +190,6 @@ channel: Cognito
 3. $1 \times 10^{-10} \div 1 \times 10^{-14} = 10\ 000$, so the nucleus radius is less than 1/10 000 of the atom radius.
 4. Protons and neutrons each have a mass of about $1.7 \times 10^{-27}\ \text{kg}$, while an electron has a mass of only about $9 \times 10^{-31}\ \text{kg}$ (roughly 2 000 times smaller). Almost all the mass is in the particles in the nucleus, so almost all the atom's mass is in the nucleus.
 5. The number of negative electrons equals the number of positive protons, so the positive and negative charges cancel out exactly.
-6. The electron absorbs a quantum of electromagnetic radiation whose energy matches the gap between two energy levels (1 mark). It gains energy and moves further from the nucleus to a higher energy level (1 mark).
+6. The electron absorbs electromagnetic radiation whose energy matches the gap between two energy levels (1 mark). It gains energy and moves further from the nucleus to a higher energy level (1 mark).
 7. The electron loses energy and moves closer to the nucleus to a lower energy level (1 mark), emitting electromagnetic radiation with energy equal to the gap between the levels (1 mark).
 8. 26 electrons (1 mark). A neutral atom has equal numbers of protons and electrons, so 26 protons need 26 electrons to cancel the charge (1 mark).

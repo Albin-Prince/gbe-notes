@@ -2,7 +2,11 @@
 
 ## What you need to know
 
+### Start here: the two numbers that describe an atom
+
 Every atom has a small positive nucleus, but the number of particles inside that nucleus is different for different elements. Two numbers describe any atom: the **atomic number** and the **mass number**.
+
+Think of the nuclide symbol like a house label. The number at the bottom ($Z$, the atomic number) tells you the **family** (which element it is). The number at the top ($A$, the mass number) tells you how **heavy** the atom is.
 
 ### Atomic number
 
@@ -36,11 +40,11 @@ An **ion** is written with its charge raised at the top right:
 
 $$^{24}_{12}\text{Mg}^{2+}$$
 
-This shows a magnesium ion with mass number 24, atomic number 12 and a charge of $2+$. The charge is not part of the mass number or atomic number; it is extra information.
+This shows a magnesium ion with mass number 24, atomic number 12 and a charge of $2+$. The charge is not part of the mass number or atomic number; it is extra information. A charge of $2+$ means the atom has lost 2 electrons. A charge of $1-$ means it has gained 1 electron.
 
 ### Isotopes
 
-Atoms of the same element can have different numbers of neutrons. These atoms are called **isotopes** of that element.
+Atoms of the same element can have different numbers of neutrons. These atoms are called **isotopes** of that element. Think of isotopes as members of the same family who wear the same uniform (the same protons and electrons) but carry different amounts of luggage (different neutrons).
 
 Isotopes of an element:
 
@@ -52,6 +56,14 @@ Isotopes of an element:
 For example, chlorine has two main isotopes: $^{35}_{17}\text{Cl}$ and $^{37}_{17}\text{Cl}$. Both have 17 protons and 17 electrons. Chlorine-35 has 18 neutrons and chlorine-37 has 20 neutrons.
 
 In nuclide notation, the difference between two isotopes appears as a different superscript (mass number) above the same subscript (atomic number). For example, $^{16}_{8}\text{O}$ and $^{18}_{8}\text{O}$ are both oxygen, but oxygen-18 has two more neutrons.
+
+### Working out protons, neutrons and electrons
+
+Use these numbered steps for any symbol:
+
+1. **Protons** = the bottom number (atomic number $Z$).
+2. **Neutrons** = the top number (mass number $A$) minus the bottom number ($Z$).
+3. **Electrons** = the number of protons, then adjust for the charge: subtract the number of positive charges, or add the number of negative charges.
 
 ### Forming positive ions
 
@@ -96,10 +108,10 @@ A sodium atom is written as $^{23}_{11}\text{Na}$.
 
 **Working:**
 
-1. Atomic number = number of protons = 11.
-2. A neutral atom has electrons equal to protons, so 11 electrons.
-3. Neutrons = mass number $-$ atomic number $= 23 - 11 = 12$.
-4. After losing one electron the ion has 11 protons and 10 electrons, so the charge is $+1$. Symbol: $^{23}_{11}\text{Na}^{+}$.
+1. Atomic number = number of protons = 11 (1 mark).
+2. A neutral atom has electrons equal to protons, so 11 electrons (1 mark).
+3. Neutrons = mass number $-$ atomic number $= 23 - 11 = 12$ (1 mark).
+4. After losing one electron the ion has 11 protons and 10 electrons, so the charge is $+1$. Symbol: $^{23}_{11}\text{Na}^{+}$ (1 mark).
 
 **Answer:** 11 protons, 11 electrons, 12 neutrons; the ion is $^{23}_{11}\text{Na}^{+}$.
 
@@ -111,7 +123,7 @@ Oxygen exists as $^{16}_{8}\text{O}$ and $^{18}_{8}\text{O}$. Compare the number
 
 **Oxygen-18:** 8 protons; neutrons $= 18 - 8 = 10$; 8 electrons.
 
-**Answer:** Both atoms have 8 protons and 8 electrons, so they are the same element and have the same charge (both neutral). Oxygen-18 has two more neutrons than oxygen-16, so its mass number is 2 greater.
+**Answer:** Both atoms have 8 protons and 8 electrons (1 mark), so they are the same element and have the same charge (both neutral). Oxygen-18 has two more neutrons than oxygen-16 (1 mark), so its mass number is 2 greater (1 mark).
 
 ### Worked example 3: exam-style question
 
@@ -123,9 +135,9 @@ Oxygen exists as $^{16}_{8}\text{O}$ and $^{18}_{8}\text{O}$. Compare the number
 
 **Question (3 marks).** An aluminium atom is represented as $^{27}_{13}\text{Al}$. It forms an ion with 10 electrons. State the number of neutrons in the atom and find the charge on the ion.
 
-**Working:** Neutrons $= 27 - 13 = 14$. For the ion: protons $= 13$, electrons $= 10$, so charge $= 13 - 10 = +3$.
+**Working:** Neutrons $= 27 - 13 = 14$ (1 mark). For the ion: protons $= 13$, electrons $= 10$, so charge $= 13 - 10 = +3$ (1 mark).
 
-**Answer:** 14 neutrons; charge $+3$ (the ion is $^{27}_{13}\text{Al}^{3+}$).
+**Answer:** 14 neutrons; charge $+3$ (the ion is $^{27}_{13}\text{Al}^{3+}$) (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -147,14 +159,22 @@ Model sentences:
 
 ## Common examiner mistakes
 
-- Swapping the numbers: the top number is the mass number and the bottom number is the atomic number.
-- Adding instead of subtracting to find neutrons: neutrons $=$ mass number $-$ atomic number.
-- Saying isotopes have a different number of protons. Different protons would mean a different element.
-- Saying isotopes have different chemical properties because of different neutrons. Chemical behaviour depends on electrons, which are the same in neutral atoms of the same element.
-- Thinking a positive ion has extra protons. The number of protons never changes when an atom forms an ion; it loses electrons.
-- Forgetting that the neutral atom has electrons equal to protons.
-- Writing that the charge affects the mass number. The charge affects only electrons.
-- Using the words "mass number" and "relative atomic mass" as if they mean the same thing in this topic; in 8463 you need mass number and atomic number.
+- **Mistake:** The top number is the atomic number and the bottom number is the mass number.
+  **Correct version:** The top number is the mass number ($A$) and the bottom number is the atomic number ($Z$).
+- **Mistake:** Neutrons = mass number + atomic number.
+  **Correct version:** Neutrons = mass number $-$ atomic number.
+- **Mistake:** Isotopes have a different number of protons.
+  **Correct version:** Isotopes have the same number of protons; a different number of protons would mean a different element.
+- **Mistake:** Isotopes have different chemical properties because they have different neutrons.
+  **Correct version:** Chemical behaviour depends on electrons, which are the same in neutral atoms of the same element; isotopes differ only in neutrons (and mass).
+- **Mistake:** A positive ion has extra protons.
+  **Correct version:** The number of protons does not change when an atom forms an ion; the atom loses electrons, so it has more protons than electrons.
+- **Mistake:** A neutral atom has electrons equal to its neutrons.
+  **Correct version:** A neutral atom has electrons equal to its protons.
+- **Mistake:** The charge shown on an ion changes its mass number.
+  **Correct version:** The charge comes from lost or gained electrons, which have almost no mass, so the mass number is unchanged.
+- **Mistake:** "Mass number" and "relative atomic mass" mean the same thing.
+  **Correct version:** Mass number is the count of protons and neutrons in one atom; relative atomic mass is a weighted average for the element. In 8463 you need mass number and atomic number.
 
 ## Self-check quiz
 

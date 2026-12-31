@@ -2,6 +2,10 @@
 
 ## What you need to know
 
+### Start here: what is radioactivity?
+
+Imagine a wobbly tower of bricks. It is not quite balanced, so one day a brick falls off by itself and the tower becomes a little more stable. Some atomic nuclei are like that tower: they are **unstable** because their balance of protons and neutrons is not quite right. They give out a particle or a wave of energy called **radiation** as they change to become more stable. This process is called **radioactive decay**.
+
 ### Unstable nuclei and radioactive decay
 
 Some atomic nuclei are **unstable**. The balance of protons and neutrons inside them is not quite right, so the nucleus is likely to change. An unstable nucleus gives out radiation as it changes to become more stable. This process is called **radioactive decay**.
@@ -71,6 +75,15 @@ Because the three types have very different penetrating and ionising powers, eac
 
 Always justify the choice by linking the job to the required penetration and ionising power, and to the hazard you want to avoid.
 
+### Identifying a source from absorption data: a numbered method
+
+1. Measure the background count-rate with no source.
+2. Subtract the background from every reading taken with the source.
+3. Compare readings with no absorber and with paper. A big drop with paper means alpha is present.
+4. Compare readings with paper and with aluminium. A big drop with aluminium means beta is present (alpha has already been stopped by the paper).
+5. Compare with thick lead. A drop with lead means gamma is present.
+6. Check the size of the drop is bigger than the random variation before you decide a radiation is present.
+
 ## Key terms
 
 | Term | Meaning |
@@ -92,31 +105,31 @@ Always justify the choice by linking the job to the required penetration and ion
 
 A sample contains unstable nuclei. In a 60 s period, the nuclei decay 24 000 times. Calculate the activity of the sample in Bq.
 
-**Step 1: write the equation**
+**Step 1: write the equation** (1 mark)
 
 $$\text{activity} = \frac{\text{number of decays}}{\text{time}}$$
 
-**Step 2: substitute**
+**Step 2: substitute** (1 mark)
 
 $$\text{activity} = \frac{24\ 000}{60} = 400$$
 
 **Step 3: add the unit.**
 
-**Answer:** 400 Bq (400 decays per second).
+**Answer:** 400 Bq (1 mark) — that is 400 decays per second.
 
 ### Worked example 2: correcting a count-rate for background
 
 A Geiger–Müller tube records 350 counts in 25 s when a radioactive source is near it. With the source removed, the tube records 12 counts in 60 s. Calculate the count-rate due to the source alone.
 
-**Step 1: count-rate with the source**
+**Step 1: count-rate with the source** (1 mark)
 
 $$\frac{350}{25} = 14\ \text{counts/s}$$
 
-**Step 2: background count-rate**
+**Step 2: background count-rate** (1 mark)
 
 $$\frac{12}{60} = 0.2\ \text{counts/s}$$
 
-**Step 3: subtract**
+**Step 3: subtract** (1 mark)
 
 $$14 - 0.2 = 13.8\ \text{counts/s}$$
 
@@ -135,7 +148,7 @@ A source is tested with different absorbers. The background count-rate is 12 cou
 
 Identify the radiation(s) emitted by the source. Explain your reasoning.
 
-**Step 1: subtract background (12 counts/s) from each reading**
+**Step 1: subtract background (12 counts/s) from each reading** (1 mark)
 
 - None: $420 - 12 = 408$ counts/s
 - Paper: $120 - 12 = 108$ counts/s
@@ -144,9 +157,9 @@ Identify the radiation(s) emitted by the source. Explain your reasoning.
 
 **Step 2: interpret**
 
-- Adding paper removes $408 - 108 = 300$ counts/s. Paper stops alpha, so the source emits **alpha** radiation.
-- Adding 3 mm aluminium after paper removes only $108 - 106 = 2$ counts/s, which is within measurement uncertainty. So there is no beta radiation.
-- Thick lead removes the remaining 106 counts/s. Lead is needed to stop gamma, so the source also emits **gamma** radiation.
+- Adding paper removes $408 - 108 = 300$ counts/s. Paper stops alpha, so the source emits **alpha** radiation (1 mark).
+- Adding 3 mm aluminium after paper removes only $108 - 106 = 2$ counts/s, which is within measurement uncertainty. So there is no beta radiation (1 mark).
+- Thick lead removes the remaining 106 counts/s. Lead is needed to stop gamma, so the source also emits **gamma** radiation (1 mark).
 
 **Answer:** the source emits alpha and gamma radiation (an alpha–gamma mixture). Paper stops the alpha, the aluminium has no effect because there is no beta, and thick lead stops the gamma.
 
@@ -177,15 +190,22 @@ Model sentences:
 
 ## Common examiner mistakes
 
-- Saying alpha radiation is a helium atom. It is a helium **nucleus** (2 protons and 2 neutrons).
-- Saying a beta particle is a proton. A beta particle is an electron, created when a neutron turns into a proton.
-- Saying gamma rays are particles. Gamma is electromagnetic radiation.
-- Forgetting to subtract the background count-rate when working out the count-rate from a source.
-- Confusing activity (Bq) with count-rate (counts/s). Activity is the true number of decays per second; count-rate is what the detector records.
-- Getting the order the wrong way round: saying alpha is the least ionising, or gamma is stopped by paper.
-- Writing "the count-rate is 500 Bq". Bq is the unit of activity, not count-rate.
-- Forgetting to divide the number of counts by the time in seconds to get counts per second.
-- Saying decay is predictable or happens at the same time for every nucleus. Decay is random.
+- **Mistake:** Alpha radiation is a helium atom.
+  **Correct version:** Alpha radiation is a helium **nucleus** (2 protons and 2 neutrons).
+- **Mistake:** A beta particle is a proton.
+  **Correct version:** A beta particle is an electron, created when a neutron turns into a proton.
+- **Mistake:** Gamma rays are particles.
+  **Correct version:** Gamma rays are electromagnetic radiation (waves), with no charge and no mass.
+- **Mistake:** You can use the raw readings to identify the radiation.
+  **Correct version:** Subtract the background count-rate first, then compare the corrected count-rates.
+- **Mistake:** Activity and count-rate are the same thing.
+  **Correct version:** Activity is the true number of decays per second (Bq); count-rate is what the detector records (counts/s).
+- **Mistake:** Alpha is the least ionising, or gamma is stopped by paper.
+  **Correct version:** Alpha is the most ionising and is stopped by paper; gamma is the least ionising and needs thick lead or concrete.
+- **Mistake:** "The count-rate is 500 Bq."
+  **Correct version:** Bq is the unit of activity; count-rate is measured in counts per second.
+- **Mistake:** Decay is predictable, or every nucleus decays at the same time.
+  **Correct version:** Decay is random: you cannot predict which nucleus decays next or exactly when. Also divide the number of counts by the time in seconds to get counts per second, not counts.
 
 ## Self-check quiz
 

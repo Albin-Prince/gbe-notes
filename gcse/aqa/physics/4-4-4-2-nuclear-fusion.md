@@ -2,58 +2,82 @@
 
 ## What you need to know
 
-### What is nuclear fusion?
+**Separate Physics only:** this sub-point is for GCSE Physics 8463 only. Combined Science: Trilogy students do not need it.
 
-**Nuclear fusion** is the joining of two light nuclei to form a heavier nucleus. When this happens, **some of the mass may be converted into the energy of radiation**, and a large amount of energy is released.
+### Start from zero: what is a nucleus?
 
-Fusion is the opposite of fission: fission splits one large nucleus into two smaller ones, while fusion joins two small nuclei into one bigger one. Both processes release energy because the nuclei involved become more stable.
+Everything is made of atoms. At the centre of an atom is the **nucleus**, a tiny, dense ball of **protons** (positive charge) and **neutrons** (no charge). The lightest nucleus is **hydrogen**: most hydrogen nuclei are just 1 proton.
+
+**Nuclear fusion** is the joining of two **light nuclei** to form a heavier nucleus. When this happens, **some of the mass may be converted into the energy of radiation**, and a large amount of energy is released.
+
+**Analogy:** imagine two strong magnets with their like poles facing each other. They push apart. You must push hard to force them together. Once they touch, they snap together and release energy. Two nuclei push apart because both are positive. They need a huge push (very high temperature) to get close enough to snap together.
+
+Fusion is the opposite of **fission**:
+
+- **fission** splits one large nucleus into two smaller ones;
+- **fusion** joins two small nuclei into one bigger one.
+
+Both release energy because the nuclei formed are more stable than the nuclei that started.
 
 ### Fusion in the Sun and stars
 
-Fusion is the source of energy of the Sun and of all stars. In the core of the Sun, temperatures reach about 15 million degrees Celsius and the pressure is enormous. Under these conditions, hydrogen nuclei fuse together to form helium nuclei, releasing energy in the form of radiation (including gamma rays). The energy travels out from the core and eventually reaches the surface of the Sun, then radiates into space. This is the energy that supports life on Earth.
+Fusion is the source of energy of the Sun and all stars. In the core of the Sun the temperature is about 15 million °C and the pressure is enormous. Under these conditions, hydrogen nuclei fuse to form helium nuclei, releasing energy as radiation (including gamma rays). The energy travels out from the core to the surface, then radiates into space. This is the energy that supports life on Earth.
 
-In a star, the very high temperature and pressure are produced by the huge mass of the star pulling its material together through gravity. Gravity compresses the core and heats it until fusion can happen.
+In a star, the huge mass of gas is pulled together by **gravity**. Gravity compresses the core and heats it until fusion can happen.
+
+**Numbered steps for how a star makes energy:**
+
+1. Gravity pulls hydrogen gas inwards and makes the core very dense and very hot.
+2. Hydrogen nuclei move very fast (high temperature).
+3. Some nuclei collide with enough energy to overcome their repulsion.
+4. They fuse to form helium nuclei.
+5. A small amount of mass is converted into energy of radiation.
+6. Energy travels out from the core and radiates into space.
 
 ### Why does fusion need such extreme conditions?
 
-Atomic nuclei are positively charged. Two nuclei that approach each other therefore repel each other strongly, because like charges repel. For fusion to occur, two nuclei must get extremely close (about the size of a nucleus), so the repulsion must be overcome.
+Atomic nuclei are positively charged. Two nuclei that come close repel each other strongly (like charges repel). To fuse, they must get extremely close, about the size of a nucleus, so this repulsion must be overcome.
 
-- A very high **temperature** gives the nuclei high kinetic energy, so they move very fast and can overcome the electrostatic repulsion when they collide.
-- A very high **pressure** (or high density) keeps so many nuclei close together that collisions are frequent.
+- A very high **temperature** gives the nuclei high **kinetic energy**, so they move very fast and can overcome the repulsion when they collide.
+- A very high **pressure** (or high density) keeps many nuclei close together, so collisions are frequent.
 
-When the nuclei get close enough, the stronger nuclear attraction between them takes over and they join together to form one heavier nucleus. Some of the mass is converted into the energy of radiation (gamma rays) and kinetic energy of the products.
+When the nuclei get close enough, the stronger nuclear attraction takes over and they join to form one heavier nucleus. Some of the mass is converted into the energy of radiation and kinetic energy of the products.
 
 ### A typical fusion equation
 
-The easiest fusion reaction to achieve on Earth uses two isotopes of hydrogen: **deuterium** ($^{2}_{1}\text{H}$, 1 proton and 1 neutron) and **tritium** ($^{3}_{1}\text{H}$, 1 proton and 2 neutrons). They fuse to form helium-4 and a neutron:
+The easiest fusion to achieve on Earth uses two isotopes of hydrogen: **deuterium** ($^{2}_{1}\text{H}$, 1 proton and 1 neutron) and **tritium** ($^{3}_{1}\text{H}$, 1 proton and 2 neutrons). They fuse to form helium-4 and a neutron:
 
 $$^{2}_{1}\text{H} + ^{3}_{1}\text{H} \rightarrow\ ^{4}_{2}\text{He} + ^{1}_{0}\text{n} + \text{energy}$$
 
-Check the balancing: mass numbers $2 + 3 = 5$ on the left and $4 + 1 = 5$ on the right; atomic numbers $1 + 1 = 2$ on the left and $2 + 0 = 2$ on the right. Both balance.
+**Check the balancing:** mass numbers: $2 + 3 = 5$ on the left and $4 + 1 = 5$ on the right. Atomic numbers: $1 + 1 = 2$ on the left and $2 + 0 = 2$ on the right. Both balance.
+
+**Remember:** the top number (mass number) is the total number of protons + neutrons. The bottom number (atomic number) is the number of protons. Both must be equal on each side of the arrow.
 
 ### Fusion on Earth
 
-Controlling fusion on Earth is very difficult. It needs enormous temperatures (over 100 million °C, much hotter than the centre of the Sun) to make the nuclei move fast enough, and the hot material cannot touch any container because it would melt or damage it. Scientists use magnetic fields or lasers to hold the material in place and compress it. Fusion reactors are still experimental, but they could one day provide energy with plentiful fuel (hydrogen isotopes from sea water and lithium) and without the long-lived radioactive fission products produced by fission reactors.
+Controlling fusion on Earth is very difficult. It needs enormous temperatures (over 100 million °C, much hotter than the centre of the Sun) to make the nuclei move fast enough, and the hot material cannot touch any container because it would melt or damage it. Scientists use magnetic fields or lasers to hold the material in place and compress it.
 
-In a fusion reactor, the kinetic energy of the fusion products is used to heat a fluid and generate electricity, in the same general way as in a fission reactor. The neutron produced in the deuterium–tritium reaction carries away much of the energy; its kinetic energy is absorbed by the surrounding material as thermal energy.
+Fusion reactors are still experimental. They could one day provide energy with plentiful fuel (hydrogen isotopes from sea water and lithium) and without the long-lived radioactive fission products of fission reactors. In a fusion reactor, the kinetic energy of the fusion products is used to heat a fluid and generate electricity, in the same general way as in a fission reactor. The neutron produced in the deuterium–tritium reaction carries away much of the energy; its kinetic energy is absorbed by the surrounding material as thermal energy.
 
 ### Comparing fission and fusion
 
 | | Nuclear fission | Nuclear fusion |
 | --- | --- | --- |
 | What happens | One large, unstable nucleus splits into two smaller nuclei | Two light nuclei join to form a heavier nucleus |
-| Example | Uranium-235 absorbing a neutron and splitting | Deuterium and tritium fusing to form helium and a neutron |
-| Conditions | Needs a neutron to start; can happen at ordinary temperatures inside a reactor | Needs extremely high temperature and pressure |
+| Example | Uranium-235 absorbs a neutron and splits | Deuterium and tritium fuse to form helium and a neutron |
+| Conditions | Needs a neutron to start; happens at ordinary temperatures inside a reactor | Needs extremely high temperature and pressure |
 | Energy released | Large amount of energy released as kinetic energy of products and gamma radiation | Large amount of energy released; some mass converted into the energy of radiation |
 | Where it happens | Nuclear reactors and nuclear weapons | Stars (including the Sun); experimental fusion reactors on Earth |
-| Waste | Produces radioactive fission products that stay radioactive for a long time | Produces helium and neutrinos/high-energy neutrons; no long-lived fission products, but the neutrons can make reactor materials radioactive over time |
+| Waste | Radioactive fission products that stay radioactive for a long time | Helium and a high-energy neutron; no long-lived fission products, but the neutrons can make reactor materials radioactive over time |
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
 | Nuclear fusion | The joining of two light nuclei to form a heavier nucleus, with some mass converted into the energy of radiation. |
+| Nucleus | The tiny, dense centre of an atom, made of protons and neutrons. |
 | Light nuclei | Small nuclei such as the hydrogen isotopes deuterium and tritium. |
+| Isotope | Forms of the same element with the same number of protons but different numbers of neutrons. |
 | Deuterium | An isotope of hydrogen with 1 proton and 1 neutron, $^{2}_{1}\text{H}$. |
 | Tritium | An isotope of hydrogen with 1 proton and 2 neutrons, $^{3}_{1}\text{H}$. |
 | Helium-4 | The nucleus produced in deuterium–tritium fusion, $^{4}_{2}\text{He}$ (2 protons and 2 neutrons). |
@@ -69,13 +93,13 @@ Deuterium-2 and tritium-3 fuse to form helium and emit one neutron. Complete the
 
 $$^{2}_{1}\text{H} + ^{3}_{1}\text{H} \rightarrow\ ^{A}_{Z}\text{He} + ^{1}_{0}\text{n}$$
 
-**Step 1: balance the mass numbers**
+**Step 1: balance the mass numbers (top numbers).**
 
-Left: $2 + 3 = 5$. Right: $A + 1 = 5$, so $A = 4$.
+Left: $2 + 3 = 5$. Right: $A + 1 = 5$, so $A = 4$ (1 mark).
 
-**Step 2: balance the atomic numbers**
+**Step 2: balance the atomic numbers (bottom numbers).**
 
-Left: $1 + 1 = 2$. Right: $Z + 0 = 2$, so $Z = 2$.
+Left: $1 + 1 = 2$. Right: $Z + 0 = 2$, so $Z = 2$ (1 mark).
 
 **Answer:**
 
@@ -90,8 +114,9 @@ In one fusion reaction, about 0.40% of the total mass of the reacting nuclei is 
 
 **Working:**
 
-1. Mass converted $= 0.40\%$ of $2.0\ \text{kg} = \frac{0.40}{100} \times 2.0 = 0.008\ \text{kg} = 8.0 \times 10^{-3}\ \text{kg}$.
-2. The missing mass is converted into the energy of radiation (gamma rays and kinetic energy of the products) released in the reaction. The products have slightly less mass than the reactants, and the difference appears as energy.
+1. Write the percentage as a fraction: $0.40\% = \dfrac{0.40}{100} = 0.0040$ (1 mark).
+2. Multiply by the mass: $0.0040 \times 2.0\ \text{kg} = 0.0080\ \text{kg} = 8.0 \times 10^{-3}\ \text{kg}$ (1 mark).
+3. The "missing" mass is converted into the energy of radiation (gamma rays and kinetic energy of the products) released in the reaction. The products have slightly less mass than the reactants, and the difference appears as energy (1 mark).
 
 **Answer:** $8.0 \times 10^{-3}\ \text{kg}$ (8.0 g) of mass is converted into energy.
 
@@ -104,25 +129,24 @@ The fusion of deuterium and tritium releases about $3.4 \times 10^{14}\ \text{J}
 
 **Working:**
 
-1. Use $E = P t$, rearranged to $t = \frac{E}{P}$:
-
-$$t = \frac{3.4 \times 10^{14}\ \text{J}}{1.0 \times 10^{9}\ \text{W}} = 3.4 \times 10^{5}\ \text{s}$$
-
-2. Convert seconds to hours: $\frac{3.4 \times 10^{5}}{3600} = 94.4\ \text{hours}$.
+1. Use the equation for power: $P = \dfrac{E}{t}$, so rearrange to make time the subject: $t = \dfrac{E}{P}$ (1 mark).
+2. Substitute the numbers: $t = \dfrac{3.4 \times 10^{14}\ \text{J}}{1.0 \times 10^{9}\ \text{W}} = 3.4 \times 10^{5}\ \text{s}$ (1 mark).
+3. Convert to hours: $\dfrac{3.4 \times 10^{5}\ \text{s}}{3\,600\ \text{s per hour}} = 94.4\ \text{hours}$ (1 mark).
 
 **Answer:** about $3.4 \times 10^{5}\ \text{s}$, which is about 94 hours (almost four days) from 1.0 kg of fusion fuel.
 
-### Worked example 4: why fusion needs high temperature
+### Worked example 4: explaining the conditions for fusion and comparing it with fission
 
-**Question (3 marks).** Explain why nuclear fusion in the Sun requires an extremely high temperature.
+**Question (6 marks).** Explain why nuclear fusion in the Sun needs extremely high temperature and pressure, and compare nuclear fusion with nuclear fission.
 
-**Mark-scheme answer:** The nuclei that fuse are positively charged, so they repel each other electrostatically (1 mark). To fuse, they must get very close to each other, which needs enough energy to overcome this repulsion (1 mark). A very high temperature gives the nuclei high kinetic energy, so they move fast enough to get close enough to fuse despite the repulsion (1 mark).
+**Mark-scheme answer:**
 
-### Worked example 5: exam-style question
-
-**Question (4 marks).** Compare nuclear fission and nuclear fusion.
-
-**Mark-scheme answer:** Fission is the splitting of a large, unstable nucleus (1 mark), while fusion is the joining of two light nuclei to form a heavier nucleus (1 mark). Fission can be started by absorbing a neutron and occurs in reactors at normal temperatures, while fusion needs extremely high temperatures and pressures, as in stars (1 mark). Both release large amounts of energy; in fusion some of the mass is converted into the energy of radiation (1 mark).
+- The nuclei that fuse are positively charged, so they repel each other electrostatically (1 mark).
+- To fuse, they must get very close together, which needs enough energy to overcome this repulsion (1 mark).
+- A very high temperature gives the nuclei high kinetic energy, so they move fast enough to get close enough to fuse; a very high pressure keeps the nuclei close together so collisions are frequent (1 mark).
+- Fission is the splitting of a large, unstable nucleus (for example uranium-235 absorbing a neutron), while fusion is the joining of two light nuclei to form a heavier nucleus (1 mark).
+- Fission happens in reactors at normal temperatures, while fusion happens in stars and needs extreme conditions on Earth (1 mark).
+- Both release large amounts of energy; in fusion some of the mass is converted into the energy of radiation (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -134,7 +158,14 @@ $$t = \frac{3.4 \times 10^{14}\ \text{J}}{1.0 \times 10^{9}\ \text{W}} = 3.4 \ti
 | 2-3 | Balance a fusion equation | Correct mass number and atomic number for the missing nucleus; check both rows balance. |
 | 3 | Describe what happens to mass in fusion | Some of the mass of the nuclei is converted into the energy of radiation; products have slightly less mass. |
 | 4 | Compare fusion and fission | Splitting vs joining; conditions needed; where each happens; energy released; products/waste. |
-| 6 | Describe fusion, its conditions and its comparison with fission | Definition, deuterium–tritium example, high temperature and pressure, stars, mass converted to energy, comparison points. |
+| 6 | Describe fusion, its conditions and how it compares with fission | Definition, deuterium–tritium example, high temperature and pressure, stars, mass converted to energy, comparison points. |
+
+**Command words:**
+
+- **Explain:** link cause and effect, for example "high temperature *so* the nuclei have enough kinetic energy to overcome repulsion".
+- **Compare:** say something about both, for example "fission splits a large nucleus, whereas fusion joins two light nuclei".
+- **Do not accept** "fusion is burning hydrogen" or "fusion splits the nucleus". Fusion **joins** light nuclei.
+- **Balance:** check the top (mass) numbers and the bottom (atomic) numbers.
 
 Model sentences:
 
@@ -146,14 +177,15 @@ Model sentences:
 
 ## Common examiner mistakes
 
-- Confusing fusion with fission. Fusion joins light nuclei; fission splits a large nucleus.
-- Saying fusion happens easily at room temperature. Fusion needs extremely high temperature and pressure.
-- Forgetting that mass is converted into energy. In fusion, the products have slightly less mass than the reactants; the difference becomes energy of radiation.
-- Saying the Sun's energy comes from burning hydrogen or fossil fuels. It comes from nuclear fusion of hydrogen nuclei into helium.
-- Writing that fusion produces no energy of radiation; the energy released includes gamma radiation and kinetic energy of the products.
-- Saying fusion needs no high pressure. High pressure keeps the nuclei close together so collisions happen often enough.
-- Getting the balancing wrong: in $^{2}_{1}\text{H} + ^{3}_{1}\text{H} \rightarrow\ ^{4}_{2}\text{He} + ^{1}_{0}\text{n}$, the mass numbers must total 5 on both sides.
-- Thinking the helium nucleus is "helium gas". It is a helium nucleus at very high energy (an alpha particle).
+- **Mistake:** Confusing fusion with fission. **Correct version:** Fusion joins light nuclei; fission splits a large nucleus.
+- **Mistake:** Fusion happens easily at room temperature. **Correct version:** Fusion needs extremely high temperature and pressure.
+- **Mistake:** Forgetting that mass is converted into energy. **Correct version:** In fusion the products have slightly less mass than the reactants; the difference becomes energy of radiation.
+- **Mistake:** The Sun's energy comes from burning hydrogen or fossil fuels. **Correct version:** It comes from nuclear fusion of hydrogen nuclei into helium.
+- **Mistake:** Fusion produces no energy of radiation. **Correct version:** The energy released includes gamma radiation and kinetic energy of the products.
+- **Mistake:** Fusion needs no high pressure. **Correct version:** High pressure keeps the nuclei close together so collisions happen often enough.
+- **Mistake:** Getting the balancing wrong: in $^{2}_{1}\text{H} + ^{3}_{1}\text{H} \rightarrow\ ^{4}_{2}\text{He} + ^{1}_{0}\text{n}$ the mass numbers must total 5 on both sides. **Correct version:** Always check both rows: mass numbers $2 + 3 = 4 + 1$ and atomic numbers $1 + 1 = 2 + 0$.
+- **Mistake:** The helium nucleus is "helium gas". **Correct version:** It is a helium nucleus at very high energy (an alpha particle).
+- **Mistake:** Fusion needs no energy to start. **Correct version:** Energy must be put in first to heat the nuclei and overcome their repulsion; the energy released is larger than the energy put in.
 
 ## Self-check quiz
 
@@ -186,5 +218,5 @@ channel: Freesciencelessons
 4. The nuclei are positively charged and repel each other, so they must be moving very fast (have high kinetic energy, from a high temperature) to get close enough to fuse. High temperature provides this kinetic energy.
 5. Some of the mass is converted into the energy of radiation released in the fusion reaction.
 6. $^{1}_{0}\text{n}$ (a neutron).
-7. Similarity: both release large amounts of energy (and both involve nuclei rather than electrons). Difference: fission splits a large nucleus while fusion joins two light nuclei; fusion needs extremely high temperature, fission needs a neutron and can occur in a reactor; fusion happens in stars.
+7. Similarity: both release large amounts of energy (and both involve changes in nuclei, not electrons). Difference: fission splits a large nucleus while fusion joins two light nuclei; fusion needs extremely high temperature, fission needs a neutron and can happen in a reactor; fusion happens in stars.
 8. Fission splits one large nucleus into two smaller nuclei, while fusion joins two light nuclei into one heavier nucleus; the two processes go in opposite directions.

@@ -2,7 +2,11 @@
 
 ## What you need to know
 
-Science is not a fixed set of facts. Scientists build **models** to explain what they observe. A model is accepted while it explains the evidence, and it is changed or replaced when new experimental evidence disagrees with it. The history of the atom is the classic example of this. It shows how scientific models develop over time as new evidence appears.
+### Start here: what is a scientific model?
+
+Science is not a fixed set of facts. Scientists build **models** to explain what they observe. A model is a simple picture or idea that explains the evidence so far and makes predictions that can be tested. A model is accepted while it explains the evidence, and it is changed or replaced when new experimental evidence disagrees with it.
+
+Think of a model like a map drawn by explorers. The first map is rough, based on what has been seen so far. When explorers travel further and find the map is wrong, they redraw it. The history of the atom is the classic example of this. It shows how scientific models develop over time as new evidence appears.
 
 ### 1. The solid sphere model
 
@@ -18,7 +22,13 @@ If an atom contains negative electrons, it must also contain positive charge, be
 
 Geiger, Marsden and Rutherford (in Rutherford's group) tested the plum pudding model directly. The idea is often called the **alpha particle scattering experiment** or the gold foil experiment.
 
-**The experiment.** Alpha particles (fast, heavy, positively charged particles) were fired at very thin gold foil in a vacuum. A detector screen that produces a flash of light when an alpha particle hits it was moved around to record the angle at which the alpha particles arrived. Before the experiment, it was known that alpha particles are positive and fast, and the plum pudding model said the positive charge of a gold atom was spread out over the whole atom.
+**The experiment.**
+
+1. Alpha particles (fast, heavy, positively charged particles) were fired at very thin gold foil in a vacuum.
+2. A detector screen that produces a flash of light when an alpha particle hits it was moved around to record the angle at which the alpha particles arrived.
+3. The angles were recorded for many thousands of alpha particles.
+
+Before the experiment, it was known that alpha particles are positive and fast, and the plum pudding model said the positive charge of a gold atom was spread out over the whole atom.
 
 **What the plum pudding model predicted.** If the mass and positive charge are spread thinly across the whole atom, the electric repulsion on a fast alpha particle is far too weak to change its direction much. Almost all alpha particles should pass straight through the foil with only tiny deflections.
 
@@ -61,6 +71,12 @@ About 20 years after the nucleus became an accepted scientific idea, James Chadw
 | 5 | Proton | The positive charge of the nucleus is made of a whole number of protons | Later experiments on the positive charge of nuclei |
 | 6 | Neutron | The nucleus also contains neutral particles called neutrons | Chadwick's experiments, about 20 years after the nuclear model |
 
+### How to explain "why the model changed" in three steps
+
+1. State the **observation** (what the experiment showed).
+2. State the **conclusion** (what this tells you about the atom).
+3. Say **why the old model cannot explain it** (so the model was changed or replaced).
+
 ## Key terms
 
 | Term | Meaning |
@@ -79,7 +95,7 @@ About 20 years after the nucleus became an accepted scientific idea, James Chadw
 
 ### Worked example 1: predicting before the evidence
 
-**Question.** Before the alpha particle scattering experiment, a scientist used the plum pudding model to predict what would happen to alpha particles fired at gold foil. Describe the prediction and explain why the plum pudding model gives it.
+**Question (3 marks).** Before the alpha particle scattering experiment, a scientist used the plum pudding model to predict what would happen to alpha particles fired at gold foil. Describe the prediction and explain why the plum pudding model gives it.
 
 **Answer.** The prediction is that the alpha particles should pass straight through the foil with only very small deflections (1 mark). In the plum pudding model the positive charge and the mass are spread thinly over the whole atom (1 mark), so the repulsive force on a fast positive alpha particle is too weak to deflect it through a large angle (1 mark). This prediction agreed with the "most passed straight through" observation, but the large-angle deflections contradicted it.
 
@@ -99,8 +115,8 @@ A student uses a detector to record the paths of 10 000 alpha particles after th
 
 **Working:**
 
-1. $\frac{1}{10\ 000} \times 100 = 0.01\%$.
-2. About $9\ 964 \div 10\ 000 = 99.64\%$ passed straight through (or almost straight through). The alpha particles were travelling through regions where there was almost no repulsion, so the atom must be mostly empty space.
+1. $\frac{1}{10\ 000} \times 100 = 0.01\%$ (1 mark).
+2. About $9\ 964 \div 10\ 000 = 99.64\%$ passed straight through (or almost straight through) (1 mark). The alpha particles were travelling through regions where there was almost no repulsion, so the atom must be mostly empty space (1 mark).
 
 **Answer:** 0.01% were deflected backwards by more than 90°; 99.64% went nearly straight on, so the atom is mostly empty space.
 
@@ -137,14 +153,22 @@ Model sentences:
 
 ## Common examiner mistakes
 
-- Writing that the plum pudding model has a nucleus. In the plum pudding model the positive charge is spread over the whole atom; there is no nucleus.
-- Saying the nuclear model was accepted immediately after the electron was discovered. The discovery of the electron led to the plum pudding model; the scattering experiment led to the nuclear model.
-- Saying most alpha particles were deflected. Most passed straight through; only a very small fraction were deflected through large angles.
-- Confusing the conclusions: deflections backwards show the mass is concentrated in a nucleus; they do not show that the nucleus is negative when the alpha particles are also positive and were repelled.
-- Crediting Bohr with the discovery of the neutron, or Chadwick with the proton. Bohr adapted the model to give electrons specific orbits; Chadwick provided evidence for neutrons.
-- Writing that the alpha particles were repelled because the nucleus is neutral. A neutral nucleus would not repel a charged alpha particle.
-- Claiming the nuclear model was proved completely in one step. The model developed in steps as each new piece of evidence arrived.
-- Describing Chadwick's or Bohr's experiments in detail. The specification says you do not need these details; spend the time on the conclusions.
+- **Mistake:** The plum pudding model has a nucleus.
+  **Correct version:** In the plum pudding model the positive charge is spread over the whole atom; there is no nucleus.
+- **Mistake:** The nuclear model was accepted as soon as the electron was discovered.
+  **Correct version:** The electron led to the plum pudding model; the alpha scattering experiment led to the nuclear model.
+- **Mistake:** Most alpha particles were deflected through large angles.
+  **Correct version:** Most passed straight through; only a very small fraction were deflected through large angles.
+- **Mistake:** Backward deflections show the nucleus is negative.
+  **Correct version:** Alpha particles are positive and were repelled, so the nucleus must be positive.
+- **Mistake:** Bohr discovered the neutron, or Chadwick discovered the proton.
+  **Correct version:** Bohr adapted the model to give electrons specific orbits; Chadwick provided the evidence for neutrons.
+- **Mistake:** The alpha particles were deflected because the nucleus is neutral.
+  **Correct version:** A neutral nucleus would not repel a charged alpha particle; the nucleus is positive.
+- **Mistake:** The nuclear model was proved completely in one step.
+  **Correct version:** The model developed in steps as each new piece of evidence arrived.
+- **Mistake:** You must describe Chadwick's or Bohr's experiments in detail.
+  **Correct version:** The specification says you do not need these details; spend the time on the conclusions.
 
 ## Self-check quiz
 

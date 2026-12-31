@@ -2,20 +2,27 @@
 
 ## What you need to know
 
-When a nucleus decays, the number of protons and neutrons inside it changes. **Nuclear equations** are used to represent radioactive decay. They show the nucleus before the decay, the particle emitted, and the nucleus left behind.
+### Start from the atom
 
-### The rule of balancing
+Everything is made of tiny parts called **atoms**. The middle of an atom is a tiny, heavy core called the **nucleus**. The nucleus holds two kinds of particle:
 
-In every nuclear equation, two totals must balance on both sides of the arrow:
+- **protons** — particles with a charge of $+1$;
+- **neutrons** — particles with no charge.
 
-- the total **mass number** (top numbers): total nucleons before = total nucleons after;
-- the total **atomic number** (bottom numbers): total charge of the nuclei before = total charge of the nuclei after.
+Protons and neutrons together are called **nucleons**. Most nuclei in a sample are stable. Some are **unstable**: their nucleus is like a tower of blocks that is too wobbly, so it gives out a particle or a burst of energy to become more stable. This is **radioactive decay**, and it happens by itself, at random.
 
-Nothing happens to the nucleons except moving from one nucleus to another, and charge is conserved. So you can always find a missing number by subtracting the numbers on the known side. This is exactly the same as balancing numbers, not chemistry: you do **not** need to know the names of the daughter elements to answer questions on 8463. You only need to balance the top and bottom numbers.
+When a nucleus decays, the number of protons and neutrons inside it changes. A **nuclear equation** is a short sum that shows the nucleus before the decay, the particle it gives out, and the nucleus left behind (the **daughter nucleus**).
 
-### Writing the particles
+### The rule of balancing: two rows that must match
 
-You can write the emitted particles using Greek letters or element symbols:
+Think of a nuclear equation like a see-saw with two rows of numbers that both have to stay level. The top row and the bottom row are separate see-saws.
+
+- The top number is the **mass number** ($A$): the total number of protons plus neutrons. Total mass number before = total mass number after.
+- The bottom number is the **atomic number** ($Z$): the number of protons. Total atomic number before = total atomic number after.
+
+Nothing disappears in a decay: a nucleon only moves from one nucleus to another, and electric charge is conserved. So, if one number is missing, you can always find it by **subtracting** the numbers you know on one side from the number on the other side. You do **not** need to know the names of the daughter elements for 8463. You only need to balance the top and bottom numbers.
+
+### How to write the particles
 
 | Particle | Written as | Mass number (top) | Atomic number (bottom) |
 | --- | --- | --- | --- |
@@ -25,57 +32,48 @@ You can write the emitted particles using Greek letters or element symbols:
 | Neutron | $^{1}_{0}\text{n}$ | 1 | 0 |
 | Proton | $^{1}_{1}\text{p}$ | 1 | 1 |
 
-An alpha particle is a helium nucleus: 2 protons and 2 neutrons. A beta particle is an electron with no nucleons, so its mass number is 0 and its charge is $-1$.
+An **alpha particle** is a helium nucleus: 2 protons and 2 neutrons, tightly bound together. A **beta particle** is a fast electron made inside the nucleus when a neutron changes into a proton. It has no nucleons, so its mass number is 0, and it has a charge of $-1$. A **gamma ray** is a pulse of electromagnetic energy with no mass and no charge.
 
 ### Alpha decay
 
-In alpha decay, the nucleus gives out an alpha particle. The nucleus loses 2 protons and 2 neutrons, so:
+In **alpha decay**, the nucleus gives out an alpha particle. It loses 2 protons and 2 neutrons. So:
 
-- the **mass number decreases by 4**;
-- the **atomic number decreases by 2**;
+- the mass number **decreases by 4**;
+- the atomic number **decreases by 2**;
 - the charge of the nucleus decreases by 2 (it becomes less positive).
-
-The general equation is:
 
 $$^{A}_{Z}\text{X} \rightarrow\ ^{A-4}_{Z-2}\text{Y} + ^{4}_{2}\alpha$$
 
-A real example (you do not need to recall it):
+Example (you do not need to recall real isotopes):
 
 $$^{238}_{92}\text{U} \rightarrow\ ^{234}_{90}\text{Th} + ^{4}_{2}\alpha$$
 
-Check: top row $238 = 234 + 4$; bottom row $92 = 90 + 2$. Both balance.
+Check the top row: $238 = 234 + 4$. Check the bottom row: $92 = 90 + 2$. Both balance.
 
 ### Beta decay
 
-In beta decay, a neutron inside the nucleus turns into a proton and an electron. The proton stays in the nucleus, and the electron is ejected at high speed as a beta particle. Because a neutron is replaced by a proton:
+In **beta decay**, a neutron inside the nucleus turns into a proton and an electron. The proton stays in the nucleus and the electron is thrown out at high speed as a beta particle. So one neutron is replaced by one proton:
 
-- the total number of nucleons does **not** change, so the **mass number stays the same**;
-- the number of protons increases by 1, so the **atomic number increases by 1**;
-- the charge of the nucleus increases by 1 (it becomes more positive).
-
-The general equation is:
+- the total number of nucleons does not change, so the **mass number stays the same**;
+- the number of protons increases by 1, so the **atomic number increases by 1**.
 
 $$^{A}_{Z}\text{X} \rightarrow\ ^{A}_{Z+1}\text{Y} + ^{0}_{-1}\beta$$
 
-A real example (you do not need to recall it):
+Example (not to be recalled):
 
 $$^{14}_{6}\text{C} \rightarrow\ ^{14}_{7}\text{N} + ^{0}_{-1}\beta$$
 
-Check: top row $14 = 14 + 0$; bottom row $6 = 7 + (-1)$. Both balance. The bottom row balances because the beta particle carries away a charge of $-1$, which is the same as adding 1 to the atomic number of the nucleus.
+Check the top row: $14 = 14 + 0$. Check the bottom row: $6 = 7 + (-1)$. Both balance. The bottom row balances because the beta particle carries away a charge of $-1$, which has the same effect as adding 1 to the atomic number of the nucleus.
 
-You can also write beta decay at the level of the particles themselves:
+You can also write beta decay for the particles themselves:
 
 $$^{1}_{0}\text{n} \rightarrow\ ^{1}_{1}\text{p} + ^{0}_{-1}\text{e}$$
 
-This equation shows exactly why the mass number stays the same and the atomic number goes up by 1: one neutron (mass 1, charge 0) is replaced by one proton (mass 1, charge $+1$) plus one electron (mass 0, charge $-1$).
+This shows why the mass number stays the same and the atomic number goes up by 1: one neutron (mass 1, charge 0) becomes one proton (mass 1, charge $+1$) plus one electron (mass 0, charge $-1$).
 
 ### Gamma emission
 
-Gamma emission happens when an excited nucleus loses energy as a gamma ray. A gamma ray has no mass and no charge, so:
-
-- the **mass number does not change**;
-- the **atomic number does not change**;
-- the charge of the nucleus does not change.
+**Gamma emission** happens when an excited (over-energetic) nucleus loses energy as a gamma ray. A gamma ray has no mass and no charge. So neither the mass number nor the atomic number changes, and the element stays the same.
 
 $$^{A}_{Z}\text{X}^{*} \rightarrow\ ^{A}_{Z}\text{X} + ^{0}_{0}\gamma$$
 
@@ -83,108 +81,78 @@ The asterisk ($^{*}$) just means the nucleus had extra energy. Gamma emission of
 
 ### Summary table
 
-| Decay | Particle emitted | Change in mass number | Change in atomic number | Change in charge of nucleus |
-| --- | --- | --- | --- | --- |
-| Alpha | $^{4}_{2}\alpha$ | $-4$ | $-2$ | Decreases by 2 |
-| Beta | $^{0}_{-1}\beta$ | No change | $+1$ | Increases by 1 |
-| Gamma | $^{0}_{0}\gamma$ | No change | No change | No change |
+| Decay | Particle emitted | Change in mass number | Change in atomic number |
+| --- | --- | --- | --- |
+| Alpha | $^{4}_{2}\alpha$ | $-4$ | $-2$ |
+| Beta | $^{0}_{-1}\beta$ | No change | $+1$ |
+| Gamma | $^{0}_{0}\gamma$ | No change | No change |
+
+### Numbered method: completing any nuclear equation
+
+1. Write down what you know, with the top and bottom numbers on every symbol.
+2. Balance the top row (mass numbers): missing top number = known side $-$ the other number on its side.
+3. Balance the bottom row (atomic numbers): missing bottom number = known side $-$ the other number on its side. Watch the sign of $-1$ for a beta particle.
+4. Check both rows by adding across the arrow.
+5. Identify the particle if asked, using the table above.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Nuclear equation | An equation that shows the changes to nuclei and particles during radioactive decay, with mass numbers and atomic numbers balanced. |
-| Mass number (A) | The total number of protons and neutrons in a nucleus; written as the top number. |
-| Atomic number (Z) | The number of protons in a nucleus; written as the bottom number. |
-| Alpha particle | A helium nucleus, $^{4}_{2}\alpha$, emitted in alpha decay. |
-| Beta particle | An electron, $^{0}_{-1}\beta$, ejected from the nucleus when a neutron turns into a proton. |
-| Gamma ray | Electromagnetic radiation, $^{0}_{0}\gamma$, emitted when a nucleus loses energy. |
-| Daughter nucleus | The nucleus left behind after a nucleus decays. |
-| Balanced equation | An equation where the total mass numbers and total atomic numbers are the same on both sides. |
+| Nucleus | The tiny central core of an atom, made of protons and neutrons. |
+| Nucleon | A particle inside the nucleus: a proton or a neutron. |
+| Nuclear equation | A short equation that shows the nuclei and particles in a radioactive decay, with top and bottom numbers balanced. |
+| Mass number ($A$) | Total number of protons and neutrons in a nucleus; the top number. |
+| Atomic number ($Z$) | Number of protons in a nucleus; the bottom number. |
+| Alpha particle | A helium nucleus, $^{4}_{2}\alpha$, given out in alpha decay. |
+| Beta particle | An electron, $^{0}_{-1}\beta$, thrown out when a neutron in the nucleus turns into a proton. |
+| Gamma ray | A pulse of electromagnetic energy, $^{0}_{0}\gamma$, given out when a nucleus loses extra energy. |
+| Daughter nucleus | The nucleus left behind after a decay. |
+| Balanced equation | An equation where the total mass numbers and the total atomic numbers are the same on both sides. |
 
 ## Worked examples
 
 ### Worked example 1: alpha decay of uranium-238
 
-Uranium-238 decays by emitting an alpha particle. Complete the equation:
+Uranium-238 decays by emitting an alpha particle. Complete the equation: $^{238}_{92}\text{U} \rightarrow\ ? + ^{4}_{2}\alpha$
 
-$$^{238}_{92}\text{U} \rightarrow\ ? + ^{4}_{2}\alpha$$
+**Step 1: balance the mass numbers (top).** Mass number of daughter $= 238 - 4 = 234$ (1 mark).
 
-**Step 1: balance the mass numbers (top)**
+**Step 2: balance the atomic numbers (bottom).** Atomic number of daughter $= 92 - 2 = 90$ (1 mark).
 
-$$\text{mass number of daughter} = 238 - 4 = 234$$
-
-**Step 2: balance the atomic numbers (bottom)**
-
-$$\text{atomic number of daughter} = 92 - 2 = 90$$
-
-**Step 3: write the daughter nucleus.**
-
-$$^{238}_{92}\text{U} \rightarrow\ ^{234}_{90}\text{X} + ^{4}_{2}\alpha$$
-
-**Answer:** the daughter nucleus has mass number 234 and atomic number 90.
+**Answer:** $^{238}_{92}\text{U} \rightarrow\ ^{234}_{90}\text{X} + ^{4}_{2}\alpha$. The daughter nucleus has mass number 234 and atomic number 90.
 
 ### Worked example 2: beta decay of carbon-14
 
-Carbon-14 decays by emitting a beta particle. Complete the equation:
+Carbon-14 decays by emitting a beta particle. Complete: $^{14}_{6}\text{C} \rightarrow\ ? + ^{0}_{-1}\beta$
 
-$$^{14}_{6}\text{C} \rightarrow\ ? + ^{0}_{-1}\beta$$
+**Step 1: balance the mass numbers.** $14 - 0 = 14$ (1 mark).
 
-**Step 1: balance the mass numbers**
+**Step 2: balance the atomic numbers.** $6 - (-1) = 6 + 1 = 7$ (1 mark).
 
-$$\text{mass number of daughter} = 14 - 0 = 14$$
-
-**Step 2: balance the atomic numbers**
-
-$$\text{atomic number of daughter} = 6 - (-1) = 6 + 1 = 7$$
-
-**Step 3: write the daughter nucleus.**
-
-$$^{14}_{6}\text{C} \rightarrow\ ^{14}_{7}\text{X} + ^{0}_{-1}\beta$$
-
-**Answer:** the daughter nucleus has mass number 14 and atomic number 7. The mass number has not changed, and the atomic number has gone up by 1.
+**Answer:** $^{14}_{6}\text{C} \rightarrow\ ^{14}_{7}\text{X} + ^{0}_{-1}\beta$. The mass number has not changed and the atomic number has gone up by 1.
 
 ### Worked example 3: finding the emitted particle
 
-Polonium-210 decays into a nucleus with mass number 206 and atomic number 82. Write the balanced equation and identify the particle emitted.
+Polonium-210 decays into a nucleus with mass number 206 and atomic number 82. Write the balanced equation and name the particle emitted.
 
-**Step 1: write what is known**
+**Step 1: write what is known.** $^{210}_{84}\text{Po} \rightarrow\ ^{206}_{82}\text{Pb} + \text{?}$
 
-$$^{210}_{84}\text{Po} \rightarrow\ ^{206}_{82}\text{Pb} + \text{?}$$
+**Step 2: find the missing numbers.** Mass number $= 210 - 206 = 4$. Atomic number $= 84 - 82 = 2$ (1 mark).
 
-**Step 2: find the missing mass number and atomic number**
+**Step 3: match the particle to the table.** Mass number 4 and atomic number 2 is an alpha particle, $^{4}_{2}\alpha$ (1 mark).
 
-$$\text{mass number} = 210 - 206 = 4 \qquad \text{atomic number} = 84 - 82 = 2$$
-
-**Step 3: match the particle to the table**
-
-A particle with mass number 4 and atomic number 2 is an alpha particle, $^{4}_{2}\alpha$.
-
-**Answer:**
-
-$$^{210}_{84}\text{Po} \rightarrow\ ^{206}_{82}\text{Pb} + ^{4}_{2}\alpha$$
+**Answer:** $^{210}_{84}\text{Po} \rightarrow\ ^{206}_{82}\text{Pb} + ^{4}_{2}\alpha$; an alpha particle.
 
 ### Worked example 4: counting alpha and beta decays in a series
 
-Uranium-238 ($^{238}_{92}\text{U}$) eventually decays through a series of alpha and beta decays into lead-206 ($^{206}_{82}\text{Pb}$). Calculate the number of alpha decays and the number of beta decays in this series.
+Uranium-238 ($^{238}_{92}\text{U}$) decays through a series of alpha and beta decays into lead-206 ($^{206}_{82}\text{Pb}$). Calculate the number of alpha decays and the number of beta decays.
 
-**Step 1: alpha decays from the change in mass number**
+**Step 1: use the change in mass number to count alpha decays.** Only alpha decay changes the mass number, by 4 each time. Number of alpha decays $= \frac{238 - 206}{4} = \frac{32}{4} = 8$ (1 mark).
 
-Only alpha decay changes the mass number, by 4 each time.
+**Step 2: find the atomic number change caused by those alpha decays.** Each alpha lowers the atomic number by 2, so 8 alpha decays lower it by $8 \times 2 = 16$: $92 - 16 = 76$ (1 mark).
 
-$$\text{number of alpha decays} = \frac{238 - 206}{4} = \frac{32}{4} = 8$$
-
-**Step 2: find the atomic number change caused by the alpha decays**
-
-Each alpha decay lowers the atomic number by 2, so 8 alpha decays lower it by $8 \times 2 = 16$.
-
-$$92 - 16 = 76$$
-
-**Step 3: work out how many beta decays are needed to reach atomic number 82**
-
-Each beta decay raises the atomic number by 1.
-
-$$\text{number of beta decays} = 82 - 76 = 6$$
+**Step 3: work out how many beta decays are needed to reach 82.** Each beta raises the atomic number by 1: $82 - 76 = 6$ (1 mark).
 
 **Answer:** 8 alpha decays and 6 beta decays.
 
@@ -193,10 +161,10 @@ $$\text{number of beta decays} = 82 - 76 = 6$$
 | Marks | Typical question | What the mark scheme wants |
 | --- | --- | --- |
 | 1 | State the mass number or atomic number of the missing nucleus | A single correct number. |
-| 2 | Complete a nuclear equation | Correct top number and correct bottom number for the missing nucleus or particle. |
+| 2 | Complete a nuclear equation | Correct top number (1) and correct bottom number (1) for the missing nucleus or particle. |
 | 3 | Explain how beta decay changes the nucleus | "A neutron turns into a proton (1); the mass number stays the same (1); the atomic number increases by 1 (1)." |
 | 4 | Compare alpha and beta decay | Changes in mass number and atomic number, the particle emitted, and what happens to the nucleus. |
-| 6 | Describe and explain nuclear equations for alpha and beta decay | Name the particle, show the general equation, explain the changes, balance an example, and explain gamma emission makes no change. |
+| 6 | Describe and explain nuclear equations for alpha and beta decay | Name the particle, show the equation, explain the changes, balance an example, and explain that gamma emission makes no change. |
 
 Model sentences:
 
@@ -208,26 +176,40 @@ Model sentences:
 
 ## Common examiner mistakes
 
-- Forgetting the minus sign in the beta particle's atomic number. $^{0}_{-1}\beta$ has bottom number $-1$, not $+1$.
-- Subtracting 2 from the mass number in beta decay. The mass number does not change in beta decay.
-- Subtracting 1 from the mass number in beta decay because "a neutron turned into a proton". The nucleon stays in the nucleus; only the electron leaves.
-- Balancing only the top row and forgetting the bottom row (or the other way round). Always check both rows.
-- Writing the daughter's atomic number as $Z - (-1) = Z - 1$ instead of $Z + 1$.
-- Saying alpha decay causes the atomic number to decrease by 4. It decreases by 2; the mass number decreases by 4.
-- Writing $^{4}_{2}\alpha$ as if it were a helium atom. It is a helium nucleus.
-- Thinking gamma emission changes the element. It only carries away energy; the proton and neutron numbers do not change.
-- Trying to name the daughter element from the symbol. The specification says the identification of daughter elements is not required; just balance the numbers.
+**Mistake:** Forgetting the minus sign on the beta particle's bottom number, writing $^{0}_{1}\beta$.
+**Correct version:** A beta particle is $^{0}_{-1}\beta$; its bottom number is $-1$.
+
+**Mistake:** Subtracting 2 from the mass number in beta decay.
+**Correct version:** In beta decay the mass number does not change; only the atomic number goes up by 1.
+
+**Mistake:** Subtracting 1 from the mass number in beta decay because "a neutron turned into a proton".
+**Correct version:** The nucleon stays in the nucleus; only the electron leaves. Mass number is unchanged.
+
+**Mistake:** Balancing only the top row and forgetting the bottom row (or the other way round).
+**Correct version:** Always check both rows: top numbers match and bottom numbers match.
+
+**Mistake:** Writing the daughter's atomic number as $Z - (-1) = Z - 1$.
+**Correct version:** $Z - (-1) = Z + 1$, so the atomic number increases by 1.
+
+**Mistake:** Saying alpha decay makes the atomic number decrease by 4.
+**Correct version:** Alpha decay makes the mass number decrease by 4 and the atomic number decrease by 2.
+
+**Mistake:** Calling $^{4}_{2}\alpha$ a helium atom.
+**Correct version:** It is a helium nucleus: 2 protons and 2 neutrons, with no electrons.
+
+**Mistake:** Thinking gamma emission changes the element.
+**Correct version:** Gamma emission carries away energy only; the proton and neutron numbers do not change.
 
 ## Self-check quiz
 
 1. State the mass number and atomic number of an alpha particle.
 2. State the mass number and atomic number of a beta particle.
-3. By how much does the mass number and the atomic number change when a nucleus emits an alpha particle?
+3. By how much do the mass number and the atomic number change when a nucleus emits an alpha particle?
 4. Describe what happens inside the nucleus during beta decay and state how the mass number and atomic number change.
 5. Explain why the mass number and atomic number do not change when a nucleus emits a gamma ray.
 6. Complete the equation: $^{234}_{90}\text{Th} \rightarrow\ ? + ^{4}_{2}\alpha$
 7. Complete the equation: $^{40}_{19}\text{K} \rightarrow\ ? + ^{0}_{-1}\beta$
-8. A nucleus has mass number 210 and atomic number 84. Write the equation for the decay of this nucleus to a daughter with mass number 206 and atomic number 82, and name the particle emitted.
+8. A nucleus with mass number 210 and atomic number 84 decays to a daughter with mass number 206 and atomic number 82. Write the equation and name the particle emitted.
 
 ```youtube
 id: xpSBhUpBXic
@@ -246,8 +228,8 @@ channel: Cognito
 1. Mass number 4, atomic number 2.
 2. Mass number 0, atomic number $-1$.
 3. The mass number decreases by 4; the atomic number decreases by 2.
-4. A neutron turns into a proton and an electron; the electron is ejected as a beta particle. The mass number stays the same (top row balances) and the atomic number increases by 1.
-5. A gamma ray is electromagnetic radiation with mass number 0 and atomic number 0, so removing it changes neither the number of nucleons nor the number of protons.
+4. A neutron turns into a proton and an electron; the electron is thrown out as a beta particle (1 mark). The mass number stays the same and the atomic number increases by 1 (1 mark).
+5. A gamma ray has mass number 0 and atomic number 0, so removing it changes neither the number of nucleons nor the number of protons.
 6. $^{234}_{90}\text{Th} \rightarrow\ ^{230}_{88}\text{X} + ^{4}_{2}\alpha$ (mass $234 - 4 = 230$; atomic number $90 - 2 = 88$).
 7. $^{40}_{19}\text{K} \rightarrow\ ^{40}_{20}\text{X} + ^{0}_{-1}\beta$ (mass $40 - 0 = 40$; atomic number $19 - (-1) = 20$).
 8. $^{210}_{84}\text{Po} \rightarrow\ ^{206}_{82}\text{Pb} + ^{4}_{2}\alpha$; the particle emitted is an alpha particle.
