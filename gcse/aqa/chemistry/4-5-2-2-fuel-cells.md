@@ -2,30 +2,53 @@
 
 ## What you need to know
 
-A **fuel cell** is a type of electrochemical cell. It uses the energy from a chemical reaction between a fuel and oxygen (or air) to produce electricity directly. Unlike a battery, a fuel cell does not store its reactants inside itself. It keeps producing electricity for as long as fuel and oxygen are supplied.
+An **electric current** is a flow of electrons through a wire. A **chemical cell** is a device that makes electricity by using a chemical reaction. A torch battery is a familiar example: you put it in, it goes flat after a while, and then you replace it or recharge it.
 
-This sub-point is **Separate Chemistry only**. It is not assessed in Combined Science: Trilogy. Higher tier students also need the half equations for an alkaline hydrogen–oxygen fuel cell.
+A **fuel cell** is a different kind of cell. It also turns a chemical reaction into electricity, but it does not store the reactants (the chemicals that react) inside itself. Instead, fuel and oxygen are fed into it from outside, and they react. The cell keeps making electricity for as long as the fuel and oxygen are supplied.
+
+**Analogy.** A battery is like a packed lunch: it holds a fixed amount of energy inside, and when it is eaten the lunch is finished. A fuel cell is like a cooker connected to a gas pipe: it keeps working as long as gas flows down the pipe.
+
+### Separate Chemistry only
+
+This sub-point is **Separate Chemistry only**. It is not assessed in Combined Science: Trilogy. It appears on Separate Chemistry Paper 1 (Topic 5: Energy changes).
+
+**Higher tier only:** Higher tier students also need the half equations for an alkaline hydrogen–oxygen fuel cell. Foundation tier Separate students only need the overall reaction, the advantages and the disadvantages.
 
 ### The hydrogen–oxygen fuel cell
 
-The most important fuel cell for your exam is the **hydrogen–oxygen fuel cell**.
+The most important fuel cell for your exam is the **hydrogen–oxygen fuel cell**. Its parts are:
 
-- The fuel is **hydrogen gas**, $\text{H}_2$.
-- Oxygen comes from **air** (or from a cylinder of oxygen).
-- The electrodes are usually made from a porous material coated with a **catalyst**, such as platinum.
-- The electrolyte is an **alkaline** solution, commonly **potassium hydroxide solution**, because hydroxide ions carry the charge through the electrolyte.
+- The **fuel** is **hydrogen gas**, $\text{H}_2$.
+- The **oxygen** comes from **air** (or from a cylinder).
+- The two **electrodes** (the conductors where the reactions happen) are usually made of a porous material coated with a **catalyst**, such as platinum. A catalyst speeds up a reaction without being used up.
+- The **electrolyte** (the substance carrying charge between the electrodes) is an **alkaline** solution, commonly **potassium hydroxide solution**. It contains hydroxide ions, $\text{OH}^-$, which carry the charge through the solution.
 
 The overall reaction is:
 
 $$2\text{H}_2\text{(g)} + \text{O}_2\text{(g)} \rightarrow 2\text{H}_2\text{O(l)}$$
 
-The **only product is water**. Water is not a pollutant, so a hydrogen–oxygen fuel cell does not release carbon dioxide or sulfur dioxide at the point where it is used. The reaction is exothermic: it releases energy, which the cell converts into electrical energy.
+The **only product is water**. Water is not a pollutant, so a hydrogen–oxygen fuel cell does not release carbon dioxide or sulfur dioxide at the point where it is used. The reaction is **exothermic**: it releases energy, and the cell turns that energy into electrical energy.
 
-The cell produces a **voltage** and a **current** continuously while hydrogen and oxygen are fed to it. The electrons flow through the external circuit from the negative electrode to the positive electrode. The ions move through the electrolyte to complete the circuit.
+### How it makes electricity, step by step
+
+**Analogy.** The negative electrode is where hydrogen "lets go" of its electrons. The positive electrode is where oxygen "picks them up". The electrons must travel through the outside wire to get from one side to the other, and that flow of electrons is the current.
+
+1. Hydrogen gas is fed to the **negative electrode**. This electrode is the **anode**.
+2. The catalyst helps hydrogen react with hydroxide ions from the electrolyte. Hydrogen is **oxidised**: it loses electrons.
+3. The electrons cannot pass through the electrolyte, so they flow through the **external circuit** (the wire) to the positive electrode. This flow of electrons is the electric current.
+4. Oxygen from the air is fed to the **positive electrode**. This electrode is the **cathode**.
+5. At the positive electrode, oxygen **gains** the electrons (it is **reduced**) and reacts with water to form hydroxide ions.
+6. The hydroxide ions move through the electrolyte back to the negative electrode. This completes the circuit, so the cell keeps working.
+
+Because the reactants arrive from outside, the cell produces a voltage and a current continuously while hydrogen and oxygen are fed to it.
+
+If higher tier students want to see this in more detail, the half equations are below: the oxidation at the negative electrode loses electrons, and the reduction at the positive electrode gains them.
 
 ### Higher tier only: half equations in an alkaline fuel cell
 
-In an alkaline hydrogen–oxygen fuel cell, the electrolyte contains hydroxide ions, $\text{OH}^-$. At the **negative electrode (anode)**, hydrogen is oxidised and loses electrons:
+A **half equation** shows the reaction at one electrode, including the electrons. Oxidation is **loss of electrons**; reduction is **gain of electrons**.
+
+At the **negative electrode (anode)**, hydrogen is oxidised and loses electrons:
 
 $$2\text{H}_2\text{(g)} + 4\text{OH}^-\text{(aq)} \rightarrow 4\text{H}_2\text{O(l)} + 4e^-$$
 
@@ -33,39 +56,39 @@ At the **positive electrode (cathode)**, oxygen is reduced and gains electrons:
 
 $$\text{O}_2\text{(g)} + 2\text{H}_2\text{O(l)} + 4e^- \rightarrow 4\text{OH}^-\text{(aq)}$$
 
-Check that the two half equations combine to give the overall equation. Adding them cancels the $4\text{OH}^-$ and the $4e^-$, and also cancels two of the four water molecules on the left:
+To check they are right, add them together. The $4\text{OH}^-$ cancels on each side, the $4e^-$ cancels on each side, and two of the four water molecules on the left cancel with two on the right:
 
 $$2\text{H}_2\text{(g)} + \text{O}_2\text{(g)} \rightarrow 2\text{H}_2\text{O(l)}$$
 
-### Fuel cells compared with batteries and other cells
+This is the same overall equation as before, so the half equations are consistent with it.
 
-A **chemical cell** is a single device that converts chemical energy into electrical energy. A **battery** is two or more cells joined together. A chemical cell contains a fixed amount of reactant, so it eventually stops working. A rechargeable battery can be recharged by passing a current in the reverse direction.
+### Fuel cells compared with batteries
 
-A fuel cell is different:
+A **battery** is two or more chemical cells joined together. A chemical cell contains a fixed amount of reactant, so it eventually stops working. A **rechargeable battery** can be recharged by passing a current in the reverse direction.
 
 | Feature | Rechargeable battery | Hydrogen–oxygen fuel cell |
 | --- | --- | --- |
-| Where the reactants are stored | Inside the battery | Supplied from outside (fuel tank and air) |
+| Where the reactants are stored | Inside the battery | Supplied from outside (fuel and air) |
 | How long it lasts | Until the stored reactants are used up, then it is recharged | Continuously, as long as fuel and oxygen are supplied |
-| Products at the point of use | None released during use (it is charged again from the mains) | Water only |
+| What is released at the point of use | Nothing during use (it is charged again from the mains) | Water only |
 | Charging needed | Yes | No; you refuel it with hydrogen instead |
 
 ### Advantages of hydrogen–oxygen fuel cells
 
-- The only product is **water**, so there is **no carbon dioxide**, carbon monoxide, sulfur dioxide or oxides of nitrogen produced at the point of use.
-- They are **more efficient** than many engines at converting chemical energy into useful electrical energy.
-- They are **quiet**, with fewer moving parts than an engine.
+- The only product is **water**, so there is **no carbon dioxide**, carbon monoxide, sulfur dioxide or oxides of nitrogen produced **at the point of use**.
+- They are **more efficient** than many engines at turning chemical energy into useful electrical energy, so less energy is wasted.
+- They are **quiet**, because they have fewer moving parts than an engine.
 - They **produce electricity continuously** while fuel is supplied, so a vehicle can have a longer range than many battery electric vehicles.
-- They do not need to be recharged for hours; refuelling with hydrogen is quick.
+- They do not need hours of charging; refuelling with hydrogen is quick.
 
 ### Limitations and disadvantages of hydrogen–oxygen fuel cells
 
-- **Hydrogen is difficult to store.** It is a light, flammable gas, so it must be stored at very high pressure or as a very cold liquid. Both are expensive and need special, strong tanks.
-- **Transporting hydrogen** is expensive and may need energy.
-- **Producing hydrogen** often uses energy. If that energy comes from fossil fuels (for example steam reforming of methane), carbon dioxide is released during production, even though the fuel cell itself makes only water.
+- **Hydrogen is difficult to store.** It is a light, flammable gas, so it must be kept at very high pressure or as a very cold liquid. Both need special, strong tanks and are expensive.
+- **Transporting hydrogen** is expensive and may use energy.
+- **Producing hydrogen** often needs energy. If that energy comes from fossil fuels (for example, steam reforming of methane), carbon dioxide is released during production, even though the fuel cell itself makes only water.
 - **Fuel cells are expensive to make** because they need catalysts such as platinum, which is rare and costly.
-- There is a **limited refuelling infrastructure** for hydrogen vehicles.
-- A fuel cell only produces a **small voltage** on its own, so several cells must be connected together to give a useful voltage, and it works well at a fairly constant output rather than providing short bursts of high power.
+- There are **few refuelling stations** for hydrogen vehicles.
+- A single fuel cell gives only a **small voltage**, so several cells must be joined together to give a useful voltage. Fuel cells also work best at a fairly constant output rather than giving short bursts of high power.
 
 > **Remember:** A fuel cell converts chemical energy into electrical energy. It does not "make energy". The energy comes from the reaction between hydrogen and oxygen.
 
@@ -74,48 +97,52 @@ A fuel cell is different:
 | Term | Meaning |
 | --- | --- |
 | Fuel cell | An electrochemical cell that produces electricity continuously while it is supplied with fuel and oxygen |
-| Hydrogen–oxygen fuel cell | A fuel cell that reacts hydrogen with oxygen to produce water and electricity |
+| Hydrogen–oxygen fuel cell | A fuel cell that reacts hydrogen with oxygen to make water and electricity |
 | Electrolyte | The substance (for example potassium hydroxide solution) that contains mobile ions and lets charge pass through the cell |
 | Electrode | A conductor in the cell where oxidation or reduction happens |
 | Anode | The negative electrode in a fuel cell, where hydrogen is oxidised (loses electrons) |
 | Cathode | The positive electrode in a fuel cell, where oxygen is reduced (gains electrons) |
 | Half equation | An equation that shows oxidation or reduction at one electrode, including electrons |
+| Oxidation | Loss of electrons |
+| Reduction | Gain of electrons |
 | Catalyst | A substance that speeds up the electrode reactions (for example platinum) without being used up |
 | Chemical cell | A device that converts chemical energy into electrical energy using a chemical reaction |
 | Battery | Two or more chemical cells connected together |
-| Oxidation | Loss of electrons |
-| Reduction | Gain of electrons |
 
 ## Worked examples
 
-**Worked example 1. Overall equation and electron balance (Higher tier).** Write the half equation at the anode and the half equation at the cathode of an alkaline hydrogen–oxygen fuel cell, and show that 4 electrons are transferred per mole of oxygen.
+**Worked example 1 (Higher tier). Overall equation and electron balance.** Write the half equation at the anode and the half equation at the cathode of an alkaline hydrogen–oxygen fuel cell, and show that 4 electrons are transferred per mole of oxygen. (4 marks)
 
-At the anode (oxidation):
+At the anode (oxidation, electrons on the right):
 
 $$2\text{H}_2\text{(g)} + 4\text{OH}^-\text{(aq)} \rightarrow 4\text{H}_2\text{O(l)} + 4e^-$$
 
-At the cathode (reduction):
+At the cathode (reduction, electrons on the left):
 
 $$\text{O}_2\text{(g)} + 2\text{H}_2\text{O(l)} + 4e^- \rightarrow 4\text{OH}^-\text{(aq)}$$
 
-Both half equations contain 4 electrons, so they balance. Adding them:
+Both half equations contain 4 electrons, so they balance (1 mark for each correct half equation with balanced electrons). Adding them cancels the $4\text{OH}^-$ and the $4e^-$ and gives:
 
 $$2\text{H}_2\text{(g)} + \text{O}_2\text{(g)} \rightarrow 2\text{H}_2\text{O(l)}$$
 
-One mole of $\text{O}_2$ takes 4 electrons, so 4 mol of electrons flow through the external circuit for every 1 mol of oxygen that reacts.
+This matches the overall equation (1 mark). One mole of $\text{O}_2$ takes 4 electrons, so 4 mol of electrons flow through the external circuit for every 1 mol of oxygen that reacts (1 mark).
 
-**Worked example 2. Mass of water made (Higher tier).** A fuel cell reacts $0.50\ \text{mol}$ of hydrogen completely with oxygen. Calculate the mass of water formed. ($M_\text{r}$ of $\text{H}_2\text{O} = 18$.)
+**Worked example 2 (Higher tier). Mass of water made.** A fuel cell reacts $0.50\ \text{mol}$ of hydrogen completely with oxygen. Calculate the mass of water formed. ($M_\text{r}$ of $\text{H}_2\text{O} = 18$.) (2 marks)
 
-From the equation $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$, 2 mol $\text{H}_2$ give 2 mol $\text{H}_2\text{O}$, so the ratio is 1 : 1.
+1. Write the balanced equation: $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$. The ratio of $\text{H}_2$ to $\text{H}_2\text{O}$ is 2 : 2, which is 1 : 1 (1 mark).
+2. Use the ratio: $0.50\ \text{mol}$ of $\text{H}_2$ makes $0.50\ \text{mol}$ of $\text{H}_2\text{O}$.
+3. Convert moles to mass: $\text{mass} = \text{moles} \times M_\text{r} = 0.50 \times 18 = 9.0\ \text{g}$ (1 mark).
 
-$$\text{moles of H}_2\text{O} = 0.50\ \text{mol}$$
+**Worked example 3 (Higher tier). Mass of hydrogen needed.** Calculate the mass of hydrogen needed to make $36\ \text{g}$ of water. ($M_\text{r}$: $\text{H}_2 = 2$, $\text{H}_2\text{O} = 18$.)
 
-$$\text{mass} = \text{moles} \times M_\text{r} = 0.50 \times 18 = 9.0\ \text{g}$$
+1. Moles of water: $n = m / M_\text{r} = 36 / 18 = 2.0\ \text{mol}$.
+2. Mole ratio from $2\text{H}_2 + \text{O}_2 \rightarrow 2\text{H}_2\text{O}$: 2 mol $\text{H}_2$ give 2 mol $\text{H}_2\text{O}$, so 2.0 mol $\text{H}_2$ are needed.
+3. Mass of hydrogen: $m = n \times M_\text{r} = 2.0 \times 2 = 4.0\ \text{g}$.
 
-**Worked example 3. Exam-style comparison (4 marks).** A car manufacturer is comparing a hydrogen fuel cell car with a petrol car. Give two advantages and two disadvantages of using a hydrogen–oxygen fuel cell in the car.
+**Worked example 4. Exam-style comparison (4 marks).** A car manufacturer is comparing a hydrogen fuel cell car with a petrol car. Give two advantages and two disadvantages of using a hydrogen–oxygen fuel cell in the car.
 
-- The only product from the fuel cell is water, so it produces no carbon dioxide at the point of use (1 mark). This reduces greenhouse gas emissions from the vehicle.
-- Fuel cells convert the chemical energy into electrical energy efficiently and run quietly (1 mark).
+- The only product of the fuel cell is water, so it produces no carbon dioxide at the point of use (1 mark). This reduces greenhouse gas emissions from the vehicle.
+- Fuel cells turn chemical energy into electrical energy efficiently and run quietly (1 mark).
 - Hydrogen is a flammable gas that must be stored at high pressure or very low temperature in a strong, expensive tank (1 mark).
 - Producing the hydrogen may use fossil fuels and release carbon dioxide, and there are few hydrogen refuelling stations (1 mark).
 
@@ -141,14 +168,22 @@ For Higher tier half equations, always include the state symbols and the electro
 
 ## Common examiner mistakes
 
-- **Saying the only product is carbon dioxide.** The hydrogen–oxygen fuel cell makes **water only**. Do not confuse it with a hydrogen fuel burned in air in an engine, which can also make oxides of nitrogen at high temperature.
-- **Saying a fuel cell "stores" hydrogen inside it.** The reactants are supplied from outside the cell; only a battery stores its reactants inside.
-- **Saying fuel cells "produce no pollution at all".** They produce no pollutants at the point of use, but making and transporting hydrogen can cause emissions.
-- **Writing "it does not need energy to run".** The cell releases energy from the exothermic reaction; hydrogen still has to be made, stored and supplied.
-- **Forgetting the electrons in half equations.** Electrons must appear on the right for oxidation (anode) and on the left for reduction (cathode), and the charges must balance.
-- **Getting the electrodes the wrong way round.** In a fuel cell, hydrogen is oxidised at the negative electrode (anode) and oxygen is reduced at the positive electrode (cathode).
-- **Confusing fuel cells with chemical cells/batteries.** A battery eventually goes flat and is recharged or replaced; a fuel cell runs continuously as long as fuel and oxygen are supplied.
-- **Saying "no carbon dioxide is produced" without qualifying "at the point of use".** Use the full phrase so the mark is secure.
+- **Mistake:** Saying the only product is carbon dioxide.
+- **Correct version:** The hydrogen–oxygen fuel cell makes **water only**. Do not confuse it with hydrogen burned in an engine in air, which can also make oxides of nitrogen at high temperature.
+- **Mistake:** Saying a fuel cell "stores" hydrogen inside it.
+- **Correct version:** The reactants are supplied from outside the cell. Only a battery stores its reactants inside.
+- **Mistake:** Saying fuel cells "produce no pollution at all".
+- **Correct version:** They produce no pollutants **at the point of use**, but making and transporting hydrogen can cause emissions.
+- **Mistake:** Writing "it does not need energy to run".
+- **Correct version:** The cell releases energy from the exothermic reaction, but hydrogen still has to be made, stored and supplied.
+- **Mistake:** Leaving the electrons out of half equations.
+- **Correct version:** Electrons go on the right for oxidation (anode) and on the left for reduction (cathode), and the charges must balance.
+- **Mistake:** Getting the electrodes the wrong way round.
+- **Correct version:** In a fuel cell, hydrogen is oxidised at the negative electrode (anode) and oxygen is reduced at the positive electrode (cathode).
+- **Mistake:** Confusing fuel cells with batteries.
+- **Correct version:** A battery goes flat and is recharged or replaced; a fuel cell runs continuously as long as fuel and oxygen are supplied.
+- **Mistake:** Writing "no carbon dioxide is produced" without saying where.
+- **Correct version:** Write "no carbon dioxide is produced **at the point of use**" so the mark is secure.
 
 ## Self-check quiz
 
