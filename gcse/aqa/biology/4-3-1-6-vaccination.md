@@ -2,15 +2,19 @@
 
 ## What you need to know
 
-**Vaccination** is a way of protecting people from infectious diseases before they meet the pathogen. A **vaccine** is a medicine that contains a **dead or inactive form of a pathogen**, or small pieces of its **antigens**. Because the pathogen is dead or inactive, it cannot cause the disease, but the immune system still responds to it.
+Your immune system can protect you from a disease, but only after it has met the pathogen once. Meeting a dangerous pathogen for the first time can make you very ill. **Vaccination** gives your body that first meeting safely, before you meet the real pathogen.
+
+**Vaccination** is the act of giving someone a **vaccine**. A vaccine is a medicine that contains a **dead or inactive form of a pathogen**, or small pieces of its **antigens**. Because the pathogen is dead or inactive, it cannot cause the disease. The immune system still responds to its antigens.
+
+Think of a vaccine as a **fire drill**. A fire drill lets everyone practise what to do without a real fire. The vaccine lets your immune system practise on a harmless copy of the pathogen, so it is ready when the real danger arrives.
 
 This sub-point is assessed in Combined Science: Trilogy as well as in GCSE Biology.
 
-### How a vaccine works
+### How a vaccine works: step by step
 
 1. The vaccine is **injected** or **swallowed**.
 2. The **antigens** on the dead or inactive pathogen are recognised as foreign by the immune system.
-3. **Lymphocytes** make **antibodies** that are complementary to the antigens.
+3. **Lymphocytes** make **antibodies** that are complementary to those antigens.
 4. Some lymphocytes become **memory cells**. These stay in the blood for a long time.
 5. If the person later meets the **real, live pathogen**, the memory cells respond **quickly**. They divide and make lots of the correct antibodies, so the person usually does not become ill, or only has mild symptoms.
 
@@ -19,8 +23,10 @@ This protection is called **active immunity**, because the body makes its own an
 ### Why vaccination is useful
 
 - It protects the **individual** from serious illness.
-- It protects the **population**. If most people are vaccinated, the pathogen cannot spread easily from person to person. This is called **herd immunity**. It protects people who cannot be vaccinated, such as newborn babies, people with a weakened immune system and people who are allergic to part of the vaccine.
+- It protects the **population**. If most people are vaccinated, the pathogen cannot spread easily from person to person. This is called **herd immunity**. Herd immunity protects people who cannot be vaccinated, such as newborn babies, people with a weakened immune system and people who are allergic to part of the vaccine.
 - It has reduced or wiped out serious diseases. For example, the **MMR vaccine** protects against **measles, mumps and rubella**.
+
+**How herd immunity works:** imagine a class where almost everyone is immune. If one pupil brings in a virus, it has very few people it can infect, so it cannot spread far. The chain of infection is broken. This is why vaccination programmes work best when most people take part.
 
 ### Benefits and risks of vaccination
 
@@ -35,10 +41,6 @@ AQA expects you to **evaluate** vaccination, giving both benefits and risks.
 | Has controlled many dangerous diseases | If vaccination rates fall, diseases such as measles can return |
 
 Scientists test vaccines in large **clinical trials** to check that they are safe and that they work before they are approved.
-
-### How vaccination prevents epidemics
-
-If a large proportion of a population is immune, the pathogen has fewer people it can infect. The **chain of transmission** is broken. This is why vaccination programmes are most effective when most people take part.
 
 > **Remember:** a vaccine does **not** contain a live pathogen that causes the disease. It contains a **dead or inactive** pathogen or its **antigens**. Vaccination gives **active immunity**, not passive immunity.
 
@@ -96,7 +98,7 @@ Vaccination is examined with 1 to 4 mark questions and 6 mark evaluation questio
 - **4 marks:** Link the vaccine, memory cells, second response and protection of the individual or population.
 - **6 marks:** Give at least two benefits and one risk, then finish with a clear judgement that uses the evidence ("therefore the benefits outweigh the risks for most people").
 
-**Mark-scheme wording:**
+**Mark-scheme wording that earns marks:**
 
 - Write that a vaccine contains a **dead or inactive** pathogen, or **antigens**. Do not say it contains "weak live bacteria" if the question expects dead/inactive.
 - Use "**memory cells**" and "**antibodies**" in your answer.
@@ -106,14 +108,14 @@ Vaccination is examined with 1 to 4 mark questions and 6 mark evaluation questio
 
 ## Common examiner mistakes
 
-- Saying a vaccine "kills the pathogen" or "contains antibiotics". A vaccine trains the **immune system**; it is not an antibiotic.
-- Saying a vaccine gives you the disease. It contains a **dead or inactive** pathogen or its antigens, so it cannot cause the disease.
-- Writing "white blood cells attack the vaccine". It is the **immune system** that responds to the **antigens** and makes **memory cells**.
-- Forgetting **memory cells** in an explanation of long-term immunity.
-- Confusing **herd immunity** with "everyone is protected because the vaccine is strong". Herd immunity means the **spread** of the pathogen is reduced because most people are immune.
-- Saying "vaccines are 100% effective and have no risks". Evaluation answers need **both** benefits and risks.
-- Describing passive immunity (antibodies given from another person) when asked about vaccination. Vaccination gives **active immunity**.
-- Forgetting that vaccination protects people who **cannot** be vaccinated, such as newborn babies or people with a weakened immune system.
+- **Mistake:** "A vaccine kills the pathogen" or "contains antibiotics". **Correct:** A vaccine trains the **immune system**; it is not an antibiotic.
+- **Mistake:** "A vaccine gives you the disease." **Correct:** It contains a **dead or inactive** pathogen or its antigens, so it cannot cause the disease.
+- **Mistake:** "White blood cells attack the vaccine." **Correct:** The **immune system** responds to the **antigens** and makes **memory cells**.
+- **Mistake:** Explaining long-term immunity without mentioning memory cells. **Correct:** Always include **memory cells** that divide quickly and make lots of antibodies.
+- **Mistake:** Saying herd immunity means "everyone is protected because the vaccine is strong". **Correct:** Herd immunity means the **spread** of the pathogen is reduced because most people are immune.
+- **Mistake:** "Vaccines are 100% effective and have no risks." **Correct:** Evaluation answers need **both** benefits and risks.
+- **Mistake:** Describing passive immunity (antibodies given from another person) for vaccination. **Correct:** Vaccination gives **active immunity**.
+- **Mistake:** Forgetting who herd immunity protects. **Correct:** It protects people who **cannot** be vaccinated, such as newborn babies or people with a weakened immune system.
 
 ## Self-check quiz
 

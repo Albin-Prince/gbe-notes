@@ -4,11 +4,21 @@
 
 This sub-point is **Separate Biology only**. Combined Science: Trilogy students do not need to learn it.
 
-Plants cannot run away from herbivores and they have no antibodies. Instead they have **physical**, **chemical** and **mechanical** defences that stop pathogens getting in and stop herbivores eating them.
+### Start from zero: how do plants protect themselves?
+
+Animals can run away from danger, and our bodies make antibodies to fight germs. Plants cannot run away, and they do not make antibodies. So how do they survive?
+
+Plants have **defences** that stop pathogens getting in and stop herbivores eating them. A **pathogen** is a microorganism that causes disease (such as a fungus or bacterium). A **herbivore** is an animal that eats plants.
+
+The defences come in three groups: **physical**, **chemical** and **mechanical**. Think of a house protecting itself:
+
+- **Physical** defences are the walls and doors: they stop things getting inside.
+- **Chemical** defences are like bad-tasting or poisonous food: they put pests off eating.
+- **Mechanical** defences are like spikes on a fence: they stop animals reaching the house.
 
 ### Physical defences
 
-These are barriers that stop a pathogen entering or weaken its attack:
+These are barriers that stop a pathogen entering or weaken its attack.
 
 - **Waxy cuticle:** a waterproof, waxy layer on the upper surface of leaves. It stops water collecting on the leaf, so pathogens cannot land and germinate in a film of water. It also reduces water loss.
 - **Cell walls made of cellulose:** the tough cell wall strengthens plant cells and forms a physical barrier that resists pathogens entering.
@@ -17,15 +27,15 @@ These are barriers that stop a pathogen entering or weaken its attack:
 
 ### Chemical defences
 
-Plants make chemicals that kill or deter pathogens and herbivores:
+Plants make chemicals that kill or deter pathogens and herbivores.
 
-- **Antibacterial chemicals:** some plants produce chemicals that kill bacteria, for example in mint and rosemary plants. These chemicals may be extracted and used as medicines or flavourings.
+- **Antibacterial chemicals:** some plants produce chemicals that kill bacteria, for example mint and rosemary plants. These chemicals may be extracted and used as medicines or flavourings.
 - **Poisons:** some plants produce poisons that deter herbivores from eating them, for example foxgloves and deadly nightshade.
 - **Deterrent chemicals:** some plants release chemicals that make leaves taste unpleasant or smell strongly, for example when damaged by insects.
 
 ### Mechanical defences
 
-These use the plant's structure to stop herbivores:
+These use the plant's structure to stop herbivores.
 
 - **Thorns and spines:** sharp structures on stems and leaves deter herbivores from touching or eating the plant.
 - **Hairs on leaves and stems:** fine hairs make it difficult for insects to land, feed or move over the surface.
@@ -40,7 +50,7 @@ These use the plant's structure to stop herbivores:
 | Chemical | Antibacterial chemicals, poisons, deterrent chemicals | Kill pathogens or deter herbivores |
 | Mechanical | Thorns, spines, hairs, stinging hairs, drooping leaves | Stop herbivores reaching, landing on or eating the plant |
 
-> **Remember:** these defences are **non-specific**. A plant does not make antibodies to one particular pathogen; its defences protect against many pathogens and herbivores at once.
+> **Key point:** these defences are **non-specific**. A plant does not make antibodies to one particular pathogen. Its defences protect against many pathogens and herbivores at once.
 
 ## Key terms
 
@@ -59,11 +69,17 @@ These use the plant's structure to stop herbivores:
 
 ## Worked examples
 
-**Worked example 1 (3 marks, exam style). Describe one physical, one chemical and one mechanical defence of a plant.** Physical: a waxy cuticle on the leaf stops water collecting and stops pathogens entering (1). Chemical: the plant produces antibacterial chemicals that kill bacteria, or poisons that deter herbivores (1). Mechanical: thorns or spines stop herbivores eating the plant, or stinging hairs inject a stinging chemical (1).
+**Worked example 1 (3 marks, exam style). Describe one physical, one chemical and one mechanical defence of a plant.**
 
-**Worked example 2 (2 marks). Explain how a waxy cuticle protects a leaf from disease.** It forms a waterproof barrier that stops pathogens entering the leaf (1) and stops water collecting on the surface, so pathogens cannot germinate in a film of water (1).
+Physical: a waxy cuticle on the leaf stops water collecting and stops pathogens entering (1). Chemical: the plant produces antibacterial chemicals that kill bacteria, or poisons that deter herbivores (1). Mechanical: thorns or spines stop herbivores eating the plant, or stinging hairs inject a stinging chemical (1).
 
-**Worked example 3 (4 marks, exam style). Explain why a plant with a thick, tough bark is less likely to be damaged by pathogens than a plant without bark.** The bark is a physical barrier that covers the stem (1) and stops pathogens entering the living tissue (1). Without bark, pathogens could enter through damaged areas (1). It also protects against physical damage that would let pathogens in (1).
+**Worked example 2 (2 marks). Explain how a waxy cuticle protects a leaf from disease.**
+
+It forms a waterproof barrier that stops pathogens entering the leaf (1) and stops water collecting on the surface, so pathogens cannot germinate in a film of water (1).
+
+**Worked example 3 (4 marks, exam style). Explain why a plant with a thick, tough bark is less likely to be damaged by pathogens than a plant without bark.**
+
+The bark is a physical barrier that covers the stem (1) and stops pathogens entering the living tissue (1). Without bark, pathogens could enter through damaged areas (1). It also protects against physical damage that would let pathogens in (1).
 
 **Worked example 4 (data interpretation, 3 marks). In an experiment, 60 out of 200 leaves on plants with a thick waxy cuticle were infected by a fungus, compared with 150 out of 200 leaves on plants with a thin waxy cuticle. Calculate the percentage of infected leaves in each group.**
 
@@ -73,7 +89,9 @@ $$\text{thin cuticle: } \frac{150}{200} \times 100 = 75\%$$
 
 The thick cuticle reduced the percentage of infected leaves by $75 - 30 = 45$ percentage points. (1 mark for each percentage, 1 mark for the comparison/conclusion.)
 
-**Worked example 5 (6 marks, exam style). A gardener finds that insects are eating the leaves of a plant. Explain how the plant's mechanical, chemical and physical defences may reduce the damage.** Thorns and spines deter insects and other herbivores from reaching the leaf (1). Hairs on the leaf make it hard for insects to land and feed (1). Stinging hairs inject a chemical that harms herbivores (1). Chemical poisons or deterrents make the leaf taste unpleasant or toxic, so herbivores stop eating (1). A waxy cuticle and tough cell wall make the leaf harder to eat (1) and protect against infection by pathogens that could enter through the damaged area (1).
+**Worked example 5 (6 marks, exam style). A gardener finds that insects are eating the leaves of a plant. Explain how the plant's mechanical, chemical and physical defences may reduce the damage.**
+
+Thorns and spines deter insects and other herbivores from reaching the leaf (1). Hairs on the leaf make it hard for insects to land and feed (1). Stinging hairs inject a chemical that harms herbivores (1). Chemical poisons or deterrents make the leaf taste unpleasant or toxic, so herbivores stop eating (1). A waxy cuticle and tough cell wall make the leaf harder to eat (1) and protect against infection by pathogens that could enter through the damaged area (1).
 
 ## Exam technique and mark-scheme wording
 
@@ -94,14 +112,14 @@ This is a separate-biology topic examined with short-answer and extended-respons
 
 ## Common examiner mistakes
 
-- **Saying plants make antibodies.** Plants have no lymphocytes or antibodies; their defences are physical, chemical and mechanical.
-- **Calling a waxy cuticle a chemical defence.** It is a physical barrier.
-- **Calling thorns a chemical defence.** Thorns and spines are mechanical defences; poisons are chemical.
-- **Mixing up herbs and herbivores.** Herbivores are animals that eat plants; the chemicals that deter them are poisons or deterrents.
-- **Forgetting that cell walls are made of cellulose.** Write "cellulose cell wall" rather than just "cell wall".
-- **Describing only one category when asked for three.** AQA questions often ask for one physical, one chemical and one mechanical defence – label which is which.
-- **Writing "the plant closes its stomata to stop all pathogens".** Stomata are mainly for gas exchange and water loss; pathogens can still enter through them, and closing them is not a named defence against disease in this spec.
-- **Not explaining the link.** "The plant has thorns" earns 1 mark for naming; add "which stop herbivores eating it" for the explanation mark.
+- **Mistake: saying plants make antibodies.** Correct version: plants have no lymphocytes or antibodies; their defences are physical, chemical and mechanical.
+- **Mistake: calling a waxy cuticle a chemical defence.** Correct version: the waxy cuticle is a physical barrier.
+- **Mistake: calling thorns a chemical defence.** Correct version: thorns and spines are mechanical defences; poisons are chemical.
+- **Mistake: mixing up herbs and herbivores.** Correct version: herbivores are animals that eat plants; the chemicals that deter them are poisons or deterrents.
+- **Mistake: forgetting that cell walls are made of cellulose.** Correct version: write "cellulose cell wall" rather than just "cell wall".
+- **Mistake: describing only one category when asked for three.** Correct version: AQA questions often ask for one physical, one chemical and one mechanical defence; label which is which.
+- **Mistake: writing "the plant closes its stomata to stop all pathogens".** Correct version: stomata are mainly for gas exchange and water loss; pathogens can still enter through them, and closing them is not a named defence against disease in this spec.
+- **Mistake: not explaining the link.** Correct version: "the plant has thorns" earns 1 mark for naming; add "which stop herbivores eating it" for the explanation mark.
 
 ## Self-check quiz
 

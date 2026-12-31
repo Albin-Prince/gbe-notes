@@ -4,15 +4,26 @@
 
 This sub-point is **Separate Biology only** and **Higher tier**. Combined Science: Trilogy students do not need to learn it.
 
-Monoclonal antibodies are useful because they are **specific** – each one binds to one exact antigen – and they can be made in **large quantities**. They are used to **test**, to **measure**, to **treat** and to **research**.
+### Start from zero: why are monoclonal antibodies useful?
+
+An **antibody** is a protein made by a white blood cell called a lymphocyte. It has a shape that fits one particular **antigen** (a molecule on the surface of a germ or cell), like a key fits a lock.
+
+A **monoclonal antibody** comes from one clone of identical lymphocytes. So every antibody in the batch is exactly the same. Two things make them very useful:
+
+1. **They are specific.** Each one binds to one exact antigen only.
+2. **They can be made in large quantities.**
+
+Because of this, monoclonal antibodies are used to **test**, to **measure**, to **treat** and to **research**.
+
+Think of them like a **guided delivery van**. You tell the van where to go (the antigen it fits), and it goes straight there. It can carry a dye to show where it went, or a medicine to treat what it finds.
 
 ### 1. Pregnancy testing
 
-A pregnancy test detects the hormone **hCG** (**human chorionic gonadotrophin**) in urine. hCG is made by the developing placenta soon after the embryo implants.
+A pregnancy test detects a hormone called **hCG** (**human chorionic gonadotrophin**) in urine. A hormone is a chemical messenger. hCG is made by the developing placenta (the organ that feeds the embryo) soon after the embryo implants in the womb.
 
-How the test strip works:
+How the test strip works, step by step:
 
-1. The test strip has **monoclonal antibodies that bind to hCG** fixed in a band near the result window.
+1. The test strip has **monoclonal antibodies that bind to hCG** fixed in a band near the result window (the test line).
 2. When urine is applied, it travels along the strip. If the woman is pregnant, hCG in the urine binds to these antibodies.
 3. A second set of **mobile antibodies with a coloured dye** moves with the urine and binds to a different part of the hCG. This forms a coloured line at the test band.
 4. A **control line** further along the strip contains antibodies that bind to the mobile antibodies whether or not hCG is present. This shows that the test has worked.
@@ -23,7 +34,7 @@ So a positive test shows two lines: the test line (hCG present) and the control 
 
 Monoclonal antibodies can detect and measure specific molecules because they bind only to their target:
 
-- **Detecting pathogens:** for example, influenza virus or *HIV* antigens in a fluid sample.
+- **Detecting pathogens:** for example, influenza virus or HIV antigens in a fluid sample.
 - **Measuring hormone levels:** for example, thyroid hormones or hCG levels.
 - **Identifying blood clots:** antibodies bound to a marker on a clot can show where it is.
 - **Detecting toxins** or markers of disease in blood or tissue samples.
@@ -45,7 +56,7 @@ Monoclonal antibodies are used in laboratories to **locate and measure specific 
 
 | Advantages | Disadvantages |
 | --- | --- |
-| Highly specific – bind only to the target molecule | Expensive to produce and purify |
+| Highly specific: bind only to the target molecule | Expensive to produce and purify |
 | Can be produced in very large quantities | Production uses mice, which raises ethical concerns |
 | Single batch can be used for many identical tests | The body may treat a mouse-derived antibody as foreign and mount an immune response |
 | Targeted treatments cause less damage to healthy cells | Side effects (fever, tiredness, allergic reactions) still occur in patients |
@@ -57,6 +68,7 @@ Monoclonal antibodies are used in laboratories to **locate and measure specific 
 | hCG (human chorionic gonadotrophin) | The pregnancy hormone detected in urine by a pregnancy test |
 | Monoclonal antibody | An identical antibody made by a single clone of lymphocytes; binds one specific antigen |
 | Antigen | A molecule on a cell or pathogen surface that an antibody can bind to |
+| Hormone | A chemical messenger carried in the blood |
 | Test line | The band on a pregnancy test where hCG–antibody complexes form a coloured line |
 | Control line | The band that shows the test has worked, whether or not hCG is present |
 | Diagnosis | Identifying the cause of a disease or condition from tests and symptoms |
@@ -67,9 +79,13 @@ Monoclonal antibodies are used in laboratories to **locate and measure specific 
 
 ## Worked examples
 
-**Worked example 1 (4 marks, exam style). Explain how a monoclonal antibody is used in a pregnancy test.** The test strip contains monoclonal antibodies that bind to hCG (1 mark). If hCG is present in the urine, it binds to these antibodies (1 mark). A mobile dye-labelled antibody binds to a different part of the hCG and forms a coloured line (1 mark). A control line forms whether or not hCG is present, showing the test has worked (1 mark).
+**Worked example 1 (4 marks, exam style). Explain how a monoclonal antibody is used in a pregnancy test.**
 
-**Worked example 2 (4 marks, exam style). Explain how a monoclonal antibody can be used to treat cancer.** The antibody is made to bind to an antigen on the surface of the cancer cell (1 mark). A drug or radioactive substance is attached to the antibody (1 mark). When the antibody binds to the cancer cell, it delivers the drug or radiation directly to the cancer cell (1 mark), so healthy cells are less damaged than with standard chemotherapy (1 mark).
+The test strip contains monoclonal antibodies that bind to hCG (1 mark). If hCG is present in the urine, it binds to these antibodies (1 mark). A mobile dye-labelled antibody binds to a different part of the hCG and forms a coloured line (1 mark). A control line forms whether or not hCG is present, showing the test has worked (1 mark).
+
+**Worked example 2 (4 marks, exam style). Explain how a monoclonal antibody can be used to treat cancer.**
+
+The antibody is made to bind to an antigen on the surface of the cancer cell (1 mark). A drug or radioactive substance is attached to the antibody (1 mark). When the antibody binds to the cancer cell, it delivers the drug or radiation directly to the cancer cell (1 mark), so healthy cells are less damaged than with standard chemotherapy (1 mark).
 
 **Worked example 3 (calculation, 3 marks). In a batch of 2 000 monoclonal antibody test kits, 14 are faulty. Calculate the percentage of faulty kits.**
 
@@ -77,15 +93,19 @@ $$\frac{14}{2000} \times 100 = 0.7\%$$
 
 (1 mark for the correct fraction, 1 mark for the answer 0.7%, 1 mark for the % sign.)
 
-**Worked example 4 (3 marks). A pregnancy test shows only the control line. What does this mean?** The control line shows that the test has worked (1 mark). Only the control line means no test line has formed, so hCG was not detected (1 mark). This means the result is negative: the woman is not pregnant, or the test was taken too early for hCG to be detected (1 mark).
+**Worked example 4 (3 marks). A pregnancy test shows only the control line. What does this mean?**
 
-**Worked example 5 (6 marks, exam style). Evaluate the use of monoclonal antibodies in treating cancer.** Monoclonal antibodies bind specifically to antigens on cancer cells (1) so the attached drug or radioactive substance is delivered directly to the cancer cells (1). This means healthy cells are less damaged than by conventional chemotherapy, reducing side effects (1). They can be produced in large amounts, so treatment can be scaled up (1). However, production is expensive and uses mice, raising ethical and cost concerns (1). Patients may have an immune reaction to the mouse-derived antibody or other side effects, and not all cancer cells may carry the antigen (1). Overall, they are useful for some cancers, but the benefits must be weighed against cost and side effects.
+The control line shows that the test has worked (1 mark). Only the control line means no test line has formed, so hCG was not detected (1 mark). This means the result is negative: the woman is not pregnant, or the test was taken too early for hCG to be detected (1 mark).
+
+**Worked example 5 (6 marks, exam style). Evaluate the use of monoclonal antibodies in treating cancer.**
+
+Monoclonal antibodies bind specifically to antigens on cancer cells (1) so the attached drug or radioactive substance is delivered directly to the cancer cells (1). This means healthy cells are less damaged than by conventional chemotherapy, reducing side effects (1). They can be produced in large amounts, so treatment can be scaled up (1). However, production is expensive and uses mice, raising ethical and cost concerns (1). Patients may have an immune reaction to the mouse-derived antibody or other side effects, and not all cancer cells may carry the antigen (1). Overall, they are useful for some cancers, but the benefits must be weighed against cost and side effects.
 
 ## Exam technique and mark-scheme wording
 
 AQA examines this topic with short-answer and extended-response questions. The pregnancy test is the most common 3–4 mark question.
 
-- **Command words:** "Explain how" for the pregnancy test or cancer treatment – say what the antibody binds to and what happens as a result. "Evaluate" – give both advantages and disadvantages and a conclusion. "Give" or "State" – one mark for one use.
+- **Command words:** "Explain how" for the pregnancy test or cancer treatment: say what the antibody binds to and what happens as a result. "Evaluate": give both advantages and disadvantages and a conclusion. "Give" or "State": one mark for one use.
 - **Typical mark tariffs:** 1 mark for one correct use; 3–4 marks for explaining the pregnancy test; 4 marks for cancer treatment; 6 marks for evaluation.
 - **Mark-scheme wording that earns marks:**
   - "antibodies bind to hCG"
@@ -99,14 +119,14 @@ AQA examines this topic with short-answer and extended-response questions. The p
 
 ## Common examiner mistakes
 
-- **Mixing up the test line and the control line.** The control line shows the test worked; the test line shows hCG is present.
-- **Saying hCG is produced by the baby.** It is made by the placenta (the developing embryo/placenta) and is found in the mother's urine.
-- **Saying monoclonal antibodies kill cancer cells by themselves.** They deliver an attached drug or radioactive substance to the cancer cells; the treatment does the killing.
-- **Saying monoclonal antibodies are non-specific.** They are highly specific because they come from one clone of lymphocytes.
-- **Forgetting the disadvantages.** Every evaluate question needs side effects, cost or ethical concerns as well as benefits.
-- **Writing "antibodies are used in antibiotics".** Monoclonal antibodies are proteins used in tests and treatments; antibiotics are medicines that kill bacteria.
-- **Saying a negative pregnancy test proves the woman is not pregnant.** It can be negative if taken too early, when hCG is still low – mention this where it is relevant.
-- **Confusing diagnosis with treatment.** Diagnosis means detecting/identifying a condition (pregnancy test, pathogen test); treatment means fighting the condition (cancer therapy).
+- **Mistake: mixing up the test line and the control line.** Correct version: the control line shows the test worked; the test line shows hCG is present.
+- **Mistake: saying hCG is produced by the baby.** Correct version: it is made by the placenta and is found in the mother's urine.
+- **Mistake: saying monoclonal antibodies kill cancer cells by themselves.** Correct version: they deliver an attached drug or radioactive substance to the cancer cells; the treatment does the killing.
+- **Mistake: saying monoclonal antibodies are non-specific.** Correct version: they are highly specific because they come from one clone of lymphocytes.
+- **Mistake: forgetting the disadvantages.** Correct version: every evaluate question needs side effects, cost or ethical concerns as well as benefits.
+- **Mistake: writing "antibodies are used in antibiotics".** Correct version: monoclonal antibodies are proteins used in tests and treatments; antibiotics are medicines that kill bacteria.
+- **Mistake: saying a negative pregnancy test proves the woman is not pregnant.** Correct version: it can be negative if taken too early, when hCG is still low.
+- **Mistake: confusing diagnosis with treatment.** Correct version: diagnosis means detecting or identifying a condition (pregnancy test, pathogen test); treatment means fighting the condition (cancer therapy).
 
 ## Self-check quiz
 

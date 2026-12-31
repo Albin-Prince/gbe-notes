@@ -2,52 +2,56 @@
 
 ## What you need to know
 
-A **communicable (infectious) disease** is a disease that can spread from one organism to another. Communicable diseases are caused by **pathogens**. A pathogen is a microorganism that causes disease. There are four main types of pathogen.
+### What is a communicable disease?
 
-| Type of pathogen | Example diseases | How it causes harm |
+A **disease** is a condition where part of the body does not work properly. Some diseases can pass from one living thing to another. These are called **communicable** (or **infectious**) diseases. "Infectious" means "able to be passed on".
+
+A communicable disease is caused by a tiny living thing called a **pathogen**. A pathogen is a microorganism (a very small organism, too small to see without a microscope) that causes disease. Think of a pathogen as a burglar that gets into a house. The body is the house, and the skin, stomach acid and white blood cells are the locks and alarms.
+
+Communicable diseases are **not** the same as non-communicable diseases. Non-communicable diseases, such as cancer or coronary heart disease, are **not** caused by pathogens and **cannot** pass between people.
+
+### The four types of pathogen
+
+There are four main types of pathogen. You need to know the name of each one, an example disease, and how it harms the body.
+
+| Type of pathogen | Example diseases | How it harms the body |
 | --- | --- | --- |
-| **Virus** | Measles, HIV, tobacco mosaic virus (TMV) | Viruses are very small and can reproduce only inside a living host cell. They take over the cell, make copies of themselves and burst the cell, damaging the host's tissues |
-| **Bacterium** | Salmonella, gonorrhoea | Some bacteria release **toxins** that make you feel ill and damage body cells |
-| **Fungus** | Rose black spot | Fungi grow on or in tissues and destroy them. They may produce spores that spread to other plants |
-| **Protist** | Malaria | Protists are single-celled eukaryotes. Some feed on or damage host cells |
+| **Virus** | Measles, HIV, tobacco mosaic virus (TMV) | A virus is not a cell. It must get inside a living host cell and take over it to make copies of itself. The host cell is damaged or destroyed. |
+| **Bacterium** | *Salmonella*, gonorrhoea | A bacterium is a tiny single-celled living thing (a prokaryote). Some bacteria release **toxins** (poisons) that damage body cells and make you feel ill. |
+| **Fungus** | Rose black spot | A fungus grows on or inside tissues and destroys them. It can make **spores** that spread to other plants. |
+| **Protist** | Malaria | A protist is a single-celled eukaryotic organism (it has a nucleus). Some protists live in or on host cells and damage them. |
 
-Pathogens do not cause disease in every organism they contact. You need to know how they **spread**, how the body **prevents** them entering, and how the spread of disease can be **reduced or prevented**.
+A simple way to remember the four types is **"Very Bad Fungi and Protists"** — **V**irus, **B**acterium, **F**ungus, **P**rotist.
 
-### How communicable diseases spread
+### How diseases spread
 
-| Route of spread | How it works | Examples |
-| --- | --- | --- |
-| **Air** (droplets) | Coughing, sneezing or breathing out droplets that carry pathogens to another person | Measles, influenza |
-| **Water** | Drinking or washing in water contaminated with microorganisms | Cholera |
-| **Direct contact** | Touching infected skin, bodily fluids or surfaces | Fungal skin infections, HIV through sexual contact, rose black spot by spores on tools |
-| **Contaminated food** | Eating food carrying pathogens, often because it was not cooked properly or stored correctly | Salmonella |
-| **Vectors** | Another organism carries the pathogen from one host to another | A female mosquito carries the malaria protist *Plasmodium* from person to person |
+A pathogen needs a way to get from one host (the living thing it lives in) to a new host. The main routes of spread are:
 
-A **vector** is an animal that carries a pathogen from one host to another without becoming ill itself. Controlling vectors is one way to reduce disease spread.
+1. **Air (droplets).** When an infected person coughs, sneezes or talks, tiny droplets carrying pathogens fly into the air. Another person breathes them in. Example: measles and influenza (flu).
+2. **Water.** Drinking or washing in water that contains pathogens. Example: cholera.
+3. **Direct contact.** Touching infected skin, body fluids, or a surface that has pathogens on it. Example: fungal skin infections; rose black spot spores on gardening tools.
+4. **Contaminated food.** Eating food that carries pathogens, often because it was not cooked or stored properly. Example: *Salmonella* food poisoning.
+5. **Vectors.** A **vector** is an animal that carries a pathogen from one host to another without becoming ill itself. Example: a female mosquito carries the malaria protist *Plasmodium* from person to person.
+
+Think of a vector as a **delivery van**. The van carries the parcel (the pathogen) from one house to another, but the van itself is not the parcel. The mosquito is the van; *Plasmodium* is the parcel.
 
 ### How to reduce or prevent the spread of disease
 
-You need to be able to **explain** how each measure works, not just list it.
+You need to be able to **explain** how each measure works, not just list it. The idea is always the same: stop the pathogen from reaching a new host or remove it before it does.
 
-- **Good hygiene:** washing hands, using tissues and disinfecting surfaces removes pathogens before they enter the body or reach food.
+- **Good hygiene:** washing hands, using tissues and disinfecting surfaces removes pathogens from the skin and surfaces, so they are not passed to food, the mouth or other people.
 - **Clean drinking water:** treating water to kill pathogens stops diseases such as cholera spreading through water.
-- **Cooking food thoroughly and storing it correctly:** this kills or slows the growth of bacteria such as *Salmonella*.
+- **Cooking food thoroughly and storing it correctly:** this kills bacteria such as *Salmonella* or stops them multiplying.
 - **Vaccination:** immunises people so they do not catch the disease and cannot pass it on (see note 4.3.1.6).
-- **Barrier contraception:** condoms reduce the spread of sexually transmitted infections such as HIV and gonorrhoea.
-- **Isolating infected people or removing infected plants:** this stops pathogens spreading to others.
+- **Barrier contraception:** condoms stop body fluids passing between partners, so they reduce the spread of sexually transmitted infections such as HIV and gonorrhoea.
+- **Isolating infected people or removing infected plants:** this keeps the pathogen away from healthy people or plants.
 - **Controlling vectors:** mosquito nets, insecticide sprays and draining standing water reduce the number of mosquitoes carrying malaria.
-- **Using fungicides and sterilising tools:** this reduces the spread of plant diseases such as rose black spot.
-- **Protective clothing and sterilising instruments** in hospitals reduces the spread of pathogens between patients.
+- **Using fungicides and sterilising tools:** this kills fungi and removes pathogens from tools, reducing plant diseases such as rose black spot.
+- **Protective clothing and sterilising instruments in hospitals:** this stops pathogens spreading from patient to patient.
 
-### Diseases caused by bacteria: toxins and resistance
+### A quick reminder about bacteria and viruses
 
-Bacteria are prokaryotes. Some bacteria, such as *Salmonella*, cause illness because they produce **toxins**. **Gonorrhoea** is a bacterial sexually transmitted infection that can be treated with antibiotics, although some strains are now resistant.
-
-### Diseases caused by fungi and protists in plants and animals
-
-**Rose black spot** is a fungal disease of roses. **Malaria** is caused by a protist, *Plasmodium*, and spread by mosquitoes. **Tobacco mosaic virus** is a viral disease of tobacco and related plants.
-
-> **Remember:** communicable diseases are caused by pathogens (viruses, bacteria, fungi or protists) and can spread between organisms. Non-communicable diseases, such as cancer and coronary heart disease, are not caused by pathogens and cannot spread.
+Bacteria are living cells. Many bacterial diseases make you ill because the bacteria produce **toxins**. Viruses are not cells. They **reproduce inside a living host cell** and damage it. This difference matters in exams, so keep the two ideas separate.
 
 ## Key terms
 
@@ -56,33 +60,33 @@ Bacteria are prokaryotes. Some bacteria, such as *Salmonella*, cause illness bec
 | Communicable disease | A disease that can spread from one organism to another |
 | Pathogen | A microorganism that causes disease |
 | Virus | A very small pathogen that can reproduce only inside a living host cell |
-| Bacterium | A prokaryotic pathogen; some produce toxins that damage cells |
-| Fungus | A eukaryotic organism, some of which cause disease in plants and animals |
-| Protist | A single-celled eukaryotic organism, some of which cause disease |
-| Toxin | A poison produced by some bacteria that makes you feel ill |
-| Vector | An animal that carries a pathogen from one host to another, such as a mosquito carrying malaria |
+| Bacterium | A prokaryotic (single-celled) pathogen; some produce toxins that damage cells |
+| Fungus | A eukaryotic organism (has a nucleus), some of which cause disease in plants and animals |
+| Protist | A single-celled eukaryotic organism; some cause disease |
+| Toxin | A poison produced by some bacteria that makes you ill |
+| Vector | An animal that carries a pathogen from one host to another, without becoming ill itself |
 | Contaminated | Containing unwanted microorganisms, for example food or water carrying pathogens |
-| Antibiotic | A medicine that kills bacteria or stops them growing; it does not work on viruses |
+| Antibiotic | A medicine that kills bacteria or stops them growing. It does not work on viruses |
 
 ## Worked examples
 
-**Worked example 1. Identifying a route of spread (2 marks, exam style).** A student says that flu spreads because people breathe the same air in a classroom. Explain how the flu virus spreads and how this spread can be reduced.
+**Worked example 1. Explaining a route of spread (2 marks, exam style).** A student says that flu spreads because people breathe the same air in a classroom. Describe how the flu virus spreads and explain one way this spread can be reduced.
 
 - The flu virus spreads in droplets in the air when an infected person coughs or sneezes (1 mark).
-- Covering the mouth and nose with a tissue, washing hands and ventilating the room reduces the number of droplets that reach other people (1 mark).
+- Covering the mouth and nose with a tissue when coughing or sneezing stops droplets reaching the air and other people (1 mark). Allow: washing hands, ventilating the room.
 
 **Worked example 2. Explaining a control measure (2 marks, exam style).** Explain how draining standing water helps to reduce the spread of malaria.
 
-- Mosquitoes breed in standing water (1 mark).
+- Mosquitoes need standing water to breed (1 mark).
 - Draining the water reduces the number of mosquitoes, so fewer people are bitten by mosquitoes carrying the *Plasmodium* protist (1 mark).
 
 **Worked example 3. Explaining the role of toxins (3 marks, exam style).** Explain how a bacterial disease such as *Salmonella* food poisoning makes a person ill.
 
-- The bacteria are taken in through contaminated food (1 mark).
+- The bacteria are swallowed in contaminated food (1 mark).
 - Inside the body, the bacteria produce toxins (1 mark).
-- The toxins damage body cells and cause symptoms such as fever, cramps, vomiting and diarrhoea (1 mark).
+- The toxins damage body cells and cause symptoms such as fever, stomach cramps, vomiting and diarrhoea (1 mark).
 
-**Worked example 4. Data question.** In a village of 2,000 people, 80 people caught a disease spread by contaminated water. After a water-treatment programme, 20 of 2,000 people caught the disease the next year. Calculate the percentage of people who caught the disease before and after, and the percentage decrease.
+**Worked example 4. Data question.** In a village of 2,000 people, 80 people caught a disease spread by contaminated water. After a water-treatment programme, 20 of 2,000 people caught the disease the next year. Calculate the percentage who caught the disease before and after, and the percentage decrease.
 
 1. Before:
 $$\frac{80}{2000} \times 100\% = 4.0\%$$
@@ -90,7 +94,8 @@ $$\frac{80}{2000} \times 100\% = 4.0\%$$
 $$\frac{20}{2000} \times 100\% = 1.0\%$$
 3. Percentage decrease:
 $$\frac{4.0 - 1.0}{4.0} \times 100\% = 75\%$$
-The number of cases fell by 75%, evidence that treating the water reduced the spread of the disease.
+
+The number of cases fell by 75%. This supports the idea that treating the water reduced the spread of the disease, but other factors (such as the weather or better hygiene) could also have helped.
 
 ## Exam technique and mark-scheme wording
 
@@ -141,7 +146,7 @@ channel: Freesciencelessons
 ## Self-check answers
 
 1. A disease that can spread from one organism to another (1 mark).
-2. Virus — measles (or HIV, TMV); bacterium — Salmonella (or gonorrhoea); fungus — rose black spot; protist — malaria. (4 marks)
+2. Virus — measles (or HIV, TMV); bacterium — *Salmonella* (or gonorrhoea); fungus — rose black spot; protist — malaria. (4 marks)
 3. Any three: droplets in the air (coughing/sneezing); contaminated water; direct contact; contaminated food; through a vector such as a mosquito. (3 marks)
 4. An animal that carries a pathogen from one host to another (1 mark). A mosquito carrying the malaria protist is one example (1 mark).
 5. Food may contain bacteria such as *Salmonella* if it is not cooked or stored properly (1 mark). The bacteria are swallowed and produce toxins inside the body (1 mark), which damage cells and cause vomiting, cramps and diarrhoea (1 mark).

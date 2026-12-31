@@ -2,7 +2,11 @@
 
 ## What you need to know
 
-Medicines are used to treat disease. Two important groups you must know are **antibiotics** and **painkillers**. They work in completely different ways: antibiotics attack **bacteria**, while painkillers only **relieve symptoms**.
+When you are ill, medicines can help. Two important groups of medicine are **antibiotics** and **painkillers**. They work in completely different ways: antibiotics attack **bacteria**, while painkillers only **relieve symptoms**.
+
+To understand the difference, you need to know what causes infections. **Bacteria** are tiny single-celled living things. Some bacteria cause disease. **Viruses** are even smaller, and they can only reproduce inside living cells. Viruses also cause disease.
+
+Think of it this way. An **antibiotic** attacks the invader itself, like a security guard removing a burglar. A **painkiller** only turns down the alarm, like putting tape over the burglar alarm: the burglar is still in the building, but the noise is quieter.
 
 This sub-point is assessed in Combined Science: Trilogy as well as in GCSE Biology.
 
@@ -16,9 +20,19 @@ This sub-point is assessed in Combined Science: Trilogy as well as in GCSE Biolo
 - **Viruses:** antibiotics **cannot cure viral diseases** such as measles, influenza (flu) or the common cold. Viruses reproduce inside living cells, so a medicine that kills the virus would be difficult to target without harming the body's cells. Viral infections are usually treated by resting and letting the immune system fight them. Antiviral drugs exist for some viruses (for example HIV), but they are not antibiotics.
 - **Why finish the course:** if antibiotics are stopped too early, some bacteria may survive and be **resistant**. They reproduce, so the resistant bacteria spread, and the antibiotic stops working.
 
-### Antibiotic resistance (link to 4.6.3.7)
+### Antibiotic resistance
 
-Bacteria can develop **resistance** to antibiotics through random **mutations**. When an antibiotic is used, bacteria without the mutation die, while resistant bacteria survive and reproduce. Over time, the population becomes resistant. Resistance is a serious problem because infections become harder to treat. To slow it down:
+Bacteria can develop **resistance** to antibiotics through random **mutations**. A mutation is a random change in DNA. Follow what happens step by step:
+
+1. A bacterium has a random mutation that makes it resistant to an antibiotic.
+2. The person takes the antibiotic. Bacteria without the mutation die.
+3. The resistant bacterium survives and reproduces.
+4. Its offspring also have the resistance, so the number of resistant bacteria increases.
+5. Resistance spreads to other people, so the antibiotic no longer works for those infections.
+
+This is **natural selection**: the resistant bacteria are better adapted to the antibiotic, so they survive and pass on the resistance. Resistance is a serious problem because infections become harder to treat.
+
+To slow resistance down:
 
 - use antibiotics only when they are needed;
 - finish the whole course;
@@ -30,7 +44,7 @@ Bacteria can develop **resistance** to antibiotics through random **mutations**.
 **Painkillers** are medicines that relieve **symptoms** such as pain and fever. They do **not** kill pathogens.
 
 - **How they work:** painkillers reduce the feeling of pain and may lower a fever, so the person feels better while the immune system fights the infection.
-- **Examples:** **paracetamol** and **aspirin**. Aspirin also reduces inflammation and acts as a blood thinner in higher doses. (Aspirin should not be given to young children.)
+- **Examples:** **paracetamol** and **aspirin**. Aspirin also reduces inflammation. Aspirin should not be given to young children.
 - **Limitation:** because painkillers do not kill pathogens, they do not cure the infection. For example, a painkiller can ease the headache and fever of flu, but the immune system still has to destroy the influenza virus.
 - **Safe use:** follow the dose on the label. Taking too much can damage the liver (paracetamol) or the stomach and cause bleeding (aspirin).
 
@@ -52,15 +66,15 @@ Bacteria can develop **resistance** to antibiotics through random **mutations**.
 | --- | --- |
 | Antibiotic | A medicine that kills bacteria or stops them growing; it does not kill viruses |
 | Painkiller | A medicine that relieves pain and fever but does not kill pathogens |
-| Bacteria | Prokaryotic microorganisms. Some cause disease and can be treated with antibiotics |
+| Bacteria | Microscopic single-celled organisms. Some cause disease and can be treated with antibiotics |
 | Virus | A microorganism that reproduces only inside living cells. Antibiotics do not work on viruses |
 | Symptom | A sign of illness that the patient feels or shows, such as pain or fever |
 | Antibiotic resistance | When bacteria are no longer killed or stopped by an antibiotic |
 | Mutation | A random change in DNA that can make a bacterium resistant to an antibiotic |
-| Penicillin | An antibiotic that was originally found in a mould and is used against many bacteria |
+| Penicillin | An antibiotic originally found in a mould, used against many bacteria |
 | Paracetamol | A common painkiller that relieves pain and reduces fever |
 | Aspirin | A painkiller that also reduces inflammation (not given to young children) |
-| Course of antibiotics | The full amount of antibiotic prescribed, which must be finished to kill all bacteria |
+| Course of antibiotics | The full amount of antibiotic prescribed, which must be finished to kill all the bacteria |
 
 ## Worked examples
 
@@ -97,7 +111,7 @@ AQA examines this sub-point with 1 to 3 mark questions, data questions on antibi
 - **4 marks:** Describe the natural selection of resistant bacteria in a clear sequence: mutation → survival of resistant bacteria → reproduction → resistance spreads.
 - **6 marks:** Compare the two medicines and give a judgement: "Antibiotics kill bacteria, so they treat the cause of a bacterial infection. Painkillers only relieve symptoms such as pain and fever. Therefore a painkiller is appropriate for a viral infection, while an antibiotic is only appropriate when the infection is caused by bacteria."
 
-**Mark-scheme wording:**
+**Mark-scheme wording that earns marks:**
 
 - "Antibiotics **kill bacteria or stop them growing**."
 - "Antibiotics **do not kill viruses**."
@@ -108,14 +122,14 @@ AQA examines this sub-point with 1 to 3 mark questions, data questions on antibi
 
 ## Common examiner mistakes
 
-- Saying antibiotics can cure the common cold, flu or measles. They **cannot** treat viral infections.
-- Saying painkillers kill bacteria. They only **relieve symptoms**.
-- Writing "antibiotics kill all microorganisms". They kill **bacteria** (or stop their growth); they do not kill viruses.
-- Forgetting to mention that resistance is caused by **random mutation**, not by the bacteria "deciding" to become resistant.
-- Saying "the patient became resistant to antibiotics". It is the **bacteria** that become resistant, not the person.
-- Describing painkillers as "treating the cause" of an infection. They treat **symptoms** only.
-- Saying "antibiotics should be taken until you feel better". You must finish the **full course** to kill all the bacteria.
-- Confusing antiviral drugs with antibiotics. HIV is treated with **antiviral** drugs, not antibiotics.
+- **Mistake:** "Antibiotics can cure the common cold, flu or measles." **Correct:** They **cannot** treat viral infections.
+- **Mistake:** "Painkillers kill bacteria." **Correct:** They only **relieve symptoms**.
+- **Mistake:** "Antibiotics kill all microorganisms." **Correct:** They kill **bacteria** (or stop their growth); they do not kill viruses.
+- **Mistake:** Forgetting that resistance starts with a random mutation. **Correct:** It is caused by **random mutation**, not by bacteria "deciding" to become resistant.
+- **Mistake:** "The patient became resistant to antibiotics." **Correct:** It is the **bacteria** that become resistant, not the person.
+- **Mistake:** Describing painkillers as "treating the cause" of an infection. **Correct:** They treat **symptoms** only.
+- **Mistake:** "Antibiotics should be taken until you feel better." **Correct:** You must finish the **full course** to kill all the bacteria.
+- **Mistake:** Confusing antiviral drugs with antibiotics. **Correct:** HIV is treated with **antiviral** drugs, not antibiotics.
 
 ## Self-check quiz
 

@@ -4,42 +4,52 @@
 
 This sub-point is **Separate Biology only**. Combined Science: Trilogy students do not need to learn it.
 
-Plants do not have an immune system or a nervous system, so they often cannot avoid disease. Farmers and gardeners need to **detect** disease early and **identify** the cause, so they can treat it or stop it spreading.
+### Start from zero: why do plants get diseases?
+
+A plant cannot move away from danger. It has no nervous system and no immune system like ours (it makes no antibodies). So plants often cannot avoid disease.
+
+A **pathogen** is a microorganism that causes disease, such as a fungus, a bacterium or a virus. A **pest** is an animal that damages the plant, such as an insect. When a plant is infected or attacked, it can be damaged or even die.
+
+Farmers and gardeners need to **detect** disease early and **identify** the cause, so they can treat it or stop it spreading.
 
 ### Signs of plant disease
 
-You need to recognise these visible **symptoms**:
+A **symptom** is a visible sign that something is wrong. You need to recognise these six symptoms:
 
 | Symptom | Example or cause |
 | --- | --- |
 | **Stunted growth** | Disease, poor light, mineral deficiency or poor roots |
 | **Spots on leaves** | Rose black spot (a fungus) |
 | **Patches of decay (rot)** | Fungal or bacterial infection |
-| **Abnormal growths** | Crown gall (a bacterial tumour-like growth on the stem) |
+| **Abnormal growths** | Crown gall (a bacterial growth on the stem) |
 | **Malformed stems or leaves** | Viral infection or pest damage |
 | **Discolouration of leaves** | Yellowing or mosaic patterns (tobacco mosaic virus); mineral deficiency |
 
+Think of it like a doctor looking at a patient. The doctor cannot see the germ directly, so they look for **signs**: a rash, a fever, a cough. A gardener does the same with a plant: spots, yellowing, stunted growth and rot are the plant's "signs".
+
 ### Mineral ion deficiencies
 
-A lack of mineral ions can produce symptoms that look like disease. You need to know the three main ions:
+A lack of **mineral ions** can produce symptoms that look like disease. Mineral ions are nutrients that a plant takes up from the soil through its roots. You need to know the three main ions:
 
 | Ion | Job in the plant | Deficiency symptoms |
 | --- | --- | --- |
 | **Nitrates** | Make amino acids, proteins and DNA for growth | Stunted growth; older leaves turn yellow |
-| **Phosphates** | Make DNA and cell membranes; involved in respiration and energy transfer | Poor root growth; leaves turn purple/red |
+| **Phosphates** | Make DNA and cell membranes; involved in respiration and energy transfer | Poor root growth; leaves turn purple or red |
 | **Potassium** | Needed for enzyme action and photosynthesis | Spotty yellow leaves; weak stems; poor flower and fruit growth |
 
-**Why the symptoms matter:** stunted growth can have several causes (disease, mineral deficiency, poor light), so you cannot diagnose the cause from one symptom alone. A gardener must check the soil and the roots and look at the pattern of symptoms across the plant.
+**Why the symptoms matter:** the same symptom can have several causes. Stunted growth could be disease, lack of nitrate, poor light or poor roots. So you cannot diagnose the cause from one symptom alone. A gardener must check the soil and the roots and look at the pattern of symptoms across the plant.
+
+Remember it this way: **N**itrate for **N**ew growth and proteins; **P**hosphate for **P**ower (respiration) and **P**urple leaves; **P**otassium (K) for **K**ontrol (enzymes) and fruit.
 
 ### Identifying the cause
 
-Once disease is suspected, the cause can be identified in these ways:
+Once disease is suspected, the cause can be identified in these ways.
 
-1. **Compare symptoms with reference materials** – gardening manuals, plant disease reference books and trusted websites show pictures of the symptoms of common diseases.
-2. **Test the plant tissue in a laboratory** – culture microorganisms from the tissue to see which pathogen grows, or test for specific pathogens.
-3. **Observe with a microscope** – look for pathogens (bacteria, fungal spores, viruses) or pests on the plant tissue.
-4. **Check for pests** – inspect leaves, stems and roots for insects, mites, aphids or nematodes.
-5. **Check the growing conditions** – a soil or leaf test can detect a mineral deficiency, and the location of the symptoms (old or young leaves) gives a clue.
+1. **Compare symptoms with reference materials.** Gardening manuals, plant disease reference books and trusted websites show pictures of the symptoms of common diseases. This is the first and simplest check.
+2. **Test the plant tissue in a laboratory.** Culture microorganisms from the tissue to see which pathogen grows, or test for specific pathogens.
+3. **Observe with a microscope.** Look for pathogens (bacteria, fungal spores, viruses) or pests on the plant tissue.
+4. **Check for pests.** Inspect leaves, stems and roots for insects, mites, aphids or nematodes.
+5. **Check the growing conditions.** A soil or leaf test can detect a mineral deficiency, and the location of the symptoms (old or young leaves) gives a clue.
 
 ### Preventing and controlling spread
 
@@ -52,6 +62,7 @@ Once identified, control measures include removing and destroying infected plant
 | Plant disease | A condition caused by a pathogen (virus, bacterium or fungus) or pest that damages a plant |
 | Symptom | A visible sign of disease, such as spots, decay or discolouration |
 | Pathogen | A microorganism that causes disease |
+| Pest | An animal, such as an insect, that damages a plant |
 | Mineral ion | An ion taken up from the soil that the plant needs, such as nitrate, phosphate and potassium |
 | Chlorosis | Yellowing of leaves caused by a lack of chlorophyll, often from mineral deficiency |
 | Crown gall | An abnormal growth on a plant stem caused by a bacterium |
@@ -62,9 +73,12 @@ Once identified, control measures include removing and destroying infected plant
 
 ## Worked examples
 
-**Worked example 1 (3 marks, exam style). Describe two symptoms of plant disease and give a possible cause for each.** Spots on leaves (1) – for example rose black spot caused by a fungus (1). Stunted growth (1) – caused by a lack of nitrate or by a pathogen (1). (Any two symptom–cause pairs; 1 mark per correct pair, up to 3 marks.)
+**Worked example 1 (3 marks, exam style). Describe two symptoms of plant disease and give a possible cause for each.**
+
+Spots on leaves (1) – for example rose black spot caused by a fungus (1). Stunted growth (1) – caused by a lack of nitrate or by a pathogen (1). (Any two symptom–cause pairs; 1 mark per correct pair, up to 3 marks.)
 
 **Worked example 2 (4 marks, exam style). A farmer notices that tomato plants have yellow leaves, stunted growth and very few roots. Describe how the farmer could find out whether this is caused by a mineral deficiency or a disease.**
+
 - Compare the symptoms with reference books or websites to see which condition matches (1).
 - Check which leaves are affected: yellow older leaves suggest a lack of nitrate, while yellow spotty leaves and weak stems suggest a lack of potassium (1).
 - Test the soil or plant tissue for mineral ions (1).
@@ -77,9 +91,12 @@ $$\frac{40}{250} \times 100 = 16\%$$
 
 (1 mark for the fraction, 1 mark for 16, 1 mark for %.)
 
-**Worked example 4 (2 marks). A rose grower sees purple-black spots on the leaves. Name the disease and suggest one control measure.** Rose black spot (1 mark); remove and destroy infected leaves / use a fungicide / plant resistant varieties (1 mark).
+**Worked example 4 (2 marks). A rose grower sees purple-black spots on the leaves. Name the disease and suggest one control measure.**
+
+Rose black spot (1 mark); remove and destroy infected leaves / use a fungicide / plant resistant varieties (1 mark).
 
 **Worked example 5 (6 marks, exam style). A plant has stunted growth and yellow leaves. Explain how this could be caused by a mineral deficiency and how a gardener could identify the cause.**
+
 - Plants need nitrate ions to make amino acids and proteins for growth (1).
 - A lack of nitrate causes stunted growth and yellowing of older leaves (1).
 - A lack of phosphate causes poor root growth (1), and a lack of potassium causes weak stems and yellow spots (1).
@@ -104,14 +121,14 @@ This is a separate-biology topic, examined with short-answer questions and data/
 
 ## Common examiner mistakes
 
-- **Assuming yellow leaves always mean disease.** Yellow leaves can be caused by a lack of nitrate (older leaves) or potassium (spotty yellow leaves), or by poor light.
-- **Confusing nitrate and phosphate deficiency.** Nitrate: stunted growth and yellow older leaves. Phosphate: poor root growth and purple/red leaves.
-- **Saying antibiotics are used to identify plant disease.** Identification uses symptom comparison, lab culture, microscopy or soil/pest checks.
-- **Forgetting that plants have no immune system.** Plant defences (note 4.3.3.2) are physical, chemical and mechanical, not antibodies.
-- **Naming crown gall as a fungal disease.** Crown gall is caused by a bacterium and forms a growth on the stem.
-- **Only naming one symptom.** AQA often asks for two or more symptoms; give distinct ones (spotted, stunted, decayed, abnormal growth, malformed, discoloured).
-- **Not linking a symptom to a cause.** The mark is often for the cause ("lack of nitrate"), not just "the leaves are yellow".
-- **Ignoring pests.** Diseases can be spread by pests (insects, aphids) or caused by them directly; check for pests when identifying the cause.
+- **Mistake: assuming yellow leaves always mean disease.** Correct version: yellow leaves can be caused by a lack of nitrate (older leaves) or potassium (spotty yellow leaves), or by poor light.
+- **Mistake: confusing nitrate and phosphate deficiency.** Correct version: nitrate → stunted growth and yellow older leaves; phosphate → poor root growth and purple/red leaves.
+- **Mistake: saying antibiotics are used to identify plant disease.** Correct version: identification uses symptom comparison, lab culture, microscopy or soil/pest checks.
+- **Mistake: forgetting that plants have no immune system.** Correct version: plant defences (note 4.3.3.2) are physical, chemical and mechanical, not antibodies.
+- **Mistake: naming crown gall as a fungal disease.** Correct version: crown gall is caused by a bacterium and forms a growth on the stem.
+- **Mistake: only naming one symptom.** Correct version: AQA often asks for two or more symptoms; give distinct ones (spotted, stunted, decayed, abnormal growth, malformed, discoloured).
+- **Mistake: not linking a symptom to a cause.** Correct version: the mark is often for the cause ("lack of nitrate"), not just "the leaves are yellow".
+- **Mistake: ignoring pests.** Correct version: diseases can be spread by pests (insects, aphids) or caused by them directly; check for pests when identifying the cause.
 
 ## Self-check quiz
 
@@ -125,9 +142,9 @@ This is a separate-biology topic, examined with short-answer questions and data/
 8. In a field, 18 of 150 plants are infected. Calculate the percentage infected.
 
 ```youtube
-id: 20X-AUegITQ
-title: AQA GCSE Biology: Detection and Identification of Plant Diseases
-channel: Study Mind
+id: 02Mx7s8gIig
+title: GCSE Biology Revision "Plant diseases 2" (Triple)
+channel: Freesciencelessons
 ```
 
 ```youtube

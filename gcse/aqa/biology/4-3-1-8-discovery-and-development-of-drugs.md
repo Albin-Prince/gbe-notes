@@ -2,7 +2,9 @@
 
 ## What you need to know
 
-Medicines do not appear by magic. Most begin with a **lead compound** found in a plant, a microorganism or a chemical library. That compound is then tested carefully to find out whether it is **safe**, whether it **works** (**efficacy**) and what **dose** should be given.
+A **drug** is a substance that changes how the body works. Some drugs treat disease; others, such as painkillers, relieve symptoms. Medicines do not appear by magic. Most begin with a **lead compound**: a chemical found in a plant, a microorganism or a chemical library that seems to work against a disease. That compound is then tested carefully to find out whether it is **safe**, whether it **works** (**efficacy**) and what **dose** should be given.
+
+Think of developing a new medicine as **crash-testing a new car**. First you check the parts in the lab (preclinical testing). Then you test it carefully on volunteers. Last, you run large trials on real drivers in real traffic to prove it is safe and effective before it can be sold.
 
 ### Where drugs come from
 
@@ -52,6 +54,8 @@ Clinical trials are designed to be **fair** and **unbiased**:
 After the trial, the results are **published** and checked by other scientists (**peer review**). A drug can only be licensed and sold if the evidence shows it is safe, effective and meets quality standards.
 
 > **Remember:** a double-blind trial does **not** stop the placebo effect. It makes sure the placebo effect happens in both groups, so the difference between the groups shows the real effect of the drug.
+
+This sub-point is assessed in Combined Science: Trilogy as well as in GCSE Biology.
 
 ## Key terms
 
@@ -112,7 +116,7 @@ AQA examines this sub-point with short-answer questions (1–3 marks) and 4- or 
 
 **Mark-scheme wording that earns marks:**
 
-- **Allow:** "rapid cell division", "myeloma cells" for tumour cells (monoclonal note); "no active drug" or "dummy drug" for placebo; "not knowing which treatment was given" for blind.
+- **Allow:** "no active drug" or "dummy drug" for placebo; "not knowing which treatment was given" for blind.
 - **Do not accept:** "the doctor doesn't know the results" (the doctor may know the results but not the treatment allocation); "it makes it fair" on its own for double-blind without explaining the bias it prevents.
 
 **Typical AQA mark-scheme points for double-blind trials:**
@@ -126,14 +130,14 @@ AQA examines this sub-point with short-answer questions (1–3 marks) and 4- or 
 
 ## Common examiner mistakes
 
-- **Saying the placebo cures the disease.** The placebo has no active drug. The placebo group improves because of natural recovery and the placebo effect, and it is the control.
-- **Confusing preclinical testing with clinical trials.** Preclinical testing uses cells, tissues and animals; clinical trials use humans.
-- **Saying penicillin was discovered by Florey and Chain.** Fleming noticed the mould killed bacteria; Florey and Chain purified it and mass-produced it.
-- **Saying aspirin comes from foxgloves or digitalis from willow.** Aspirin = willow; digitalis = foxglove.
-- **Writing "double-blind means the patients don't know" only.** You need both patient and doctor/researcher not knowing, and you need the reason (prevents bias).
-- **Forgetting a control group or randomisation.** A trial without a placebo group cannot show the true effect of the drug.
-- **Saying animal testing is only done to check the dose.** It checks safety/toxicity, side effects, efficacy and dosage.
-- **Claiming one trial proves a drug is completely safe.** Trials are designed to gather evidence of safety and efficacy; side effects and rare risks are monitored after licensing too.
+- **Mistake:** "The placebo cures the disease." **Correct:** The placebo has no active drug. The placebo group improves because of natural recovery and the placebo effect, and it is the control.
+- **Mistake:** Confusing preclinical testing with clinical trials. **Correct:** Preclinical testing uses cells, tissues and animals; clinical trials use humans.
+- **Mistake:** "Penicillin was discovered by Florey and Chain." **Correct:** Fleming noticed the mould killed bacteria; Florey and Chain purified it and mass-produced it.
+- **Mistake:** "Aspirin comes from foxgloves or digitalis from willow." **Correct:** Aspirin = willow; digitalis = foxglove.
+- **Mistake:** "Double-blind means the patients don't know" only. **Correct:** You need both patient and doctor/researcher not knowing, and you need the reason (prevents bias).
+- **Mistake:** Forgetting a control group or randomisation. **Correct:** A trial without a placebo group cannot show the true effect of the drug.
+- **Mistake:** "Animal testing is only done to check the dose." **Correct:** It checks safety/toxicity, side effects, efficacy and dosage.
+- **Mistake:** "One trial proves a drug is completely safe." **Correct:** Trials gather evidence of safety and efficacy; side effects and rare risks are monitored after licensing too.
 
 ## Self-check quiz
 
@@ -167,4 +171,4 @@ channel: Freesciencelessons
 5. A placebo is a dummy treatment with no active drug, made to look the same as the real drug (1). A placebo group is a control: it shows what happens without the drug, including natural recovery and the placebo effect, so the effect of the drug can be measured (1).
 6. Neither the patient nor the doctor/researcher knows who received the drug or the placebo (1). This prevents bias: expectations cannot affect the reported results and doctors cannot treat the groups differently (1).
 7. Drug group: $320 / 400 \times 100 = 80\%$ (1). Placebo group: $110 / 400 \times 100 = 27.5\%$ (1). Difference: $80 - 27.5 = 52.5$ percentage points (1).
-8. Peer review is when other scientists check the methods, data and conclusions of a study before it is published (1). It helps to catch errors and bias and makes the evidence more reliable (1).
+8. Peer review is when other scientists check the methods, data and conclusions of a study before it is published (1). It helps to catch errors and bias and makes the evidence more reliable (2 marks total).

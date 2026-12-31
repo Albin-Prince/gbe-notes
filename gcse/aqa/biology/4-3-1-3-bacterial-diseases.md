@@ -2,40 +2,47 @@
 
 ## What you need to know
 
-**Bacteria** are prokaryotic cells. Some bacteria cause **communicable (infectious) diseases** in humans. They harm the body in two main ways:
+### What is a bacterium?
 
-- they **damage cells directly**; and
-- they produce **toxins** (poisons) that damage body cells and make you feel ill.
+A **bacterium** (plural: bacteria) is a tiny single-celled living thing. Bacteria are **prokaryotes**, which means their cells have **no nucleus**. They are much bigger than viruses, but still far too small to see without a microscope.
 
-Bacteria reproduce quickly by simple cell division. In AQA GCSE Biology you need to know two examples in detail: **Salmonella** and **gonorrhoea**. Both are assessed in Combined Science: Trilogy as well as in GCSE Biology.
+Some bacteria cause **communicable (infectious) diseases** in humans. They harm the body in two main ways:
 
-### Salmonella
+1. They **damage body cells directly**; and
+2. They produce **toxins** (poisons) that damage body cells and make you feel ill.
 
-*Salmonella* is a bacterium that causes **food poisoning**.
+Bacteria reproduce quickly by simple cell division. One bacterium can split into two, then four, then eight, so an infection can grow fast.
 
-- **How it spreads:** people eat food contaminated with *Salmonella*, especially **poultry (chicken), eggs and meat** that has not been cooked properly, or food contaminated by contact with infected animals or unclean hands.
-- **Symptoms:** **fever, stomach cramps, vomiting and diarrhoea**. They usually start within a day or two of eating contaminated food.
-- **Why it can be dangerous:** vomiting and diarrhoea cause loss of water and salts, which can lead to **dehydration**. Most people recover within about a week, but the illness can be serious for babies, older people and people with a weakened immune system.
-- **Treatment:** most people get better with **rest and plenty of fluids**. *Salmonella* infections are not usually treated with antibiotics because the illness usually clears up on its own, and using antibiotics when they are not needed increases **antibiotic resistance**.
-- **Prevention:** cook poultry, eggs and meat thoroughly; wash hands and surfaces after handling raw meat; keep raw and cooked food apart; refrigerate food properly. In the UK, most **egg-laying chickens are vaccinated** against *Salmonella*, which has helped reduce the number of cases.
+AQA asks for two bacterial diseases in detail: **Salmonella** food poisoning and **gonorrhoea**. Both are assessed in Combined Science: Trilogy as well as in GCSE Biology.
+
+### Salmonella food poisoning
+
+*Salmonella* is a bacterium that causes **food poisoning**. Think of it as a **food that has gone bad**: the bacteria get into food, and then into you.
+
+1. **How it spreads:** people swallow *Salmonella* bacteria in **contaminated food**. It is common in **poultry (chicken), eggs and meat** that has not been cooked properly, or in food prepared in dirty conditions or by unwashed hands.
+2. **Symptoms:** **fever, stomach cramps, vomiting and diarrhoea**. These are caused by the bacteria and the **toxins** they secrete (release). They usually start within a day or two of eating the contaminated food.
+3. **Why it can be dangerous:** vomiting and diarrhoea cause the body to lose water and salts. This can lead to **dehydration** (the body not having enough water). Most people get better within about a week, but the illness can be serious for babies, older people and people with a weakened immune system.
+4. **Treatment:** most people get better with **rest and plenty of fluids**. *Salmonella* infections are not usually treated with antibiotics because the illness usually clears up on its own, and using antibiotics when they are not needed increases **antibiotic resistance**.
+5. **Prevention:** cook poultry, eggs and meat thoroughly; wash hands and surfaces after handling raw meat; keep raw and cooked food apart; store food in a fridge. In the UK, **poultry are vaccinated** against *Salmonella* to help control the spread.
 
 ### Gonorrhoea
 
-**Gonorrhoea** is a **sexually transmitted disease (STD)** caused by bacteria. It is passed from person to person by **unprotected sexual contact**.
+**Gonorrhoea** is a **sexually transmitted disease (STD)** caused by bacteria. An STD is passed mainly by sexual contact.
 
-- **Symptoms:** a **thick yellow or green discharge** from the penis or vagina, and **pain when urinating**. Some people, especially women, have mild symptoms or no symptoms, so they may spread the disease without knowing they have it.
-- **Treatment:** gonorrhoea was originally treated with the antibiotic **penicillin**, but many strains of the bacteria are now **resistant to penicillin**, so other antibiotics are used. A person must finish the course of antibiotics to clear the infection and stop resistance spreading.
-- **Prevention:** use **barrier contraception** such as a **condom** during sex; get tested if symptoms appear; do not share sex toys unless they are washed or covered; **sexual partners should also be treated** so the infection is not passed back.
+1. **How it spreads:** by **unprotected sexual contact** (sex without a condom).
+2. **Symptoms:** a **thick yellow or green discharge** from the penis or vagina, and **pain when urinating** (passing urine). Some people, especially women, have mild symptoms or none at all, so they can spread the disease without knowing they have it.
+3. **Treatment:** gonorrhoea was easily treated with the antibiotic **penicillin**, but many strains of the bacteria are now **resistant** to it, so other antibiotics are used. A person must finish the course of antibiotics to clear the infection and stop resistance spreading.
+4. **Prevention:** use **barrier contraception** such as a **condom** during sex; get tested if symptoms appear; do not share sex toys unless they are washed or covered; **sexual partners should also be treated** so the infection is not passed back.
 
 ### Why bacteria can make you ill: toxins
 
-Many bacterial diseases are caused by **toxins** rather than by the bacteria invading cells. For example, *Salmonella* bacteria in food release toxins that damage the lining of the digestive system. This is why the symptoms of food poisoning include vomiting and diarrhoea. Some other bacteria produce toxins that damage the liver, the nervous system or red blood cells.
+Many bacterial diseases make you ill because of **toxins**, not because the bacteria invade your cells. *Salmonella* bacteria in the gut release toxins that damage the lining of the digestive system. That is why the symptoms include vomiting and diarrhoea. Other bacteria make toxins that damage the liver, the nervous system or red blood cells.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Bacterium | A prokaryotic microorganism, such as *Salmonella* |
+| Bacterium | A prokaryotic (single-celled, no nucleus) microorganism, such as *Salmonella* |
 | Communicable disease | A disease that can be spread from one organism to another |
 | Toxin | A poison produced by a microorganism that damages host cells and makes you ill |
 | *Salmonella* | A bacterium that causes food poisoning, spread by contaminated food |
@@ -45,8 +52,6 @@ Many bacterial diseases are caused by **toxins** rather than by the bacteria inv
 | Antibiotic resistance | When bacteria are no longer killed or stopped by an antibiotic that used to work |
 | Dehydration | Loss of too much water from the body, for example through vomiting and diarrhoea |
 | Barrier contraception | Methods such as condoms that stop sperm and pathogens passing between partners |
-| Vaccination | Giving a dead or inactive pathogen or its antigens to make the body produce memory cells |
-| Vector | An animal that carries a pathogen from one host to another (not needed for these two diseases) |
 
 ## Worked examples
 
@@ -64,8 +69,8 @@ $$\frac{2}{250} \times 100\% = 0.8\%$$
 
 **Worked example 3 (exam style, 2 marks).** Describe two ways the spread of *Salmonella* from chickens to humans can be reduced.
 
-- Cook chicken thoroughly so the bacteria and toxins are killed (1 mark).
-- Vaccinate egg-laying chickens / wash hands and surfaces after touching raw chicken / keep raw and cooked food separate (1 mark for any valid second way).
+- Cook chicken thoroughly so the bacteria are killed (1 mark).
+- Vaccinate poultry / wash hands and surfaces after touching raw chicken / keep raw and cooked food separate (1 mark for any valid second way).
 
 **Worked example 4 (exam style, 3 marks).** Gonorrhoea is treated with antibiotics. Explain why doctors are worried about antibiotic resistance.
 
@@ -131,6 +136,6 @@ channel: Cognito
 3. Any two of: poultry/chicken; eggs; meat (especially undercooked or raw). (2 marks)
 4. Vomiting and diarrhoea cause loss of water and salts, which can lead to **dehydration**. Babies and older people are less able to cope with dehydration, so the illness can be serious or fatal. (2 marks)
 5. Gonorrhoea is spread by **unprotected sexual contact**. Symptoms: a thick yellow or green **discharge** from the penis or vagina, and **pain when urinating**. (3 marks)
-6. Condoms are a **barrier** that stops the bacteria passing from one partner to the other during sex, so they reduce the chance of infection. (1 mark; allow "stop bodily fluids mixing")
+6. Condoms are a **barrier** that stops the bacteria passing from one partner to the other during sex, so they reduce the chance of infection. (1 mark; allow "stop body fluids mixing")
 7. If antibiotics are stopped early, some bacteria may survive and be resistant. They reproduce, so the resistant bacteria spread, and the antibiotic stops working for other people. (2 marks)
 8. $\frac{64}{80} \times 100\% = 80\%$. (1 mark for 0.8 or 80 without the %; 1 mark for the % sign)

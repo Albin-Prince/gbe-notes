@@ -2,31 +2,44 @@
 
 ## What you need to know
 
-**Fungi** and **protists** are both **eukaryotic** organisms, but they cause disease in different ways. In AQA GCSE Biology you need to know one important fungal disease of plants (**rose black spot**) and one important protist disease of humans (**malaria**). Both are assessed in Combined Science: Trilogy as well as in GCSE Biology.
+### What are fungi and protists?
 
-### Rose black spot (fungal disease)
+**Fungi** and **protists** are both **eukaryotic** organisms. "Eukaryotic" means their cells have a **nucleus** (a part of the cell that holds the DNA). This makes them different from bacteria, which have no nucleus.
 
-**Rose black spot** is a fungal disease that affects **rose plants**.
+In AQA GCSE Biology you need to know two important diseases:
 
-- **Symptoms:** **purple or black spots** appear on the leaves. The leaves then turn **yellow** and **fall off early**.
-- **Effect on the plant:** fewer leaves means **less photosynthesis**, so the plant grows less well and may be weaker. Heavy infections can reduce the number of flowers.
-- **How it spreads:** the fungus produces **spores** that are carried from plant to plant by **wind** and by **water** (for example rain splash). The spores land on healthy leaves and infect them.
-- **Treatment and control:** gardeners **remove and destroy infected leaves** (do not compost them, because the spores can survive), use **fungicides**, and prune the plant to improve air movement so leaves dry quickly. Some rose varieties are bred to be resistant to black spot.
+- a **fungal** disease of plants: **rose black spot**;
+- a **protist** disease of humans: **malaria**.
 
-### Malaria (protist disease)
+Both are assessed in Combined Science: Trilogy as well as in GCSE Biology.
 
-**Malaria** is caused by a **protist** called ***Plasmodium***. It is not caused by a virus or a bacterium.
+### Rose black spot (a fungal disease)
 
-- **How it spreads:** a **female mosquito** is a **vector**. When it bites a person who has malaria, it takes in *Plasmodium* with the blood. The protist develops inside the mosquito, and the mosquito passes it on when it bites another person. Malaria is **not** spread directly from person to person.
-- **Symptoms:** **fever** (which may come in repeated bouts), chills, headaches, muscle pain and feeling very tired. If it is not treated, malaria can damage organs and can be **fatal**.
-- **Where it occurs:** malaria is common in **tropical regions** where mosquitoes breed, such as parts of Africa, Asia and South America.
-- **Prevention:** 
-  - sleep under **mosquito nets** treated with insecticide;
-  - use **insect repellent** and cover arms and legs at dusk;
-  - **drain standing water** so mosquitoes cannot breed;
-  - **spray insecticides** in homes and breeding areas;
-  - take **antimalarial drugs** to prevent infection when travelling to high-risk areas.
-- **Treatment:** antimalarial drugs kill the *Plasmodium* in the blood. There is **no widely available effective vaccine** against malaria yet.
+**Rose black spot** is a fungal disease that affects **rose plants**. Think of the fungus as a **rot** that spreads from leaf to leaf.
+
+1. **Symptoms:** **purple or black spots** develop on the leaves. The leaves then turn **yellow** and **drop off early**.
+2. **Effect on the plant:** fewer leaves means **less photosynthesis**. Less glucose is made, so the plant grows less well. Heavy infections can reduce the number of flowers.
+3. **How it spreads:** the fungus produces **spores** (tiny reproductive cells). The spores are carried from plant to plant by the **wind** and by **water** (for example rain splash). They land on healthy leaves and infect them.
+4. **Treatment and control:** gardeners **remove and destroy infected leaves** (do not compost them, because the spores can survive), use **fungicides** (chemicals that kill fungi), and prune the plant to improve air movement so leaves dry quickly. Some rose varieties are bred to be resistant.
+
+### Malaria (a protist disease)
+
+**Malaria** is caused by a **protist** called ***Plasmodium***. It is **not** caused by a virus or a bacterium.
+
+1. **How it spreads:** a **female mosquito** is a **vector**. A vector is an animal that carries a pathogen from one host to another without becoming ill itself. When the mosquito bites a person who has malaria, it takes in *Plasmodium* with the blood.
+2. **Inside the mosquito:** the *Plasmodium* develops inside the mosquito. Malaria is **not** spread directly from person to person.
+3. **To the next person:** when the mosquito bites another person, it passes the *Plasmodium* into their blood, so they get malaria.
+4. **Symptoms:** **recurrent episodes of fever** (fevers that keep coming back), chills, headaches, muscle pain and feeling very tired. If it is not treated, malaria can damage organs and can be **fatal**.
+5. **Where it occurs:** malaria is common in **tropical regions** where mosquitoes breed, such as parts of Africa, Asia and South America.
+6. **Prevention:**
+   - sleep under **mosquito nets** treated with insecticide;
+   - use **insect repellent** and cover arms and legs at dusk;
+   - **drain standing water** so mosquitoes cannot breed;
+   - **spray insecticides** in homes and breeding areas;
+   - take **antimalarial drugs** to prevent infection when travelling to high-risk areas.
+7. **Treatment:** antimalarial drugs kill the *Plasmodium* in the blood. There is **no widely available effective vaccine** against malaria yet.
+
+> **Remember:** the mosquito is the **vector** that carries *Plasmodium*. The mosquito is not the pathogen, and malaria is not the same as the disease.
 
 ### Comparing fungal and protist diseases
 
@@ -35,16 +48,14 @@
 | Pathogen type | Fungus (eukaryotic) | Protist, *Plasmodium* (eukaryotic) |
 | Host affected | Rose plants | Humans |
 | How it spreads | Spores carried by wind and water | Bite of an infected female mosquito (vector) |
-| Key symptoms | Purple/black spots on leaves; leaves turn yellow and drop | Fever, chills, headaches, muscle pain |
+| Key symptoms | Purple/black spots on leaves; leaves turn yellow and drop | Recurrent fever, chills, headaches, muscle pain |
 | Control | Remove infected leaves; fungicides; resistant varieties | Insecticide-treated nets; drain water; insecticides; antimalarial drugs |
-
-> **Remember:** mosquitoes are the **vector** that carries *Plasmodium*, not the cause of malaria. The pathogen is the protist *Plasmodium*.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Fungus | A eukaryotic organism such as a mould or yeast. Some fungi cause plant diseases |
+| Fungus | A eukaryotic organism (has a nucleus), such as a mould or yeast. Some fungi cause plant diseases |
 | Protist | A eukaryotic microorganism. Some protists, such as *Plasmodium*, cause disease |
 | *Plasmodium* | The protist that causes malaria |
 | Rose black spot | A fungal disease of rose plants that causes purple or black spots on leaves |
