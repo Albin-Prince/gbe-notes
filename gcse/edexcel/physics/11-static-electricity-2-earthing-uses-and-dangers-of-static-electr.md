@@ -168,8 +168,8 @@ channel: Freesciencelessons
 ```
 
 ```youtube
-id: mcvH4JU2stM
-title: GCSE Physics - Fuses & Earthing | Safety Precautions to Reduce Risks from Surges (2027/28 exams)
+id: d7_dMHwqpgM
+title: GCSE Physics - Static Electricity | Build-up of Charge on Insulating Materials (2027/28 exams)
 channel: Cognito
 ```
 
