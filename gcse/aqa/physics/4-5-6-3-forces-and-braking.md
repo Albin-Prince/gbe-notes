@@ -2,187 +2,193 @@
 
 ## What you need to know
 
+### Start from zero: how a car stops
+
+When a driver sees a hazard (a child stepping out, a car braking ahead), the car cannot stop instantly. It needs time for the driver to react, and then time and distance for the brakes to slow the car.
+
+Emergency stop in two stages:
+
+1. **The driver reacts.** The car keeps travelling at the same speed while the driver sees the hazard, decides and moves a foot to the brake. The distance travelled in this time is the **thinking distance**.
+2. **The brakes act.** The car slows down under the braking force until it stops. The distance travelled in this time is the **braking distance**.
+
 ### Stopping distance
 
-The **stopping distance** of a vehicle is the sum of two distances:
+$$\text{stopping distance} = \text{thinking distance} + \text{braking distance}$$
 
-$$\\text{stopping distance} = \\text{thinking distance} + \\text{braking distance}$$
+- **Thinking distance** $= s = v t$: speed × reaction time. (This is the recalled equation from 4.5.6.1.)
+- **Braking distance** is the distance the car travels while the braking force is slowing it down.
 
-- **Thinking distance** is the distance the vehicle travels during the driver's **reaction time** — the time between seeing a hazard and putting a foot on the brake. During this time the car is still travelling at the same speed: $\\text{thinking distance} = s = v t$ (speed × reaction time).
-- **Braking distance** is the distance the vehicle travels **under the braking force** — while the brakes are slowing it down.
-
-For a given braking force, **the greater the speed of the vehicle, the greater the stopping distance**. Why? Both parts grow with speed:
-
-- Thinking distance $\\propto v$ (reaction time fixed): doubling the speed doubles the thinking distance.
-- Braking distance is proportional to $v^2$ (speed squared) for a fixed braking force: doubling the speed gives four times the braking distance. This is because the car's kinetic energy ($\\frac{1}{2} m v^2$) to be removed by the brakes' work ($F s$) grows with $v^2$.
-
-Typical stopping distances for a car on a dry road:
+**Typical stopping distances** for a car on a dry road (using a reaction time of about 0.6 s):
 
 | Speed | Thinking distance | Braking distance | Stopping distance |
 | --- | --- | --- | --- |
-| $10\\ \\text{m/s}$ (about $22\\ \\text{mph}$) | $6\\ \\text{m}$ | $6\\ \\text{m}$ | $12\\ \\text{m}$ |
-| $15\\ \\text{m/s}$ (about $34\\ \\text{mph}$) | $9\\ \\text{m}$ | $14\\ \\text{m}$ | $23\\ \\text{m}$ |
-| $20\\ \\text{m/s}$ (about $45\\ \\text{mph}$) | $12\\ \\text{m}$ | $25\\ \\text{m}$ | $37\\ \\text{m}$ |
-| $30\\ \\text{m/s}$ (about $67\\ \\text{mph}$) | $18\\ \\text{m}$ | $56\\ \\text{m}$ | $74\\ \\text{m}$ |
+| 10 m/s (about 22 mph) | 6 m | 6 m | 12 m |
+| 15 m/s (about 34 mph) | 9 m | 14 m | 23 m |
+| 20 m/s (about 45 mph) | 12 m | 25 m | 37 m |
+| 30 m/s (about 67 mph) | 18 m | 56 m | 74 m |
 
-(These use a reaction time of about $0.6\\ \\text{s}$ and give a guide; the exact values depend on the car, the tyres, the road and the driver. You should be able to **estimate** stopping distances across a range of typical speeds, and **(Physics only)** interpret graphs relating speed to stopping distance for a range of vehicles.)
+The exact values depend on the car, the tyres, the road and the driver. You should be able to **estimate** stopping distances at typical speeds. **(Physics only)** You should be able to interpret graphs that relate speed to stopping distance for a range of vehicles.
 
-### Reaction time
+### Why speed matters so much
 
-**Reaction times** vary from person to person. **Typical values range from $0.2\\ \\text{s}$ to $0.9\\ \\text{s}$**. A driver's reaction time can be affected by:
+For a given braking force, the greater the speed, the greater the stopping distance. The two parts grow in different ways:
 
-- **tiredness** (reaction time increases);
-- **drugs and alcohol** (reaction time increases — a major cause of accidents);
-- **distractions** — for example using a mobile phone, talking to passengers, loud music, looking at a sat nav.
+- **Thinking distance is proportional to speed** ($s = v t$, with reaction time fixed). Double the speed, and the thinking distance doubles.
+- **Braking distance is proportional to speed squared** ($s \propto v^2$). Double the speed, and the braking distance becomes **four times** longer. Treble the speed, and it becomes nine times longer.
 
-You should be able to:
+Why $v^2$? The car's kinetic energy is $E_k = \frac{1}{2} m v^2$, which depends on speed squared. To stop, the brakes must transfer all of that energy. The work done by the braking force is $W = F s$. So for the same braking force $F$, four times the kinetic energy needs four times the distance.
 
-- **explain methods used to measure human reaction times and recall typical results**;
-- **interpret and evaluate measurements** from simple methods to measure the reaction times of students;
-- **evaluate the effect of various factors on thinking distance** based on given data.
+### Reaction time and thinking distance
 
-**Ruler-drop test:** a partner holds a ruler vertically just above your open finger and thumb, then drops it without warning. You catch it as quickly as possible. The distance the ruler falls measures your reaction time (it falls in free fall under $g$). The longer the fall distance, the longer the reaction time: about $15\\ \\text{cm}$ corresponds to roughly $0.17\\ \\text{s}$ (since $s = \\frac{1}{2} a t^2$ gives $t = \\sqrt{2s/g}$), while $30\\ \\text{cm}$ is about $0.25\\ \\text{s}$. Repeat several times and take the **mean** (ignoring anomalies); do not let the catcher see the drop coming.
+**Reaction time** is the time between a driver noticing a hazard and applying the brakes. It varies from person to person. **Typical values range from 0.2 s to 0.9 s.**
 
-**Computer test:** the screen changes colour or a shape appears after a random delay; the student presses a key as quickly as possible. The software records the reaction time directly. Using random delays prevents the student from predicting the signal.
+Things that **increase** reaction time (and so increase thinking distance):
 
-**Evaluating measurements:** results vary between people and between repeats; reaction times from a ruler test are usually between about $0.15\\ \\text{s}$ and $0.30\\ \\text{s}$. A slow reaction time (e.g. $0.9\\ \\text{s}$) could be from tiredness, distraction or the need to predict the drop. To evaluate fairly: repeat and take a mean, ignore anomalies, make sure the drop is random and the catcher cannot see the hand, use the same method for everyone, and control distractions. The ruler test only measures the time to catch — it includes a very short time to move the hand, so it is an estimate.
+- **tiredness**;
+- **alcohol and drugs** (including some medicines);
+- **distractions**, such as a mobile phone, passengers, loud music or a sat nav.
 
-**Effect on thinking distance:** thinking distance $= v \\times t_{\\text{reaction}}$. If the reaction time doubles (for example due to alcohol or a mobile phone), the thinking distance doubles for the same speed. Tiredness, alcohol and drugs can increase reaction time from about $0.6\\ \\text{s}$ to over $1\\ \\text{s}$, adding several metres to the stopping distance (at $30\\ \\text{m/s}$, every extra $0.1\\ \\text{s}$ adds $3\\ \\text{m}$).
+**Thinking distance** $= v \times t_{\text{reaction}}$. If reaction time doubles, the thinking distance doubles at the same speed. At 30 m/s, every extra 0.1 s of reaction time adds 3 m to the thinking distance.
 
-### Factors affecting braking distance 1: road and vehicle
+### Measuring reaction time
 
-The **braking distance** of a vehicle can be affected by:
+**Ruler-drop test:**
 
-- **adverse road and weather conditions** — **wet** or **icy** conditions. Wet or icy roads reduce the **grip** (friction) between the tyres and the road, so the braking force on the car is smaller and the deceleration is smaller. For the same speed the braking distance is much longer (on ice it can be ten times longer than on a dry road).
-- **poor condition of the vehicle** — limited to the **brakes** or **tyres**. Worn brakes (pads or discs) cannot apply such a large braking force; worn or under-inflated tyres have less grip on the road. Both reduce the braking force and so increase the braking distance.
+1. A partner holds a ruler vertically so its lower end hangs between your open finger and thumb.
+2. Your partner drops the ruler without warning.
+3. You catch it as quickly as possible.
+4. The distance the ruler fell is a measure of your reaction time. The ruler falls freely, so $s = \frac{1}{2} g t^2$, giving $t = \sqrt{2s/g}$.
+5. Repeat several times and take the **mean**, ignoring anomalies.
 
-You should be able to explain these factors and their implications for safety: leave a larger gap in poor conditions, maintain the vehicle's brakes and tyres, and reduce speed when the road is wet or icy.
+Typical results: a fall of about 15 cm corresponds to about 0.17 s, and 30 cm to about 0.25 s.
 
-### Factors affecting braking distance 2: braking force, work and deceleration
+**Computer test:** the screen changes colour or shows a shape after a random delay, and the student presses a key as quickly as possible. The software records the reaction time directly. A random delay stops the student from predicting the signal.
 
-When a force is applied to the brakes of a vehicle, **work is done by the friction force between the brakes and the wheel**. This reduces the **kinetic energy of the vehicle**, and the **temperature of the brakes increases** (the kinetic energy is transferred to the thermal store of the brakes, wheels and surroundings). This is why brakes get hot, and why they can overheat.
+**Evaluating the measurements:** reaction times from the ruler test are usually between about 0.15 s and 0.30 s. Results vary from person to person and from repeat to repeat. To make a fair comparison: repeat and take a mean, ignore anomalies, drop the ruler without warning, and use the same method for everyone. The ruler test estimates the reaction time because it also includes the very short time needed to close the fingers.
 
-- The **greater the speed** of a vehicle, the **greater the braking force** needed to stop the vehicle in a certain distance (more kinetic energy must be transferred for the same distance).
-- The **greater the braking force**, the **greater the deceleration** of the vehicle ($F = m a$, so $a = F/m$).
-- **Large decelerations may lead to brakes overheating and/or loss of control.**
+**Effect of factors on thinking distance:** if the reaction time increases (for example with tiredness, alcohol or a phone), the thinking distance increases in proportion, so the stopping distance gets longer. For example, raising reaction time from 0.6 s to 1.0 s at 30 m/s adds $30 \times (1.0 - 0.6) = 12$ m.
 
-**Dangers of large decelerations:**
-- **Brakes overheating** — the brake pads/discs and the brake fluid can get extremely hot, causing the brakes to "fade" (lose grip and become less effective) or fail when they are needed most.
-- **Loss of control / skidding** — if the braking force is too large for the grip available, the wheels lock and the tyres skid on the road instead of rolling, so the driver cannot steer and the car may skid out of control.
-- The sudden deceleration itself can also cause injury to passengers (too large forces on the body).
+### Factors affecting braking distance: road and vehicle
 
-**(Higher tier only)** You should be able to **estimate the forces involved in the deceleration of road vehicles in typical situations on a public road**. For example, a $1200\\ \\text{kg}$ car braking from $30\\ \\text{m/s}$ to rest in $60\\ \\text{m}$: using $v^2 - u^2 = 2 a s$, $a = -u^2 / (2s) = -900/120 = -7.5\\ \\text{m/s}^2$, so the braking force is $F = m a = 1200 \\times 7.5 = 9000\\ \\text{N}$.
+- **Wet or icy roads** reduce the **grip** (friction) between the tyres and the road. The braking force is smaller, so the deceleration is smaller, and the braking distance is much longer. On ice it can be ten times longer than on a dry road.
+- **Poor brakes** (worn brake pads or discs) cannot apply such a large braking force, so the braking distance is longer.
+- **Worn or under-inflated tyres** have less grip on the road, so again the braking force is smaller and the braking distance is longer.
+
+Road safety follows from this: leave a bigger gap in poor conditions, keep the brakes and tyres in good condition, and slow down on wet or icy roads.
+
+### Braking force, work and deceleration
+
+When the brakes are applied, friction between the brake pads and the discs (and between the tyres and the road) does **work** against the motion. This **reduces the kinetic energy of the car** and increases the **temperature of the brakes**: the kinetic energy is transferred to the **thermal store** of the brakes, wheels and surroundings. That is why brakes get hot.
+
+- The **greater the speed**, the greater the braking force needed to stop in a certain distance (there is more kinetic energy to transfer in the same distance).
+- The **greater the braking force**, the **greater the deceleration**, because $a = F/m$.
+- **Large decelerations are dangerous** for two reasons:
+  - **The brakes may overheat.** The pads, discs and brake fluid get extremely hot, so the brakes can "fade" (lose grip and become less effective) or fail.
+  - **The driver may lose control.** If the braking force is too large for the grip available, the wheels lock and skid, so the driver cannot steer. The sudden large force on the passengers can also cause injury.
+
+**(Higher tier only)** You should be able to **estimate the forces involved in the deceleration of road vehicles** in typical situations. For example, a 1200 kg car braking from 30 m/s to rest in 60 m:
+
+1. Find the deceleration from $v^2 - u^2 = 2 a s$: $0 - 30^2 = 2 \times a \times 60$, so $a = -900/120 = -7.5$ m/s².
+2. Find the braking force from $F = m a$: $F = 1200 \times 7.5 = 9000$ N.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Stopping distance | Thinking distance + braking distance: the total distance a vehicle travels before it stops in an emergency. |
-| Thinking distance | The distance travelled during the driver's reaction time, $s = v t$. |
-| Braking distance | The distance travelled while the brakes are slowing the vehicle down. |
-| Reaction time | The time between a driver noticing a hazard and applying the brakes; typically $0.2\\ \\text{s}$ to $0.9\\ \\text{s}$. |
-| Braking force | The frictional force from the brakes (through the tyres) that slows the vehicle. |
-| Deceleration | The rate at which a vehicle slows down (negative acceleration), in m/s². |
-| Grip | The friction between the tyres and the road that allows the car to brake, steer and accelerate. |
-| Brake fade | The loss of braking effect when brakes overheat from excessive braking. |
+| Stopping distance | Thinking distance + braking distance: the total distance travelled before a vehicle stops. |
+| Thinking distance | The distance travelled during the driver's reaction time: $s = v t$. |
+| Braking distance | The distance travelled while the braking force is slowing the vehicle down. |
+| Reaction time | The time between noticing a hazard and applying the brakes; typically 0.2 s to 0.9 s. |
+| Braking force | The friction force from the brakes (through the tyres) that slows the vehicle. |
+| Deceleration | The rate at which a vehicle slows down; negative acceleration, in m/s². |
+| Grip | The friction between the tyres and the road that lets a car brake, steer and speed up. |
+| Brake fade | The loss of braking effect when brakes overheat from too much braking. |
 
 ## Worked examples
 
 ### Worked example 1: thinking distance
 
-A driver is travelling at $25\\ \\text{m/s}$ and has a reaction time of $0.6\\ \\text{s}$. Calculate the thinking distance.
+A driver travels at 25 m/s and has a reaction time of 0.6 s. Calculate the thinking distance. (2 marks)
 
-$$\\text{thinking distance} = v t = 25 \\times 0.6 = 15\\ \\text{m}$$
+1. Write the equation: $s = v t$.
+2. Substitute with units: $s = 25 \times 0.6 = 15$ m. (1 mark for substitution, 1 mark for 15 m.)
 
-### Worked example 2: speed and braking distance (squared relationship)
+### Worked example 2: braking distance and speed squared
 
-A car travelling at $30\\ \\text{m/s}$ has a braking distance of $60\\ \\text{m}$ with a certain braking force. Estimate the braking distance at $15\\ \\text{m/s}$ with the same braking force.
+A car at 30 m/s has a braking distance of 60 m with a certain braking force. Estimate its braking distance at 15 m/s with the same braking force. (3 marks)
 
-Braking distance is proportional to speed squared:
+1. Braking distance is proportional to speed squared: $s_2 / s_1 = v_2^2 / v_1^2$.
+2. Rearrange: $s_2 = s_1 \times (v_2^2 / v_1^2)$.
+3. Substitute: $s_2 = 60 \times (15^2 / 30^2) = 60 \times (225 / 900) = 60 \times \frac{1}{4} = 15$ m.
 
-$$\\frac{s_2}{s_1} = \\frac{v_2^2}{v_1^2} \\Rightarrow s_2 = 60 \\times \\frac{15^2}{30^2} = 60 \\times \\frac{225}{900} = 60 \\times \\frac{1}{4} = 15\\ \\text{m}$$
+At half the speed, the braking distance is one quarter: 15 m. (1 mark for using $v^2$, 1 mark for the ratio $\frac{1}{4}$, 1 mark for 15 m.)
 
-So at half the speed the braking distance is one quarter: **$15\\ \\text{m}$**.
+### Worked example 3: total stopping distance and a slower reaction time
 
-### Worked example 3: total stopping distance
+**a)** Using the car above (30 m/s, braking distance 60 m), reaction time 0.6 s, calculate the stopping distance. (2 marks)
 
-For the car above, the reaction time is $0.6\\ \\text{s}$. Calculate the stopping distance when the car travels at $30\\ \\text{m/s}$.
+Thinking distance $= 30 \times 0.6 = 18$ m. Stopping distance $= 18 + 60 = 78$ m. (1 mark for thinking distance, 1 mark for 78 m.)
 
-Thinking distance $= 30 \\times 0.6 = 18\\ \\text{m}$.
+**b)** The driver is tired and the reaction time rises to 1.0 s. By how much does the thinking distance increase? (2 marks)
 
-Stopping distance $= 18 + 60 = 78\\ \\text{m}$.
+New thinking distance $= 30 \times 1.0 = 30$ m. Increase $= 30 - 18 = 12$ m. (2 marks)
 
-### Worked example 4 (Higher): braking force from deceleration
+### Worked example 4: braking force from deceleration (Higher)
 
-A car of mass $1000\\ \\text{kg}$ travelling at $20\\ \\text{m/s}$ stops in a distance of $40\\ \\text{m}$ with constant deceleration. Calculate the braking force.
+A car of mass 1000 kg travelling at 20 m/s stops in 40 m with constant deceleration. Calculate the braking force. (4 marks)
 
-**Step 1:** Find the deceleration from $v^2 - u^2 = 2 a s$:
-
-$$0^2 - 20^2 = 2 \\times a \\times 40 \\Rightarrow -400 = 80 a \\Rightarrow a = -5.0\\ \\text{m/s}^2$$
-
-**Step 2:** Apply $F = m a$ (magnitude of the braking force):
-
-$$F = 1000 \\times 5.0 = 5000\\ \\text{N}$$
-
-The braking force is **$5000\\ \\text{N}$**.
-
-### Worked example 5: effect of a slower reaction time
-
-A driver at $30\\ \\text{m/s}$ has a normal reaction time of $0.6\\ \\text{s}$. If the driver is tired and their reaction time increases to $1.0\\ \\text{s}$, by how much does the thinking distance increase?
-
-Normal: $30 \\times 0.6 = 18\\ \\text{m}$. Tired: $30 \\times 1.0 = 30\\ \\text{m}$. Increase $= 30 - 18 = 12\\ \\text{m}$.
-
-### Worked example 6 (exam-style, 4 marks)
-
-Explain why the braking distance of a car is much longer on an icy road than on a dry road, and state one other factor that increases braking distance.
-
-**Mark-scheme answer:**
-- Ice gives much less friction (grip) between the tyres and the road. (1)
-- So the maximum braking force is smaller. (1)
-- For the same speed, the car's kinetic energy has to be removed by a smaller force over a longer distance (work done $= F s$), so the deceleration is smaller and the braking distance is much longer. (1)
-- Another factor: worn brakes, worn or under-inflated tyres, or a greater speed / heavier vehicle. (1)
+1. Write the equation for constant acceleration: $v^2 - u^2 = 2 a s$.
+2. Substitute $u = 20$ m/s, $v = 0$, $s = 40$ m: $0^2 - 20^2 = 2 \times a \times 40$.
+3. Work out: $-400 = 80 a$, so $a = -5.0$ m/s². (1 mark for substitution, 1 mark for $-5.0$ m/s².)
+4. Find the size of the braking force with $F = m a$: $F = 1000 \times 5.0 = 5000$ N. (1 mark for $F = m a$, 1 mark for 5000 N.)
 
 ## Exam technique and mark-scheme wording
 
-- **1 mark:** "State the two parts of the stopping distance." Answer: thinking distance and braking distance. "State a typical reaction time of a driver." Answer: about $0.2\\ \\text{s}$ to $0.9\\ \\text{s}$ (e.g. $0.6\\ \\text{s}$). "Name the force that slows the vehicle when the brakes are applied." Answer: friction (between the brake pads and the wheels / between the tyres and the road).
-- **2 marks:** "Calculate the thinking distance for a car at $30\\ \\text{m/s}$ with reaction time $0.6\\ \\text{s}$." Mark scheme: thinking distance $= v t = 30 \\times 0.6$ (1); $= 18\\ \\text{m}$ (1).
-- **2-3 marks:** "Explain why the stopping distance is greater at higher speed." Mark scheme: thinking distance is proportional to speed, so it increases (1); braking distance is proportional to speed squared, so it increases much more quickly (1); the car has more kinetic energy to transfer to the brakes (1).
-- **3 marks:** "Explain why alcohol increases the thinking distance." Mark scheme: alcohol increases reaction time (1); thinking distance $= v \\times t$, so a larger $t$ gives a larger distance (1); the car travels further before the brakes are applied (1).
-- **4 marks:** "Describe how the braking force and deceleration are related and explain the dangers of large decelerations." Mark scheme: greater braking force gives greater deceleration ($F = m a$) (1); large decelerations transfer a lot of kinetic energy to the brakes in a short time, so brakes overheat (1); overheated brakes may fade/fail (1); and the wheels may lock/skid causing loss of control (1).
-- **4-6 marks:** For "Explain how the stopping distance of a car is affected by speed, reaction time, road conditions and vehicle condition", structure a chain:
-  1. Stopping distance = thinking distance + braking distance.
-  2. Thinking distance = speed × reaction time; it increases with speed and with reaction time (tiredness, alcohol, distractions).
-  3. Braking distance = distance travelled while the braking force acts; it increases with speed (proportional to speed squared for a fixed force).
-  4. Wet/icy roads reduce grip, so the braking force is smaller and the braking distance is longer.
-  5. Poor brakes or worn tyres reduce the braking force, so braking distance is longer.
-  6. A larger braking force gives a larger deceleration; very large decelerations risk brake overheating (fade) and loss of control (skidding).
+- **1 mark:** "State the two parts of the stopping distance." Answer: thinking distance and braking distance. "State a typical reaction time of a driver." Answer: about 0.2 s to 0.9 s (0.6 s is a typical value). "Name the force that slows the vehicle when the brakes are applied." Answer: friction (between the brake pads and discs, or between the tyres and the road).
+- **2 marks:** "Calculate the thinking distance for a car at 30 m/s with a reaction time of 0.6 s." Mark scheme: thinking distance $= v t = 30 \times 0.6$ (1); $= 18$ m (1).
+- **2-3 marks:** "Explain why the stopping distance increases at higher speed." Mark scheme: thinking distance is proportional to speed, so it increases (1); braking distance is proportional to speed squared, so it increases much more quickly (1); the car has more kinetic energy to transfer to the brakes (1).
+- **3 marks:** "Explain why alcohol increases the stopping distance." Mark scheme: alcohol increases reaction time (1); thinking distance $= v t$, so a larger reaction time gives a larger thinking distance (1); the car travels further before the brakes are applied (1).
+- **4 marks:** "Explain the dangers of large decelerations." Mark scheme: a large braking force transfers a lot of kinetic energy to the brakes in a short time (1); the brakes overheat and may fade or fail (1); the wheels may lock and skid (1); so the driver loses control (1).
+- **4-6 marks:** "Explain how the stopping distance is affected by speed, reaction time, road conditions and vehicle condition." Structure: stopping distance = thinking + braking; thinking distance = speed × reaction time, so it grows with speed and with reaction time (tiredness, alcohol, distractions); braking distance grows with speed and with speed squared; wet or icy roads reduce grip, so the braking force is smaller and braking distance is longer; poor brakes or worn tyres reduce the braking force; a larger braking force gives a larger deceleration, but very large decelerations risk overheating and skidding.
 
-**Equations:** $s = v t$ (from 4.5.6.1) for thinking distance; $F = m a$ (from 4.5.6.2) for braking force; $v^2 - u^2 = 2 a s$ (equation sheet) for deceleration. Braking distance $\\propto v^2$ for a fixed braking force.
+**Equations:** thinking distance uses $s = v t$ (recalled, 4.5.6.1); braking force uses $F = m a$ (recalled, 4.5.6.2); deceleration uses $v^2 - u^2 = 2 a s$ (given on the equation sheet). For a fixed braking force, braking distance $\propto v^2$.
 
 ## Common examiner mistakes
 
-1. Forgetting to add thinking distance and braking distance when asked for **stopping distance**.
-2. Using the braking distance as the thinking distance or vice versa.
-3. Thinking braking distance is directly proportional to speed; it is proportional to **speed squared**.
-4. Saying "reaction time is the time to stop the car" instead of the time between seeing the hazard and applying the brakes.
-5. Claiming that on ice the reaction time increases; on ice the **braking** distance increases because grip (friction) is reduced, not the reaction time.
-6. Saying brakes overheat because "work done is high" without saying the kinetic energy is transferred to the thermal store of the brakes.
-7. Forgetting the direction/sign when using $v^2 - u^2 = 2 a s$ with deceleration (a is negative if motion is positive), or writing a positive deceleration as acceleration.
-8. Writing "larger deceleration means longer stopping distance" — for a fixed speed, a larger deceleration (larger braking force) gives a **shorter** braking distance.
-9. Missing the factor of reaction time when calculating thinking distance (using $v$ alone).
+**Mistake:** Giving the braking distance when the question asks for the stopping distance.
+**Correct version:** Stopping distance = thinking distance + braking distance. Add the two distances.
+
+**Mistake:** Swapping thinking distance and braking distance.
+**Correct version:** Thinking distance is travelled during the reaction time (before the brakes act). Braking distance is travelled while the brakes are slowing the car.
+
+**Mistake:** Saying braking distance is directly proportional to speed.
+**Correct version:** Braking distance is proportional to speed squared for a fixed braking force. Double the speed, and the braking distance becomes four times longer.
+
+**Mistake:** Saying "reaction time is the time the car takes to stop".
+**Correct version:** Reaction time is the time between noticing the hazard and applying the brakes.
+
+**Mistake:** Saying "on an icy road the reaction time increases".
+**Correct version:** On ice the reaction time is unchanged. The braking distance increases because grip (friction) is reduced, so the braking force is smaller.
+
+**Mistake:** Saying brakes get hot because "work is done", without saying where the energy goes.
+**Correct version:** The friction force does work, and the kinetic energy of the car is transferred to the thermal store of the brakes, wheels and surroundings, so their temperature rises.
+
+**Mistake:** Forgetting the negative sign for acceleration when a car slows down in $v^2 - u^2 = 2 a s$.
+**Correct version:** If the direction of motion is positive, a deceleration is negative. For a car that stops, $v = 0$.
+
+**Mistake:** Saying "a larger deceleration means a longer braking distance".
+**Correct version:** For a fixed speed, a larger deceleration (from a larger braking force) gives a shorter braking distance.
 
 ## Self-check quiz
 
-1. State the equation for stopping distance and say what each term means.
-2. A car travels at $20\\ \\text{m/s}$ and the driver's reaction time is $0.7\\ \\text{s}$. Calculate the thinking distance.
+1. State the equation for stopping distance and say what each part means.
+2. A car travels at 20 m/s and the driver's reaction time is 0.7 s. Calculate the thinking distance.
 3. State two factors that increase a driver's reaction time.
-4. Describe one method used to measure human reaction time and state a typical result.
-5. Explain why the braking distance at $30\\ \\text{m/s}$ is about nine times the braking distance at $10\\ \\text{m/s}$ (same braking force).
+4. Describe the ruler-drop test for measuring reaction time and state a typical result.
+5. Braking distance is proportional to speed squared. A car at 10 m/s has a braking distance of 6 m. Estimate the braking distance at 30 m/s with the same braking force.
 6. State two road conditions and two vehicle faults that increase braking distance.
 7. Describe the energy transfer that happens when a car brakes.
-8. Explain why very large decelerations are dangerous.
-9. (Higher) A car of mass $1500\\ \\text{kg}$ travelling at $24\\ \\text{m/s}$ stops in $48\\ \\text{m}$. Calculate the braking force.
-10. (Higher) Explain, using work done and kinetic energy, why wet weather increases braking distance.
+8. (Higher) A car of mass 1500 kg travelling at 24 m/s stops in 48 m. Calculate the braking force.
 
 ```youtube
 id: q0yjYZdTS3I
@@ -198,13 +204,11 @@ channel: Freesciencelessons
 
 ## Self-check answers
 
-1. Stopping distance = thinking distance + braking distance. Thinking distance is the distance travelled during the driver's reaction time ($s = v t$); braking distance is the distance travelled under the braking force while slowing down.
-2. $\\text{thinking distance} = v t = 20 \\times 0.7 = 14\\ \\text{m}$.
-3. Any two: tiredness, alcohol, drugs (medicines), distractions (mobile phone, passengers, loud music), age/health.
-4. Ruler-drop test: one student holds a ruler vertically with its lower end between a partner's finger and thumb; the holder drops the ruler without warning and the partner catches it as soon as possible. The distance fallen is converted to a reaction time — about $15\\ \\text{cm}$ fall is about $0.17\\ \\text{s}$ (typical results $0.15\\ \\text{s}$ to $0.30\\ \\text{s}$). (Accept computer test description.)
-5. Braking distance is proportional to speed squared: $(30/10)^2 = 9$, so at three times the speed the braking distance is nine times as long for the same braking force (the car has nine times the kinetic energy to lose).
-6. Road: wet, icy (also snow/loose gravel). Vehicle: worn brakes, worn or under-inflated tyres.
-7. The friction force from the brakes does work against the car's motion; the kinetic energy of the car is transferred to the thermal store of the brakes, wheels, tyres and surroundings, so their temperature rises.
-8. Large decelerations mean a large braking force, which transfers a lot of kinetic energy to the brakes very quickly: the brakes may overheat and fade (lose effectiveness), and the wheels may lock and skid, causing loss of control.
-9. (Higher) $u = 24\\ \\text{m/s}$, $v = 0$, $s = 48\\ \\text{m}$. $v^2 - u^2 = 2 a s \\Rightarrow 0 - 24^2 = 2 \\times a \\times 48 \\Rightarrow -576 = 96 a \\Rightarrow a = -6.0\\ \\text{m/s}^2$. Braking force $F = m a = 1500 \\times 6.0 = 9000\\ \\text{N}$.
-10. (Higher) On a wet road the friction (grip) between the tyres and the road is reduced, so the braking force is smaller. Work done by the braking force $= F s$ must equal the car's kinetic energy $\\frac{1}{2} m v^2$ for it to stop. With a smaller $F$, the distance $s$ needed is larger, so the braking distance is longer.
+1. Stopping distance = thinking distance + braking distance. Thinking distance is the distance travelled during the driver's reaction time ($s = v t$). Braking distance is the distance travelled under the braking force while the car slows down. (2 marks)
+2. Thinking distance $= v t = 20 \times 0.7 = 14$ m. (2 marks)
+3. Any two: tiredness, alcohol or drugs, distractions (such as a mobile phone, passengers or loud music), poor health. (2 marks)
+4. A partner holds a ruler vertically with its lower end between your finger and thumb, then drops it without warning. You catch it as quickly as possible. The distance it falls gives the reaction time; about 15 cm corresponds to about 0.17 s (typical results 0.15 s to 0.30 s). (3 marks)
+5. $(30/10)^2 = 9$, so the braking distance is $9 \times 6 = 54$ m. At three times the speed the braking distance is nine times longer, because the car has nine times the kinetic energy to lose. (2 marks)
+6. Road: wet, icy (also snow or loose gravel). Vehicle: worn brakes, worn or under-inflated tyres. (2 marks)
+7. The friction force from the brakes does work against the car's motion. The kinetic energy of the car is transferred to the thermal store of the brakes, wheels and surroundings, so their temperature rises. (2 marks)
+8. (Higher) $u = 24$ m/s, $v = 0$, $s = 48$ m. From $v^2 - u^2 = 2 a s$: $0 - 24^2 = 2 \times a \times 48$, so $-576 = 96 a$ and $a = -6.0$ m/s². The braking force is $F = m a = 1500 \times 6.0 = 9000$ N. (4 marks)
