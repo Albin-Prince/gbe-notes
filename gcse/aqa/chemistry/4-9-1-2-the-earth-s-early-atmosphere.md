@@ -2,7 +2,17 @@
 
 ## What you need to know
 
-Scientists think the Earth formed about **4.6 billion years ago**. The early atmosphere was very different from the air today. One theory is that it was formed by **volcanic activity**, which released gases from inside the Earth.
+### Start from zero: how old is the Earth, and what is an atmosphere?
+
+Scientists think the Earth formed about **4.6 billion years ago**. One billion is a thousand million, so that is a very long time ago.
+
+The **atmosphere** is the layer of gases around the Earth. The air around us today is about 78% nitrogen and 21% oxygen. The early atmosphere was completely different, and this note explains what it was like and how we think it changed.
+
+### Where did the early atmosphere come from?
+
+One theory is that the early atmosphere was formed by **volcanic activity**. A **volcano** is an opening in the Earth's crust. When it erupts, gases that were trapped inside the Earth escape into the air.
+
+> **Analogy.** Think of a fizzy drink can that has been shaken. When you open it, gas rushes out. The young Earth was hot inside, so volcanoes released gases from inside it in a similar way.
 
 ### What the early atmosphere was like
 
@@ -13,71 +23,73 @@ It is thought that the Earth's early atmosphere contained:
 - **small amounts of methane**, $\text{CH}_4$, and **ammonia**, $\text{NH}_3$;
 - **very little or no oxygen**, $\text{O}_2$.
 
-This is similar to the atmospheres of **Mars and Venus today**, which are both made up mainly of carbon dioxide. That similarity is one piece of evidence for the theory.
+This is similar to the atmospheres of **Mars and Venus today**. Both of those planets have atmospheres that are mainly carbon dioxide. That similarity is one piece of evidence for the theory.
 
-### How the atmosphere changed
+### How the atmosphere changed over time
 
-The early atmosphere changed slowly over millions of years:
+The atmosphere changed slowly over millions of years. The main steps were:
 
-1. **Water vapour condensed to form the oceans.** As the Earth cooled, the water vapour in the atmosphere condensed into liquid water and fell as rain, collecting in the oceans.
-2. **Carbon dioxide dissolved in the oceans.** Much of the carbon dioxide was removed from the atmosphere by dissolving in the ocean water.
-3. **Carbon dioxide reacted with metal ions** in the oceans (such as calcium ions) to form **insoluble carbonates**. These precipitates settled on the sea bed and formed **carbonate rocks**, such as limestone.
-4. **Some carbon became trapped in fossil fuels.** The remains of dead organisms were buried and, over millions of years, turned into coal, oil and natural gas, locking away carbon.
-5. **Shells and skeletons** of marine organisms were also made of calcium carbonate and became limestone after they died.
+1. **The Earth cooled.** Early on, the Earth was extremely hot.
+2. **Water vapour condensed to form the oceans.** As the Earth cooled, water vapour in the atmosphere condensed (turned from a gas into a liquid) and fell as rain. The water collected in low areas and formed the oceans.
+3. **Carbon dioxide dissolved in the oceans.** Carbon dioxide is soluble in water, so much of it was removed from the air by dissolving in the ocean water.
+4. **Carbon dioxide reacted with metal ions in the oceans.** It reacted with metal ions such as calcium ions to form **insoluble carbonates**. These solids sank to the sea bed and, over millions of years, formed **carbonate rocks** such as limestone.
+5. **Shells and skeletons became rock.** Marine organisms built shells and skeletons from calcium carbonate. When they died, their remains also helped to form carbonate rocks.
+6. **Some carbon became trapped in fossil fuels.** The buried remains of dead plants and sea organisms were changed by heat and pressure over millions of years into coal, oil and natural gas.
+7. **Photosynthesis later added oxygen.** Algae and then plants carried out photosynthesis, which released oxygen into the air (4.9.1.3) and removed more carbon dioxide (4.9.1.4).
 
-Oxygen was added much later, when **photosynthesis** by algae and then plants began (4.9.1.3). The removal of carbon dioxide is covered in more detail in 4.9.1.4.
+So the early carbon dioxide–rich atmosphere slowly changed into today's nitrogen–oxygen atmosphere.
 
-### Evidence
+### Why this is a theory, not a fact
 
-The theory of how the atmosphere formed is based on evidence, not a direct observation. Evidence comes from:
+Scientists cannot go back in time and measure the early atmosphere directly. They build an explanation from **evidence**:
 
 - **rocks and minerals**, such as ancient carbonate rocks that contain carbon;
 - **fossils** of early organisms;
 - **ice cores**, which trap tiny bubbles of ancient air;
-- **the atmospheres of other planets**, especially Mars and Venus, which are rich in carbon dioxide;
-- studies of volcanic gases released today.
+- **the atmospheres of other planets**, especially Mars and Venus;
+- **volcanic gases** released today.
 
-Remember: it is a **theory** that fits the evidence. New evidence can change the accepted explanation.
+This explanation is called a **theory**: a scientific idea that fits the evidence. New evidence can change the accepted explanation.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Early atmosphere | The mixture of gases surrounding the early Earth, thought to be formed by volcanic activity |
+| Early atmosphere | The mixture of gases around the early Earth, thought to be formed by volcanic activity |
 | Volcano | An opening in the Earth's crust that releases gases such as carbon dioxide and water vapour |
-| Carbon dioxide | A gas thought to have been present in large amounts in the early atmosphere |
 | Water vapour | Water in the gas state; it condensed to form the oceans as the Earth cooled |
-| Methane | $\text{CH}_4$, a greenhouse gas thought to have been present in small amounts in the early atmosphere |
+| Condense | To change from a gas to a liquid |
+| Methane | $\text{CH}_4$, a gas thought to have been present in small amounts in the early atmosphere |
 | Ammonia | $\text{NH}_3$, a gas thought to have been present in small amounts in the early atmosphere |
-| Condense | To change from a gas to a liquid; water vapour condensed to form the oceans |
 | Carbonate rock | A rock such as limestone, formed from insoluble carbonates |
-| Fossil fuel | Coal, oil or natural gas, formed from the buried remains of organisms |
+| Fossil fuel | Coal, oil or natural gas, formed from the buried remains of organisms over millions of years |
 | Theory | A scientific explanation supported by evidence |
 
 ## Worked examples
 
 **Worked example 1 (exam style, 3 marks).** Describe how the oceans formed and how this reduced the amount of carbon dioxide in the early atmosphere.
 
-- As the Earth cooled, water vapour in the atmosphere condensed to form liquid water / rain, which collected to form the oceans (1 mark).
+- As the Earth cooled, water vapour in the atmosphere condensed to form liquid water, which collected in the oceans (1 mark).
 - Carbon dioxide from the atmosphere dissolved in the oceans (1 mark).
-- The dissolved carbon dioxide reacted with metal ions to form insoluble carbonates, which formed carbonate rocks / sediments on the sea bed (1 mark).
+- The dissolved carbon dioxide reacted with metal ions to form insoluble carbonates, which formed carbonate rocks on the sea bed (1 mark).
 
-**Worked example 2 (data analysis).** The data in a question suggests that the early atmosphere contained about 15% carbon dioxide by volume. Today's dry air contains about 0.04% carbon dioxide. Use these data to calculate how many times greater the early carbon dioxide level was.
+**Worked example 2 (data analysis, 2 marks).** A model of the early atmosphere has about 15% carbon dioxide by volume. Today's dry air has about 0.04% carbon dioxide. Calculate how many times greater the early carbon dioxide level was.
 
-$$\frac{15}{0.04} = 375$$
+1. Write the calculation: $\dfrac{15}{0.04}$ (1 mark for the method).
+2. $\dfrac{15}{0.04} = 375$ (1 mark).
 
-The early atmosphere contained about **375 times** as much carbon dioxide by volume as today's dry air. This shows why the atmosphere has changed greatly over geological time.
+The early atmosphere had about **375 times** as much carbon dioxide by volume as today's dry air.
 
 **Worked example 3 (exam style, 2 marks).** Explain why the early atmosphere contained very little or no oxygen.
 
 - Before photosynthesis began there were no algae or plants to release oxygen (1 mark).
-- Oxygen was produced later by photosynthesis in algae and plants, so before this oxygen levels were very low (1 mark).
+- Oxygen was produced later by photosynthesis, so before this oxygen levels were very low (1 mark).
 
 **Worked example 4 (exam style, 4 marks).** Explain how carbon dioxide was removed from the early atmosphere.
 
 - Carbon dioxide dissolved in the water of the oceans (1 mark).
 - It reacted with metal ions in the oceans to form insoluble carbonates (1 mark).
-- These carbonates formed carbonate rocks on the sea bed, such as limestone (1 mark).
+- These carbonates settled and formed carbonate rocks on the sea bed, such as limestone (1 mark).
 - Some carbon was also trapped in fossil fuels (or in the shells of marine organisms) (1 mark).
 
 ## Exam technique and mark-scheme wording
@@ -88,25 +100,30 @@ Typical AQA mark-scheme wording:
 
 - "Volcanoes released carbon dioxide and water vapour (with small amounts of methane and ammonia)" (1 mark).
 - "The early atmosphere had little or no oxygen" (1 mark). **Do not accept**: "the early atmosphere had no carbon dioxide".
-- "As the Earth cooled, water vapour condensed to form the oceans" (1 mark). **Do not accept**: "water vapour formed the oceans directly" without condensation.
+- "As the Earth cooled, water vapour condensed to form the oceans" (1 mark). **Do not accept**: "water vapour formed the oceans" without condensation.
 - "Carbon dioxide dissolved in the oceans" (1 mark).
 - "Carbon dioxide reacted with metal ions to form insoluble carbonates / carbonate rocks" (1 mark). **Allow**: "formed limestone".
 - "Some carbon was trapped in fossil fuels" (1 mark).
-- "The early atmosphere was probably similar to the atmospheres of Mars and Venus today" (1 mark).
-- For a 6-mark sequence question, give the stages in order: volcanoes release gases → Earth cools → oceans form → carbon dioxide dissolves and forms carbonates → fossil fuels trap carbon → photosynthesis later adds oxygen. Marks are awarded for each correct stage in a logical chain.
+- "The early atmosphere was similar to the atmospheres of Mars and Venus today" (1 mark).
+
+For a 6-mark sequence question, give the stages in order:
+
+volcanoes release gases → Earth cools → oceans form → carbon dioxide dissolves and forms carbonates → fossil fuels trap carbon → photosynthesis later adds oxygen.
+
+Marks are awarded for each correct stage in a logical chain. Use the words **volcanoes**, **carbon dioxide**, **water vapour**, **condensed**, **dissolved**, **carbonates** and **fossil fuels**.
 
 When asked "why is the early atmosphere not known for certain?", write that it is a theory based on evidence (rocks, ice cores, other planets), not a direct measurement (1 mark).
 
 ## Common examiner mistakes
 
-- **Saying the early atmosphere contained lots of oxygen.** It contained little or no oxygen; oxygen came later from photosynthesis.
-- **Saying the oceans formed instantly.** Water vapour condensed over millions of years as the Earth cooled.
-- **Forgetting condensation.** Write "water vapour condensed to form the oceans", not "water vapour became oceans".
-- **Saying carbon dioxide "was used up by plants" as the only removal route.** Carbon dioxide was also removed by dissolving in the oceans and forming carbonate rocks; photosynthesis added oxygen and removed some carbon dioxide later, but the oceans and carbonate rocks were the major early sink.
-- **Saying methane and ammonia were the main gases.** They were only present in small amounts; carbon dioxide and water vapour were the main gases.
-- **Saying volcanoes released oxygen.** Volcanoes release carbon dioxide, water vapour, methane and ammonia, not oxygen.
-- **Saying the early atmosphere is a proven fact.** It is a scientific theory supported by evidence from rocks, fossils, ice cores and other planets.
-- **Confusing the early atmosphere with Mars and Venus today.** It was *similar* to their carbon-dioxide-rich atmospheres, not identical to them.
+- **Mistake:** The early atmosphere contained lots of oxygen. **Correct version:** It contained little or no oxygen; oxygen came later from photosynthesis.
+- **Mistake:** The oceans formed instantly from water vapour. **Correct version:** As the Earth cooled, water vapour condensed to form liquid water over millions of years.
+- **Mistake:** Water vapour simply turned into oceans. **Correct version:** Water vapour condensed to form the oceans. Always use the word **condensed**.
+- **Mistake:** Carbon dioxide was only removed by plants. **Correct version:** Early carbon dioxide dissolved in the oceans and formed insoluble carbonate rocks; photosynthesis removed more carbon dioxide later.
+- **Mistake:** Methane and ammonia were the main gases in the early atmosphere. **Correct version:** Carbon dioxide and water vapour were the main gases; methane and ammonia were present in small amounts.
+- **Mistake:** Volcanoes released oxygen. **Correct version:** Volcanoes released carbon dioxide, water vapour, methane and ammonia, not oxygen.
+- **Mistake:** The early atmosphere is a proven fact. **Correct version:** It is a scientific theory supported by evidence from rocks, fossils, ice cores and other planets.
+- **Mistake:** The early atmosphere was exactly the same as Mars and Venus today. **Correct version:** It was **similar** to their carbon dioxide–rich atmospheres, not identical.
 
 ## Self-check quiz
 
@@ -126,9 +143,9 @@ channel: Cognito
 ```
 
 ```youtube
-id: yDD7mpmb7FM
-title: Earth's Early Atmosphere Explained | GCSE Chemistry
-channel: KayScience
+id: t1Z3GlNldLA
+title: GCSE Chemistry Revision "The Atmosphere"
+channel: Freesciencelessons
 ```
 
 ## Self-check answers
@@ -137,7 +154,7 @@ channel: KayScience
 2. Any three of: **carbon dioxide** (large amounts), **water vapour**, **methane** (small amounts), **ammonia** (small amounts) (3 marks). Do not accept oxygen.
 3. **Oxygen** (1 mark).
 4. As the Earth cooled, **water vapour condensed** to form liquid water, which collected in the oceans (1 mark).
-5. It **dissolved in the oceans** (1 mark). (Also allow: it reacted to form insoluble carbonates / became trapped in fossil fuels.)
+5. It **dissolved in the oceans** (1 mark). (Also allow: it reacted to form insoluble carbonates, or it became trapped in fossil fuels.)
 6. It reacted with **metal ions** to form **insoluble carbonates**, which settled as **carbonate rocks** such as limestone (1 mark). Some was also taken up by marine organisms to form shells (1 mark).
 7. **Mars and Venus** (2 marks).
 8. Because it is a scientific explanation based on **evidence** (such as rocks, fossils, ice cores and the atmospheres of other planets), not a direct observation (1 mark).

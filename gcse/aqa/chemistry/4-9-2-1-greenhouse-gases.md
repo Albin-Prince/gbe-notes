@@ -2,32 +2,41 @@
 
 ## What you need to know
 
-Earth's atmosphere contains small amounts of **greenhouse gases**. The main greenhouse gases you need to know for AQA are:
+Earth is wrapped in a thin layer of gas called the **atmosphere**. Some of the gases in that layer have a special job: they keep the planet warm. These gases are called **greenhouse gases**. This sub-point is in both GCSE Chemistry and Combined Science: Trilogy, at Foundation and Higher tier.
+
+To understand how they work, you first need one idea: **warm objects give out invisible waves of energy called radiation**.
+
+- The **Sun** is very hot. It sends out mainly **short-wavelength radiation** (visible light and ultraviolet radiation). Short wavelength means the waves are bunched close together.
+- Earth's surface is much cooler than the Sun. When it warms up in sunlight, it gives energy back out as **longer-wavelength radiation**. This longer-wavelength radiation is called **infrared radiation**. It is invisible and you can feel it as heat.
+
+### The three greenhouse gases you must know
+
+For AQA you need to know these three greenhouse gases:
 
 - **carbon dioxide**, $\text{CO}_2$
 - **methane**, $\text{CH}_4$
 - **water vapour**, $\text{H}_2\text{O}$
 
-Greenhouse gases **absorb infrared radiation** and keep Earth warm enough for liquid water and life. This is called the **greenhouse effect**. It is a natural process, and without it Earth would be far too cold for most living things.
+A **greenhouse gas** is a gas that **absorbs infrared radiation** and then **re-emits** it (sends it out again) in all directions.
 
-### The greenhouse effect step by step
+### The greenhouse effect, step by step
 
-The Sun sends out mainly **short-wavelength radiation** (visible light and ultraviolet radiation). Earth is much cooler than the Sun, so Earth re-emits energy as **longer-wavelength infrared radiation**.
+Think of the atmosphere as a blanket around the planet. Energy comes in from the Sun, but not all of it escapes straight back out to space. The blanket slows the loss of energy, so the planet stays warmer than it would be without it.
 
-1. **Radiation from the Sun** (short wavelength, mainly visible light and UV) passes through the atmosphere and is absorbed by Earth's surface. The surface warms up.
-2. The warmed surface **reradiates energy as infrared radiation** (longer wavelength).
+1. **Radiation from the Sun** (short wavelength, mainly visible light and ultraviolet radiation) passes through the atmosphere and is absorbed by Earth's surface. The surface warms up.
+2. The warmed surface **re-emits energy as infrared radiation** (longer wavelength).
 3. **Greenhouse gases in the atmosphere absorb** some of this outgoing infrared radiation.
 4. The greenhouse gases **re-emit** the infrared radiation **in all directions**. Some goes out into space, but some is sent back towards Earth, so the surface stays warmer than it would be without them.
 
-It is a bit like a blanket around the planet: energy enters, but not all of it escapes straight away.
+This is called the **greenhouse effect**. It is a **natural** process. Without it, Earth would be far too cold for liquid water and most living things.
 
-### The greenhouse effect is natural — but human activity enhances it
+### Natural versus enhanced greenhouse effect
 
-- The **natural greenhouse effect** keeps the average temperature of Earth at a level that allows life to exist.
-- Human activities have increased the concentrations of greenhouse gases (especially carbon dioxide and methane). This strengthens the greenhouse effect — the **enhanced greenhouse effect** (or increased greenhouse effect).
+- The **natural greenhouse effect** keeps Earth at a temperature that allows life to exist.
+- Human activities have increased the **concentration** (the amount in the air) of greenhouse gases, especially carbon dioxide and methane. This strengthens the effect. The extra warming is called the **enhanced greenhouse effect** (or increased greenhouse effect).
 - The enhanced greenhouse effect is causing **global climate change**: long-term changes in temperature, rainfall, ice cover and sea level.
 
-### Which gases, and where do they come from?
+### Where the gases come from
 
 | Greenhouse gas | Main natural or human sources |
 | --- | --- |
@@ -37,11 +46,23 @@ It is a bit like a blanket around the planet: energy enters, but not all of it e
 
 ### Comparing the gases
 
-- **Carbon dioxide** is released in the largest amounts by human activity and is the biggest human contribution to the enhanced greenhouse effect.
-- **Methane** is a more powerful greenhouse gas per molecule than carbon dioxide, but it is present in much smaller amounts.
-- **Water vapour** is the most abundant greenhouse gas naturally, and its amount in the air is controlled mainly by temperature (it condenses to form clouds and rain).
+- **Carbon dioxide** is released in the **largest amounts** by human activity and is the biggest human contribution to the enhanced greenhouse effect.
+- **Methane** is a **more powerful** greenhouse gas per molecule than carbon dioxide, but it is present in much smaller amounts.
+- **Water vapour** is the **most abundant** greenhouse gas naturally, and its amount in the air is controlled mainly by temperature: it condenses to form clouds and rain.
 
 > **Remember:** methane is not "better" because there is less of it. A gas can absorb infrared strongly even at a low concentration. Always say greenhouse gases **absorb and re-emit infrared radiation**.
+
+### Calculating a percentage increase
+
+Data questions often ask how much a gas concentration has changed. These steps always work:
+
+1. Find the change: $\text{change} = \text{new value} - \text{old value}$.
+2. Divide the change by the **old value**.
+3. Multiply by $100$ and add the $\%$ sign.
+
+$$\text{percentage change} = \frac{\text{new value} - \text{old value}}{\text{old value}} \times 100$$
+
+If the answer is positive it is an **increase**; if it is negative it is a **decrease**.
 
 ## Key terms
 
@@ -53,10 +74,12 @@ It is a bit like a blanket around the planet: energy enters, but not all of it e
 | Infrared radiation | Long-wavelength radiation emitted by warm objects such as Earth's surface; absorbed by greenhouse gases |
 | Short-wavelength radiation | Radiation from the Sun (mainly visible and ultraviolet) that passes through the atmosphere and warms Earth's surface |
 | Re-emit | When a greenhouse gas absorbs radiation and sends it out again in all directions |
+| Absorb | To take in energy (radiation) so that it is not simply passed through |
+| Wavelength | The distance between two neighbouring wave peaks; short waves carry more energy and long waves less |
+| Concentration | The amount of a substance in a given volume of air or mixture |
 | Global climate change | Long-term changes in Earth's climate, such as rising average temperature, melting ice and rising sea level |
 | Carbon dioxide, $\text{CO}_2$ | A greenhouse gas released by burning fossil fuels, respiration and other processes |
 | Methane, $\text{CH}_4$ | A powerful greenhouse gas released from cattle, rice paddies and landfill sites |
-| Water vapour, $\text{H}_2\text{O}$ | The most abundant natural greenhouse gas, produced by evaporation |
 
 ## Worked examples
 
@@ -79,7 +102,11 @@ Carbon dioxide makes up only $0.04\%$ of the air, so it is present in very small
 
 **Worked example 4. Data interpretation (2 marks).** A graph shows atmospheric carbon dioxide rising from $280\ \text{ppm}$ in 1750 to $420\ \text{ppm}$ today. Calculate the percentage increase.
 
-$$\text{percentage increase} = \frac{420 - 280}{280} \times 100 = \frac{140}{280} \times 100 = 50\%$$
+1. Change: $420 - 280 = 140\ \text{ppm}$.
+2. Divide by the old value: $\frac{140}{280} = 0.50$.
+3. Multiply by $100$: $0.50 \times 100 = 50\%$.
+
+$$\text{percentage increase} = \frac{420 - 280}{280} \times 100 = 50\%$$
 
 The carbon dioxide concentration has risen by $50\%$.
 
@@ -106,14 +133,22 @@ For a **6-mark** question that asks you to explain climate change, structure you
 
 ## Common examiner mistakes
 
-- Saying greenhouse gases trap **light from the Sun**. The Sun's short-wavelength radiation passes through; the gases mainly absorb the **infrared radiation** reradiated by Earth's surface.
-- Saying the greenhouse effect is purely bad. The natural greenhouse effect is needed for life; it is the **enhanced** greenhouse effect from human activity that causes climate change.
-- Naming ozone as a greenhouse gas. The main greenhouse gases for AQA are **carbon dioxide, methane and water vapour** (ozone is not on the required list).
-- Saying greenhouse gases "destroy heat" or "stop heat escaping completely". They absorb and **re-emit** radiation; some still escapes into space.
-- Saying carbon dioxide is the most powerful greenhouse gas. It is the **largest human contribution**, but methane is more powerful per molecule; water vapour is the most abundant naturally.
-- Forgetting the word **re-emit** in all directions. This is the step that returns energy to Earth.
-- Writing "the greenhouse gas reflects infrared radiation back". Greenhouse gases **absorb and re-emit** radiation; they do not work like a mirror.
-- Confusing global warming with the greenhouse effect. The greenhouse effect is the mechanism; global warming or climate change is the result of the enhanced effect.
+- Mistake: Greenhouse gases trap light from the Sun.
+  Correct version: The Sun's short-wavelength radiation passes through the atmosphere. Greenhouse gases mainly absorb the **infrared radiation** re-emitted by Earth's surface.
+- Mistake: The greenhouse effect is purely bad.
+  Correct version: The natural greenhouse effect is needed for life. It is the **enhanced** greenhouse effect from human activity that causes climate change.
+- Mistake: Ozone is one of the main greenhouse gases.
+  Correct version: The main greenhouse gases for AQA are **carbon dioxide, methane and water vapour**. Ozone is not on the required list.
+- Mistake: Greenhouse gases destroy heat or stop heat escaping completely.
+  Correct version: They absorb and **re-emit** radiation in all directions. Some radiation still escapes into space.
+- Mistake: Carbon dioxide is the most powerful greenhouse gas.
+  Correct version: It is the **largest human contribution**, but methane is more powerful per molecule and water vapour is the most abundant naturally.
+- Mistake: Greenhouse gases work like a mirror and reflect infrared radiation back.
+  Correct version: Greenhouse gases **absorb and re-emit** radiation. They do not reflect it.
+- Mistake: Global warming is the same thing as the greenhouse effect.
+  Correct version: The greenhouse effect is the **mechanism**; global warming (climate change) is the **result** of the enhanced effect.
+- Mistake: In a percentage change, divide by the new value.
+  Correct version: Divide the change by the **old (original)** value, then multiply by 100.
 
 ## Self-check quiz
 
@@ -133,9 +168,9 @@ channel: Freesciencelessons
 ```
 
 ```youtube
-id: BGdTxmmxDds
-title: The Greenhouse Effect: how does it keep Earth warm? | AQA GCSE Chemistry
-channel: Study Slices
+id: 5ZzDxYY48HQ
+title: GCSE Chemistry - Greenhouse Gases & Climate Change (2027/28 exams)
+channel: Cognito
 ```
 
 ## Self-check answers

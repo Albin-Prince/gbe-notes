@@ -2,21 +2,29 @@
 
 ## What you need to know
 
-Human activities have increased the concentration of greenhouse gases (mainly carbon dioxide and methane), which strengthens the greenhouse effect and causes **global climate change**. This note covers the **evidence**, the **consequences**, the idea of a **carbon footprint**, and **ways to reduce** it.
+Human activities have increased the concentration of **greenhouse gases** (mainly carbon dioxide and methane). These gases absorb and re-emit infrared radiation, so the greenhouse effect gets stronger and the planet warms. The long-term result is **global climate change**. This sub-point is in both GCSE Chemistry and Combined Science: Trilogy.
+
+This note covers the **evidence**, the **consequences**, the idea of a **carbon footprint**, and **ways to reduce** it.
+
+### Climate is not the same as weather
+
+**Weather** is what the air is doing today: a cold morning, a rainy afternoon, a hot week. **Climate** is the **average pattern** over many years, usually 30 years or more.
+
+A useful analogy: one page of a book does not tell you what the book is about. Weather is one page. Climate is the whole book, and climate change is a change in the story that runs through it.
 
 ### What is global climate change?
 
-**Global climate change** means long-term changes in Earth's climate — average temperature, rainfall patterns, ice cover and sea level — over decades or centuries. It is not the same as a single hot summer or one cold winter: weather is short-term, climate is the long-term pattern.
+**Global climate change** means long-term changes in Earth's climate: average temperature, rainfall patterns, ice cover and sea level. It is measured over decades or centuries, not days. It is not the same as a single hot summer or one cold winter.
 
 ### Evidence for global climate change
 
-Scientists have several independent lines of evidence:
+Scientists have several independent lines of evidence. "Independent" means they come from different measurements, so they back each other up.
 
 - **Temperature records:** direct measurements from weather stations and ships show that the average global temperature has risen since the industrial revolution, especially in recent decades.
-- **Melting ice:** glaciers and ice sheets are shrinking, and Arctic sea ice is thinning. Ice cores from glaciers and polar ice contain bubbles of ancient air that show past carbon dioxide and temperature levels.
+- **Melting ice:** glaciers and ice sheets are shrinking, and Arctic sea ice is thinning. **Ice cores** drilled from glaciers and polar ice contain bubbles of ancient air that show past carbon dioxide and temperature levels.
 - **Rising sea level:** water expands as it warms and meltwater from land ice adds water to the oceans, so global sea level has risen.
 - **Changing weather patterns:** some regions have more heatwaves, droughts or heavy rainfall, and the timing of seasons has shifted.
-- **Proxy evidence:** tree rings, ocean sediments, coral reefs and pollen in lake beds show what the climate was like long before thermometers existed.
+- **Proxy evidence:** tree rings, ocean sediments, coral reefs and pollen in lake beds show what the climate was like long before thermometers existed. "Proxy" means an indirect clue.
 - **Satellite data:** satellites measure sea level, ice cover, cloud and temperature over the whole planet.
 
 **Why evidence is complex:** the climate system is very large and has natural cycles (for example changes in the Sun's output, volcanic eruptions and ocean circulation) that also affect temperature. Scientists use computer models to separate human effects from natural variation. The pattern — a steady warming trend that matches the rise in greenhouse gases — is strong evidence that human activity is the main cause of recent warming.
@@ -35,6 +43,8 @@ Scientists have several independent lines of evidence:
 ### Carbon footprint
 
 A **carbon footprint** is a measure of the **total greenhouse gases emitted over the full life cycle of a product, service or event**. It is measured in **kilograms or tonnes of carbon dioxide equivalent** ($\text{kg CO}_2\text{e}$ or $\text{t CO}_2\text{e}$), because different greenhouse gases have different warming effects.
+
+"Full life cycle" means every stage, not just the point of use. Think of it as the total bill for a product, from the moment its raw materials are dug up to the moment it is thrown away.
 
 The life-cycle stages can include:
 
@@ -58,11 +68,22 @@ A carbon footprint is hard to calculate exactly because you need data for every 
 
 > **Remember:** a carbon footprint includes **all greenhouse gases**, not only carbon dioxide, and it covers the **whole life cycle**, not just the point where the product is used or thrown away.
 
+### Percentage change calculations
+
+To find a percentage saving or decrease:
+
+1. Find the difference: $\text{original} - \text{new value}$.
+2. Divide by the **original** value.
+3. Multiply by $100$.
+
+$$\text{percentage saving} = \frac{\text{original} - \text{new}}{\text{original}} \times 100$$
+
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
 | Global climate change | Long-term changes in Earth's climate, such as average temperature, rainfall, ice cover and sea level |
+| Weather | Short-term conditions of the air, such as rain or a cold day |
 | Evidence | Data or observations that support a scientific idea, for example temperature records, ice cores and rising sea levels |
 | Ice core | A cylinder of ice drilled from an ice sheet; trapped air bubbles show the composition of the atmosphere long ago |
 | Proxy data | Indirect evidence of past climate (such as tree rings or ocean sediments) used when direct measurements are not available |
@@ -72,12 +93,17 @@ A carbon footprint is hard to calculate exactly because you need data for every 
 | Mitigation | Action to reduce the causes of climate change, for example reducing greenhouse gas emissions |
 | Adaptation | Action to cope with the effects of climate change, for example building flood defences |
 | Ocean acidification | The decrease in ocean pH caused by carbon dioxide dissolving in seawater |
+| Percentage change | The change divided by the original value, multiplied by 100 |
 
 ## Worked examples
 
 **Worked example 1. Comparing carbon footprints (3 marks).** A short-haul return flight for one person produces $250\ \text{kg CO}_2\text{e}$. The same journey by train produces $30\ \text{kg CO}_2\text{e}$. Calculate the percentage saving if the traveller takes the train instead of the plane.
 
-$$\text{saving} = \frac{250 - 30}{250} \times 100 = \frac{220}{250} \times 100 = 88\%$$
+1. Difference: $250 - 30 = 220\ \text{kg CO}_2\text{e}$.
+2. Divide by the original (the flight): $\frac{220}{250} = 0.88$.
+3. Multiply by $100$: $88\%$.
+
+$$\text{saving} = \frac{250 - 30}{250} \times 100 = 88\%$$
 
 Taking the train saves $88\%$ of the greenhouse gas emissions for that journey.
 
@@ -122,14 +148,22 @@ For a **6-mark** answer on consequences, use the structure: cause → effect →
 
 ## Common examiner mistakes
 
-- Confusing weather with climate. A cold week or a hot day is weather; climate change is a **long-term trend** over many years.
-- Saying "global warming means everywhere gets hotter every year". Climate change causes **long-term average warming**, but it also changes rainfall, storms and sea level, and some places may become colder or wetter.
-- Giving only one type of evidence. Mention at least two independent lines (temperature records, melting ice, sea level, weather patterns).
-- Forgetting that carbon footprints include **all greenhouse gases** (measured as $\text{CO}_2\text{e}$), not just carbon dioxide.
-- Saying a carbon footprint is only the fuel used when using a product. It covers the **whole life cycle**, including making, transporting and disposing of it.
-- Suggesting carbon capture and storage "removes all carbon dioxide from the atmosphere". It captures carbon dioxide from a point source such as a power station and stores it; it does not remove all existing greenhouse gases.
-- Confusing mitigation (reducing causes, such as cutting emissions) with adaptation (coping with effects, such as flood defences).
-- Saying "there is no evidence for climate change because the climate has always changed". Natural changes occur, but the rapid warming since the industrial revolution matches the rise in greenhouse gases from human activity.
+- Mistake: A cold week or a hot day shows climate change.
+  Correct version: That is **weather**. Climate change is a **long-term trend** over many years.
+- Mistake: Global warming means everywhere gets hotter every year.
+  Correct version: It causes **long-term average warming**, but it also changes rainfall, storms and sea level, and some places may become colder or wetter.
+- Mistake: Give only one type of evidence.
+  Correct version: Mention at least two independent lines (temperature records, melting ice, sea level, weather patterns).
+- Mistake: A carbon footprint counts only carbon dioxide.
+  Correct version: It includes **all greenhouse gases**, measured as carbon dioxide equivalent ($\text{CO}_2\text{e}$).
+- Mistake: A carbon footprint is only the fuel used while using a product.
+  Correct version: It covers the **whole life cycle**, including making, transporting and disposing of it.
+- Mistake: Carbon capture and storage removes all carbon dioxide from the atmosphere.
+  Correct version: It captures carbon dioxide from a point source such as a power station and stores it; it does not remove all existing greenhouse gases.
+- Mistake: Mitigation and adaptation mean the same thing.
+  Correct version: **Mitigation** reduces the causes (cutting emissions). **Adaptation** copes with the effects (flood defences).
+- Mistake: There is no evidence for climate change because the climate has always changed.
+  Correct version: Natural changes occur, but the rapid warming since the industrial revolution matches the rise in greenhouse gases from human activity.
 
 ## Self-check quiz
 

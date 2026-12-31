@@ -2,7 +2,14 @@
 
 ## What you need to know
 
-The greenhouse effect is **natural** and keeps Earth warm enough for life. The problem is that human activities have **increased the concentration of greenhouse gases** in the atmosphere, especially **carbon dioxide** and **methane**. This is called the **enhanced greenhouse effect**, and it causes **global climate change**.
+The **greenhouse effect** is natural and keeps Earth warm enough for life. The problem is that human activities have **increased the concentration of greenhouse gases** in the atmosphere, especially **carbon dioxide** and **methane**. This is called the **enhanced greenhouse effect**, and it causes **global climate change**. This sub-point is in both GCSE Chemistry and Combined Science: Trilogy.
+
+Think of the atmosphere like a bank account of carbon. Carbon is stored in fuels underground, in trees and in soil. Humans take carbon out of those stores and put it into the air as carbon dioxide or methane. The air's carbon balance tips, and the greenhouse effect gets stronger.
+
+To understand the chemistry, remember two ideas from earlier topics:
+
+- A **fuel** is something that burns in oxygen and releases energy. **Fossil fuels** are coal, oil and natural gas. They contain **carbon**.
+- A **compound** is a substance made of two or more elements joined together. $\text{CO}_2$ is a compound of carbon and oxygen; $\text{CH}_4$ is a compound of carbon and hydrogen.
 
 You need to know the main human activities, the gas each one adds, and the chemistry behind it.
 
@@ -26,13 +33,13 @@ For methane (the main gas in natural gas), one mole of methane produces one mole
 
 Farming increases greenhouse gases in several ways:
 
-- **Cattle and sheep** produce large amounts of **methane** during digestion (enteric fermentation) and from their waste.
+- **Cattle and sheep** produce large amounts of **methane** during digestion and from their waste.
 - **Rice paddy fields** produce **methane** because micro-organisms break down organic matter in flooded, oxygen-poor soil.
 - Fertiliser production and the use of machinery add carbon dioxide; cleared land for livestock and crops also adds carbon dioxide.
 
 ### 4. Landfill sites
 
-When household and industrial waste is buried in a **landfill**, it is broken down by micro-organisms without oxygen (anaerobic decay). This process produces **methane**, a powerful greenhouse gas. (The same gas is the main component of biogas, which can be collected and burned as a fuel.)
+When household and industrial waste is buried in a **landfill**, it is broken down by micro-organisms **without oxygen** (anaerobic decay). This process produces **methane**, a powerful greenhouse gas. (The same gas is the main component of biogas, which can be collected and burned as a fuel.)
 
 ### 5. Cement production
 
@@ -60,6 +67,16 @@ The fuel burned to heat the kiln releases even more carbon dioxide, so cement pr
 
 > **Remember:** every greenhouse gas increase comes from either **adding carbon or methane to the air** or **removing a carbon store** (such as forests).
 
+### Calculating masses with moles
+
+A common question asks how much carbon dioxide a mass of fuel produces. These steps always work:
+
+1. Write the **balanced equation** to get the mole ratio.
+2. Find $M_r$ of the substance you know and of the substance you want. $M_r$ is the **relative formula mass**: add up the relative atomic masses ($A_r$) of every atom in the formula.
+3. Convert the mass you know into **moles**: $n = m / M_r$.
+4. Use the **mole ratio** to find the moles of the other substance.
+5. Convert those moles back into mass: $m = n \times M_r$.
+
 ## Key terms
 
 | Term | Meaning |
@@ -69,8 +86,10 @@ The fuel burned to heat the kiln releases even more carbon dioxide, so cement pr
 | Deforestation | The large-scale clearing or burning of forests |
 | Methane, $\text{CH}_4$ | A powerful greenhouse gas produced by cattle, sheep, rice paddy fields and landfill sites |
 | Landfill | A site where waste is buried; anaerobic decay of waste produces methane |
+| Anaerobic decay | Breakdown of waste by micro-organisms without oxygen; produces methane |
 | Agriculture | Farming, including rearing livestock and growing crops such as rice |
 | Cement | A building material made by heating limestone (calcium carbonate), which releases carbon dioxide |
+| Thermal decomposition | Breaking a compound down by heating it into simpler substances |
 | Carbon sink | A store that removes carbon dioxide from the atmosphere, such as forests, soil or oceans |
 | Carbon capture and storage (CCS) | A method of capturing carbon dioxide from industry or power stations and storing it underground |
 | Renewable energy | Energy from sources that are not used up, such as wind, solar, hydroelectric and tidal power |
@@ -81,7 +100,7 @@ The fuel burned to heat the kiln releases even more carbon dioxide, so cement pr
 
 1. Balanced equation: $\text{CH}_4 + 2\text{O}_2 \rightarrow \text{CO}_2 + 2\text{H}_2\text{O}$.
 2. $M_r(\text{CH}_4) = 12 + (4 \times 1) = 16$; $M_r(\text{CO}_2) = 12 + (2 \times 16) = 44$.
-3. $16\ \text{g}$ of $\text{CH}_4$ is $1$ mol, which produces $1$ mol of $\text{CO}_2$.
+3. $16\ \text{g}$ of $\text{CH}_4$ is $1$ mol, which produces $1$ mol of $\text{CO}_2$ (the ratio is $1:1$).
 4. Mass of $\text{CO}_2 = 1\ \text{mol} \times 44\ \text{g/mol} = 44\ \text{g}$.
 
 So $16\ \text{g}$ of methane produces $44\ \text{g}$ of carbon dioxide.
@@ -94,7 +113,11 @@ So $16\ \text{g}$ of methane produces $44\ \text{g}$ of carbon dioxide.
 
 **Worked example 3. Data question (2 marks).** A country's carbon dioxide emissions were $500$ million tonnes in 2010 and $420$ million tonnes in 2020. Calculate the percentage decrease.
 
-$$\text{percentage decrease} = \frac{500 - 420}{500} \times 100 = \frac{80}{500} \times 100 = 16\%$$
+1. Change: $500 - 420 = 80$ million tonnes.
+2. Divide by the old value: $\frac{80}{500} = 0.16$.
+3. Multiply by $100$: $16\%$.
+
+$$\text{percentage decrease} = \frac{500 - 420}{500} \times 100 = 16\%$$
 
 Emissions fell by $16\%$.
 
@@ -128,14 +151,22 @@ For an **explain** question, link the activity to the gas and then the gas to th
 
 ## Common examiner mistakes
 
-- Naming **carbon monoxide** instead of carbon dioxide as the greenhouse gas from burning fuels. Complete combustion produces $\text{CO}_2$; $\text{CO}$ is poisonous but is not the main greenhouse gas here.
-- Saying landfill sites release carbon dioxide. The micro-organisms that decompose waste without oxygen produce **methane**.
-- Saying cattle produce carbon dioxide. Cattle and sheep produce **methane**; the plants they eat take in carbon dioxide by photosynthesis.
-- Saying deforestation increases carbon dioxide **only** because of burning. Even without burning, removing trees reduces photosynthesis, so less carbon dioxide is removed.
-- Forgetting that methane comes from **rice paddy fields** as well as livestock.
-- Saying cement production releases carbon dioxide only because of the fuel. Heating the **limestone itself** also releases carbon dioxide.
-- Suggesting "stop all farming" or "stop all transport" as the way to reduce emissions. Give practical reductions: renewables, efficiency, public transport, planting trees, recycling.
-- Saying all human activities are equally responsible. **Burning fossil fuels** is the largest human contribution to carbon dioxide.
+- Mistake: Burning fuels releases carbon monoxide as the main greenhouse gas.
+  Correct version: Complete combustion releases **carbon dioxide**. Carbon monoxide is poisonous but is not the main greenhouse gas here.
+- Mistake: Landfill sites release carbon dioxide.
+  Correct version: The micro-organisms that decompose waste without oxygen produce **methane**.
+- Mistake: Cattle produce carbon dioxide.
+  Correct version: Cattle and sheep produce **methane**. The plants they eat take in carbon dioxide by photosynthesis.
+- Mistake: Deforestation increases carbon dioxide only because the trees are burned.
+  Correct version: Even without burning, removing trees reduces photosynthesis, so less carbon dioxide is removed from the air.
+- Mistake: Methane comes only from livestock.
+  Correct version: Methane also comes from **rice paddy fields**, landfill sites and natural wetlands.
+- Mistake: Cement production releases carbon dioxide only because of the fuel.
+  Correct version: Heating the **limestone itself** (thermal decomposition of calcium carbonate) also releases carbon dioxide.
+- Mistake: To cut emissions, stop all farming and transport.
+  Correct version: Give practical reductions: renewable energy, energy efficiency, public transport, planting trees, recycling.
+- Mistake: All human activities are equally responsible for carbon dioxide.
+  Correct version: **Burning fossil fuels** is the largest human contribution to carbon dioxide.
 
 ## Self-check quiz
 
@@ -149,15 +180,15 @@ For an **explain** question, link the activity to the gas and then the gas to th
 8. Explain how burning fossil fuels leads to an enhanced greenhouse effect.
 
 ```youtube
-id: AdkrNPKP-4M
-title: How Humans Add Greenhouse Gases: which activities add CO2 and methane? | AQA GCSE Chemistry
-channel: Study Slices
+id: 5ZzDxYY48HQ
+title: GCSE Chemistry - Greenhouse Gases & Climate Change (2027/28 exams)
+channel: Cognito
 ```
 
 ```youtube
-id: A7RNDLDhWKw
-title: Greenhouse Gases and Human Activity | AQA GCSE Chemistry Revision
-channel: GCSE Science Revision
+id: MxS4pMc2O2Y
+title: GCSE Chemistry Revision "Climate Change"
+channel: Freesciencelessons
 ```
 
 ## Self-check answers

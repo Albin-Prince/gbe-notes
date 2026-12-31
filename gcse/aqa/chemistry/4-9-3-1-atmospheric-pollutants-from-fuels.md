@@ -4,6 +4,13 @@
 
 Burning fuels releases energy, but it also releases gases into the atmosphere. Some of these gases are **pollutants**: they are harmful to people, plants, buildings or the climate. This sub-point is in both GCSE Chemistry and Combined Science: Trilogy. You need to know **how each pollutant is formed** and **which fuel or process produces it**.
 
+To understand this, remember two words:
+
+- A **hydrocarbon** is a compound made of hydrogen and carbon only. Methane ($\text{CH}_4$) and propane ($\text{C}_3\text{H}_8$) are hydrocarbons.
+- **Combustion** means burning: a fuel reacts with **oxygen** in the air and releases energy.
+
+Think of a campfire. With plenty of air, it burns cleanly (complete combustion). If you smother it with a blanket so little air gets in, it smokes and gives off nasty fumes (incomplete combustion).
+
 ### Complete combustion
 
 When a hydrocarbon fuel burns in a **plentiful supply of oxygen**, it burns completely. The only products are **carbon dioxide** and **water**. For methane:
@@ -32,7 +39,7 @@ Incomplete combustion also produces tiny solid particles of carbon, which we cal
 
 ### Sulfur dioxide from sulfur impurities
 
-Fossil fuels such as coal and crude oil contain small amounts of **sulfur** as an impurity. When the fuel burns, the sulfur reacts with oxygen:
+Fossil fuels such as coal and crude oil contain small amounts of **sulfur** as an impurity. An impurity is a substance that is there by accident, not as part of the main fuel. When the fuel burns, the sulfur reacts with oxygen:
 
 $$\text{S(s)} + \text{O}_2\text{(g)} \rightarrow \text{SO}_2\text{(g)}$$
 
@@ -76,9 +83,11 @@ $$\text{CaCO}_3\text{(s)} + \text{SO}_2\text{(g)} \rightarrow \text{CaSO}_3\text
 | --- | --- |
 | Complete combustion | Burning a fuel in a plentiful supply of oxygen to produce carbon dioxide and water only |
 | Incomplete combustion | Burning a fuel in a limited supply of oxygen, producing carbon monoxide and/or carbon particulates as well as water |
+| Hydrocarbon | A compound made of hydrogen and carbon only |
 | Pollutant | A substance released into the environment that is harmful to living things, buildings or the climate |
 | Carbon monoxide | A toxic, colourless, odourless gas formed by incomplete combustion |
 | Particulate | A tiny solid particle of carbon (soot) formed by incomplete combustion |
+| Impurity | An unwanted substance mixed with a fuel or material, such as sulfur in coal |
 | Sulfur dioxide | An acidic gas formed when sulfur impurities in fuels burn |
 | Nitrogen oxides ($\text{NO}_x$) | Acidic gases formed when nitrogen and oxygen in the air react at high temperatures |
 | Catalytic converter | A device in a vehicle exhaust that uses a catalyst to convert carbon monoxide and nitrogen oxides into carbon dioxide and nitrogen |
@@ -91,7 +100,7 @@ $$\text{CaCO}_3\text{(s)} + \text{SO}_2\text{(g)} \rightarrow \text{CaSO}_3\text
 1. Write the unbalanced equation: $\text{C}_3\text{H}_8 + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}$.
 2. Balance carbon: 3 $\text{CO}_2$. Balance hydrogen: 4 $\text{H}_2\text{O}$.
 3. Count oxygen on the right: $3 \times 2 + 4 \times 1 = 10$ oxygen atoms, so 5 $\text{O}_2$.
-$$\text{C}_3\text{H}_8\text{(g)} + 5\text{O}_2\text{(g)} \rightarrow 3\text{CO}_2\text{(g)} + 4\text{H}_2\text{O(l)}$$
+$$ \text{C}_3\text{H}_8\text{(g)} + 5\text{O}_2\text{(g)} \rightarrow 3\text{CO}_2\text{(g)} + 4\text{H}_2\text{O(l)} $$
 4. Check: C 3 = 3, H 8 = 8, O 10 = 10. (2 marks: correct formulae with correct balancing.)
 
 **Worked example 2. Incomplete combustion (3 marks).** Methane burns with limited oxygen to form carbon monoxide and water. Write the balanced equation and state one reason why this reaction is dangerous in a closed room.
@@ -127,14 +136,22 @@ AQA examines this sub-point with **1-mark recall questions** ("Name the gas form
 
 ## Common examiner mistakes
 
-- **Saying nitrogen oxides come from nitrogen in the fuel.** They form when nitrogen and oxygen from the air react at the high temperatures in an engine or furnace.
-- **Saying carbon monoxide forms in complete combustion.** Carbon monoxide is a product of incomplete combustion, when oxygen is limited.
-- **Confusing carbon monoxide with carbon dioxide.** CO is poisonous and forms in incomplete combustion; $\text{CO}_2$ is a greenhouse gas and forms in complete combustion.
-- **Saying sulfur dioxide comes from nitrogen.** It comes from sulfur impurities in coal, oil or gas burning in oxygen.
-- **Calling particulates a gas.** Carbon particulates are tiny solid particles of carbon (soot).
-- **Saying catalytic converters remove all pollution, including carbon dioxide.** They convert CO and $\text{NO}_x$, but still produce $\text{CO}_2$.
-- **Writing an unbalanced combustion equation.** Always balance C, then H, then O, and double if you get a half number.
-- **Mixing up "complete" and "incomplete".** Complete = plenty of oxygen = $\text{CO}_2$ + $\text{H}_2\text{O}$. Incomplete = limited oxygen = CO and/or C + $\text{H}_2\text{O}$.
+- Mistake: Nitrogen oxides come from nitrogen in the fuel.
+  Correct version: They form when nitrogen and oxygen **from the air** react at the high temperatures in an engine or furnace.
+- Mistake: Carbon monoxide forms in complete combustion.
+  Correct version: Carbon monoxide is a product of **incomplete combustion**, when oxygen is limited.
+- Mistake: Carbon monoxide and carbon dioxide are the same thing.
+  Correct version: CO is **poisonous** and forms in incomplete combustion; $\text{CO}_2$ is a **greenhouse gas** and forms in complete combustion.
+- Mistake: Sulfur dioxide comes from nitrogen in the air.
+  Correct version: It comes from **sulfur impurities** in coal, oil or gas burning in oxygen.
+- Mistake: Particulates are a gas.
+  Correct version: Carbon particulates are tiny **solid particles** of carbon (soot).
+- Mistake: Catalytic converters remove all pollution, including carbon dioxide.
+  Correct version: They convert CO and $\text{NO}_x$, but still produce $\text{CO}_2$, which is a greenhouse gas.
+- Mistake: Write an unbalanced combustion equation and move on.
+  Correct version: Always balance C, then H, then O, and double the whole equation if you get a half number.
+- Mistake: Mix up "complete" and "incomplete".
+  Correct version: Complete = plenty of oxygen = $\text{CO}_2$ + $\text{H}_2\text{O}$. Incomplete = limited oxygen = CO and/or C + $\text{H}_2\text{O}$.
 
 ## Self-check quiz
 
