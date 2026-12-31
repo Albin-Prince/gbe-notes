@@ -4,7 +4,13 @@
 
 This section is for **Separate Physics only** (Triple Science). Combined Science students do not need it.
 
-A gas can be **compressed** (squashed into a smaller volume) or **expanded** (spread into a larger volume) by pressure changes. When gas particles collide with the wall of their container, they push on the wall. The pressure of a gas produces a **net force at right angles to the wall of the gas container (or any surface)**.
+### Pressure, volume and particles from zero
+
+A **gas** is made of tiny particles that move in constant random motion. When these particles hit the wall of their container, they push on it. The **pressure** of a gas is the force of these collisions per unit area of the wall. The pressure produces a **net force at right angles to the wall of the gas container (or any surface)**.
+
+A gas can be **compressed** (squashed into a smaller volume) or **expanded** (spread into a larger volume). Squashing a gas raises its pressure; spreading it out lowers its pressure.
+
+Think of a crowded bus. If the bus is full of people pushing against the doors (small volume), the doors feel a big push. If the same people spread out in a huge hall (large volume), each door is pushed much less often. The people are like the gas particles.
 
 ### The pressure–volume equation
 
@@ -27,6 +33,14 @@ The equation can be rearranged to find any one value:
 
 $$p_2 = \frac{p_1 V_1}{V_2} \qquad V_2 = \frac{p_1 V_1}{p_2}$$
 
+**How to use it (numbered method):**
+
+1. Write down $p_1 V_1 = p_2 V_2$.
+2. Rearrange for the quantity you want (for example $p_2 = p_1 V_1 / V_2$).
+3. Make the units consistent: use Pa and $\text{m}^3$, or use the same unit for both pressures and the same unit for both volumes.
+4. Substitute the numbers.
+5. Work out the answer and give the unit.
+
 **Inverse proportion:** at constant temperature, pressure and volume are **inversely proportional**. If the volume is halved, the pressure doubles. If the volume is doubled, the pressure falls to half. The graph of pressure against volume is a curve called a hyperbola: the product $p \times V$ is the same at every point on the curve.
 
 ### Explaining the pressure change with the particle model
@@ -39,7 +53,7 @@ You must be able to use the particle model to explain how **increasing the volum
 
 ### Units and conversions
 
-Pressure must be in pascals for $pV = \text{constant}$ in SI units. $1\ \text{Pa} = 1\ \text{N/m}^2$. $1\ \text{kPa} = 1000\ \text{Pa}$. Volume must be in cubic metres, and one cubic metre is a very large volume for gas experiments, so you often see:
+Pressure must be in pascals in SI units. $1\ \text{Pa} = 1\ \text{N/m}^2$. $1\ \text{kPa} = 1000\ \text{Pa}$. Volume must be in cubic metres, and one cubic metre is a very large volume for gas experiments, so you often see:
 
 - $1\ \text{m}^3 = 1{,}000{,}000\ \text{cm}^3 = 10^6\ \text{cm}^3$
 - $1\ \text{cm}^3 = 10^{-6}\ \text{m}^3$
@@ -85,12 +99,12 @@ The volume was reduced by a factor of 2.5, so the pressure increased by a factor
 ### Worked example 2
 A fixed mass of gas at constant temperature occupies $0.50\ \text{m}^3$ at a pressure of $1.0 \times 10^5\ \text{Pa}$. The gas expands to a volume of $1.25\ \text{m}^3$. Calculate the new pressure.
 
-1. $p_2 = \frac{p_1 V_1}{V_2} = \frac{1.0 \times 10^5 \times 0.50}{1.25}$
+1. Rearrange: $p_2 = \frac{p_1 V_1}{V_2} = \frac{1.0 \times 10^5 \times 0.50}{1.25}$
 2. $p_2 = 4.0 \times 10^4\ \text{Pa} = 40\ \text{kPa}$
 
 The volume increased by a factor of 2.5, so the pressure fell by a factor of 2.5 ($100\ \text{kPa} \div 2.5 = 40\ \text{kPa}$).
 
-### Worked example 3
+### Worked example 3 (rearranging for volume)
 A gas at a pressure of $150\ \text{kPa}$ occupies $400\ \text{cm}^3$. At the same temperature, what volume does it occupy when the pressure is $120\ \text{kPa}$?
 
 1. Convert: $V_1 = 400\ \text{cm}^3 = 4.0 \times 10^{-4}\ \text{m}^3$
@@ -116,14 +130,22 @@ Pressure in gases is **Separate Physics only**, in **Paper 1** (4.3.3.2). For GC
 
 ## Common examiner mistakes
 
-- **Forgetting the conditions.** $pV = \text{constant}$ only applies to a fixed mass of gas at constant temperature. If gas escapes or the temperature changes, you cannot use it.
-- **Mixing units.** Converting only one quantity or using pressure in kPa with volume in $\text{cm}^3$ and expecting the answer in Pa. In SI, use pascals and $\text{m}^3$; for a ratio, both values of the same quantity must use the same unit.
-- **Confusing the two directions.** Larger volume gives lower pressure at constant temperature; smaller volume gives higher pressure.
-- **Saying the particles get smaller or move slower** when a gas expands at constant temperature. They move at the same average speed; there is just more space between them (they hit the walls less frequently).
-- **Saying pressure is "the force of the gas"** instead of force per unit area, and forgetting the force acts at right angles to the wall.
-- **Using $pV = \text{constant}$ when the temperature changes** (for example a fast compression or heating in a sealed can).
-- **Forgetting cubic-unit conversions:** $1\ \text{m}^3 = 10^6\ \text{cm}^3$ (not 100 or 1000).
-- **Assuming the graph of pressure against volume is a straight line.** It is a curve ($p \propto 1/V$), because pressure and volume are inversely proportional.
+- **Mistake:** Forgetting the conditions and using $pV = \text{constant}$ when gas escapes or the temperature changes.
+  **Correct version:** $pV = \text{constant}$ applies only to a fixed mass of gas at constant temperature. If gas escapes or the temperature changes, you cannot use it.
+- **Mistake:** Mixing units, for example using pressure in kPa with volume in $\text{cm}^3$ and expecting the answer in Pa.
+  **Correct version:** In SI, use pascals and $\text{m}^3$. For a ratio calculation, both values of the same quantity must use the same unit.
+- **Mistake:** Confusing the two directions.
+  **Correct version:** At constant temperature, a larger volume gives a lower pressure, and a smaller volume gives a higher pressure.
+- **Mistake:** Saying the particles get smaller or move slower when a gas expands at constant temperature.
+  **Correct version:** They move at the same average speed. There is just more space between them, so they hit the walls less frequently.
+- **Mistake:** Saying pressure is "the force of the gas" instead of force per unit area.
+  **Correct version:** Pressure is force per unit area, and the force acts at right angles to the wall.
+- **Mistake:** Forgetting cubic-unit conversions, for example writing $1\ \text{m}^3 = 1000\ \text{cm}^3$.
+  **Correct version:** $1\ \text{m}^3 = 1{,}000{,}000\ \text{cm}^3 = 10^6\ \text{cm}^3$.
+- **Mistake:** Drawing the pressure–volume graph as a straight line.
+  **Correct version:** It is a curve ($p \propto 1/V$), because pressure and volume are inversely proportional.
+- **Mistake:** Using $pV = \text{constant}$ for a very quick compression.
+  **Correct version:** A quick compression does work on the gas and raises its temperature, so the pressure rises more than $pV = \text{constant}$ predicts.
 
 ## Self-check quiz
 

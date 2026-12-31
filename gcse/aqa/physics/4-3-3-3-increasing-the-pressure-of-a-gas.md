@@ -16,6 +16,20 @@ $$W = F\,s$$
 
 One joule of work is done when a force of one newton moves an object one metre along the direction of the force ($1\ \text{J} = 1\ \text{N m}$). Work is a way of transferring energy: the energy is transferred **to** the object (its internal energy or kinetic energy increases) or **from** the object (it transfers energy to something else).
 
+Think of carrying a heavy box upstairs. You push up with a force and the box moves up a distance. The effort you make is the work done, and the box ends with more energy stored (gravitational potential energy). In the same way, pushing a piston into a gas does work on the gas.
+
+**Rearranged forms:**
+
+$$F = \frac{W}{s} \qquad s = \frac{W}{F}$$
+
+**How to answer a work calculation (numbered method):**
+
+1. Write the equation $W = F\,s$.
+2. Rearrange it if you need force or distance.
+3. Check the units: force in N, distance in m. Convert centimetres to metres (divide by 100).
+4. Substitute the numbers.
+5. Write the answer with the unit J.
+
 ### Doing work on a gas
 
 When a gas is compressed, a force pushes a piston (or a wall) into the gas. The piston moves through a distance in the direction of the force, so **work is done on the gas**. The work done transfers energy to the gas.
@@ -23,6 +37,7 @@ When a gas is compressed, a force pushes a piston (or a wall) into the gas. The 
 **Doing work on a gas increases the internal energy of the gas and can cause an increase in the temperature of the gas.**
 
 In terms of the particles:
+
 1. The moving piston applies a force to the gas particles it hits, making them move faster.
 2. The particles gain kinetic energy, so their **average kinetic energy increases**.
 3. The **internal energy** of the gas increases.
@@ -31,17 +46,21 @@ In terms of the particles:
 ### The bicycle pump
 
 The classic example is a **bicycle pump** (also called a floor pump or hand pump). When you push down on the handle:
-- your hand applies a **force** to the piston;
-- the piston moves a **distance** down the barrel;
-- the force moves through a distance in the direction of the force, so **work is done on the air trapped inside the pump**;
-- the work done transfers energy to the air particles, which move faster;
-- the **internal energy** of the trapped air increases, so its **temperature increases** (the air gets hotter; the pump barrel feels warm; if you compress the air quickly it can get hot enough to make the pump feel hot).
 
-Other examples: a **diesel engine** heats air so strongly by rapid compression that the air reaches a temperature high enough to ignite the fuel without a spark plug; a **fire piston** uses very rapid compression of air to ignite a small piece of tinder. The reverse also happens: when a compressed gas is allowed to **expand** rapidly, the gas does work on its surroundings, transferring energy away from the gas. Its internal energy falls, so the gas cools. This is why air rushing out of a blown-up tyre or from a spray can feels cold.
+1. Your hand applies a **force** to the piston.
+2. The piston moves a **distance** down the barrel.
+3. The force moves through a distance in the direction of the force, so **work is done on the air trapped inside the pump**.
+4. The work done transfers energy to the air particles, which move faster.
+5. The **internal energy** of the trapped air increases, so its **temperature increases**. The air gets hotter and the pump barrel feels warm. If you compress the air quickly, it can get hot enough to make the pump feel hot.
+
+Other examples: a **diesel engine** heats air so strongly by rapid compression that the air reaches a temperature high enough to ignite the fuel without a spark plug; a **fire piston** uses very rapid compression of air to ignite a small piece of tinder.
+
+The reverse also happens: when a compressed gas is allowed to **expand** rapidly, the gas does work on its surroundings, transferring energy away from the gas. Its internal energy falls, so the gas cools. This is why air rushing out of a blown-up tyre or from a spray can feels cold.
 
 ### Linking pressure and temperature
 
 When the piston in the pump is pushed down, the gas in the cylinder is compressed: its volume decreases, so its pressure rises (section 4.3.3.2). If the compression happens **quickly**, there is not enough time for the energy gained to escape to the surroundings, so the temperature rises too. So compression can increase the pressure for **two** reasons:
+
 1. the volume is reduced, giving more frequent collisions with the walls (the $pV = \text{constant}$ effect at constant temperature);
 2. the work done on the gas increases the temperature, giving faster particles and harder collisions.
 
@@ -68,17 +87,17 @@ This is why $pV = \text{constant}$ applies only to slow changes at constant temp
 ### Worked example 1
 A force of $60\ \text{N}$ is applied to the piston of a pump and pushes it $0.25\ \text{m}$ into the cylinder. Calculate the work done on the gas and state what happens to the energy.
 
-1. $W = F\,s = 60 \times 0.25$
-2. $W = 15\ \text{J}$
+1. Write the equation: $W = F\,s = 60 \times 0.25$.
+2. Work out: $W = 15\ \text{J}$.
 3. The $15\ \text{J}$ of work transfers energy to the trapped gas, increasing its internal energy and causing its temperature to rise.
 
-### Worked example 2
+### Worked example 2 (rearranging and linking to temperature)
 Air in a bicycle pump is compressed by pushing a piston with a force of $80\ \text{N}$ through $0.15\ \text{m}$ in each stroke. The pump is used for 10 strokes. The mass of the trapped air is $0.020\ \text{kg}$ and its specific heat capacity is $1000\ \text{J/kg}\ ^\circ\text{C}$. Calculate the work done on the air and the temperature rise, assuming all the energy heats the air and no energy is lost.
 
-1. Work per stroke: $W = F\,s = 80 \times 0.15 = 12\ \text{J}$
-2. Total work for 10 strokes: $10 \times 12 = 120\ \text{J}$
-3. Rearrange $\Delta E = m\,c\,\Delta\theta$: $\Delta\theta = \frac{\Delta E}{m\,c} = \frac{120}{0.020 \times 1000}$
-4. $\Delta\theta = \frac{120}{20} = 6.0\ ^\circ\text{C}$
+1. Work per stroke: $W = F\,s = 80 \times 0.15 = 12\ \text{J}$.
+2. Total work for 10 strokes: $10 \times 12 = 120\ \text{J}$.
+3. Rearrange $\Delta E = m\,c\,\Delta\theta$: $\Delta\theta = \frac{\Delta E}{m\,c} = \frac{120}{0.020 \times 1000}$.
+4. $\Delta\theta = \frac{120}{20} = 6.0\ ^\circ\text{C}$.
 
 This is a simplified estimate (in practice some energy is transferred to the pump walls and the surroundings), but it shows why a pump warms up.
 
@@ -105,14 +124,22 @@ Increasing the pressure of a gas is **Separate Physics, Higher tier only**, in *
 
 ## Common examiner mistakes
 
-- **Saying work is "force × time" or "force ÷ area".** Work is force × distance moved in the direction of the force ($W = F s$).
-- **Saying the temperature rises because heat is added to the gas from the pump.** The energy is transferred by **doing work** on the gas, not by heating from a flame or heater.
-- **Saying the particles gain energy from the pump walls.** The piston does work on the gas particles it hits.
-- **Saying particles get bigger or expand.** They move faster; the particles themselves do not change.
-- **Confusing $pV = \text{constant}$ with a rapid compression.** $pV = \text{constant}$ requires constant temperature; doing work on a gas raises its temperature, so the pressure rises more than $pV = \text{constant}$ predicts.
-- **Saying pressure increases "because the pressure increases"** or "because volume decreases" without the particle mechanism (more frequent collisions and greater force per collision).
-- **Forgetting the direction for expansion:** when a gas expands and does work on its surroundings, its internal energy and temperature **fall**.
-- **Mixing units:** distances in cm with force in N gives work in N cm, not J. Convert to metres; kilojoules to joules (× 1000).
+- **Mistake:** Saying work is "force × time" or "force ÷ area".
+  **Correct version:** Work is force × distance moved in the direction of the force, $W = F s$.
+- **Mistake:** Saying the temperature rises because heat is added to the gas from the pump.
+  **Correct version:** The energy is transferred by **doing work** on the gas, not by heating from a flame or heater.
+- **Mistake:** Saying the particles gain energy from the pump walls.
+  **Correct version:** The piston does work on the gas particles it hits, so they gain kinetic energy.
+- **Mistake:** Saying the particles get bigger or expand.
+  **Correct version:** They move faster; the particles themselves do not change.
+- **Mistake:** Using $pV = \text{constant}$ for a rapid compression.
+  **Correct version:** $pV = \text{constant}$ needs constant temperature. Doing work on a gas raises its temperature, so the pressure rises more than $pV = \text{constant}$ predicts.
+- **Mistake:** Writing "pressure increases because the pressure increases" or "because volume decreases", with no particle mechanism.
+  **Correct version:** Say that the particles collide more frequently and each collision exerts a greater force on the walls, so the force per unit area rises.
+- **Mistake:** Forgetting the direction for expansion.
+  **Correct version:** When a gas expands and does work on its surroundings, its internal energy and temperature **fall**.
+- **Mistake:** Mixing units, for example using a distance in cm with a force in N and giving the work in J.
+  **Correct version:** Convert the distance to metres first (divide by 100). Kilojoules to joules: multiply by 1000.
 
 ## Self-check quiz
 
