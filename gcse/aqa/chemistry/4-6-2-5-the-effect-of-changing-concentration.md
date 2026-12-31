@@ -2,9 +2,27 @@
 
 ## What you need to know
 
-This sub-point is **Higher tier only**. When a reversible reaction is at equilibrium in a closed system, changing the **concentration** of a reactant or product moves the position of equilibrium. The system responds to **oppose** the change.
+This sub-point is **Higher tier only**. Only students sitting Higher tier papers in GCSE Chemistry (8462) or Combined Science: Trilogy (8464) are tested on predicting how the position of equilibrium changes.
 
-### Adding or removing a substance
+### Starting from zero: reversible reactions and equilibrium
+
+Some reactions can go in both directions. Look at the arrow: the symbol $\rightleftharpoons$ has two half-arrows, one pointing each way. It means the reaction goes forwards (reactants to products) and backwards (products to reactants) at the same time. This is a **reversible reaction**.
+
+If the reaction happens in a **closed system** (nothing can get in or out), it reaches **dynamic equilibrium**. At equilibrium:
+
+- the forward reaction and the reverse reaction happen at the **same rate**;
+- the amounts (and concentrations) of reactants and products stay **constant**;
+- both reactions are still going on — the reaction has **not** stopped.
+
+**Concentration** tells you how much of a substance there is in a given volume of mixture. Adding more of a substance raises its concentration. Removing some lowers its concentration.
+
+### Le Chatelier's principle
+
+**Le Chatelier's principle** says: if you change something about a system at equilibrium, the system responds by moving its equilibrium in the direction that **opposes** (does the opposite of) the change.
+
+A useful picture is a **tug-of-war** between two teams. The forward reaction is one team and the reverse reaction is the other. At equilibrium both teams pull with the same force, so the rope stays still. If you help one team, the rope moves that way — but only until the pull is balanced again.
+
+### What happens when the concentration changes
 
 | Change | Direction the equilibrium shifts | Reason |
 | --- | --- | --- |
@@ -13,44 +31,48 @@ This sub-point is **Higher tier only**. When a reversible reaction is at equilib
 | Add more product | To the left (towards reactants) | To use up the added product / reduce its concentration |
 | Remove a product | To the right (towards products) | To replace the removed product / increase the yield |
 
-### Why the shift happens
+### Why the shift happens: step by step
 
 Suppose a system is at equilibrium and you add more reactant.
 
-1. The concentration of that reactant increases, so the rate of the forward reaction increases (more frequent collisions).
-2. The reverse reaction rate is unchanged at that instant, so the forward rate is now faster than the reverse rate.
-3. More product forms and more reactant is used up. The forward rate slows and the reverse rate speeds up.
-4. A **new** equilibrium is reached. The rates are equal again, but the concentrations are **different** from the original equilibrium: there is now more product and less of the added reactant than at the instant it was added.
+1. The concentration of that reactant increases.
+2. Higher concentration means reactant particles collide **more often**, so the rate of the forward reaction increases.
+3. At that instant the reverse reaction rate has not changed, so the forward reaction is now **faster** than the reverse reaction.
+4. More reactant turns into product. As the reactant is used up, the forward rate slows down. As more product forms, the reverse rate speeds up.
+5. A **new** equilibrium is reached. The two rates are equal again, but the amounts are **different** from the first equilibrium: there is now **more product**, and the added reactant is still there but partly used up.
 
-The key point is that the shift **reduces** the change, but it does **not** cancel it. The final concentration of the added reactant is still higher than it was before the change.
+The key point: the shift **reduces** the change, but it does **not** cancel it. The final concentration of the added reactant is still higher than it was before the change.
 
 ### Removing a product in industry
 
-Removing a product as soon as it forms keeps moving the equilibrium to the right, so a higher yield is obtained. In the Haber process, ammonia is cooled and condensed to a liquid and removed from the mixture. Unreacted nitrogen and hydrogen are recycled. This shifts the equilibrium to the right, so more ammonia is formed.
+Removing a product as soon as it forms keeps pulling the equilibrium to the right, so a higher yield is obtained. In the **Haber process**, ammonia is cooled and condensed into a liquid and taken out of the mixture. Unreacted nitrogen and hydrogen are recycled back into the reactor. Removing ammonia shifts the equilibrium to the right, so more ammonia is made.
 
 ### Examples
 
 - **Haber process:** $\text{N}_2\text{(g)} + 3\text{H}_2\text{(g)} \rightleftharpoons 2\text{NH}_3\text{(g)}$. Removing ammonia shifts the equilibrium to the right. Adding more nitrogen or hydrogen also shifts it to the right.
-- **Aqueous ion equilibrium:** $\text{Fe}^{3+}\text{(aq)} + \text{SCN}^-\text{(aq)} \rightleftharpoons \text{FeSCN}^{2+}\text{(aq)}$. The $\text{FeSCN}^{2+}$ ion is red and the other ions are almost colourless. Adding $\text{Fe}^{3+}\text{(aq)}$ shifts the equilibrium to the right and the solution becomes a deeper red.
-- **Cobalt chloride equilibrium:** $[\text{Co(H}_2\text{O)}_6]^{2+}\text{(aq)}$ (pink) $+ 4\text{Cl}^-\text{(aq)} \rightleftharpoons [\text{CoCl}_4]^{2-}\text{(aq)}$ (blue) $+ 6\text{H}_2\text{O(l)}$. Adding concentrated hydrochloric acid (more $\text{Cl}^-$) shifts the equilibrium to the right and the solution turns blue. Adding water shifts it to the left and the solution turns pink.
+- **Aqueous ion equilibrium:** $\text{Fe}^{3+}\text{(aq)} + \text{SCN}^-\text{(aq)} \rightleftharpoons \text{FeSCN}^{2+}\text{(aq)}$. The $\text{FeSCN}^{2+}$ ion is red and the other ions are almost colourless. Adding $\text{Fe}^{3+}\text{(aq)}$ shifts the equilibrium to the right, so more red ion forms and the solution becomes a deeper red.
+- **Cobalt chloride equilibrium:** $[\text{Co(H}_2\text{O)}_6]^{2+}\text{(aq)}$ (pink) $+ 4\text{Cl}^-\text{(aq)} \rightleftharpoons [\text{CoCl}_4]^{2-}\text{(aq)}$ (blue) $+ 6\text{H}_2\text{O(l)}$. Adding concentrated hydrochloric acid adds more $\text{Cl}^-$, so the equilibrium shifts to the right and the solution turns blue. Adding water shifts it to the left and the solution turns pink again.
 
 ### What does NOT change
 
-- Changing concentration does **not** change the activation energy or the enthalpy change of the reaction.
+- Changing concentration does **not** change the activation energy or the enthalpy change ($\Delta H$) of the reaction.
 - Changing concentration does **not** change the rate of the reverse reaction at the moment the change is made; only the forward rate changes at first.
 - A **catalyst** does not change the position of equilibrium.
-- If the reaction is complete (not reversible), concentration changes do not move an equilibrium.
+- If the reaction is complete (not reversible), concentration changes do not move an equilibrium — there is no reverse reaction.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Dynamic equilibrium | The state in a closed system when forward and reverse reactions occur at equal rates and concentrations stay constant |
+| Reversible reaction | A reaction that can go in both directions, shown by $\rightleftharpoons$ |
+| Closed system | A system where no reactants or products can enter or leave |
+| Dynamic equilibrium | The state in a closed system when the forward and reverse reactions occur at equal rates and the concentrations stay constant |
 | Position of equilibrium | How far the equilibrium lies towards products (right) or reactants (left) |
-| Concentration | The amount of a substance in a given volume, usually in mol/dm³ |
+| Concentration | The amount of a substance in a given volume of mixture, usually in mol/dm³ |
 | Le Chatelier's principle | If a change is made to a system at equilibrium, the position of equilibrium shifts to oppose the change |
 | Yield | The amount of product obtained |
-| Reversible reaction | A reaction that can go in both directions, shown by $\rightleftharpoons$ |
+| Forward reaction | The reaction going from reactants to products (to the right) |
+| Reverse reaction | The reaction going from products back to reactants (to the left) |
 
 ## Worked examples
 
@@ -62,13 +84,13 @@ Removing a product as soon as it forms keeps moving the equilibrium to the right
 
 - The solution becomes a deeper / darker red (1 mark), because adding $\text{Fe}^{3+}$ ions shifts the equilibrium to the right, forming more red $\text{FeSCN}^{2+}$ (1 mark).
 
-**Worked example 3 (3 marks).** A reversible reaction $\text{A(g)} + \text{B(g)} \rightleftharpoons \text{C(g)}$ is at equilibrium. More A is added. Explain what happens to the rates of reaction and the position of equilibrium.
+**Worked example 3 (3 marks).** A reversible reaction $\text{A(g)} + \text{B(g)} \rightleftharpoons \text{C(g)}$ is at equilibrium. More A is added. Explain what happens to the rates of reaction and to the position of equilibrium.
 
-- The concentration of A increases, so the rate of the forward reaction increases / collisions between A and B become more frequent (1 mark).
-- The equilibrium shifts to the right / towards C to use up some of the added A (1 mark).
-- A new equilibrium is reached where the forward and reverse rates are equal again; the amount of C is higher than before (1 mark).
+1. The concentration of A increases, so the rate of the forward reaction increases / collisions between A and B become more frequent (1 mark).
+2. The equilibrium shifts to the right / towards C to use up some of the added A (1 mark).
+3. A new equilibrium is reached where the forward and reverse rates are equal again; the amount of C is higher than before (1 mark).
 
-**Worked example 4 (data interpretation, 2 marks).** At equilibrium a mixture contains 0.40 mol of $\text{N}_2\text{O}_4$ and 0.80 mol of $\text{NO}_2$ in a 2.0 dm³ vessel. Calculate the concentration of $\text{NO}_2$.
+**Worked example 4 (calculation, 2 marks).** At equilibrium a mixture contains 0.40 mol of $\text{N}_2\text{O}_4$ and 0.80 mol of $\text{NO}_2$ in a 2.0 dm³ vessel. Calculate the concentration of $\text{NO}_2$.
 
 - Concentration $=$ amount $\div$ volume $= 0.80\ \text{mol} \div 2.0\ \text{dm}^3$ (1 mark)
 - $= 0.40\ \text{mol/dm}^3$ (1 mark).
@@ -77,24 +99,32 @@ Removing a product as soon as it forms keeps moving the equilibrium to the right
 
 This sub-point is **Higher tier only** and is usually examined with **2 to 3 mark** questions. Common command words are **predict**, **explain**, **describe** and **state**.
 
-- **Two parts to a full answer:** direction + reason. Example: "shifts to the right (1 mark) to oppose the increase in concentration of the reactant / to use up the added reactant (1 mark)".
+- **Two parts to a full answer:** direction + reason. Example: "shifts to the right (1 mark) to oppose the increase in concentration of the reactant / to use up the added reactant (1 mark)."
 - **Mark-scheme wording:** AQA accepts "shifts to the right / to the products / in the forward direction". For the reason, accept "to reduce the concentration of the added substance" or "to oppose the change". "To restore equilibrium" alone is usually not enough for the reason mark.
 - **Do not say the shift cancels the change.** Say the shift "reduces" or "opposes" the change. The final concentration of the added reactant is still higher than before.
 - **Colour questions:** link the colour to the substance whose concentration increases. For the iron(III) thiocyanate equilibrium, more $\text{FeSCN}^{2+}$ means a deeper red. For cobalt chloride, more $[\text{CoCl}_4]^{2-}$ means blue.
 - **Graph questions:** adding a reactant causes a sudden vertical jump in its concentration; then it falls gradually while the product rises until a new horizontal line is reached. Removing a product causes a sudden drop, then it rises again to a new constant level.
 - **Rate vs position:** adding a reactant increases the forward **rate** at first; the **position** of equilibrium then moves to the right.
-- **AO2** questions often use an unfamiliar equilibrium with colours or data; apply the same rules.
+- **AO2** questions often use an unfamiliar equilibrium with colours or data; apply the same rules every time.
 
 ## Common examiner mistakes
 
-- **Saying the added reactant is completely used up.** The equilibrium shifts to use up **some** of it, not all of it. Its final concentration is still higher than before.
-- **Saying the concentrations return to their original values.** At the new equilibrium the concentrations are different; there is more product.
-- **Confusing a change in rate with a change in position.** Adding a reactant increases the forward rate at first, which then moves the equilibrium to the right.
-- **Forgetting the reverse direction for adding product.** Adding a product shifts the equilibrium to the left, towards reactants.
-- **Writing "the equilibrium moves to the side with fewer molecules" for a concentration change.** The "fewer gas molecules" rule is for **pressure** changes, not concentration changes at constant volume.
-- **Thinking a catalyst can shift the equilibrium.** A catalyst speeds up both directions equally and does not change the position of equilibrium.
-- **Saying removing a product lowers the yield.** Removing a product shifts the equilibrium to the right and **increases** the yield.
-- **Using the word "strong" or "weak" about the shift.** Say the equilibrium shifts to the left or right, or towards reactants or products.
+- Mistake: The added reactant is completely used up.
+  Correct version: The equilibrium shifts to use up **some** of it, not all of it. Its final concentration is still higher than before.
+- Mistake: The concentrations return to their original values.
+  Correct version: At the new equilibrium the concentrations are different; there is more product than before.
+- Mistake: A change in rate and a change in position are the same thing.
+  Correct version: Adding a reactant increases the forward rate at first, and that is what moves the equilibrium to the right. They are linked but not the same.
+- Mistake: Adding a product shifts the equilibrium to the right.
+  Correct version: Adding a product shifts the equilibrium to the left, towards reactants.
+- Mistake: The equilibrium moves to the side with fewer molecules when a reactant is added.
+  Correct version: The "fewer gas molecules" rule is for **pressure** changes, not concentration changes at constant volume.
+- Mistake: A catalyst can shift the equilibrium to give more product.
+  Correct version: A catalyst speeds up both directions equally and does not change the position of equilibrium.
+- Mistake: Removing a product lowers the yield.
+  Correct version: Removing a product shifts the equilibrium to the right and **increases** the yield.
+- Mistake: The equilibrium becomes "stronger" or "weaker".
+  Correct version: Say the equilibrium shifts to the left or right, or towards reactants or products.
 
 ## Self-check quiz
 

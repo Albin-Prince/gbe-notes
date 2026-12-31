@@ -2,7 +2,19 @@
 
 ## What you need to know
 
-When a reversible reaction happens in a **closed system**, it does not go all the way from reactants to products. The forward reaction slows down as reactants are used up, and the reverse reaction speeds up as products form. Eventually the two reactions happen at the **same rate**. The system has reached **dynamic equilibrium**.
+### Starting from zero: reversible reactions in a closed system
+
+A **reversible reaction** can go in both directions. We show it with the symbol $\rightleftharpoons$: the forward reaction goes left to right and the reverse reaction goes right to left. A **closed system** is a container where no substances can enter or leave, such as a sealed flask.
+
+If a reversible reaction happens in an open system, the products can escape. In a closed system they cannot, so the reverse reaction can happen too. Here is what happens when you start with only reactants in a closed system:
+
+1. At the start, only reactants are present. The forward reaction is fast because the concentration of reactants is high. The reverse reaction cannot happen yet, because there is no product.
+2. As reactants turn into products, the concentration of reactants falls, so the forward reaction slows down.
+3. At the same time, product builds up, so the reverse reaction speeds up.
+4. Eventually the two rates become equal. Both reactions still happen, at the same rate, in opposite directions.
+5. From then on the concentrations do not change. The system has reached **dynamic equilibrium**.
+
+Think of two people on a see-saw who keep swapping places at the same speed: the see-saw stays level, but the people are still moving. "Dynamic" means the reactions are still happening. "Equilibrium" means the two rates are balanced.
 
 At dynamic equilibrium:
 
@@ -20,19 +32,33 @@ The **position of equilibrium** tells you how much product is present compared w
 - If the equilibrium lies to the **right**, there is a higher proportion of products.
 - If the equilibrium lies to the **left**, there is a higher proportion of reactants.
 
-The position of equilibrium depends on the reaction and the conditions (temperature, pressure and concentration). Changing the conditions can move the equilibrium; that is covered in 4.6.2.4 and 4.6.2.5.
+The position of equilibrium depends on the reaction and on the conditions (temperature, pressure and concentration). Changing the conditions can move the equilibrium. That is covered in 4.6.2.4 and 4.6.2.5.
 
-### How a reaction reaches equilibrium
+### How a reaction reaches equilibrium, from either side
 
-Imagine starting with only reactants in a sealed container.
+You can start with reactants only, products only, or a mixture of both. If you start with only products, the reverse reaction runs fast at first, the forward reaction speeds up, and the rates meet at the same equilibrium position (at the same temperature).
 
-1. At the start, the forward reaction is fast because the reactant concentration is high. The reverse reaction cannot happen yet because there is no product.
-2. As reactants turn into products, the forward reaction slows down (reactant concentration falls) and the reverse reaction speeds up (product concentration rises).
-3. When the rates become equal, the concentrations stop changing and equilibrium is reached.
+### Reading graphs of reversible reactions
 
-The same end point is reached if you start with only products: the reverse reaction runs at first, then the forward reaction speeds up until the rates match.
+Two graphs are used in exams. Learn the shape of each one.
 
-A typical rate–time graph shows the forward rate starting high and falling, the reverse rate starting at zero and rising, and both levelling off at the **same** value. A concentration–time graph shows reactant concentration falling and product concentration rising, then both becoming **horizontal** (constant) at equilibrium.
+**Rate–time graph** (rate of reaction on the y-axis, time on the x-axis):
+
+1. The forward rate starts high and curves **down** as reactants are used up.
+2. The reverse rate starts at **zero** and curves **up** as products form.
+3. Both curves level off at the **same** value. When the two lines meet and are flat, the rates are equal, so the system is at equilibrium.
+
+**Concentration–time graph** (concentration on the y-axis, time on the x-axis):
+
+1. The reactant curve starts high and **falls**.
+2. The product curve starts low (at zero if you started with only reactants) and **rises**.
+3. Both curves become **horizontal** (flat) at equilibrium. The lines do not have to meet: one substance can have a higher concentration than the other.
+
+**Reading the rate from a graph.** The rate is the change in amount (or concentration) divided by the time taken:
+
+$$\text{rate} = \frac{\text{change in amount (or concentration)}}{\text{time}}$$
+
+For a mean rate, use the total change and the total time. For example, if the amount of a product rises from 0.00 mol to 0.60 mol in 20 minutes, the mean rate is $0.60 \div 20 = 0.030\ \text{mol/min}$.
 
 ### AQA examples
 
@@ -48,10 +74,11 @@ The specification uses these reversible systems:
 | --- | --- |
 | Reversible reaction | A reaction that can go in both directions, shown by $\rightleftharpoons$ |
 | Closed system | A system in which no substances can enter or leave |
-| Dynamic equilibrium | The state in a closed system when the forward and reverse reactions occur at equal rates and concentrations stay constant |
+| Dynamic equilibrium | The state in a closed system when the forward and reverse reactions happen at equal rates and concentrations stay constant |
 | Position of equilibrium | How far an equilibrium lies towards products (right) or reactants (left) |
 | Equilibrium concentration | The constant concentration of a substance once equilibrium is reached |
-| Rate of reaction | The change in amount of a reactant or product per unit time |
+| Rate of reaction | The change in amount (or concentration) of a reactant or product per unit time |
+| Mean rate | The total change in amount (or concentration) divided by the total time taken |
 
 ## Worked examples
 
@@ -84,28 +111,34 @@ The specification uses these reversible systems:
 
 - The forward and reverse reactions happen at equal rates (1 mark), so the amounts of brown $\text{NO}_2$ and colourless $\text{N}_2\text{O}_4$ stay constant (1 mark).
 
+**Worked example 5 (graph, 2 marks).** A concentration–time graph for a reversible reaction shows the product concentration rising from 0.00 mol/dm³ and then becoming horizontal at 0.40 mol/dm³ from 25 s onwards. State the mean rate of formation of the product between 0 and 25 s, and state when the reaction reached equilibrium.
+
+- Mean rate $= 0.40 \div 25 = 0.016\ \text{mol/dm}^3\text{/s}$ (1 mark for the method; 1 mark for the answer with units).
+- The reaction reached equilibrium at 25 s, because from then on the concentration is constant (1 mark).
+
 ## Exam technique and mark-scheme wording
 
 AQA 8462 questions on this sub-point are usually worth **2 to 4 marks**. Common command words are **state**, **describe** and **explain**.
 
 - **Core mark-scheme points for equilibrium:** "the rate of the forward reaction equals the rate of the reverse reaction" and "the concentrations of reactants and products remain constant". Both points are needed for a 2-mark definition-style answer.
-- **Closed system:** mention that no substances enter or leave. If the question says "sealed container", the answer should say the system is closed.
+- **Closed system:** say that no substances enter or leave. If the question says "sealed container", the answer should say the system is closed.
 - **"Dynamic":** write that both reactions are still occurring, or that the reactions have not stopped. Do **not** write "the reaction stops".
-- **Graph questions:** when a curve levels off, the value is constant. At this point the reaction is at equilibrium. On a rate–time graph, the forward and reverse curves level off at the **same** value.
+- **Graph questions:** when a curve levels off, the value is constant, so the reaction is at equilibrium. On a rate–time graph, the forward and reverse curves level off at the **same** value.
+- **Rate calculations:** show the working, $\text{rate} = \text{change} \div \text{time}$, and give the unit, for example mol/min or mol/dm³/s. For a tangent, read two points on the tangent line and use $(\text{change in } y) \div (\text{change in } x)$.
 - **Data questions:** read values from the table or graph carefully. If two consecutive readings are identical, the system has reached equilibrium (assuming no other change).
 - **AO1** questions ask for the definition. **AO2** questions ask you to apply it to a graph, table or colour change.
 - Do not confuse "constant" with "equal". AQA accepts "constant" or "do not change" for concentrations, but "equal concentrations" is only correct if the data show it.
 
 ## Common examiner mistakes
 
-- **Saying the reaction has stopped at equilibrium.** Both forward and reverse reactions continue at equal rates.
-- **Saying the concentrations are equal at equilibrium.** They are constant, not necessarily equal.
-- **Forgetting the closed system.** In an open system products can escape, so equilibrium may not be reached.
-- **Thinking equilibrium can only be reached from reactants.** You can start with products only, or a mixture, and reach equilibrium.
-- **Confusing rate and amount.** At equilibrium the rates are equal, but the amounts of reactants and products are usually different.
-- **Writing "the forward reaction stops when the reverse starts".** Both reactions happen at the same time; the reverse reaction just starts slowly and speeds up.
-- **Reading a graph where the curve is still rising as equilibrium.** Equilibrium is only when the amounts stop changing (the line is horizontal).
-- **Missing the word "dynamic".** Explain that the reactions are still taking place, not static.
+- **Mistake:** "At equilibrium the reaction has stopped." **Correct version:** both the forward and reverse reactions continue, at equal rates.
+- **Mistake:** "At equilibrium the concentrations are equal." **Correct version:** the concentrations are constant, not necessarily equal.
+- **Mistake:** forgetting the closed system. **Correct version:** say that no substances can enter or leave, so products cannot escape and equilibrium can be reached.
+- **Mistake:** thinking equilibrium can only be reached from reactants. **Correct version:** you can start with products only, or with a mixture, and reach equilibrium.
+- **Mistake:** confusing rate and amount. **Correct version:** at equilibrium the rates are equal, but the amounts of reactants and products are usually different.
+- **Mistake:** writing "the forward reaction stops when the reverse starts". **Correct version:** both reactions happen at the same time; the reverse reaction just starts slowly and speeds up.
+- **Mistake:** reading a point where the curve is still rising as equilibrium. **Correct version:** equilibrium is only when the amounts stop changing and the line is horizontal.
+- **Mistake:** missing the word "dynamic". **Correct version:** explain that the reactions are still taking place, not static.
 
 ## Self-check quiz
 
@@ -125,9 +158,9 @@ channel: Cognito
 ```
 
 ```youtube
-id: 2XjNULHuj0A
-title: Reversible Reactions and Equilibrium - GCSE Chemistry
-channel: Matt Green
+id: 66qcNNJFy6E
+title: GCSE Chemistry Revision "Reversible Reactions"
+channel: Freesciencelessons
 ```
 
 ## Self-check answers
