@@ -158,7 +158,7 @@ Calculate the volume of carbon dioxide at RTP made from $0.25\ \text{mol}$ of ga
 ## Exam technique and mark-scheme wording
 
 - **Always show the formula, substitution and answer.** Working earns marks even if arithmetic slips. Write $c = m / V$, then $c = 5.85 / 0.250$, then $23.4\ \text{g/dm}^3$.
-- **Units are part of the answer.** Edexcel-style mark schemes accept the correct numerical answer with the unit; a number with no unit may lose the final mark.
+- **Units are part of the answer.** Mark schemes accept the correct numerical answer with the unit; a number with no unit may lose the final mark.
 - **Command word "calculate":** use the equation; "give your answer to 3 significant figures" means round at the end, not during the steps.
 - **Command word "describe the method":** name the apparatus (pipette and pipette filler, burette) and give a logical order. Marks come for rinsing and filling the burette, measuring the fixed volume, adding the indicator, adding the acid dropwise near the end point, and repeating to get concordant titres.
 - **"Explain why the titres are concordant":** do not write "the colour stayed pink"; write "the values agree within $0.10\ \text{cm}^3$ so the mean is reliable".
