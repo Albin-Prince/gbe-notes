@@ -2,28 +2,17 @@
 
 ## What you need to know
 
-When an ionic compound is **melted**, its ions become free to move. Passing a direct current through the molten compound splits it into its elements. There is **no water**, so the only ions present are those from the compound itself. This makes molten compounds simpler to predict than aqueous solutions.
+### Starting from zero
 
-### Example: molten lead bromide ($\text{PbBr}_2$)
+An **ion** is an atom that has gained or lost electrons, so it carries a charge. An **ionic compound** is made of positive and negative ions held in a fixed pattern called a **lattice**. Lead bromide, for example, is made of $\text{Pb}^{2+}$ ions and $\text{Br}^-$ ions.
 
-Lead bromide is an ionic compound containing $\text{Pb}^{2+}$ ions and $\text{Br}^-$ ions. It must be heated until it melts. The ions are then free to move to the electrodes.
+**Electrolysis** means breaking a compound down with electricity. **Molten** means melted by heating: a substance that is solid at room temperature becomes a liquid when it is hot enough.
 
-- At the **cathode** (negative electrode), $\text{Pb}^{2+}$ ions gain electrons (reduction):
-$$\text{Pb}^{2+} + 2e^- \rightarrow \text{Pb}$$
-Lead forms as a **silver-coloured metal**.
-- At the **anode** (positive electrode), $\text{Br}^-$ ions lose electrons (oxidation):
-$$2\text{Br}^- \rightarrow \text{Br}_2 + 2e^-$$
-Bromine forms as an **orange-brown vapour**.
+When an ionic compound is **melted**, its ions become free to move. Passing a **direct current** through the molten compound splits it into its elements. There is **no water**, so the only ions present are those from the compound itself. This makes molten compounds simpler to predict than solutions in water.
 
-### Example: molten sodium chloride ($\text{NaCl}$)
+### A stadium analogy
 
-- Cathode: $2\text{Na}^+ + 2e^- \rightarrow 2\text{Na}$ (sodium metal forms).
-- Anode: $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$ (chlorine gas forms).
-
-### Example: molten magnesium chloride ($\text{MgCl}_2$)
-
-- Cathode: $\text{Mg}^{2+} + 2e^- \rightarrow \text{Mg}$.
-- Anode: $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$.
+Picture the ions as people in a stadium. In the **solid**, everyone is squeezed into fixed seats and cannot move. Heat the solid until it **melts** and it is like the seats are removed: the ions are free to walk to either of two exits. The exit with the **negative** sign is the **cathode**, and positive ions walk there. The exit with the **positive** sign is the **anode**, and negative ions walk there. At the exit each ion changes into a neutral atom or molecule by gaining or losing electrons, and the element comes out.
 
 ### Why the compound must be molten
 
@@ -31,9 +20,12 @@ An ionic solid has a **giant ionic lattice**. The ions are held in fixed positio
 
 Heating to melt the compound gives the ions enough energy to break free from their fixed positions. The ions can now move through the liquid to the electrodes, so the molten compound conducts and is electrolysed.
 
-### Predicting the products
+### The electrodes and the rules
 
-For a molten ionic compound there are only two types of ion. You can predict the products from the charges:
+- The **cathode** is the **negative** electrode. Positive ions (**cations**) move to it and **gain electrons**. Gaining electrons is **reduction**.
+- The **anode** is the **positive** electrode. Negative ions (**anions**) move to it and **lose electrons**. Losing electrons is **oxidation**.
+
+Memory tip: **PAN** (Positive is the ANode) and **OIL RIG** (Oxidation Is Loss of electrons, Reduction Is Gain of electrons).
 
 | Ion and charge | Electrode it moves to | What happens | Product |
 | --- | --- | --- | --- |
@@ -41,6 +33,43 @@ For a molten ionic compound there are only two types of ion. You can predict the
 | Non-metal ion (negative), e.g. $\text{Br}^-$ | Anode (positive) | Loses electrons (oxidised) | Non-metal element |
 
 **Check the formula.** In $\text{PbBr}_2$ the lead ion has charge $2+$ and each bromide ion has charge $1-$. Therefore two bromide ions are needed for every lead ion, and the anode half equation needs two $\text{Br}^-$ ions for each $\text{Br}_2$ molecule.
+
+### Example: molten lead bromide ($\text{PbBr}_2$)
+
+Lead bromide is heated until it melts. The ions are then free to move to the electrodes.
+
+1. $\text{Pb}^{2+}$ ions move to the **cathode**. They gain two electrons each (reduction):
+$$\text{Pb}^{2+} + 2e^- \rightarrow \text{Pb}$$
+Lead forms as a **silver-coloured metal**.
+2. $\text{Br}^-$ ions move to the **anode**. They lose electrons (oxidation):
+$$2\text{Br}^- \rightarrow \text{Br}_2 + 2e^-$$
+Bromine forms as an **orange-brown vapour**.
+
+### Other molten compounds
+
+**Molten sodium chloride ($\text{NaCl}$):**
+
+- Cathode: $2\text{Na}^+ + 2e^- \rightarrow 2\text{Na}$ (sodium metal forms).
+- Anode: $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$ (chlorine gas forms).
+
+**Molten magnesium chloride ($\text{MgCl}_2$):**
+
+- Cathode: $\text{Mg}^{2+} + 2e^- \rightarrow \text{Mg}$.
+- Anode: $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$.
+
+**Molten zinc chloride ($\text{ZnCl}_2$):**
+
+- Cathode: $\text{Zn}^{2+} + 2e^- \rightarrow \text{Zn}$.
+- Anode: $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$.
+
+### Writing the half equations (Separate Chemistry and Higher tier work)
+
+**Separate Chemistry only (Higher tier):** a half equation shows what happens at one electrode.
+
+1. Write the ion and the product, for example $\text{Zn}^{2+} \rightarrow \text{Zn}$.
+2. Use the charge to decide the number of electrons. $\text{Zn}^{2+}$ has charge $2+$, so add $2e^-$ to the left: $\text{Zn}^{2+} + 2e^- \rightarrow \text{Zn}$.
+3. Check the charge on both sides: left $+2 + 2(-1) = 0$, right $0$. They match.
+4. For a negative ion at the anode, put electrons on the right and use two ions if the element is diatomic (exists as pairs of atoms, like $\text{Cl}_2$): $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$.
 
 ### Electrolysis on an industrial scale
 
@@ -62,6 +91,7 @@ Some reactive metals, such as sodium and magnesium, are extracted by electrolysi
 | Oxidation | Loss of electrons |
 | Half equation | An equation showing the electrons gained or lost at one electrode |
 | Electrostatic force | The strong attraction between oppositely charged ions in a lattice |
+| Diatomic | An element whose molecules contain two atoms, such as $\text{Cl}_2$ or $\text{Br}_2$ |
 
 ## Worked examples
 
@@ -98,7 +128,7 @@ $$\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$$
 
 Questions are usually 1 to 4 marks: name the product at an electrode, write a half equation, or explain the difference between the solid and molten states. The command words are **name**, **state**, **write**, **explain** and **describe**.
 
-**Mark-scheme wording to use:**
+Mark-scheme wording to use:
 
 - "At the **cathode**, the positive metal ion **gains electrons** and is **reduced** to the metal."
 - "At the **anode**, the negative ion **loses electrons** and is **oxidised** to the non-metal."
@@ -111,14 +141,22 @@ Questions are usually 1 to 4 marks: name the product at an electrode, write a ha
 
 ## Common examiner mistakes
 
-- Forgetting that the compound must be **molten** (or in water) before electrolysis can happen.
-- Mixing up the electrode products: metals form at the **cathode**; non-metals form at the **anode**.
-- Writing $\text{Br}_2$ as the product at the cathode. Bromine forms at the anode.
-- Leaving out the coefficient 2 in $2\text{Br}^- \rightarrow \text{Br}_2 + 2e^-$, which makes the equation unbalanced.
-- Saying "solid ions cannot move because they are too heavy". The reason is that ions are held in a fixed lattice by strong electrostatic forces.
-- Describing reduction as loss of electrons. Reduction is **gain** of electrons.
-- Forgetting the state or form of the product: lead is a silver metal, bromine is an orange-brown vapour.
-- Mentioning hydrogen or oxygen for a molten compound. Those products only appear when water is present.
+- **Mistake:** Forget that the compound must be molten (or in water) before electrolysis can happen.
+  **Correct version:** State that the compound is **molten**, so the ions are free to move.
+- **Mistake:** Mix up the electrode products.
+  **Correct version:** Metals form at the **cathode**; non-metals form at the **anode**.
+- **Mistake:** Write $\text{Br}_2$ as the product at the cathode.
+  **Correct version:** Bromine forms at the **anode**; lead forms at the cathode.
+- **Mistake:** Leave out the coefficient 2 in $2\text{Br}^- \rightarrow \text{Br}_2 + 2e^-$.
+  **Correct version:** Use two $\text{Br}^-$ ions and two electrons so the equation balances.
+- **Mistake:** Say "solid ions cannot move because they are too heavy".
+  **Correct version:** The ions are held in a fixed lattice by strong electrostatic forces.
+- **Mistake:** Describe reduction as loss of electrons.
+  **Correct version:** Reduction is **gain** of electrons (at the cathode).
+- **Mistake:** Leave out the form of the product.
+  **Correct version:** Say lead is a silver metal and bromine is an orange-brown vapour.
+- **Mistake:** Mention hydrogen or oxygen for a molten compound.
+  **Correct version:** Those products only appear when water is present; a molten compound gives only its own elements.
 
 ## Self-check quiz
 

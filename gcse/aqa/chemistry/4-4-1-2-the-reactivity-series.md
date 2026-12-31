@@ -2,7 +2,13 @@
 
 ## What you need to know
 
-The **reactivity series** is a list of metals in order of how readily they react. A metal's reactivity depends on how easily its atoms lose electrons to form **positive ions** (cations). The more easily a metal forms positive ions, the more reactive it is.
+### Starting from zero: atoms, ions and electrons
+
+An **atom** has a tiny central **nucleus** (positive charge) surrounded by **electrons** (negative charge) in shells. The outer-shell electrons are the ones that take part in reactions. A **positive ion** (also called a **cation**) is formed when an atom **loses** one or more electrons.
+
+The **reactivity series** is a list of metals in order of how readily they react. A metal's reactivity depends on how easily its atoms lose electrons to form **positive ions**. The more easily a metal forms positive ions, the more reactive it is.
+
+**Analogy:** imagine each metal atom is a person holding a ball (an electron). Some people give the ball away at once (very reactive metals); others hold on tightly (unreactive metals).
 
 ### The order of the reactivity series
 
@@ -32,8 +38,7 @@ This covers: **P**otassium, **S**odium, **C**alcium, **M**agnesium, **A**luminiu
 ### Reactions of metals with water
 
 - **Potassium, sodium and calcium** react with cold water to form a **metal hydroxide** and **hydrogen**:
-  $$\text{metal} + \text{water} \rightarrow \text{metal hydroxide} + \text{hydrogen}$$
-  For example: $2\text{Na(s)} + 2\text{H}_2\text{O(l)} \rightarrow 2\text{NaOH(aq)} + \text{H}_2\text{(g)}$.
+  $$2\text{Na(s)} + 2\text{H}_2\text{O(l)} \rightarrow 2\text{NaOH(aq)} + \text{H}_2\text{(g)}$$
   Observations for sodium: it floats, melts into a shiny ball, moves around the surface and fizzes, giving off hydrogen.
 - **Magnesium** reacts very slowly with cold water but reacts readily with **steam** to form magnesium oxide and hydrogen:
   $$\text{Mg(s)} + \text{H}_2\text{O(g)} \rightarrow \text{MgO(s)} + \text{H}_2\text{(g)}$$
@@ -58,7 +63,15 @@ The more reactive the metal, the faster the reaction and the more bubbles of hyd
 
 ### Displacement reactions
 
-A **more reactive metal will displace a less reactive metal** from a solution of one of its salts. The more reactive metal takes the place of the less reactive metal in the compound.
+A **more reactive metal displaces a less reactive metal** from a solution of one of its salts. The more reactive metal takes the place of the less reactive metal in the compound.
+
+**Analogy:** two players want the same place on a team. The stronger player (more reactive metal) takes the place, and the weaker player (less reactive metal) is pushed out.
+
+**Steps for a displacement reaction:**
+
+1. Compare the two metals in the reactivity series.
+2. If the added metal is **more reactive** than the metal in the salt, a reaction happens.
+3. The more reactive metal forms its own salt; the less reactive metal comes out as a solid.
 
 Example: zinc is more reactive than copper, so zinc displaces copper from copper(II) sulfate solution:
 
@@ -84,8 +97,8 @@ The zinc atoms lose electrons and are oxidised: $\text{Zn} \rightarrow \text{Zn}
 
 The reactivity series tells you how a metal is extracted from its ore (see note 4.4.1.3):
 
-- Metals **above carbon** (for example potassium, sodium, calcium, magnesium and aluminium) are too reactive to be reduced by carbon, so they are extracted by **electrolysis** of their molten compounds.
-- Metals **below carbon** (for example zinc, iron, copper, silver and gold) can be extracted by heating their oxides with **carbon**.
+- Metals **above carbon** (potassium, sodium, calcium, magnesium and aluminium) are too reactive to be reduced by carbon, so they are extracted by **electrolysis** of their molten compounds.
+- Metals **below carbon** (zinc, iron, copper, silver and gold) can be extracted by heating their oxides with **carbon**.
 - Gold, silver and copper are so unreactive that they are sometimes found in the Earth as the **native metal**.
 
 ### Explaining reactivity
@@ -97,15 +110,15 @@ A metal is reactive when its atoms **lose electrons easily** to form positive io
 | Term | Meaning |
 | --- | --- |
 | Reactivity series | A list of metals in order of how readily they react, from most reactive to least reactive |
+| Positive ion (cation) | An atom that has lost one or more electrons, giving it a positive charge |
 | Displacement reaction | A reaction in which a more reactive element takes the place of a less reactive element in a compound |
-| Oxidation | The loss of electrons or the gain of oxygen (in terms of electrons: a substance loses electrons) |
-| Reduction | The gain of electrons or the loss of oxygen (in terms of electrons: a substance gains electrons) |
+| Oxidation | The loss of electrons or the gain of oxygen |
+| Reduction | The gain of electrons or the loss of oxygen |
 | Redox reaction | A reaction in which both oxidation and reduction occur |
 | Metal hydroxide | A compound formed when a metal reacts with water, containing the metal ion and $\text{OH}^-$ ions |
 | Spectator ion | An ion that does not change during a reaction and is left out of an ionic equation |
 | Ore | A rock that contains enough of a metal compound to make extracting the metal worthwhile |
 | Native metal | A metal found in the Earth in its uncombined form, such as gold or silver |
-| Hydrogen test | A lit splint placed at the mouth of a test tube gives a squeaky pop if hydrogen is present |
 
 ## Worked examples
 
@@ -114,9 +127,9 @@ A metal is reactive when its atoms **lose electrons easily** to form positive io
 - Yes, it will react (1 mark).
 - Zinc is **more reactive** than copper, so zinc displaces copper from copper(II) sulfate solution (1 mark).
 
-**Worked example 2. Predicting no reaction (1 mark).** A student adds copper turnings to zinc sulfate solution. State and explain what is observed.
+**Worked example 2. Predicting no reaction (2 marks).** A student adds copper turnings to zinc sulfate solution. State and explain what is observed.
 
-- **No reaction** is observed (1 mark), because copper is **less reactive** than zinc and cannot displace it from its salt (allow this reason for a second mark).
+- **No reaction** is observed (1 mark), because copper is **less reactive** than zinc and cannot displace it from its salt (1 mark).
 
 **Worked example 3. Writing an equation and naming observations (3 marks).** Magnesium ribbon is added to dilute hydrochloric acid. Write a balanced equation for the reaction and give two observations.
 
@@ -124,11 +137,9 @@ A metal is reactive when its atoms **lose electrons easily** to form positive io
 - Effervescence / bubbles of gas (1 mark).
 - The magnesium dissolves / disappears and the metal gets smaller; the test tube gets warm (1 mark).
 
-**Worked example 4 (exam style, 4 marks).** A piece of cleaned magnesium ribbon is placed in dilute hydrochloric acid and the volume of gas collected over time is measured. Explain how the rate of reaction would differ if the same mass of zinc was used instead, and explain why.
+**Worked example 4. Comparing rates (2 marks).** Equal pieces of magnesium and zinc are added to separate test tubes of dilute hydrochloric acid. Which reacts faster, and why?
 
-- The reaction with magnesium would be **faster** (1 mark) because magnesium is **more reactive** than zinc (1 mark).
-- Magnesium atoms lose their outer electrons more easily, forming positive ions more readily than zinc (1 mark).
-- The final volume of hydrogen collected would be lower from the same mass of zinc because the moles of metal are smaller (zinc has a higher $A_r$, so the same mass is fewer moles) — or equal if the same number of moles is used (1 mark for a correct comparison linked to the equation).
+- Magnesium reacts faster (1 mark) because magnesium is **more reactive** than zinc — its atoms lose their outer electrons more easily and form positive ions more readily (1 mark).
 
 **Worked example 5. Ionic equation (Higher tier, 2 marks).** Write an ionic equation for the reaction between iron and copper(II) sulfate solution and identify the substance oxidised.
 
@@ -144,23 +155,40 @@ Questions on the reactivity series are usually **short answer (1–3 marks)** or
 - **"Describe what you would see when sodium reacts with water."** Mark scheme points: *floats; melts into a ball; moves around the surface; fizzes / gives off hydrogen; forms an alkaline solution (sodium hydroxide)*. Any two clear observations earn the marks.
 - **"Name the gas produced when magnesium reacts with dilute acid and give the test."** Answer: *hydrogen* (1 mark); *lit splint gives a squeaky pop* (1 mark).
 - **"Write an ionic equation for the displacement reaction."** For a Higher tier 2-mark question, award 1 mark for correct ions and 1 mark for balancing charge/atoms. Always leave out spectator ions and include state symbols if asked.
-- **"Explain why a displacement reaction stops / why no reaction is seen."** Model answer: *"The metal is less reactive than the metal in the salt, so it cannot displace it."*
-- **AO focus:** AO1 asks for the order of the series and typical observations; AO2 asks you to predict reactions and write equations; AO3 asks you to evaluate experiments, for example explaining why the same mass of different metals produces different gas volumes or why temperature changes in displacement reactions show the reaction is exothermic.
+- **"Explain why no reaction is seen when a metal is added to a salt solution."** Model answer: *"The metal is less reactive than the metal in the salt, so it cannot displace it."*
+
+**AO focus:** AO1 asks for the order of the series and typical observations; AO2 asks you to predict reactions and write equations; AO3 asks you to evaluate experiments, for example explaining why the same mass of different metals produces different gas volumes or why temperature changes in displacement reactions show the reaction is exothermic.
 
 Model full-mark answer: *"Zinc displaces copper from copper(II) sulfate (1 mark) because zinc is more reactive than copper (1 mark). The blue solution turns colourless (1 mark) and a reddish-brown solid forms (1 mark)."*
 
 ## Common examiner mistakes
 
-- **Learning only the metal order and forgetting carbon and hydrogen.** Carbon sits between aluminium and zinc; hydrogen sits between iron and copper and decides which metals react with dilute acids.
-- **Saying "copper is below hydrogen, so it reacts with acid"** — it is the other way round: metals **above** hydrogen react with dilute acids.
-- **Writing "potassium reacts with water to make potassium oxide and hydrogen".** In cold water, the metal forms the metal **hydroxide** and hydrogen (e.g. $2\text{K} + 2\text{H}_2\text{O} \rightarrow 2\text{KOH} + \text{H}_2$).
-- **Saying "the more reactive metal is displaced"**. The **less reactive** metal is displaced; the more reactive metal takes its place.
-- **Saying a less reactive metal "pushes out" a more reactive metal.** This cannot happen; no reaction occurs.
-- **Forgetting observations.** For displacement, say the colour change of the solution and the solid formed, not just "a reaction happens".
-- **Writing the wrong salt when a metal reacts with an acid.** Hydrochloric acid forms chlorides, sulfuric acid forms sulfates, nitric acid forms nitrates.
-- **Not balancing the equation**, for example $\text{Mg} + \text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$ (the HCl needs a 2 in front).
-- **Including spectator ions in an ionic equation (HT).** Leave out ions that appear unchanged on both sides, such as sulfate ions in a metal–copper sulfate displacement.
-- **Calling hydrogen a metal.** Hydrogen is a non-metal, included in the series for comparison only.
+**Mistake:** Learning only the metal order and forgetting carbon and hydrogen.
+**Correct version:** Carbon sits between aluminium and zinc; hydrogen sits between iron and copper and decides which metals react with dilute acids.
+
+**Mistake:** "Copper is below hydrogen, so it reacts with acid."
+**Correct version:** It is the other way round: metals **above** hydrogen react with dilute acids; copper does not react.
+
+**Mistake:** "Potassium reacts with water to make potassium oxide and hydrogen."
+**Correct version:** In cold water the metal forms the metal **hydroxide** and hydrogen: $2\text{K} + 2\text{H}_2\text{O} \rightarrow 2\text{KOH} + \text{H}_2$.
+
+**Mistake:** "The more reactive metal is displaced."
+**Correct version:** The **less reactive** metal is displaced; the more reactive metal takes its place.
+
+**Mistake:** "A less reactive metal pushes out a more reactive metal."
+**Correct version:** This cannot happen; no reaction occurs.
+
+**Mistake:** Writing "a reaction happens" with no observations.
+**Correct version:** For displacement, give the colour change of the solution and the solid formed, for example "blue solution fades and a reddish-brown solid forms".
+
+**Mistake:** Writing the wrong salt when a metal reacts with an acid.
+**Correct version:** Hydrochloric acid forms chlorides, sulfuric acid forms sulfates, nitric acid forms nitrates.
+
+**Mistake:** Not balancing the equation, such as $\text{Mg} + \text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$.
+**Correct version:** Balance it: $\text{Mg} + 2\text{HCl} \rightarrow \text{MgCl}_2 + \text{H}_2$.
+
+**Mistake:** Including spectator ions in an ionic equation (Higher tier).
+**Correct version:** Leave out ions that appear unchanged on both sides, such as sulfate ions in a metal–copper sulfate displacement.
 
 ## Self-check quiz
 

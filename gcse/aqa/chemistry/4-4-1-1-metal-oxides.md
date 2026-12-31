@@ -2,41 +2,56 @@
 
 ## What you need to know
 
-When a metal reacts with oxygen, it forms a **metal oxide**. The reaction is an **oxidation** reaction because the metal atoms **gain oxygen**.
+### Starting from zero: atoms, elements and oxygen
+
+Everything is made of tiny particles called **atoms**. An **element** is a substance made of only one kind of atom, such as magnesium or oxygen. A **compound** is formed when atoms of different elements join together, such as magnesium oxide.
+
+The oxygen in the air is not single atoms. It is pairs of oxygen atoms joined together, so we write it as $\text{O}_2$. A metal is an element such as magnesium, iron, copper or sodium. When a metal reacts with oxygen, the two elements join to make a **metal oxide**. The metal atoms have **gained oxygen**.
+
+**Analogy:** think of oxygen as a backpack. When a metal picks up the oxygen backpack, it has been oxidised. When it puts the backpack down again, it has been reduced.
 
 ### Metals reacting with oxygen
 
 Most metals react with oxygen in the air to form metal oxides. The reaction is often fast when the metal is heated in air or burned in oxygen.
 
-| Metal | Reaction with oxygen | Observations | Word equation | Balanced symbol equation |
+| Metal | Reaction with oxygen | What you see | Word equation | Balanced symbol equation |
 | --- | --- | --- | --- | --- |
-| Magnesium | Burns with a bright white flame when heated in air | White powder of magnesium oxide forms | magnesium + oxygen → magnesium oxide | $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$ |
+| Magnesium | Burns in air with a bright white flame | A white powder of magnesium oxide forms | magnesium + oxygen → magnesium oxide | $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$ |
 | Iron | Reacts slowly in damp air (rusting); burns with sparks in pure oxygen | Black/grey iron oxide forms (rust is hydrated iron(III) oxide) | iron + oxygen → iron oxide | $3\text{Fe} + 2\text{O}_2 \rightarrow \text{Fe}_3\text{O}_4$ (iron burns in oxygen) |
-| Copper | Does not burn, but slowly turns black when heated in air | Black copper(II) oxide layer forms on the surface | copper + oxygen → copper oxide | $2\text{Cu} + \text{O}_2 \rightarrow 2\text{CuO}$ |
-| Sodium | Reacts rapidly with oxygen in air | Yellow flame; white sodium oxide forms | sodium + oxygen → sodium oxide | $4\text{Na} + \text{O}_2 \rightarrow 2\text{Na}_2\text{O}$ |
+| Copper | Does not burn, but slowly turns black when heated in air | A black layer of copper(II) oxide forms on the surface | copper + oxygen → copper oxide | $2\text{Cu} + \text{O}_2 \rightarrow 2\text{CuO}$ |
+| Sodium | Reacts rapidly with oxygen in air | A yellow flame; a white solid of sodium oxide forms | sodium + oxygen → sodium oxide | $4\text{Na} + \text{O}_2 \rightarrow 2\text{Na}_2\text{O}$ |
 
-Metals such as **potassium and sodium** are so reactive that they tarnish quickly in air and are stored under oil. **Gold** is so unreactive that it does not react with oxygen at all and is found in the Earth as the metal itself.
+Metals such as **potassium and sodium** are so reactive that they tarnish quickly in air and are stored under oil. **Gold** is so unreactive that it does not react with oxygen at all, so it is found in the Earth as the metal itself.
+
+### How to write a balanced equation for a metal reacting with oxygen
+
+1. Write the formulas of the reactants: the metal and $\text{O}_2$.
+2. Write the formula of the product: the metal oxide.
+3. Count the atoms of each element on both sides and add large numbers in front of the formulas until both sides match.
+4. Check every atom again, for example: $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$ has 2 Mg and 2 O on both sides.
+
+Never change the small numbers inside a formula (for example, do not turn MgO into MgO₂). Only the large numbers in front can be changed.
 
 ### Oxidation and reduction in terms of oxygen
 
-At this sub-point, learn oxidation and reduction in terms of **oxygen**:
+At this sub-point, oxidation and reduction are defined using **oxygen**:
 
 - **Oxidation** is the **gain of oxygen** by a substance. The metal is oxidised when it forms a metal oxide.
-  - Example: $\text{Mg} \rightarrow \text{MgO}$: magnesium gains oxygen, so magnesium is oxidised.
-- **Reduction** is the **loss of oxygen** from a substance. If a metal oxide is changed back into the metal, the metal oxide is reduced.
-  - Example: $\text{CuO} \rightarrow \text{Cu}$: copper(II) oxide loses oxygen, so copper(II) oxide is reduced.
+  - Example: $\text{Mg} \rightarrow \text{MgO}$: magnesium gains oxygen, so it is oxidised.
+- **Reduction** is the **loss of oxygen** from a substance. If a metal oxide changes back into the metal, the metal oxide is reduced.
+  - Example: $\text{CuO} \rightarrow \text{Cu}$: copper(II) oxide loses oxygen, so it is reduced.
 
-A reaction in which one substance is oxidised and another is reduced is a **redox reaction**. For example, when magnesium burns in air, magnesium is oxidised (gains oxygen) while oxygen is reduced (it joins with magnesium).
+A reaction in which one substance is oxidised and another is reduced is a **redox reaction**. For example, when magnesium burns in air, magnesium is oxidised (gains oxygen) and oxygen is reduced (it joins with magnesium).
 
 > **Remember:** in terms of oxygen, **oxidation is gain of oxygen** and **reduction is loss of oxygen**. The electron definitions (oxidation is loss of electrons, reduction is gain of electrons) are Higher tier only and are covered in note 4.4.1.4.
 
 ### Metal oxides are basic oxides
 
-Most metal oxides are **basic**. A base is a substance that reacts with an acid to form a salt and water only. Metal oxides therefore neutralise acids:
+Most metal oxides are **basic**. A **base** is a substance that reacts with an acid to form a salt and water only. Metal oxides therefore neutralise acids:
 
 $$\text{metal oxide} + \text{acid} \rightarrow \text{salt} + \text{water}$$
 
-For example, copper(II) oxide (a black solid) reacts with dilute sulfuric acid to make blue copper(II) sulfate solution:
+For example, copper(II) oxide (a black solid) reacts with dilute sulfuric acid to make a blue solution of copper(II) sulfate:
 
 $$\text{CuO(s)} + \text{H}_2\text{SO}_4\text{(aq)} \rightarrow \text{CuSO}_4\text{(aq)} + \text{H}_2\text{O(l)}$$
 
@@ -46,7 +61,7 @@ This is why metal oxides can be used to make soluble salts (see note 4.4.2.3) an
 
 ### Why the mass increases when a metal is oxidised
 
-When magnesium burns in air, the mass of the white magnesium oxide formed is **greater** than the mass of magnesium that reacted. The extra mass comes from the oxygen atoms from the air that have joined with the magnesium. This does not break the law of conservation of mass: the total mass of the reactants (magnesium + oxygen) equals the total mass of the products (magnesium oxide). If the reaction is carried out in an open container, the oxygen from the air is not included when the magnesium is weighed, so the product seems heavier.
+When magnesium burns in air, the white magnesium oxide formed has a **greater** mass than the magnesium that reacted. The extra mass comes from oxygen atoms from the air that joined with the magnesium. This does not break the law of **conservation of mass**: the total mass of the reactants (magnesium + oxygen) equals the total mass of the products (magnesium oxide). In an open container, the oxygen from the air is not weighed at the start, so the product seems heavier.
 
 ## Key terms
 
@@ -71,6 +86,8 @@ When magnesium burns in air, the mass of the white magnesium oxide formed is **g
 2. Balance the oxygen atoms: there are 2 O on the left, so put a 2 in front of MgO. That gives 2 Mg on the right, so put a 2 in front of Mg.
 
 $$2\text{Mg(s)} + \text{O}_2\text{(g)} \rightarrow 2\text{MgO(s)}$$
+
+(1 mark for correct formulas, 1 mark for correct balancing)
 
 **Worked example 2. Identifying oxidation (2 marks).** In the reaction
 
@@ -113,15 +130,29 @@ Model full-mark answer for a 2-mark question: *"Magnesium is oxidised because it
 
 ## Common examiner mistakes
 
-- **Saying oxidation is "loss of oxygen".** In terms of oxygen, oxidation is the **gain** of oxygen (for example Mg → MgO). Loss of electrons is the Higher tier definition in 4.4.1.4.
-- **Confusing the two definitions of oxidation and reduction** by mixing "oxygen" and "electrons" in the same answer. If the question says "in terms of oxygen", use oxygen only.
-- **Writing "magnesium + oxygen → magnesium" or leaving out oxygen** in a word equation. The reactant oxygen from the air must be shown.
-- **Forgetting to balance the equation.** $\text{Mg} + \text{O}_2 \rightarrow \text{MgO}$ is not balanced; it must be $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$.
-- **Writing the formula of magnesium oxide as MgO₂ or Mg₂O.** Magnesium forms Mg²⁺ and oxide is O²⁻, so the formula is **MgO**.
-- **Saying the extra mass appears "from nowhere" or "is created".** The extra mass is oxygen from the air; mass is conserved.
-- **Thinking all oxides are basic.** Metal oxides are usually basic, but non-metal oxides such as CO₂ and SO₂ are acidic.
-- **Calling rust "iron oxide" with the wrong oxidation state.** Rust is hydrated iron(III) oxide; iron(III) oxide is Fe₂O₃.
-- **Confusing the observation for copper with magnesium.** Magnesium burns with a bright white flame and makes a white solid; copper slowly turns black with no flame.
+**Mistake:** Saying oxidation is "loss of oxygen".
+**Correct version:** In terms of oxygen, oxidation is the **gain** of oxygen (for example Mg → MgO). Loss of electrons is the Higher tier definition in 4.4.1.4.
+
+**Mistake:** Mixing the "oxygen" and "electrons" definitions in one answer.
+**Correct version:** If the question says "in terms of oxygen", use oxygen only: oxidation is gain of oxygen, reduction is loss of oxygen.
+
+**Mistake:** Writing "magnesium + oxygen → magnesium" or leaving out oxygen in a word equation.
+**Correct version:** Show the reactant oxygen from the air: magnesium + oxygen → magnesium oxide.
+
+**Mistake:** Leaving the equation unbalanced, such as $\text{Mg} + \text{O}_2 \rightarrow \text{MgO}$.
+**Correct version:** Balance it: $2\text{Mg} + \text{O}_2 \rightarrow 2\text{MgO}$.
+
+**Mistake:** Writing magnesium oxide as MgO₂ or Mg₂O.
+**Correct version:** Magnesium forms Mg²⁺ and oxide is O²⁻, so the formula is **MgO**.
+
+**Mistake:** Saying the extra mass "appears from nowhere" or "is created".
+**Correct version:** The extra mass is oxygen from the air that has joined the metal; mass is conserved.
+
+**Mistake:** Thinking all oxides are basic.
+**Correct version:** Metal oxides are usually basic, but non-metal oxides such as CO₂ and SO₂ are acidic.
+
+**Mistake:** Confusing the observation for copper with magnesium.
+**Correct version:** Magnesium burns with a bright white flame and makes a white solid; copper slowly turns black with no flame.
 
 ## Self-check quiz
 
@@ -138,12 +169,6 @@ Model full-mark answer for a 2-mark question: *"Magnesium is oxidised because it
 id: Lk1V0buHEFs
 title: GCSE Chemistry Revision "Reaction of Metals with Oxygen"
 channel: Freesciencelessons
-```
-
-```youtube
-id: NBw5s7cuwMc
-title: GCSE Chemistry - The Reactivity Series - Metal Reactions | Displacement Reactions (2027/28 exams)
-channel: Cognito
 ```
 
 ## Self-check answers

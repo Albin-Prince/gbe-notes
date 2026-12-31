@@ -2,7 +2,15 @@
 
 ## What you need to know
 
-The **pH scale** measures how acidic or alkaline a solution is. It runs from **0 to 14**.
+### Starting from zero: what pH measures
+
+Some solutions are acidic, like lemon juice. Some are alkaline, like soapy water. The **pH scale** is a number scale from **0 to 14** that tells you how acidic or alkaline a solution is.
+
+An **acid** is a substance that releases hydrogen ions, $\text{H}^+$, when it dissolves in water. An **alkali** is a soluble base that releases hydroxide ions, $\text{OH}^-$, when it dissolves in water.
+
+- A solution with **pH below 7** is acidic.
+- A solution with **pH 7** is **neutral**, such as pure water.
+- A solution with **pH above 7** is alkaline.
 
 | pH | Type of solution | What it contains |
 | --- | --- | --- |
@@ -14,11 +22,13 @@ The **pH scale** measures how acidic or alkaline a solution is. It runs from **0
 
 A solution with a **lower pH** has a **higher concentration of hydrogen ions**, $\text{H}^+\text{(aq)}$. A solution with a **higher pH** has a **higher concentration of hydroxide ions**, $\text{OH}^-\text{(aq)}$.
 
+**Analogy:** think of the pH scale as a balance between two teams, $\text{H}^+$ and $\text{OH}^-$. At pH 7 the two teams are equally small in number. Add more $\text{H}^+$ and the balance tips to the acid side (pH below 7). Add more $\text{OH}^-$ and it tips to the alkaline side (pH above 7).
+
 ### Measuring pH
 
-- **Universal indicator** changes colour across the whole pH range. Its colour is compared with a colour chart to estimate the pH. It gives an approximate value.
-- A **pH meter** gives a more accurate numerical pH because it measures the electrical signal of the solution.
-- **Litmus paper** only tells you whether a solution is acidic or alkaline (red in acid, blue in alkali); it does not give a pH value.
+- **Universal indicator** is a mixture of dyes that changes colour across the whole pH range. You compare its colour with a colour chart to estimate the pH. It gives an approximate value.
+- A **pH meter** gives a more accurate numerical pH because it measures an electrical signal from the solution with a probe.
+- **Litmus paper** only tells you whether a solution is acidic or alkaline (red in acid, blue in alkali). It does not give a pH value.
 
 ### Indicators and their colours
 
@@ -28,7 +38,7 @@ A solution with a **lower pH** has a **higher concentration of hydrogen ions**, 
 | Methyl orange | Red | Yellow |
 | Phenolphthalein | Colourless | Pink |
 
-Universal indicator gives a range of colours: red at pH 1–2, orange/yellow at pH 3–5, green at pH 7, blue at pH 8–10 and purple at pH 12–14.
+Universal indicator gives a range of colours: red at pH 1–2, orange or yellow at pH 3–5, green at pH 7, blue at pH 8–10 and purple at pH 12–14.
 
 ### Neutralisation
 
@@ -44,18 +54,18 @@ The acid provides $\text{H}^+$ ions and the alkali provides $\text{OH}^-$ ions. 
 
 $$\text{H}^+\text{(aq)} + \text{OH}^-\text{(aq)} \rightarrow \text{H}_2\text{O(l)}$$
 
-Neutralisation is **exothermic**, so the temperature of the mixture rises. Adding acid to an alkali (or alkali to an acid) moves the pH towards 7. When the acid and alkali have reacted completely, the solution is neutral, pH 7 (assuming a strong acid and strong alkali in equal amounts).
+Neutralisation is **exothermic**, so the temperature of the mixture rises. Adding acid to an alkali (or alkali to an acid) moves the pH towards 7. When the acid and the alkali have reacted completely, the solution is neutral, pH 7 (for a strong acid and a strong alkali in equal amounts).
 
-### Practical: measuring the pH of solutions and neutralising an alkali
+### Practical: measuring pH and neutralising an alkali
 
 1. Place a few drops of the solution on a spotting tile or in a test tube.
-2. Add universal indicator and compare the colour with a pH colour chart, or dip the pH probe into the solution and read the meter (rinse the probe with distilled water between solutions).
+2. Add universal indicator and compare the colour with a pH colour chart. Or dip a pH probe into the solution and read the meter, rinsing the probe with distilled water between solutions.
 3. To neutralise an alkali, add dilute acid a little at a time with a dropping pipette, stirring and measuring the pH after each addition.
 4. Stop when the pH is close to 7. Near the end point, add the acid drop by drop because the pH changes very quickly close to neutral.
 
 ### Strong and weak acids (Higher tier link)
 
-A **strong acid** completely ionises in water (for example hydrochloric acid). A **weak acid** only partly ionises (for example ethanoic acid). For the same concentration, a strong acid has a lower pH because it has more $\text{H}^+$ ions in solution. The full comparison is in note 4.4.2.6.
+A **strong acid** completely ionises (splits into ions) in water, for example hydrochloric acid. A **weak acid** only partly ionises, for example ethanoic acid. For the same concentration, a strong acid has a lower pH because it has more $\text{H}^+$ ions in solution. The full comparison is in note 4.4.2.6.
 
 ## Key terms
 
@@ -77,13 +87,13 @@ A **strong acid** completely ionises in water (for example hydrochloric acid). A
 **Worked example 1 (2 marks).** A solution has a pH of 2. Another solution has a pH of 5. Which solution has the higher concentration of hydrogen ions, and by what factor?
 
 - The pH 2 solution has the higher concentration of $\text{H}^+$ ions (1 mark).
-- Higher tier: a decrease of 1 on the pH scale increases the $\text{H}^+$ concentration by a factor of 10, so pH 2 has $10^{3} = 1000$ times the $\text{H}^+$ concentration of pH 5 (1 mark).
+- Higher tier: a change of 1 on the pH scale changes the $\text{H}^+$ concentration by a factor of 10, so pH 2 has $10^{3} = 1000$ times the $\text{H}^+$ concentration of pH 5 (1 mark).
 
 **Worked example 2 (3 marks).** State the colour of methyl orange and phenolphthalein in (a) dilute hydrochloric acid and (b) sodium hydroxide solution.
 
 - Methyl orange: (a) red, (b) yellow (1 mark).
 - Phenolphthalein: (a) colourless, (b) pink (1 mark).
-- Universal indicator: (a) red/orange in acid and (b) blue/purple in alkali (1 mark).
+- Universal indicator: (a) red or orange in acid and (b) blue or purple in alkali (1 mark).
 
 **Worked example 3 (4 marks).** Describe how you would use universal indicator and a pH meter to find the pH of four solutions: hydrochloric acid, ethanoic acid, sodium chloride solution and sodium hydroxide solution.
 
@@ -118,14 +128,29 @@ Mark-scheme wording that earns marks:
 
 ## Common examiner mistakes
 
-- **Saying a strong acid always has pH 0.** Strong acids can have pH values from about 0 to 3 depending on concentration. Do not confuse "strong" with "concentrated".
-- **Thinking pH 7 means "no hydrogen ions".** Pure water has equal, small concentrations of $\text{H}^+$ and $\text{OH}^-$ ions.
-- **Using litmus paper to measure pH.** Litmus only shows acid or alkali. Use universal indicator or a pH meter.
-- **Forgetting to rinse the pH probe.** Traces of the previous solution contaminate the next one and give a wrong pH.
-- **Adding acid too fast near pH 7.** The pH changes very quickly near neutral, so add dropwise and swirl.
-- **Writing the ionic equation backwards.** Neutralisation is $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$, not the reverse for this reaction.
-- **Confusing the indicator colours.** Phenolphthalein is colourless in acid and pink in alkali; methyl orange is red in acid and yellow in alkali.
-- **Saying neutralisation is endothermic.** Neutralisation releases energy, so the temperature rises.
+**Mistake:** Saying a strong acid always has pH 0.
+**Correct version:** Strong acids can have pH values from about 0 to 3 depending on concentration. Do not confuse "strong" with "concentrated".
+
+**Mistake:** Thinking pH 7 means "no hydrogen ions".
+**Correct version:** Pure water has equal, small concentrations of $\text{H}^+$ and $\text{OH}^-$ ions.
+
+**Mistake:** Using litmus paper to measure pH.
+**Correct version:** Litmus only shows acid or alkali. Use universal indicator or a pH meter.
+
+**Mistake:** Forgetting to rinse the pH probe between solutions.
+**Correct version:** Rinse the probe with distilled water so traces of the previous solution do not contaminate the next one and give a wrong pH.
+
+**Mistake:** Adding acid too fast near pH 7.
+**Correct version:** The pH changes very quickly near neutral, so add the acid drop by drop and swirl.
+
+**Mistake:** Writing the ionic equation backwards: $\text{H}_2\text{O} \rightarrow \text{H}^+ + \text{OH}^-$.
+**Correct version:** Neutralisation is $\text{H}^+ + \text{OH}^- \rightarrow \text{H}_2\text{O}$.
+
+**Mistake:** Confusing the indicator colours.
+**Correct version:** Phenolphthalein is colourless in acid and pink in alkali; methyl orange is red in acid and yellow in alkali.
+
+**Mistake:** Saying neutralisation is endothermic.
+**Correct version:** Neutralisation releases energy, so it is exothermic and the temperature rises.
 
 ## Self-check quiz
 

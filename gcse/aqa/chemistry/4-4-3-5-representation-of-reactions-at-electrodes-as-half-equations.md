@@ -2,43 +2,49 @@
 
 ## What you need to know
 
-This sub-point is **Higher tier only**. It is in both GCSE Chemistry 8462 and Combined Science: Trilogy 8464 (chemistry 5.4.3.5), but only for Higher tier students. Foundation tier students do not need to write half equations.
+### Higher tier only
 
-An **electrode** is a solid conductor that electrons enter or leave the electrolyte through. In electrolysis:
+This sub-point is **Higher tier only**. It is examined on Higher tier papers in GCSE Chemistry (8462) and in Combined Science: Trilogy (8464), but Foundation tier students do not need to write half equations.
 
-- the **cathode** is the negative electrode. Positive ions (cations) are attracted to it and **gain electrons**.
-- the **anode** is the positive electrode. Negative ions (anions) are attracted to it and **lose electrons**.
+### Starting from zero: ions, electrons and electrodes
 
-Inert electrodes do not take part in the reaction. Graphite (carbon) and platinum are used because they are good conductors and do not react.
+An **atom** is neutral: it has the same number of protons (positive) and electrons (negative). An **ion** is an atom (or group of atoms) that has gained or lost electrons, so it has a charge. For example, a lead atom that loses two electrons becomes a $\text{Pb}^{2+}$ ion.
 
-### Oxidation and reduction at the electrodes
+In **electrolysis**, electricity breaks down a molten or dissolved ionic compound. Two solid rods called **electrodes** dip into it and connect to a d.c. power supply:
 
-Use the electron definition for Higher tier electrolysis questions:
+- The **cathode** is the **negative** electrode. Positive ions (**cations**) are attracted to it and **gain electrons**.
+- The **anode** is the **positive** electrode. Negative ions (**anions**) are attracted to it and **lose electrons**.
+- **Inert electrodes** do not take part in the reaction. Graphite (carbon) and platinum are used because they conduct electricity and do not react.
 
-| Process | What happens to electrons | Electrode | Which ions go there | Mnemonic |
-| --- | --- | --- | --- | --- |
-| Oxidation | Electrons are **lost** | Anode (positive) | Negative ions (anions) | **O**xidation **I**s **L**oss |
-| Reduction | Electrons are **gained** | Cathode (negative) | Positive ions (cations) | **R**eduction **I**s **G**ain |
+**Analogy:** think of the electrode as a bank counter. At the cathode, the bank hands out electrons to positive ions. At the anode, negative ions hand their extra electrons back to the counter. A **half equation** is the receipt for one counter only.
+
+### Oxidation and reduction in terms of electrons
+
+| Process | What happens to electrons | Electrode | Which ions go there |
+| --- | --- | --- | --- |
+| Oxidation | Electrons are **lost** | Anode (positive) | Negative ions (anions) |
+| Reduction | Electrons are **gained** | Cathode (negative) | Positive ions (cations) |
 
 **OIL RIG** helps: **O**xidation **I**s **L**oss (of electrons), **R**eduction **I**s **G**ain (of electrons).
 
-### Writing half equations
+### What a half equation is
 
-A **half equation** shows what happens at one electrode only. It includes electrons ($e^-$) on one side of the equation.
+A **half equation** shows the reaction at **one electrode only**. It includes electrons ($e^-$) on one side:
 
 - At the **cathode**, ions gain electrons, so electrons are written on the **left** of the arrow. For example, in molten lead bromide:
-$$\text{Pb}^{2+}(\text{l}) + 2e^- \rightarrow \text{Pb}(\text{l})$$
+$$\text{Pb}^{2+} + 2e^- \rightarrow \text{Pb}$$
 - At the **anode**, ions lose electrons, so electrons are written on the **right** of the arrow. For example:
-$$2\text{Br}^-(\text{l}) \rightarrow \text{Br}_2(\text{g}) + 2e^-$$
+$$2\text{Br}^- \rightarrow \text{Br}_2 + 2e^-$$
 
-To write a half equation correctly, do three checks:
+### How to write a half equation: numbered steps
 
-1. **Balance the atoms** (including the numbers of each ion and the state symbols).
-2. **Balance the charge** on both sides. The electrons count as a charge of $-1$ each. In the lead bromide cathodic half equation, the left side has charge $+2 + 2(-1) = 0$ and the right side is $0$.
-3. **Match the number of electrons to the charge on the ion.** A $1+$ ion needs $1e^-$, a $2+$ ion needs $2e^-$, and a $3+$ ion needs $3e^-$. An anion with a $1-$ charge produces one electron; a $2-$ ion such as $\text{O}^{2-}$ produces $2e^-$ per ion.
-
-If the numbers do not balance, multiply the whole half equation by a small whole number. For example, at the cathode aluminium ions need three electrons:
-$$\text{Al}^{3+}(\text{l}) + 3e^- \rightarrow \text{Al}(\text{l})$$
+1. **Decide which ion is reacting** and which electrode it goes to. Positive ions go to the cathode; negative ions go to the anode.
+2. **Write the ion and the product** (the atom or molecule it becomes). For a molecule such as $\text{Br}_2$ or $\text{O}_2$, you need two ions on the left to make one molecule on the right.
+3. **Count the charge on each side without electrons.** If the ion is positive, electrons are needed on the left to cancel the charge. If the ion is negative, electrons are produced on the right.
+4. **Add electrons to balance the charge.** Each electron has a charge of $-1$. A $1+$ ion needs $1e^-$; a $2+$ ion needs $2e^-$; a $3+$ ion needs $3e^-$. A $1-$ ion gives out $1e^-$; a $2-$ ion such as $\text{O}^{2-}$ gives out $2e^-$.
+5. **Check both things:**
+   - **Atoms:** the number of each type of atom is the same on both sides.
+   - **Charge:** the total charge is the same on both sides. For $\text{Pb}^{2+} + 2e^- \rightarrow \text{Pb}$: left $= +2 + 2(-1) = 0$, right $= 0$. Balanced.
 
 ### Common half equations you must be able to write
 
@@ -53,7 +59,7 @@ $$\text{Al}^{3+}(\text{l}) + 3e^- \rightarrow \text{Al}(\text{l})$$
 | Sodium chloride solution | Cathode | $2\text{H}^+ + 2e^- \rightarrow \text{H}_2$ |
 | Sodium chloride solution | Anode | $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$ |
 
-State symbols may be written in full (for example $(\text{l})$, $(\text{g})$, $(\text{aq})$, $(\text{s})$). The mark scheme accepts equations with or without state symbols unless the question asks for them.
+State symbols may be written in full, for example $(\text{l})$, $(\text{g})$, $(\text{aq})$ or $(\text{s})$. The mark scheme accepts equations with or without state symbols unless the question asks for them.
 
 ### Solutions: which product forms?
 
@@ -62,26 +68,33 @@ When an **aqueous solution** is electrolysed, water provides $\text{H}^+$ and $\
 - At the **cathode**: a metal is produced if the metal is **less reactive than hydrogen** (for example copper). If the metal is more reactive than hydrogen (for example sodium), hydrogen gas is produced from $\text{H}^+$ ions.
 - At the **anode**: a halogen is produced if the solution contains **halide ions** ($\text{Cl}^-$, $\text{Br}^-$, $\text{I}^-$). If there are no halide ions, oxygen is produced from $\text{OH}^-$ ions.
 
-Electrolysis of aqueous solutions and the rules for products are assessed in 4.4.3.4 (also Higher and Foundation).
+These rules are explained in full in 4.4.3.4 (Electrolysis of aqueous solutions).
 
 ### Overall ionic equations
 
-If you add the two half equations, the electrons cancel and you get the overall ionic equation. The number of electrons lost must equal the number of electrons gained.
+If you add the two half equations, the electrons cancel and you get the **overall ionic equation**. To add them, the number of electrons lost must equal the number of electrons gained.
 
-For molten lead bromide, the two half equations are already balanced for electrons (2 on each side), so they add directly:
+**Analogy:** each electron handed out at the cathode must come from the anode, like matching a payment to a receipt. If the numbers do not match, multiply each half equation until they do.
+
+1. Write the two half equations.
+2. Find the **lowest common multiple** of the electron numbers.
+3. Multiply each half equation so that both have that number of electrons.
+4. Add them and cancel the electrons on both sides.
+
+For molten lead bromide, both half equations already have 2 electrons, so they add directly:
 $$\text{Pb}^{2+} + 2\text{Br}^- \rightarrow \text{Pb} + \text{Br}_2$$
 
-For molten aluminium oxide, multiply the cathode half equation by 4 and the anode half equation by 3 so that both have 12 electrons:
+For molten aluminium oxide, the cathode equation has 3 electrons and the anode equation has 4. The lowest common multiple is 12. Multiply the cathode equation by 4 and the anode equation by 3:
 $$4\text{Al}^{3+} + 12e^- \rightarrow 4\text{Al}$$
 $$6\text{O}^{2-} \rightarrow 3\text{O}_2 + 12e^-$$
-Overall:
+Add and cancel the 12 electrons:
 $$4\text{Al}^{3+} + 6\text{O}^{2-} \rightarrow 4\text{Al} + 3\text{O}_2$$
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Electrolysis | The breakdown of an ionic compound, molten or in aqueous solution, by passing an electric current through it |
+| Electrolysis | Breaking down an ionic compound, molten or in aqueous solution, by passing an electric current through it |
 | Electrolyte | The ionic liquid or solution that conducts electricity and is broken down during electrolysis |
 | Electrode | A solid conductor (such as graphite or platinum) through which current enters or leaves the electrolyte |
 | Cathode | The negative electrode, where positive ions gain electrons (reduction) |
@@ -90,28 +103,24 @@ $$4\text{Al}^{3+} + 6\text{O}^{2-} \rightarrow 4\text{Al} + 3\text{O}_2$$
 | Reduction | Gain of electrons (or loss of oxygen) |
 | Half equation | An equation showing the reaction at one electrode, including the electrons gained or lost |
 | Inert electrode | An electrode that does not take part in the reaction, such as graphite or platinum |
-| Cation | A positively charged ion attracted to the cathode |
-| Anion | A negatively charged ion attracted to the anode |
+| Cation | A positively charged ion, attracted to the cathode |
+| Anion | A negatively charged ion, attracted to the anode |
 
 ## Worked examples
 
-**Worked example 1. Half equations for molten aluminium oxide.** Aluminium oxide is electrolysed in molten form. Write the half equation at each electrode.
+**Worked example 1 (exam style, 2 marks).** Molten aluminium oxide is electrolysed. Write the half equation at the cathode and name the product.
 
-- At the cathode, aluminium ions gain electrons:
-$$\text{Al}^{3+}(\text{l}) + 3e^- \rightarrow \text{Al}(\text{l})$$
-Each $\text{Al}^{3+}$ ion needs three electrons because its charge is $3+$. (1 mark for correct ions and electrons, 1 mark for balancing.)
-- At the anode, oxide ions lose electrons to form oxygen molecules:
-$$2\text{O}^{2-}(\text{l}) \rightarrow \text{O}_2(\text{g}) + 4e^-$$
-Two oxide ions are needed to make one $\text{O}_2$ molecule, and each $\text{O}^{2-}$ loses two electrons, giving $4e^-$ in total. (1 mark)
+- At the cathode, aluminium ions gain electrons. Each $\text{Al}^{3+}$ ion has a charge of $3+$, so it needs three electrons:
+$$\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$$
+- The product is aluminium metal. (1 mark for the correct ions and electrons, 1 mark for the balanced equation.)
 
-**Worked example 2. Electrolysis of copper sulfate solution.** Write the half equation at each electrode and explain why these products form.
+**Worked example 2 (exam style, 2 marks).** Write the half equation for the reaction at the anode when molten aluminium oxide is electrolysed.
 
-- Cathode: copper is less reactive than hydrogen, so $\text{Cu}^{2+}$ ions gain electrons and copper metal is deposited:
-$$\text{Cu}^{2+}(\text{aq}) + 2e^- \rightarrow \text{Cu}(\text{s})$$
-- Anode: sulfate ions contain no halide, so hydroxide ions from water are discharged and oxygen is produced:
-$$4\text{OH}^-(\text{aq}) \rightarrow \text{O}_2(\text{g}) + 2\text{H}_2\text{O}(\text{l}) + 4e^-$$
+- Oxide ions $\text{O}^{2-}$ lose electrons. Two oxide ions are needed to make one $\text{O}_2$ molecule, and each ion loses two electrons:
+$$2\text{O}^{2-} \rightarrow \text{O}_2 + 4e^-$$
+- Check charge: left $= 2 \times (-2) = -4$; right $= 0 + 4 \times (-1) = -4$. Balanced. (1 mark for the correct species, 1 mark for the balanced charge.)
 
-**Worked example 3. Balancing electrons in an overall equation (3 marks).** Write the overall ionic equation for the electrolysis of molten aluminium oxide.
+**Worked example 3 (exam style, 3 marks).** Write the overall ionic equation for the electrolysis of molten aluminium oxide.
 
 1. Cathode half equation: $\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$. Anode half equation: $2\text{O}^{2-} \rightarrow \text{O}_2 + 4e^-$.
 2. The lowest common multiple of 3 and 4 is 12. Multiply the cathode equation by 4 and the anode equation by 3:
@@ -119,11 +128,13 @@ $$4\text{Al}^{3+} + 12e^- \rightarrow 4\text{Al}$$
 $$6\text{O}^{2-} \rightarrow 3\text{O}_2 + 12e^-$$
 3. Add the two equations and cancel the 12 electrons:
 $$4\text{Al}^{3+} + 6\text{O}^{2-} \rightarrow 4\text{Al} + 3\text{O}_2$$
+(3 marks: both half equations correct, electrons balanced, overall equation correct with no electrons left.)
 
-**Worked example 4. Charge check (2 marks).** Show that $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$ is a balanced half equation.
+**Worked example 4 (exam style, 2 marks).** Electrolysis of copper sulfate solution using inert electrodes gives copper at the cathode. Write the half equation and explain why the product forms.
 
-- Atoms: 2 chlorine atoms on the left and 2 on the right. Balanced.
-- Charge: left side $= 2 \times (-1) = -2$; right side $= 0 + 2 \times (-1) = -2$. Balanced. (1 mark for atoms, 1 mark for charge.)
+- Copper is less reactive than hydrogen, so $\text{Cu}^{2+}$ ions gain electrons at the cathode:
+$$\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}$$
+- Check charge: left $= +2 + 2(-1) = 0$; right $= 0$. Balanced. (1 mark for the equation, 1 mark for the reason.)
 
 ## Exam technique and mark-scheme wording
 
@@ -131,27 +142,26 @@ AQA examines this sub-point through short-answer questions on Higher tier papers
 
 - **"Write the half equation for the reaction at the cathode/anode" (1–2 marks).** Give the correct species, the correct number of electrons on the correct side, and balance atoms and charge. State symbols usually earn credit if present but are not normally required unless asked.
 - **"Complete the half equation" (1 mark).** Fill in the electrons on the correct side with the correct number. At the cathode, electrons go on the left; at the anode, electrons go on the right.
-- **"Explain why this half equation is an oxidation/reduction" (1–2 marks).** Say "the ion loses/gains electrons" — not just "it is oxidation". For example: "$\text{Br}^-$ ions lose electrons (1 mark), so they are oxidised (1 mark)."
+- **"Explain why this half equation is an oxidation/reduction" (1–2 marks).** Say "the ion loses/gains electrons", not just "it is oxidation". For example: "$\text{Br}^-$ ions lose electrons (1 mark), so they are oxidised (1 mark)."
 - **"Write the overall ionic equation" (2–3 marks).** Balance the electrons first, then add and cancel. A common mark-scheme line is "allow correct overall equation without working".
 
-Model mark-scheme wording:
+**Exact wording that earns marks:**
 
-- "At the cathode: $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}$ (1 mark)."
-- "At the anode: $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$ (1 mark); electrons on the right / balanced charge (1 mark)."
-- "Allow 'gains electrons' for reduction and 'loses electrons' for oxidation. Do not accept 'gains oxygen' or 'loses oxygen' as the only explanation at an electrode."
-
-Use the correct labels: the cathode is always the **negative** electrode and the anode is always the **positive** electrode in electrolysis. Link the electrode to its half reaction in every answer.
+- "At the cathode: $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}$."
+- "At the anode: $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$; electrons are on the right to balance the charge."
+- "The cathode is the **negative** electrode and the anode is the **positive** electrode in electrolysis."
+- **Allow** "gains electrons" for reduction and "loses electrons" for oxidation. **Do not accept** "gains oxygen" or "loses oxygen" as the only explanation at an electrode.
 
 ## Common examiner mistakes
 
-- **Putting electrons on the wrong side.** At the cathode (reduction) electrons are gained, so they are on the left of the arrow. At the anode (oxidation) electrons are lost, so they are on the right.
-- **Calling the cathode positive.** In electrolysis, the cathode is the negative electrode and the anode is the positive electrode. (In a cell, the cathode is positive — do not mix the two up.)
-- **Forgetting to balance the charge.** $\text{Cu}^{2+} + e^- \rightarrow \text{Cu}$ balances atoms but not charge ($+1$ on the left, $0$ on the right). It must be $2e^-$.
-- **Using the wrong number of electrons for an ion.** For $\text{Al}^{3+}$ you need $3e^-$; for $\text{O}^{2-}$ each ion gives $2e^-$.
-- **Not multiplying to cancel electrons in the overall equation.** Electrons can never appear in the final overall equation.
-- **Writing $\text{O}_2$ from a single oxide ion.** Two oxide ions are needed: $2\text{O}^{2-} \rightarrow \text{O}_2 + 4e^-$.
-- **Confusing the product rules in aqueous solution.** A metal is made at the cathode only if it is less reactive than hydrogen; a halogen is made at the anode only if halide ions are present.
-- **Using carbon electrodes when they are not inert in the context.** In aqueous electrolysis, graphite is usually inert, but oxygen can react with hot carbon electrodes to form carbon dioxide — mention this only if the question asks about electrode choice.
+- **Mistake:** Electrons are put on the wrong side. **Correct version:** At the cathode (reduction) electrons are gained, so they go on the left of the arrow. At the anode (oxidation) electrons are lost, so they go on the right.
+- **Mistake:** The cathode is called the positive electrode. **Correct version:** In electrolysis, the cathode is the negative electrode and the anode is the positive electrode.
+- **Mistake:** $\text{Cu}^{2+} + e^- \rightarrow \text{Cu}$. **Correct version:** Atoms balance but charge does not ($+1$ on the left, $0$ on the right). It must be $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}$.
+- **Mistake:** The wrong number of electrons is used for an ion. **Correct version:** $\text{Al}^{3+}$ needs $3e^-$; each $\text{O}^{2-}$ gives $2e^-$, so $2\text{O}^{2-}$ gives $4e^-$.
+- **Mistake:** Electrons are left in the overall equation. **Correct version:** Multiply the half equations until the electrons match, then cancel them; electrons never appear in the final overall equation.
+- **Mistake:** $\text{O}^{2-} \rightarrow \text{O}_2 + 4e^-$. **Correct version:** Two oxide ions are needed to make one oxygen molecule: $2\text{O}^{2-} \rightarrow \text{O}_2 + 4e^-$.
+- **Mistake:** The aqueous product rules are mixed up. **Correct version:** A metal is made at the cathode only if it is less reactive than hydrogen; a halogen is made at the anode only if halide ions are present.
+- **Mistake:** "Gains oxygen" is given as the reason for reduction at an electrode. **Correct version:** At an electrode, reduction means gain of electrons and oxidation means loss of electrons.
 
 ## Self-check quiz
 
@@ -165,26 +175,26 @@ Use the correct labels: the cathode is always the **negative** electrode and the
 8. Balance the overall ionic equation for the electrolysis of molten aluminium oxide: $\text{Al}^{3+} + \text{O}^{2-} \rightarrow \text{Al} + \text{O}_2$.
 
 ```youtube
-id: W9ngXNxSyoo
-title: Electrolysis and writing half equations - simple explanation - GCSE chemistry
-channel: ChemJungle
+id: gnbuTl2ariI
+title: GCSE Chemistry Revision "Oxidation and Reduction in Terms of Electrons"
+channel: Freesciencelessons
 ```
 
 ```youtube
-id: PjNans9gyxA
-title: Half Equations - GCSE Chemistry Revision
-channel: Miss Wetton - GCSE Science Revision
+id: V91xsXHeWsA
+title: How To Answer Any ELECTROLYSIS Question - GCSE Chemistry
+channel: Science Shorts
 ```
 
 ## Self-check answers
 
-1. The cathode is the **negative** electrode. **Reduction** happens there, because positive ions gain electrons. (2 marks)
-2. $\text{Pb}^{2+}(\text{l}) + 2e^- \rightarrow \text{Pb}(\text{l})$. (2 marks: correct ions and electrons on the left, balanced.)
-3. $2\text{Br}^-(\text{l}) \rightarrow \text{Br}_2(\text{g}) + 2e^-$. (2 marks: two bromide ions and diatomic bromine, electrons on the right.)
-4. $\text{Al}^{3+}(\text{l}) + 3e^- \rightarrow \text{Al}(\text{l})$. (1 mark)
-5. Atoms: 2 oxygen atoms on each side. Charge: left $= 2 \times (-2) = -4$; right $= 0 + 4 \times (-1) = -4$. Both atoms and charge balance. (2 marks)
-6. **Copper** is produced at the cathode because copper is less reactive than hydrogen: $\text{Cu}^{2+}(\text{aq}) + 2e^- \rightarrow \text{Cu}(\text{s})$. (2 marks)
-7. At the anode: $2\text{Cl}^-(\text{aq}) \rightarrow \text{Cl}_2(\text{g}) + 2e^-$. The product is **chlorine** gas. (2 marks)
+1. The cathode is the **negative** electrode. **Reduction** happens there, because positive ions gain electrons (2 marks).
+2. $\text{Pb}^{2+} + 2e^- \rightarrow \text{Pb}$ (2 marks: correct ions and electrons on the left, balanced).
+3. $2\text{Br}^- \rightarrow \text{Br}_2 + 2e^-$ (2 marks: two bromide ions and diatomic bromine, electrons on the right).
+4. $\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$ (1 mark).
+5. Atoms: 2 oxygen atoms on each side. Charge: left $= 2 \times (-2) = -4$; right $= 0 + 4 \times (-1) = -4$. Both atoms and charge balance (2 marks).
+6. **Copper** is produced at the cathode because copper is less reactive than hydrogen: $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}$ (2 marks).
+7. At the anode: $2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$. The product is **chlorine** gas (2 marks).
 8. Multiply the aluminium half equation by 4 and the oxide half equation by 3, then cancel electrons:
 $$4\text{Al}^{3+} + 6\text{O}^{2-} \rightarrow 4\text{Al} + 3\text{O}_2$$
-(2 marks: correct balancing of both sides, no electrons left.)
+(2 marks: both sides balanced, no electrons left.)

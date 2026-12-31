@@ -2,7 +2,17 @@
 
 ## What you need to know
 
-This sub-point is **Higher tier only**. At Higher tier, oxidation and reduction are defined in terms of **electrons**, not just oxygen. This definition explains redox reactions in ionic equations, displacement reactions and electrolysis.
+### Higher tier only
+
+This sub-point is **Higher tier only**. It is examined on Higher tier papers in GCSE Chemistry (8462) and in Combined Science: Trilogy (8464). Foundation tier students do not need it.
+
+### Starting from zero: ions and electrons
+
+An **atom** has a nucleus with a positive charge and **electrons** (negative charge) in shells around it. A **positive ion** is an atom that has lost electrons. A **negative ion** is an atom that has gained electrons. An **electron** is written as $e^-$.
+
+At Higher tier, oxidation and reduction are defined in terms of **electrons**, not oxygen. This definition explains redox reactions in ionic equations, displacement reactions and electrolysis.
+
+**Analogy:** electrons are like a hot potato. One particle throws the potato away (loses electrons) and another catches it (gains electrons). The potato is never lost.
 
 ### The electron definitions
 
@@ -27,7 +37,7 @@ $$\text{Zn} \rightarrow \text{Zn}^{2+} + 2e^-$$
 
 $$\text{Fe}^{2+} \rightarrow \text{Fe}^{3+} + e^-$$
 
-$$\text{2Cl}^- \rightarrow \text{Cl}_2 + 2e^-$$
+$$2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$$
 
 **Reduction half equation – gain of electrons (electrons on the left):**
 
@@ -37,10 +47,12 @@ $$\text{Fe}^{3+} + e^- \rightarrow \text{Fe}^{2+}$$
 
 $$\text{O}_2 + 4e^- \rightarrow 2\text{O}^{2-}$$
 
-To write a half equation correctly:
+**Steps to write a half equation correctly:**
 
-1. Balance the atoms that are not oxygen or hydrogen.
-2. Add electrons to the side that needs them so the **charge is the same on both sides**.
+1. Write the species you start with and the species you make.
+2. Balance the atoms (for example, two Cl on the right needs 2Cl⁻ on the left).
+3. Add electrons to the side that needs them so the **charge is the same on both sides**.
+4. Check: for oxidation, electrons are on the right; for reduction, electrons are on the left.
 
 For example, for $\text{Al}^{3+} \rightarrow \text{Al}$: the left side has charge +3 and the right side 0, so add $3e^-$ to the left: $\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$.
 
@@ -58,11 +70,13 @@ Magnesium **loses electrons**, so it is **oxidised**. Copper ions **gain electro
 
 ### Oxidising and reducing agents
 
-- An **oxidising agent** is a substance that **gives electrons to another substance** / takes electrons from another substance. It is itself **reduced**.
-  - Example: $\text{Cu}^{2+}$ ions are the oxidising agent in the reaction above, because they gain electrons from magnesium.
-- A **reducing agent** is a substance that **loses electrons** to another substance / gives electrons to another substance. It is itself **oxidised**.
-  - Example: magnesium is the reducing agent, because it loses electrons to copper ions.
+- An **oxidising agent** is a substance that **takes electrons from another substance**. It is itself **reduced** (it gains the electrons).
+  - Example: $\text{Cu}^{2+}$ ions are the oxidising agent in the reaction above, because they take electrons from magnesium.
+- A **reducing agent** is a substance that **gives electrons to another substance**. It is itself **oxidised** (it loses the electrons).
+  - Example: magnesium is the reducing agent, because it gives electrons to copper ions.
   - Carbon is a reducing agent when it removes oxygen from a metal oxide.
+
+**Tip:** the name tells you what the substance does to the *other* substance. An oxidising agent oxidises something else, so it is itself reduced.
 
 ### Redox in displacement reactions and electrolysis
 
@@ -108,8 +122,8 @@ For example, in $\text{Mg} + \text{CuO} \rightarrow \text{MgO} + \text{Cu}$:
 | Reduction (electrons) | The gain of electrons by a substance |
 | Redox reaction | A reaction in which oxidation and reduction occur together |
 | Half equation | An equation that shows either the loss or the gain of electrons by one species |
-| Oxidising agent | A substance that accepts electrons from another substance and is itself reduced |
-| Reducing agent | A substance that donates electrons to another substance and is itself oxidised |
+| Oxidising agent | A substance that takes electrons from another substance and is itself reduced |
+| Reducing agent | A substance that gives electrons to another substance and is itself oxidised |
 | Spectator ion | An ion that does not take part in the reaction and is left out of an ionic equation |
 | Ionic equation | An equation showing only the ions and atoms that change during a reaction |
 | Anode | The positive electrode; oxidation (loss of electrons) happens here |
@@ -128,8 +142,8 @@ $$2\text{Fe}^{3+} + \text{Sn}^{2+} \rightarrow 2\text{Fe}^{2+} + \text{Sn}^{4+}$
 
 state which species is oxidised and which is reduced.
 
-- $\text{Sn}^{2+}$ is oxidised: its oxidation state increases from +2 to +4, which means it **loses electrons**: $\text{Sn}^{2+} \rightarrow \text{Sn}^{4+} + 2e^-$ (1 mark).
-- $\text{Fe}^{3+}$ is reduced: it **gains electrons**: $2\text{Fe}^{3+} + 2e^- \rightarrow 2\text{Fe}^{2+}$ (1 mark).
+- $\text{Sn}^{2+}$ is oxidised: it **loses electrons** to form $\text{Sn}^{4+}$: $\text{Sn}^{2+} \rightarrow \text{Sn}^{4+} + 2e^-$ (1 mark).
+- $\text{Fe}^{3+}$ is reduced: it **gains electrons** to form $\text{Fe}^{2+}$: $2\text{Fe}^{3+} + 2e^- \rightarrow 2\text{Fe}^{2+}$ (1 mark).
 
 **Worked example 3. Balancing a half equation (1 mark).** Write the half equation for the reduction of $\text{Al}^{3+}$ ions to aluminium atoms.
 
@@ -159,23 +173,38 @@ Questions on 4.4.1.4 are **Higher tier only** and typically worth **1–3 marks*
 - **"Define oxidation in terms of electrons."** Model answer: *"Loss of electrons"* (1 mark). Do not write only "loss of oxygen" when the question specifies electrons.
 - **"Explain why magnesium is oxidised in this reaction."** Model answer: *"Magnesium atoms lose electrons (to form Mg²⁺)"* (1 mark). Add the half equation when asked to show it.
 - **"Write the half equation for the reaction at the anode."** Award marks for correct formulas, correct electron number, and electrons on the correct side. For oxidation the electrons are on the **right**; for reduction they are on the **left**.
-- **"Identify the oxidising agent."** Remember the oxidising agent is the reactant that is **reduced** (gains electrons). A common trap is to name the substance that is oxidised. For $\text{Zn} + \text{Cu}^{2+}$, the oxidising agent is $\text{Cu}^{2+}$; the reducing agent is Zn.
+- **"Identify the oxidising agent."** The oxidising agent is the reactant that is **reduced** (gains electrons). A common trap is to name the substance that is oxidised. For $\text{Zn} + \text{Cu}^{2+}$, the oxidising agent is $\text{Cu}^{2+}$; the reducing agent is Zn.
 - **"Write an ionic equation for the reaction."** Leave out spectator ions (for example sulfate or nitrate ions) and balance atoms and charge. State symbols may be required if the question asks for them.
 - **"Explain, in terms of electrons, why the reaction is a redox reaction."** Model answer: *"One species loses electrons (is oxidised) and another gains electrons (is reduced)"* (2 marks).
-- **Mark-scheme wording:** AQA often allows *"loss of electrons"* / *"gains electrons"* as the key words. Do not accept *"loss of oxygen"* when the question asks "in terms of electrons". For half equations, *"allow e⁻"* and accept correct multiples, for example $\text{Mg} \rightarrow \text{Mg}^{2+} + 2e^-$.
-- **AO focus:** AO1 tests the definitions and OIL RIG; AO2 tests applying them to unfamiliar displacement or electrolysis reactions; AO3 rarely appears here, except when writing half equations from practical electrode observations.
+- **Mark-scheme wording:** AQA often allows *"loss of electrons"* / *"gains electrons"* as the key words. Do not accept *"loss of oxygen"* when the question asks "in terms of electrons". For half equations, *allow e⁻* and accept correct multiples, for example $\text{Mg} \rightarrow \text{Mg}^{2+} + 2e^-$.
+
+**AO focus:** AO1 tests the definitions and OIL RIG; AO2 tests applying them to unfamiliar displacement or electrolysis reactions; AO3 rarely appears here, except when writing half equations from practical electrode observations.
 
 ## Common examiner mistakes
 
-- **Mixing up OIL RIG.** Oxidation is **loss** of electrons; reduction is **gain** of electrons. A useful check: electrons appear on the **right** in an oxidation half equation and on the **left** in a reduction half equation.
-- **Putting electrons on the wrong side.** For reduction, electrons go on the left (e.g. $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}$); for oxidation they go on the right (e.g. $\text{Mg} \rightarrow \text{Mg}^{2+} + 2e^-$).
-- **Not balancing the charge in a half equation.** For $\text{Al}^{3+} \rightarrow \text{Al}$, add $3e^-$ to the left so both sides have zero charge.
-- **Naming the oxidising agent as the substance that is oxidised.** The oxidising agent is the substance that is **reduced** (it gains electrons). The reducing agent is the substance that is oxidised.
-- **Leaving spectator ions in an ionic equation.** Cancel ions that appear unchanged on both sides, such as sulfate ions in $\text{Zn} + \text{CuSO}_4$.
-- **Forgetting the electron number in a full ionic equation.** The electrons must cancel overall — if you add half equations, multiply them so the number of electrons is the same on both sides.
-- **Using the oxygen definition when the question says "in terms of electrons".** "Magnesium gains oxygen" would not score the electron mark; write "magnesium loses electrons".
-- **Saying reduction happens at the anode.** Oxidation happens at the anode; reduction happens at the cathode.
-- **Using "gain of electrons" for oxidation** just because oxidation often involves oxygen. The two definitions are separate: oxidation is loss of oxygen **or** loss of electrons.
+**Mistake:** Mixing up OIL RIG.
+**Correct version:** Oxidation is **loss** of electrons; reduction is **gain** of electrons. Check: electrons appear on the **right** in an oxidation half equation and on the **left** in a reduction half equation.
+
+**Mistake:** Putting electrons on the wrong side.
+**Correct version:** For reduction, electrons go on the left (e.g. $\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}$); for oxidation they go on the right (e.g. $\text{Mg} \rightarrow \text{Mg}^{2+} + 2e^-$).
+
+**Mistake:** Not balancing the charge in a half equation, such as $\text{Al}^{3+} \rightarrow \text{Al}$.
+**Correct version:** Add $3e^-$ to the left so both sides have zero charge: $\text{Al}^{3+} + 3e^- \rightarrow \text{Al}$.
+
+**Mistake:** Naming the oxidising agent as the substance that is oxidised.
+**Correct version:** The oxidising agent is the substance that is **reduced** (it gains electrons). The reducing agent is the substance that is oxidised.
+
+**Mistake:** Leaving spectator ions in an ionic equation.
+**Correct version:** Cancel ions that appear unchanged on both sides, such as sulfate ions in $\text{Zn} + \text{CuSO}_4$.
+
+**Mistake:** Adding two half equations without matching the electrons.
+**Correct version:** Multiply one half equation so the number of electrons is the same, then cancel the electrons.
+
+**Mistake:** Using the oxygen definition when the question says "in terms of electrons".
+**Correct version:** "Magnesium gains oxygen" would not score the electron mark; write "magnesium loses electrons".
+
+**Mistake:** Saying reduction happens at the anode.
+**Correct version:** Oxidation happens at the anode; reduction happens at the cathode (RED CAT).
 
 ## Self-check quiz
 
