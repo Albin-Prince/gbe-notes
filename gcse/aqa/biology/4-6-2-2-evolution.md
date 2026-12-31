@@ -2,23 +2,23 @@
 
 ## What you need to know
 
-**Evolution** is the change in the inherited characteristics of a population over many generations. The main mechanism that explains evolution is **natural selection**, first clearly described by Charles Darwin.
+**Evolution** is the change in the inherited characteristics of a population over many generations. The main mechanism that explains it is **natural selection**, first clearly described by Charles Darwin. Natural selection is sometimes called "survival of the fittest". Here "fittest" means **best suited to the environment**, not physically strongest.
+
+Think of natural selection as a **filter**. Each generation, the environment filters out the individuals that are less well suited, and lets the better-suited ones through to reproduce.
 
 ### Natural selection step by step
 
-1. **Variation.** Individuals in a population have different alleles, so they show variation in their characteristics. Some of this variation is genetic.
-2. **Competition and selection pressure.** Organisms produce more offspring than can survive. They compete for food, water, space and mates. Predators, disease, temperature and other factors also act as **selection pressures**.
-3. **Survival of the fittest.** Individuals whose alleles give them an advantage in their environment are better adapted. They are more likely to survive to adulthood and reproduce successfully.
+1. **Variation.** Individuals in a population have different alleles, so they show differences in their characteristics. Some of this variation is genetic.
+2. **Competition.** Organisms produce more offspring than can survive. They compete for food, water, space and mates. Predators, disease, temperature and other factors act as **selection pressures**.
+3. **Survival of the best adapted.** Individuals whose alleles give them an advantage in their environment are better adapted. They are more likely to survive to adulthood and reproduce successfully.
 4. **Passing on alleles.** These survivors pass their advantageous alleles on to their offspring.
 5. **Frequency changes over generations.** Over many generations, the frequency of the advantageous alleles in the population increases. The population becomes better adapted to its environment.
 
-In short: **variation → competition → survival of the best adapted → reproduce → alleles passed on → allele frequency increases over generations.**
-
-"Fittest" does not mean physically strongest. It means best suited to the environment.
+In short: **variation → competition → best adapted survive and reproduce → alleles passed on → allele frequency increases over generations.**
 
 ### An example: the peppered moth
 
-Before the Industrial Revolution, most peppered moths were pale and speckled, which camouflaged them on pale lichen-covered trees. A few moths were dark.
+Before the Industrial Revolution, most peppered moths were pale and speckled. They were camouflaged on pale, lichen-covered tree trunks. A few moths were dark.
 
 - Soot from factories killed the lichen and blackened the tree trunks.
 - On dark trunks, the pale moths were easily seen and eaten by birds, while the dark moths were camouflaged and survived.
@@ -91,32 +91,32 @@ $$\frac{50}{200} \times 100 = 25\%$$
 - The resistant bacteria reproduce and pass the resistance allele to their offspring (1 mark).
 - Over many generations, the proportion of resistant bacteria in the population increases, so the antibiotic no longer works as well (1 mark).
 
-**Worked example 4. Data interpretation (2 marks).** A scientist measured the frequency of dark moths in a town from 1850 (2%) to 1900 (85%) and in 1950, after clean-air laws, found it had fallen to 10%. Suggest why the frequency fell after 1950.
+**Worked example 4. Data interpretation (2 marks).** A scientist measured the frequency of dark moths in a town from 1850 (2%) to 1900 (85%), and in 1950, after clean-air laws, found it had fallen to 10%. Suggest why the frequency fell after 1950.
 
 - Cleaner air reduced soot on tree trunks, so pale moths became better camouflaged again (1 mark).
 - Pale moths survived and reproduced more than dark moths, so the frequency of the dark allele decreased (1 mark).
 
 ## Exam technique and mark-scheme wording
 
-Evolution is examined with short-answer questions (2–4 marks) and extended-response questions (6 marks) that ask you to explain natural selection using a given example or unfamiliar organism.
+Evolution is examined with short-answer questions (2–4 marks) and extended-response questions (6 marks) that ask you to explain natural selection using a given example or an unfamiliar organism.
 
 - **1 mark:** State a definition or name a term: "Evolution is a change in the inherited characteristics of a population over generations."
 - **2 marks:** "Explain why the dark moth had an advantage." Answer: "It was camouflaged on the dark tree trunk (1 mark), so it was less likely to be eaten by birds (1 mark)."
 - **3 marks:** "Describe how a new species can evolve." Focus on variation, selection and inheritance: "There is genetic variation in the population (1 mark); individuals with advantageous alleles survive and reproduce (1 mark); they pass the advantageous alleles to their offspring, so the allele frequency increases over generations (1 mark)."
 - **4–6 marks:** Write the natural selection chain in order and apply it to the organism named in the question: variation → competition/predator → which phenotype survives → reproduce → pass on alleles → frequency increases over generations. Marks are usually given for each correct stage, so make each link clear.
 
-AQA mark schemes accept: "survival of the fittest" **if** linked to being better adapted and surviving to reproduce; "they adapt" is often **not** accepted on its own, because individuals do not adapt during their lifetime during evolution. Use "allele" rather than "gene" when you talk about versions being passed on. For 6-mark answers, use connectives such as "first", "therefore", "so" and "over many generations".
+AQA mark schemes accept: "survival of the fittest" **if** it is linked to being better adapted and surviving to reproduce. "They adapt" is often **not** accepted on its own, because individuals do not adapt during their lifetime during evolution. Use "allele" rather than "gene" when you talk about versions being passed on. For 6-mark answers, use connectives such as "first", "therefore", "so" and "over many generations".
 
 ## Common examiner mistakes
 
-- **Saying organisms adapt during their lifetime and pass on the change.** Evolution happens because individuals with certain alleles survive and reproduce more; their alleles become more common over generations.
-- **Saying the environment causes the useful mutation.** Mutations are random. The environment only selects which existing variants survive.
-- **Forgetting the role of variation.** A natural selection answer without variation and inherited alleles loses marks.
-- **Using "survival of the fittest" to mean the strongest.** Fitness means being best suited to the environment.
-- **Saying evolution happens to an individual.** It is populations that evolve over many generations.
-- **Confusing natural selection with selective breeding.** Natural selection is caused by the environment; selective breeding is directed by humans choosing which organisms mate.
-- **Writing "Darwin invented evolution".** Darwin proposed the theory of evolution by natural selection; the idea that species change was discussed earlier, but Darwin and Wallace provided the mechanism and evidence.
-- **Ignoring the time scale.** Always state that the change happens over many generations.
+- **Mistake:** saying organisms adapt during their lifetime and pass on the change. **Correct version:** evolution happens because individuals with certain alleles survive and reproduce more; their alleles become more common over generations.
+- **Mistake:** saying the environment causes the useful mutation. **Correct version:** mutations are random. The environment only selects which existing variants survive.
+- **Mistake:** forgetting the role of variation. **Correct version:** a natural selection answer must include variation and inherited alleles.
+- **Mistake:** using "survival of the fittest" to mean the strongest. **Correct version:** fitness means being best suited to the environment.
+- **Mistake:** saying evolution happens to an individual. **Correct version:** it is populations that evolve over many generations.
+- **Mistake:** confusing natural selection with selective breeding. **Correct version:** natural selection is caused by the environment; selective breeding is directed by humans choosing which organisms mate.
+- **Mistake:** writing "Darwin invented evolution". **Correct version:** Darwin proposed the theory of evolution by natural selection; the idea that species change was discussed earlier, but Darwin and Wallace provided the mechanism and evidence.
+- **Mistake:** ignoring the time scale. **Correct version:** always state that the change happens over many generations.
 
 ## Self-check quiz
 
@@ -136,9 +136,9 @@ channel: Freesciencelessons
 ```
 
 ```youtube
-id: seKxYdnq42U
-title: Evolution and Natural Selection - GCSE Biology (9-1)
-channel: Mr Exham Biology
+id: 2waYa0ZwoXg
+title: GCSE Biology Revision "Darwin and Natural Selection" (Triple)
+channel: Freesciencelessons
 ```
 
 ## Self-check answers

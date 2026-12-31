@@ -2,19 +2,25 @@
 
 ## What you need to know
 
-You inherit your genes from your parents. Body cells contain chromosomes in **pairs**: humans have **23 pairs (46 chromosomes)**. One chromosome of each pair comes from the mother's egg cell and the other from the father's sperm cell.
+You inherit your features from your parents. The instructions for those features are carried in your **genes**, which sit on **chromosomes** inside your cells.
+
+Body cells contain chromosomes in **pairs**: humans have **23 pairs (46 chromosomes)**. One chromosome of each pair came from the mother's egg cell, and the other came from the father's sperm cell.
+
+Think of a pair of chromosomes as **two copies of the same cookbook**: one written by your mother, one by your father. Each copy has a recipe (**gene**) for the same dish (**characteristic**), but the two recipes can be slightly different.
 
 ### Alleles, genotype and phenotype
 
-A **gene** is a section of DNA that codes for a protein. Different versions of the same gene are called **alleles**. Because chromosomes come in pairs, each body cell has **two alleles** for each gene (one on each chromosome of the pair).
-
+- A **gene** is a section of DNA that codes for a protein.
+- Different versions of the same gene are called **alleles**. Because chromosomes come in pairs, each body cell has **two alleles** for each gene (one on each chromosome of the pair).
 - **Genotype** is the combination of alleles an organism has for a characteristic, written using letters, such as $Bb$ or $bb$.
 - **Phenotype** is the characteristic that the organism actually shows, such as brown eyes or blue eyes.
 
 ### Dominant and recessive alleles
 
-- A **dominant** allele is expressed (shows in the phenotype) even if there is only **one** copy. It is written as a **capital letter**, such as $B$.
-- A **recessive** allele is only expressed if there are **two** copies (no dominant allele present). It is written as a **lower-case letter**, such as $b$.
+- A **dominant** allele shows in the phenotype even if there is only **one** copy. It is written as a **capital letter**, such as $B$.
+- A **recessive** allele only shows if there are **two** copies (no dominant allele present). It is written as a **lower-case letter**, such as $b$.
+
+Think of the dominant allele as a **loud voice** and the recessive allele as a **quiet voice**. If there is one loud voice and one quiet voice, you hear the loud one.
 
 | Genotype | Meaning | Phenotype if $B$ = brown eyes, $b$ = blue eyes |
 | --- | --- | --- |
@@ -27,14 +33,15 @@ A **gene** is a section of DNA that codes for a protein. Different versions of t
 
 ### Punnett squares
 
-A **Punnett square** (genetic diagram) shows the possible alleles that can be passed on by each parent. It predicts the **probability** of each genotype and phenotype in the offspring.
+A **Punnett square** (genetic diagram) is a grid that shows the possible alleles a child can inherit. It predicts the **probability** (chance) of each genotype and phenotype.
 
 To complete one:
+
 1. Write the **genotype** of each parent.
-2. Work out the **gametes** each parent can make (each gamete gets **one** allele from each pair).
-3. Put the gametes along the top and side of the square.
-4. Fill in each box by combining the alleles.
-5. State the **genotype ratio** and the **phenotype ratio**, or the **probability** as a fraction, decimal or percentage.
+2. Work out the **gametes** each parent can make. Each gamete gets **one** allele from each pair. So a $Bb$ parent makes $B$ and $b$ gametes.
+3. Put the gametes along the top and the side of the square.
+4. Fill in each box by combining the alleles from its row and column.
+5. Count the boxes to write the **genotype ratio**, the **phenotype ratio**, or the **probability** as a fraction, decimal or percentage.
 
 **Example:** two heterozygous brown-eyed parents, $Bb \times Bb$.
 
@@ -118,14 +125,14 @@ This sub-point is mainly **AO1** (definitions and terms) and **AO2** (applying a
 
 ## Common examiner mistakes
 
-- Mixing up **genotype** and **phenotype**. Genotype is the alleles (e.g. $Bb$); phenotype is the characteristic you see (e.g. brown eyes).
-- Writing gametes with both alleles. A $Bb$ parent makes **$B$** and **$b$** gametes; do not write $Bb$ on the edge of the square.
-- Forgetting that a **recessive** characteristic only shows when the genotype is **homozygous recessive** ($bb$).
-- Writing that a heterozygous dominant organism ($Bb$) shows the recessive characteristic. The dominant allele is expressed, so it shows the dominant phenotype.
-- Giving a **ratio** when the question asks for a **probability**, or forgetting to simplify or convert, e.g. writing "1/4" when the question asks for a percentage (25%).
-- Thinking a blue-eyed parent could be $Bb$. If blue eyes are recessive, the parent must be $bb$ because any $B$ allele would give brown eyes.
-- Confusing **homozygous** with **heterozygous**. Homozygous = same alleles ($BB$ or $bb$); heterozygous = different alleles ($Bb$).
-- Not stating what the letters mean. Always give a key, e.g. "$B$ = brown eyes, $b$ = blue eyes", when you choose your own letters.
+- **Mistake:** mixing up **genotype** and **phenotype**. **Correct version:** genotype is the alleles (e.g. $Bb$); phenotype is the characteristic you see (e.g. brown eyes).
+- **Mistake:** writing gametes with both alleles. **Correct version:** a $Bb$ parent makes **$B$** and **$b$** gametes; do not write $Bb$ on the edge of the square.
+- **Mistake:** forgetting that a **recessive** characteristic only shows when the genotype is **homozygous recessive** ($bb$). **Correct version:** two recessive alleles are needed for the recessive phenotype.
+- **Mistake:** writing that a heterozygous dominant organism ($Bb$) shows the recessive characteristic. **Correct version:** the dominant allele is expressed, so it shows the dominant phenotype.
+- **Mistake:** giving a **ratio** when the question asks for a **probability**, or forgetting to convert, e.g. writing "1/4" when the question asks for a percentage. **Correct version:** give 25% or $\frac{1}{4}$ as asked.
+- **Mistake:** thinking a blue-eyed parent could be $Bb$. **Correct version:** if blue eyes are recessive, the parent must be $bb$ because any $B$ allele would give brown eyes.
+- **Mistake:** confusing **homozygous** with **heterozygous**. **Correct version:** homozygous = same alleles ($BB$ or $bb$); heterozygous = different alleles ($Bb$).
+- **Mistake:** not stating what the letters mean. **Correct version:** always give a key, e.g. "$B$ = brown eyes, $b$ = blue eyes", when you choose your own letters.
 
 ## Self-check quiz
 

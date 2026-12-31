@@ -2,7 +2,7 @@
 
 ## What you need to know
 
-**Variation** means the differences between individuals of the same species. No two individual organisms are exactly the same (except identical clones). Variation is important because it is the raw material for evolution by natural selection.
+**Variation** means the differences between individuals of the same species. Look at the students in a class: they have different heights, eye colours, hair, hobbies and talents. No two individuals are exactly the same (except identical clones). Variation matters because it is the raw material for **evolution by natural selection**. If every individual were identical, a change in the environment could wipe out the whole species.
 
 Variation can be caused by:
 
@@ -12,15 +12,18 @@ Variation can be caused by:
 
 ### Genetic variation
 
-Genetic variation is caused by differences in the DNA (alleles) that an organism inherits.
+**Genes** are sections of DNA that control characteristics. A gene can come in different versions called **alleles**. You inherit alleles from your parents. Genetic variation is caused by differences in the alleles an organism inherits.
 
-- **Different alleles.** A gene can exist in different versions called alleles, so individuals may inherit different alleles for the same characteristic.
-- **Sexual reproduction.** Meiosis produces gametes that are genetically different (because of crossing over and the random separation of chromosomes). Random fertilisation then combines two different sets of alleles, so offspring differ from their parents and from each other.
-- **Mutation.** A mutation is a **random change in the base sequence of DNA**. Mutations happen naturally when DNA is copied, and the chance of mutation can be increased by **ionising radiation** (for example X-rays, gamma rays and ultraviolet light) and by **chemicals** called mutagens (for example some chemicals in tobacco smoke). Mutations may be **neutral** (no effect on the phenotype), **harmful** (they cause a disorder or reduce survival) or, rarely, **beneficial** (they give an advantage).
+1. **Different alleles.** Individuals may inherit different alleles for the same characteristic, for example the allele for brown eyes or the allele for blue eyes.
+2. **Sexual reproduction.** Meiosis (the cell division that makes gametes) produces gametes that are genetically different, because of crossing over and the random separation of chromosomes. At fertilisation, two different gametes join randomly. So offspring differ from their parents and from each other.
+3. **Mutation.** A **mutation** is a random change in the base sequence of DNA. Mutations happen naturally when DNA is copied. The chance of mutation can be increased by **ionising radiation** (for example X-rays, gamma rays and ultraviolet light) and by **mutagens** (certain chemicals, for example some chemicals in tobacco smoke). A mutation may be:
+   - **neutral** (no effect on the phenotype);
+   - **harmful** (it causes a disorder or reduces survival);
+   - or, rarely, **beneficial** (it gives an advantage).
 
 ### Environmental variation
 
-Environmental variation is caused by differences in the conditions an organism experiences during its life. Examples include:
+**Environmental variation** is caused by differences in the conditions an organism experiences during its life. Examples include:
 
 - diet and amount of food;
 - exercise and lifestyle;
@@ -30,9 +33,9 @@ Environmental variation is caused by differences in the conditions an organism e
 
 ### Genes and the environment together
 
-Many characteristics are affected by **both** genes and the environment. For example:
+Many characteristics are affected by **both** genes and the environment. A useful way to picture this is a recipe and a baker: the genes are the recipe, but the environment (the oven, the ingredients) changes how the cake turns out.
 
-- **Height** depends on genes you inherit and on your diet and health during growth.
+- **Height** depends on the genes you inherit and on your diet and health during growth.
 - **Body mass** depends on genes and on diet and exercise.
 - **Skin colour** depends on genes and on exposure to sunlight.
 - **Intelligence** and **sporting ability** are influenced by both genes and the environment (for example education, training and opportunity).
@@ -43,7 +46,7 @@ Variation can be sorted into two types:
 
 | Type | What it means | Examples | Graph |
 | --- | --- | --- | --- |
-| **Continuous** | The characteristic can take any value along a scale, and the values usually fit a bell-shaped curve | Height, mass, hand span, heart rate, leaf length | Histogram or line graph (values on the x-axis) |
+| **Continuous** | The characteristic can take any value along a scale, and the values usually form a bell-shaped curve | Height, mass, hand span, heart rate, leaf length | Histogram or line graph (values on the x-axis) |
 | **Discontinuous** | The characteristic falls into distinct groups or categories | Blood group, sex, eye colour, whether earlobes are free or attached | Bar chart (categories on the x-axis) |
 
 Continuous variation in a population is usually caused by **many genes** acting together and by the **environment**. Discontinuous variation is usually caused by **one or a few genes** and is much less affected by the environment.
@@ -56,7 +59,7 @@ When you collect data on a characteristic, calculate the **mean** (average) and 
 
 | Term | Meaning |
 | --- | --- |
-| Variation | Differences between individuals of the same species |
+| Variation | The differences between individuals of the same species |
 | Genetic variation | Variation caused by different alleles (DNA), including mutations and sexual reproduction |
 | Environmental variation | Variation caused by differences in conditions during an organism's life, such as diet or climate |
 | Allele | A different version of a gene |
@@ -64,13 +67,13 @@ When you collect data on a characteristic, calculate the **mean** (average) and 
 | Mutagen | A factor that increases the rate of mutation, such as ionising radiation or certain chemicals |
 | Continuous variation | Variation where values can be any point along a scale, for example height or mass |
 | Discontinuous variation | Variation where values fall into distinct categories, for example blood group or sex |
-| Mean | The average: total of the values divided by the number of values |
+| Mean | The average: the total of the values divided by the number of values |
 | Range | The difference between the largest and smallest values in a set of data |
 | Phenotype | The characteristics an organism shows, which result from its genes and its environment |
 
 ## Worked examples
 
-**Worked example 1. Classifying causes of variation.** For each characteristic, say whether it is mainly genetic, mainly environmental, or both.
+**Worked example 1. Classifying causes of variation (2 marks).** For each characteristic, say whether it is mainly genetic, mainly environmental, or both.
 
 | Characteristic | Cause | Reason |
 | --- | --- | --- |
@@ -80,7 +83,7 @@ When you collect data on a characteristic, calculate the **mean** (average) and 
 | A scar on a knee | Environmental | Caused by an accident; the genes do not change |
 | A plant's leaf size | Both | Genes set the range, but light, water and minerals affect how big the leaves grow |
 
-**Worked example 2. Calculating the mean and range.** The heights (in cm) of eight plants of the same species were measured: 18, 22, 20, 25, 19, 23, 21, 24.
+**Worked example 2. Calculating the mean and range (3 marks).** The heights (in cm) of eight plants of the same species were measured: 18, 22, 20, 25, 19, 23, 21, 24.
 
 1. Add the values:
 $$18 + 22 + 20 + 25 + 19 + 23 + 21 + 24 = 172$$
@@ -88,18 +91,18 @@ $$18 + 22 + 20 + 25 + 19 + 23 + 21 + 24 = 172$$
 $$\text{mean} = \frac{172}{8} = 21.5\ \text{cm}$$
 3. Find the range:
 $$\text{range} = \text{largest} - \text{smallest} = 25 - 18 = 7\ \text{cm}$$
-So the mean height is $21.5\ \text{cm}$ and the range is $7\ \text{cm}$. The heights are continuous because they could take any value on a scale.
+So the mean height is $21.5\ \text{cm}$ and the range is $7\ \text{cm}$. The heights are continuous because they can take any value on a scale.
 
 **Worked example 3. Interpreting data (exam style, 3 marks).** A student measured the hand span of 60 boys and 60 girls in her school. The mean hand span was 18.6 cm for boys and 17.4 cm for girls, and the two ranges overlapped a lot. What can the student conclude about hand span and sex?
 
 - On average, the boys had a larger hand span than the girls (1 mark).
 - However, the ranges overlapped, so some girls had a larger hand span than some boys (1 mark).
-- Hand span is continuous variation, and the samples were only from one school, so the result cannot be generalised to all students without a larger, more representative sample (1 mark).
+- Hand span is continuous variation, and the samples came from only one school, so the result cannot be generalised to all students without a larger, more representative sample (1 mark).
 
 **Worked example 4. Explaining mutation (exam style, 2 marks).** Explain how a mutation can lead to a new characteristic in an organism.
 
 - A mutation is a random change in the base sequence of DNA, which can create a new allele (1 mark).
-- If the new allele codes for a different protein, the organism may show a different phenotype; this may be neutral, harmful or beneficial (1 mark).
+- If the new allele codes for a different protein, the organism may show a different phenotype. This may be neutral, harmful or beneficial (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -114,14 +117,14 @@ AQA mark schemes use phrases such as "allow 'different genes' for 1 mark", "igno
 
 ## Common examiner mistakes
 
-- **Saying all mutations are harmful.** Most mutations have no effect (neutral), some are harmful and a few are beneficial.
-- **Saying mutations are caused on purpose.** Mutations are random; organisms do not mutate "to adapt".
-- **Confusing continuous and discontinuous variation.** Height is continuous (any value on a scale); blood group is discontinuous (distinct categories).
-- **Drawing a line graph for discontinuous data.** Use a bar chart for categories such as blood group or sex, and a histogram or frequency graph for continuous data.
-- **Claiming eye colour or blood group is caused by the environment.** These are mainly genetic; the environment does not change them.
-- **Ignoring the environment for characteristics such as height or mass.** Many characteristics depend on both genes and the environment.
-- **Computing the range wrongly.** The range is largest minus smallest, not the difference between the mean and the largest value.
-- **Generalising from a small or biased sample.** A sample from one class or one school may not represent the population.
+- **Mistake:** saying all mutations are harmful. **Correct version:** most mutations have no effect (neutral), some are harmful and a few are beneficial.
+- **Mistake:** saying mutations are caused on purpose. **Correct version:** mutations are random; organisms do not mutate "to adapt".
+- **Mistake:** confusing continuous and discontinuous variation. **Correct version:** height is continuous (any value on a scale); blood group is discontinuous (distinct categories).
+- **Mistake:** drawing a line graph for discontinuous data. **Correct version:** use a bar chart for categories such as blood group or sex, and a histogram or frequency graph for continuous data.
+- **Mistake:** claiming eye colour or blood group is caused by the environment. **Correct version:** these are mainly genetic; the environment does not change them.
+- **Mistake:** ignoring the environment for characteristics such as height or mass. **Correct version:** many characteristics depend on both genes and the environment.
+- **Mistake:** computing the range wrongly. **Correct version:** the range is largest minus smallest, not the difference between the mean and the largest value.
+- **Mistake:** generalising from a small or biased sample. **Correct version:** a sample from one class or one school may not represent the population.
 
 ## Self-check quiz
 

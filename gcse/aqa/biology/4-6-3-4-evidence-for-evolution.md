@@ -2,66 +2,62 @@
 
 ## What you need to know
 
-**Evolution** is the change in inherited characteristics of a population over many generations. Scientists have several lines of evidence that show evolution has happened and is still happening. This sub-point is in both Combined Science: Trilogy and GCSE Biology.
+**Evolution** is the change in the inherited characteristics of a population over many generations. It means that living things today are descended from simpler organisms that lived a very long time ago, and that species slowly change.
 
-### Fossils
+**Analogy:** imagine a recipe book that is copied again and again. Each copy has a few accidental changes. Over many years, the recipes become noticeably different, even though every copy came from the same first book. Evolution works in a similar way: small changes in genes build up over many generations.
 
-A **fossil** is the remains or traces of an organism that lived a very long time ago. Fossils show that species have changed over time.
+Scientists have several lines of **evidence** for evolution. This sub-point is in both GCSE Biology 8461 and Combined Science: Trilogy 8464.
 
-Fossils form in several ways:
+### Evidence 1: Fossils
 
-- **Preserved hard parts** such as bones, shells, teeth or leaves, buried in rock or mud.
-- **Replacement by minerals:** the hard parts slowly dissolve and are replaced by minerals, preserving the shape (for example petrified wood).
-- **Casts and impressions:** the organism decays and leaves a mould or impression in rock, which may be filled by minerals.
-- **Preserved traces:** footprints, burrows and trails show how organisms moved.
-- **Preserved soft-bodied organisms** in ice, tar or amber.
+A **fossil** is the remains or traces of an organism that lived a very long time ago, found in rock.
 
-Decay is slow or stopped when there is a lack of oxygen, lack of water, low temperature or acidic conditions. These unusual conditions allow fossils to form.
+- **How they form:** hard parts such as bones, shells, teeth or wood do not decay easily; parts can be replaced by minerals; casts and impressions can be left in rock; traces such as footprints and burrows can be preserved; and whole soft-bodied organisms can be preserved in ice, tar or amber.
+- **Rock layers (strata):** fossils are found in layers of rock. Older layers are usually deeper, so fossils in deeper layers are older. This gives a **sequence of change**: simpler organisms in older rocks, more complex organisms in newer rocks.
+- **Dating:** scientists use techniques such as radioactive dating to find the age of fossils.
+- **Example:** fossils show how the horse evolved from small ancestors with several toes to the modern horse with a single hoof.
 
-Fossils are found in **rock layers (strata)**. Older rock layers are usually deeper, so fossils in deeper layers are older. Scientists use **dating techniques** (such as radioactive dating) to find the age of fossils. Fossils show a sequence of change: simpler organisms in older rocks, more complex organisms in newer rocks. For example, fossils show the evolution of the horse from small, multi-toed ancestors to the modern horse, and the evolution of humans.
+### Evidence 2: Stone tools and human evolution
 
-### Stone tools and human evolution
+**Stone tools** are not body fossils, but they are evidence of human development. Tools became more complex over time, which suggests increasing skill, intelligence and hunting ability. This shows the development of **human culture**.
 
-**Stone tools** found with fossils provide evidence for the development of human culture and hunting. Tools became more complex over time, which suggests increasing intelligence and skill.
-
-Evidence for human evolution includes:
-
+Other evidence for human evolution includes:
 - **Ardi** (*Ardipithecus ramidus*), a fossil skeleton about 4.4 million years old with features of both apes and early humans.
 - **Lucy** (*Australopithecus afarensis*), about 3.2 million years old, with a small brain and evidence of walking upright.
-- Later fossils of the genus *Homo*, with larger brains and more complex tools; *Homo sapiens* appeared around 300,000 years ago.
+- Later fossils of the **Homo** group, with larger brains and more complex tools; *Homo sapiens* appeared around 300,000 years ago.
 
-### Antibiotic resistance in bacteria
+### Evidence 3: Antibiotic resistance (evolution happening now)
 
-**Antibiotic-resistant bacteria** are evidence for natural selection happening now:
+**Antibiotic-resistant bacteria** are evidence that natural selection happens now, not just in the past:
 
 1. Bacteria reproduce quickly and vary because of random **mutations**.
 2. When an antibiotic is used, most bacteria are killed.
 3. A bacterium with a random mutation that gives **resistance** survives.
 4. It reproduces by binary fission and passes the resistance allele to its offspring.
-5. Over time the proportion of resistant bacteria in the population increases. The antibiotic no longer works so well.
+5. Over time the proportion of resistant bacteria in the population increases, so the antibiotic no longer works so well.
 
-This is why doctors avoid prescribing antibiotics for viral infections, why patients should finish the course, and why infection control is important. It is a clear example of natural selection in real time.
+**Analogy:** imagine a crowd where a few people are wearing invisible armour. A spray that knocks out everyone without armour kills most of the crowd, but the armoured ones survive and have children, who also carry armour. Soon most of the crowd is armoured.
 
-### Extinction
+This is why doctors avoid prescribing antibiotics for viral infections, why patients should finish the course, and why infection control is important.
+
+### Evidence 4: Extinction
 
 **Extinction** happens when a species has no living members left. It can be caused by:
-
 - changes in the environment (climate change, habitat destruction);
 - competition from other species for food or space;
 - new predators or new diseases;
 - a catastrophic event (for example an asteroid impact).
 
-Species become extinct if they cannot adapt or move quickly enough to survive the change. Extinction is also evidence that species change and that many species that once lived are now gone.
+Species become extinct if they cannot adapt or move quickly enough to survive the change. Extinction shows that species change over time and that many species that once lived are now gone.
 
 ### Gaps in the fossil record
 
 The fossil record is **incomplete** because:
-
 - many organisms (especially soft-bodied ones) decay before they can fossilise;
 - fossils may be destroyed by geological activity (heat, pressure, erosion);
 - many fossils have not yet been found.
 
-This does not disprove evolution; it explains why the record has gaps.
+Gaps do not disprove evolution; they simply explain why the record is not complete.
 
 ## Key terms
 
@@ -75,11 +71,13 @@ This does not disprove evolution; it explains why the record has gaps.
 | Natural selection | The process where organisms with advantageous alleles survive and reproduce |
 | Rock strata | Layers of rock; usually deeper layers are older |
 | Stone tools | Tools made from stone that show the development of human culture and hunting |
+| Common ancestor | An ancestral species from which two or more later species evolved |
 
 ## Worked examples
 
 **Worked example 1. Explaining antibiotic resistance (4 marks).**
 MRSA is a bacterium that is resistant to many antibiotics. Explain how antibiotic resistance develops in a population of bacteria.
+
 - Bacteria in a population vary because of random mutations (1 mark).
 - Some bacteria have a mutation that gives resistance to the antibiotic (1 mark).
 - When the antibiotic is used, bacteria without resistance are killed, while resistant bacteria survive and reproduce (1 mark).
@@ -87,12 +85,14 @@ MRSA is a bacterium that is resistant to many antibiotics. Explain how antibioti
 
 **Worked example 2. How fossils provide evidence for evolution (3 marks).**
 Describe how fossils provide evidence that species have changed over time.
+
 - Fossils are the remains or traces of organisms that lived in the past, found in rock layers (1 mark).
 - Deeper rock layers are usually older, so the sequence of fossils from deeper to shallower layers shows change over time, from simpler to more complex organisms (1 mark).
 - Fossils of intermediate forms (for example horse ancestors) show how features changed gradually; dating gives the age of the fossils (1 mark).
 
 **Worked example 3. Explaining a gap in the fossil record (2 marks).**
 Few fossils of jellyfish-like soft-bodied organisms have been found. Explain why this is not evidence against evolution.
+
 - Soft-bodied organisms decay quickly and rarely fossilise because they have no hard parts (1 mark).
 - Fossilisation needs special conditions (for example rapid burial, lack of oxygen or low temperature) and fossils can be destroyed by geological activity, so the fossil record has gaps (1 mark).
 
@@ -101,9 +101,9 @@ Few fossils of jellyfish-like soft-bodied organisms have been found. Explain why
 
 ## Exam technique and mark-scheme wording
 
-AQA examines this sub-point in Combined Science: Trilogy and GCSE Biology. Questions are typically 1–2 mark recall questions and 3–4 mark explanation questions (for example "Explain how antibiotic-resistant bacteria provide evidence for evolution").
+AQA examines this sub-point in Combined Science: Trilogy and GCSE Biology. Questions are typically 1-2 mark recall questions and 3-4 mark explanation questions (for example "Explain how antibiotic-resistant bacteria provide evidence for evolution").
 
-- **Command words:** "State", "Name", "Give", "Describe", "Explain", "Suggest". "Explain how antibiotic resistance develops" needs the natural selection chain: **variation/mutation → selection pressure (antibiotic) → resistant survive and reproduce → pass on allele → frequency increases**.
+- **Command words:** "State", "Name", "Give", "Describe", "Explain", "Suggest". "Explain how antibiotic resistance develops" needs the natural selection chain: **variation/mutation -> selection pressure (antibiotic) -> resistant survive and reproduce -> pass on allele -> frequency increases**.
 - **Mark-scheme wording:** allow "random mutation", "some bacteria are resistant", "the antibiotic kills non-resistant bacteria", "resistant bacteria survive and reproduce", "pass on the resistance allele/gene", "the number/proportion of resistant bacteria increases".
 - **Do not accept:** "bacteria become resistant because they need to" or "bacteria adapt to the antibiotic" (this is Lamarckian, not natural selection). Mutations are random and happen before the antibiotic is used.
 - **Fossil questions:** "remains or traces", "rock layers", "older/deeper layers are older", "simple to complex", "gaps because soft parts decay or fossils are destroyed".
@@ -112,14 +112,14 @@ AQA examines this sub-point in Combined Science: Trilogy and GCSE Biology. Quest
 
 ## Common examiner mistakes
 
-- **Saying bacteria "develop" resistance during treatment.** The resistance mutation already exists randomly; the antibiotic selects for it.
-- **Saying "the antibiotic causes the mutation".** Antibiotics do not cause the resistance mutation; mutation is random.
-- **Forgetting that bacteria reproduce and pass on the allele.** Survival alone is not enough; the resistant bacteria must reproduce.
-- **Writing that all fossils need bones.** Trace fossils (footprints, burrows) and impressions are also fossils; soft parts rarely fossilise.
-- **Saying deeper rock layers are always older without exception.** Usually they are older, but rock folding and movement can disturb layers; "usually" is safer wording.
-- **Saying "extinction proves evolution".** Extinction is evidence that species change and disappear; the main evidence for evolution includes fossils, DNA and antibiotic resistance.
-- **Claiming the fossil record is complete.** It is incomplete because of decay, destruction and undiscovered fossils.
-- **Writing "humans evolved from apes".** Humans and modern apes share a common ancestor.
+- **Mistake:** saying bacteria "develop" resistance during treatment. **Correct version:** the resistance mutation already exists randomly; the antibiotic selects for it.
+- **Mistake:** saying "the antibiotic causes the mutation". **Correct version:** antibiotics do not cause the resistance mutation; mutation is random.
+- **Mistake:** forgetting that bacteria reproduce and pass on the allele. **Correct version:** survival alone is not enough; the resistant bacteria must reproduce.
+- **Mistake:** writing that all fossils need bones. **Correct version:** trace fossils (footprints, burrows) and impressions are also fossils; soft parts rarely fossilise.
+- **Mistake:** saying deeper rock layers are always older without exception. **Correct version:** usually they are older, but rock folding and movement can disturb layers; "usually" is safer wording.
+- **Mistake:** saying "extinction proves evolution". **Correct version:** extinction is evidence that species change and disappear; the main evidence for evolution includes fossils, DNA and antibiotic resistance.
+- **Mistake:** claiming the fossil record is complete. **Correct version:** it is incomplete because of decay, destruction and undiscovered fossils.
+- **Mistake:** writing "humans evolved from apes". **Correct version:** humans and modern apes share a common ancestor.
 
 ## Self-check quiz
 
@@ -133,15 +133,15 @@ AQA examines this sub-point in Combined Science: Trilogy and GCSE Biology. Quest
 8. What do stone tools tell scientists about human evolution?
 
 ```youtube
-id: _AkfWlXK20A
-title: GCSE Biology - Fossils & Extinction (2027/28 exams)
+id: 4PtOgToaKP8
+title: GCSE Biology - Variation and Evolution (2027/28 exams)
 channel: Cognito
 ```
 
 ```youtube
-id: N4eRxr-SHoI
-title: Evidence for Evolution | AQA GCSE Biology Revision
-channel: TopGradesAI
+id: 8NFk2WhG2eY
+title: GCSE Biology - Antibiotic Resistance (2027/28 exams)
+channel: Cognito
 ```
 
 ## Self-check answers

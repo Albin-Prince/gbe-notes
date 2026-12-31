@@ -2,36 +2,49 @@
 
 ## What you need to know
 
-A **clone** is an organism that is genetically identical to another organism. Clones have exactly the same genes as the parent or donor that they came from. Cloning is **Separate Biology only** (it is not assessed in Combined Science: Trilogy).
+A **clone** is an organism that is genetically identical to another organism. All of its **genes** (the inherited instructions in its cells) are exactly the same as those of the parent or donor it came from.
 
-Cloning happens naturally when organisms reproduce **asexually**, for example strawberry plants making runners, potato plants making tubers, bacteria dividing by binary fission and yeast dividing by budding. Humans also clone organisms artificially, and AQA names two main animal cloning techniques plus plant tissue culture.
+Think of a clone like a photocopy of a page. The copy has exactly the same words as the original. It does not add any new words. In the same way, a clone does not get a new mix of genes from two parents; it copies the genes of one organism.
+
+Cloning is **Separate Biology only** (it is not assessed in Combined Science: Trilogy).
+
+### Cloning in nature
+
+Some organisms make clones naturally by **asexual reproduction** (reproduction without sex cells joining). The offspring come from one parent, so they are genetically identical to it. Examples:
+
+- strawberry plants make **runners** that grow into new plants;
+- potato plants make **tubers**;
+- bacteria divide in two by **binary fission**;
+- yeast divides by **budding**.
 
 ### Embryo cloning
 
-1. A sperm and an egg are fertilised in a laboratory to make an embryo.
-2. Before the cells of the embryo become specialised (differentiated), the embryo is split into several separate embryos.
-3. Each embryo is implanted into a surrogate mother.
+Humans can also clone animals in the laboratory. One method is **embryo cloning**.
+
+1. A sperm and an egg are fertilised in a laboratory to make an **embryo** (a ball of dividing cells).
+2. Before the cells of the embryo become specialised, the embryo is split into several separate embryos.
+3. Each embryo is implanted into a **surrogate mother** (a female that carries the embryo).
 4. Some of the surrogates give birth to genetically identical offspring (clones of each other).
 
-Embryo cloning can produce many valuable animals quickly from one parent pair (for example in cattle breeding), but the offspring are all genetically identical, so they are all equally at risk from the same disease.
+Embryo cloning can produce many valuable animals quickly from one parent pair (for example in cattle breeding). However, all the offspring are genetically identical, so they are all equally at risk from the same disease.
 
 ### Adult cell cloning (nuclear transfer)
 
-This is the method used to clone an adult animal. Dolly the sheep (born in 1996) was the first mammal cloned from an adult body cell.
+This is the method used to clone an adult animal. **Dolly the sheep** (born in 1996) was the first mammal cloned from an adult body cell.
 
-1. Remove the **nucleus** from a **body (somatic) cell** of the adult animal being cloned. This nucleus contains all the adult animal's genes.
-2. Remove the nucleus from an **unfertilised egg cell** from another female animal, leaving an **empty (enucleated) egg cell**.
+1. Remove the **nucleus** (the part that holds the genes) from a **body (somatic) cell** of the adult animal being cloned. This nucleus contains all the adult animal's genes.
+2. Remove the nucleus from an **unfertilised egg cell** from another female animal. This leaves an **empty (enucleated) egg cell**.
 3. Insert the nucleus from the adult body cell into the empty egg cell. The egg cell now has a **diploid** set of chromosomes from the adult.
-4. Give the egg cell a small **electric shock**. This makes it start dividing by mitosis to form an **embryo**.
+4. Give the egg cell a small **electric shock**. This makes it start dividing by **mitosis** (cell division that makes identical copies) to form an embryo.
 5. Implant the embryo into a **surrogate mother**, which gives birth to the clone.
 
-The calf or lamb is a genetic copy of the adult animal that donated the body cell, not of the surrogate mother. The clone does not have the exact same phenotype as the donor if the environment differs (for example diet and health), but its genes are identical.
+The calf or lamb is a genetic copy of the adult animal that donated the body cell, not of the surrogate mother. The clone may not look exactly like the donor if the environment differs (for example diet and health), but its genes are identical.
 
 ### Plant cloning: tissue culture (micropropagation)
 
 - Small pieces of plant tissue (called **explants**) are taken from the parent plant.
 - They are grown on a **sterile nutrient culture medium** containing agar and **plant hormones** (auxins and cytokinins).
-- The cells divide by mitosis and differentiate to form tiny plantlets.
+- The cells divide by mitosis and differentiate (become specialised) to form tiny plantlets.
 - The plantlets are potted and grown into adult plants.
 
 Tissue culture produces thousands of identical plants quickly, all year round, in a small space. It is used for orchids, bananas and strawberry plants.

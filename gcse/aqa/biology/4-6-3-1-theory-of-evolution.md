@@ -2,11 +2,19 @@
 
 ## What you need to know
 
-**Evolution** is the change in the inherited characteristics (alleles) of a population over many generations. The main mechanism that explains evolution is **natural selection**. This sub-point is **Separate Biology only** (not assessed in Combined Science: Trilogy).
+**Evolution** is the change in the inherited characteristics of a population over many generations. The main mechanism that explains how evolution happens is called **natural selection**.
+
+This sub-point is **Separate Biology only** (not assessed in Combined Science: Trilogy).
+
+### What natural selection means in plain words
+
+Imagine a group of beetles on a green leaf. Most are green, but one is brown because of a random change in its DNA. Birds can easily see the brown beetle and eat it. The green beetles hide well, survive and have young. Their young are green too. Over many generations, green beetles become much more common than brown ones. Nobody chose this. The environment simply let the green beetles survive. That is **natural selection**.
+
+The key idea is that **individuals do not change to suit the environment**. Instead, some individuals already have a helpful **allele** (version of a gene). Those individuals survive and reproduce, so the helpful allele becomes more common in the population.
 
 ### Darwin's theory of evolution by natural selection
 
-**Charles Darwin** was a British scientist who sailed around the world on HMS Beagle. He observed that organisms on the Galapagos Islands (such as finches with different beak shapes) were similar but adapted to different diets and habitats. In 1859 he published *On the Origin of Species*, which set out the theory of evolution by natural selection.
+**Charles Darwin** was a British scientist who sailed around the world on HMS Beagle. He saw that finches on the Galapagos Islands looked similar but had different beak shapes suited to different foods. In 1859 he published *On the Origin of Species*, which set out the theory of evolution by natural selection.
 
 Darwin's theory can be written as a chain:
 
@@ -126,9 +134,9 @@ channel: Freesciencelessons
 ```
 
 ```youtube
-id: jCeNYlM2OYo
-title: GCSE Biology - Darwin & Wallace: Evolution by Natural Selection
-channel: AMALearning
+id: 4PtOgToaKP8
+title: GCSE Biology - Variation and Evolution (2027/28 exams)
+channel: Cognito
 ```
 
 ## Self-check answers

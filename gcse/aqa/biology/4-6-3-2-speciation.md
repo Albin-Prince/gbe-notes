@@ -2,35 +2,54 @@
 
 ## What you need to know
 
-**Speciation** is the process by which one species splits into two or more new species. This sub-point is **Separate Biology only** (not assessed in Combined Science: Trilogy).
+**Speciation** is the process by which one group of organisms slowly splits into two or more new **species**. It is how new species come to exist. This sub-point is **Separate Biology only** (it is not assessed in Combined Science: Trilogy).
+
+Before we can understand speciation, we need to know what a species is, and how natural selection works.
 
 ### What is a species?
 
-A **species** is a group of organisms with similar characteristics that can breed together to produce **fertile offspring**. For example, horses and donkeys can breed, but their offspring (a mule) is infertile, so horses and donkeys are different species.
+A **species** is a group of living things that:
+- look similar (share the same characteristics);
+- can breed together; and
+- produce **fertile offspring** - young that can themselves grow up and reproduce.
 
-### How speciation happens
+**Fertile** means "able to reproduce". **Infertile** means "not able to reproduce".
 
-Speciation happens when populations of the same species become **reproductively isolated** from each other. Once they cannot interbreed, they can evolve independently.
+Think of a horse and a donkey. They can breed, and the offspring is called a mule. But a mule is infertile: it cannot have young of its own. So a horse and a donkey are **different species**, even though they can produce an offspring together.
 
-1. **Isolation.** A population is split into two groups by a **barrier**. The barrier can be **geographical** (a river changing course, a mountain range, a sea or an island) or **ecological/behavioural** (different breeding times, different courtship behaviour or different habitats).
-2. **Different selection pressures.** Each population lives in slightly different conditions (for example different food, climate, predators or disease), so different alleles give an advantage in each place.
-3. **Natural selection acts differently.** In each population, individuals with the alleles best suited to their own environment survive and reproduce. Different alleles become more common in each population over many generations.
-4. **Populations become different.** The two populations become genetically and physically different (different phenotypes), and they may accumulate different mutations.
-5. **Reproductive isolation.** After a long time, the populations are so different that they can no longer interbreed to produce fertile offspring. They are now **two separate species**.
+Think of it like two puzzle pieces. If they fit together and the picture can continue, they are the same species. If the shape stops dead (a mule), they are different species.
+
+### Natural selection in a few sentences
+
+In every population there is **variation**: individuals differ slightly because they have different **alleles** (different versions of a gene). Some of these differences help an organism survive and reproduce in its environment. Those individuals pass their useful alleles to their offspring, so those alleles become more common over many generations. This is **natural selection**.
+
+### How speciation happens: 5 steps
+
+Speciation happens when one population is split into two groups that can no longer mix, and the two groups then evolve differently over a very long time.
+
+1. **Isolation.** Something separates the population into two groups so they cannot breed with each other. The barrier can be:
+   - **geographical** (a physical barrier): a river changing course, a mountain range, a sea, an island or a desert; or
+   - **ecological or behavioural**: the two groups breed at different times of year, live in different habitats, or no longer recognise each other's courtship behaviour.
+2. **Different conditions.** The two groups now live in slightly different environments. They may have different food, climate, predators or diseases.
+3. **Different selection pressures.** In each group, a different allele may be the one that helps an organism survive. For example, large beaks may be best for cracking hard seeds on one island, while thin beaks may be best for catching insects on another.
+4. **Natural selection acts differently.** In each group, individuals with the useful allele survive, reproduce, and pass the allele on. Over many generations the useful allele becomes common in that group, so the two groups become genetically and physically different.
+5. **Reproductive isolation.** After a very long time, the two groups are so different that they can no longer breed together to produce fertile offspring. They are now **two separate species**.
+
+**Analogy:** imagine two gangs of the same bird living on two islands. On the island with hard nuts, only the birds with strong beaks get enough food, so strong beaks become common. On the island with berries, thin beaks become common. After thousands of years the two groups look and behave so differently that they would never pair up - they are now two species.
 
 ### Named examples
 
-- **Squirrels in the Grand Canyon.** The Abert's squirrel lives on one rim and the Kaibab squirrel lives on the other rim. The canyon acts as a geographical barrier. The two populations became isolated, faced different selection pressures and evolved different characteristics (for example fur colour and tail shape) until they could no longer interbreed. They are now separate species.
-- **Darwin's finches.** Finches on different Galapagos Islands evolved different beak shapes from a common ancestor. Each island had different food, so different beak shapes were selected for. Over many generations the populations became different species.
-- **Fish in Lake Victoria / cichlid fish.** Populations separated by different depths or habitats evolved different colouring and feeding habits until they became reproductively isolated.
+- **Grand Canyon squirrels.** A canyon is a huge geographical barrier. Squirrels on one rim (the Kaibab squirrel) and squirrels on the other rim (Abert's squirrel) have been separated for a very long time. They faced different conditions, evolved different fur colours and tail shapes, and can no longer breed together. They are now two separate species.
+- **Darwin's finches.** Finches on different Galapagos Islands evolved from a common ancestor. Each island had different food, so different beak shapes gave an advantage. Over many generations the populations became different species.
+- **Cichlid fish in Lake Victoria.** Fish that moved into different parts of the lake faced different food and habitats, and evolved different colours and feeding habits until they became reproductively isolated.
 
 ### Evidence for speciation
 
-- **Fossils** show how body forms changed over time.
-- **DNA analysis** shows how closely related different species are and how long ago their lineages split.
-- **Geographical distribution** of related species (for example island species) supports the idea that isolation leads to new species.
+- **Fossils** show how body shapes changed over time.
+- **DNA analysis** shows how closely related two species are. Species that share a higher percentage of DNA split from a common ancestor more recently.
+- **Geographical distribution** of related species supports the idea that isolation leads to new species.
 
-> **Remember:** Speciation needs **isolation + natural selection + a very long time**. If the two populations can still interbreed to produce fertile offspring, they are still one species.
+> **Key idea to remember:** speciation needs **isolation + different selection pressures + natural selection + a very long time**. If two populations can still breed to make fertile offspring, they are still one species.
 
 ## Key terms
 
@@ -38,42 +57,48 @@ Speciation happens when populations of the same species become **reproductively 
 | --- | --- |
 | Species | A group of organisms that can breed together to produce fertile offspring |
 | Speciation | The evolution of one species into two or more new species |
+| Fertile offspring | Offspring that can themselves reproduce |
 | Reproductive isolation | When two populations cannot interbreed to produce fertile offspring |
 | Geographical barrier | A physical feature such as a river, mountain range, sea or island that separates populations |
-| Selection pressure | An environmental factor such as food supply, predator or climate that affects survival |
-| Fertile offspring | Offspring that can themselves reproduce |
+| Selection pressure | An environmental factor such as food supply, predators or climate that affects which organisms survive |
 | Natural selection | The process where better-adapted individuals survive, reproduce and pass on their alleles |
+| Allele | A different version of a gene |
+| Mutation | A random change in DNA that can produce a new allele |
 | Common ancestor | An ancestral species from which two or more later species evolved |
 
 ## Worked examples
 
-**Worked example 1. Explaining speciation after a river changes course (4 marks).**
+**Worked example 1. A river changes course (4 marks).**
 A river changes course and splits a population of beetles into two groups. Over a very long time, two separate species of beetle evolve. Explain how this can happen.
+
 - The river acts as a geographical barrier, so the two populations are separated and cannot interbreed (1 mark).
 - Each population faces different selection pressures (for example different food or predators), so different alleles give an advantage on each side (1 mark).
 - Natural selection causes different alleles to become more common in each population over many generations (1 mark).
 - Eventually the populations are so different that they can no longer interbreed to produce fertile offspring, so they are two separate species (1 mark).
 
-**Worked example 2. Why are the two populations now different species? (2 marks)**
-Two populations of birds look similar but cannot produce fertile offspring when they are brought together.
-- They cannot interbreed to produce fertile offspring, which is the definition of different species (1 mark).
-- They have become reproductively isolated, for example because of different courtship behaviour or breeding times (1 mark).
+**Worked example 2. Are they the same species? (2 marks)**
+Two populations of birds look similar but cannot produce fertile offspring when they are brought together. Explain why they are different species.
 
-**Worked example 3. Galapagos finches (3 marks).**
+- They cannot interbreed to produce fertile offspring, which is the definition of different species (1 mark).
+- They are reproductively isolated, for example because of different courtship behaviour or breeding times (1 mark).
+
+**Worked example 3. Darwin's finches (3 marks).**
 Explain how different species of finch evolved on different islands of the Galapagos.
+
 - Finches on different islands were isolated from each other by the sea (1 mark).
 - Each island had different food, so birds with slightly different beak shapes were better adapted and more likely to survive and reproduce (1 mark).
 - Over many generations different beak alleles became more common on each island, until the finches could no longer interbreed and were separate species (1 mark).
 
 **Worked example 4. Data question: DNA similarity (2 marks).**
 Scientists compared the DNA of two squirrel populations. Population A and Population B share 99% of their DNA, while Population A and Population C share 94%. Which two populations are most closely related, and why?
+
 - Populations A and B are most closely related (1 mark), because they share a higher percentage (99%) of their DNA, which suggests they split from a common ancestor more recently (1 mark).
 
 ## Exam technique and mark-scheme wording
 
-AQA examines speciation in GCSE Biology 8461 (Separate Biology only). Questions are usually 3–6 marks and ask you to explain how a new species forms from a named scenario (a barrier, island, river or different breeding seasons).
+AQA examines speciation in GCSE Biology 8461 (Separate Biology only). Questions are usually 3-6 marks and ask you to explain how a new species forms from a named scenario (a barrier, island, river or different breeding seasons).
 
-- **Command words:** "Explain how", "Describe", "Suggest", "Use the information". "Explain how a new species could form" needs the full sequence: **isolation → different selection pressures → natural selection → different alleles become common → no longer interbreed to produce fertile offspring**.
+- **Command words:** "Explain how", "Describe", "Suggest", "Use the information". "Explain how a new species could form" needs the full sequence: **isolation -> different selection pressures -> natural selection -> different alleles become common -> no longer interbreed to produce fertile offspring**.
 - **Mark-scheme wording:** allow "geographical isolation", "barrier", "separated"; "different selection pressures" or "different environments"; "different alleles survive and are passed on"; "reproductively isolated" or "cannot produce fertile offspring".
 - **Do not accept:** "the organisms adapt during their lifetime", "they decide to become a new species", or "they mutate to fit the environment". Changes must be over many generations by natural selection.
 - **Definition mark:** if asked to define a species, write "organisms that can breed together to produce **fertile** offspring". "Fertile" is a required word.
@@ -82,14 +107,14 @@ AQA examines speciation in GCSE Biology 8461 (Separate Biology only). Questions 
 
 ## Common examiner mistakes
 
-- **Saying the two populations are different species just because they look different.** Appearance is not the definition; they must be unable to produce fertile offspring.
-- **Omitting the barrier/isolation step.** Without reproductive isolation, the populations continue to mix and speciation cannot happen.
-- **Writing "they adapt to their environment" with no natural selection.** You must say that better-adapted individuals survive, reproduce and pass on their alleles.
-- **Saying "they evolve a new species in one generation".** Speciation takes many generations and a very long time.
-- **Forgetting "fertile offspring".** "Cannot interbreed" alone can lose the definition mark; say "cannot interbreed to produce fertile offspring".
-- **Confusing speciation with extinction.** In speciation, two new species arise; the original population does not die out.
-- **Saying "mutations happen because they are needed".** Mutations are random; selection acts on variation that already exists.
-- **Using Lamarck's idea** that an individual's changed body is passed on to offspring. This is not speciation by natural selection.
+- **Mistake:** saying the two populations are different species just because they look different. **Correct version:** appearance is not the definition; they must be unable to produce fertile offspring.
+- **Mistake:** leaving out the barrier or isolation step. **Correct version:** without reproductive isolation the populations keep mixing, so speciation cannot happen.
+- **Mistake:** writing "they adapt to their environment" with no natural selection. **Correct version:** better-adapted individuals survive, reproduce and pass on their alleles.
+- **Mistake:** saying "they evolve a new species in one generation". **Correct version:** speciation takes many generations and a very long time.
+- **Mistake:** forgetting the word "fertile". **Correct version:** say "cannot interbreed to produce fertile offspring".
+- **Mistake:** confusing speciation with extinction. **Correct version:** in speciation, new species arise; the original population does not die out.
+- **Mistake:** saying "mutations happen because they are needed". **Correct version:** mutations are random; selection acts on variation that already exists.
+- **Mistake:** using Lamarck's idea that a changed body is passed on to offspring. **Correct version:** changes in alleles are passed on through natural selection over many generations.
 
 ## Self-check quiz
 
@@ -106,12 +131,6 @@ AQA examines speciation in GCSE Biology 8461 (Separate Biology only). Questions 
 id: sqBZRQirPM4
 title: GCSE Biology Revision "Speciation" (Triple)
 channel: Freesciencelessons
-```
-
-```youtube
-id: 4DDntZPjuMI
-title: Wallace and Speciation | AQA GCSE Biology Revision
-channel: GCSE Science Revision
 ```
 
 ## Self-check answers

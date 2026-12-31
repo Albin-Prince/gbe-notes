@@ -2,28 +2,32 @@
 
 ## What you need to know
 
-**Genetic engineering** is the process of modifying the genome of an organism by **transferring a gene from one organism to another**. The organism that receives the gene is called a **genetically modified organism (GMO)** or a **transgenic organism**.
+Every organism has **genes**. A gene is a section of DNA that gives the cell instructions to make a protein. Proteins control characteristics, for example the colour of a flower or the shape of an enzyme.
 
-The gene that is transferred codes for a useful protein, for example human insulin, or a characteristic that is useful in farming, such as resistance to insects or herbicides.
+**Genetic engineering** is when humans change the genome (all the DNA) of an organism by **transferring a gene from one organism to another**. The organism that receives the gene is called a **genetically modified organism (GMO)** or a **transgenic organism**.
+
+Think of it like copying a recipe from one cookbook into another. The new cookbook (the host organism) gains one new recipe (the gene). It can then make the dish (the protein) that the recipe describes.
+
+The transferred gene often codes for a useful protein, such as human insulin, or a useful farming characteristic, such as resistance to insects.
 
 ### The main steps of genetic engineering
 
-1. **Identify and cut out the desired gene** from the DNA of the donor organism, using **enzymes** (restriction enzymes) that cut the DNA at a specific base sequence.
-2. **Remove a vector** from a host cell, usually a small ring of DNA called a **plasmid** from a bacterium. Other vectors include viruses.
-3. **Cut the vector open** using the same enzyme, so the cut ends match the ends of the desired gene.
-4. **Insert the desired gene into the vector** to form **recombinant DNA**. Enzymes (ligases) join the DNA strands together.
-5. **Transfer the vector into the host organism**, for example a bacterium, a plant cell or an animal cell.
+1. **Identify and cut out the desired gene** from the DNA of the donor organism. An **enzyme** called a restriction enzyme cuts the DNA at a specific base sequence.
+2. **Remove a vector** from a host cell. A vector is a carrier for the gene. The usual vector is a small ring of DNA called a **plasmid** from a bacterium. Viruses can also be used as vectors.
+3. **Cut the vector open** using the same enzyme. This makes the cut ends match the ends of the desired gene.
+4. **Insert the desired gene into the vector** to form **recombinant DNA**. An enzyme called ligase joins the DNA strands together.
+5. **Transfer the vector into the host organism.** This could be a bacterium, a plant cell or an animal cell.
 6. **The host cell reproduces** and makes the protein coded by the transferred gene.
 
-Bacteria are often used as host cells because they reproduce quickly, so large amounts of the useful protein can be produced in fermenters.
+Bacteria are often used as host cells because they reproduce quickly. Large numbers can be grown in a **fermenter** (a large vessel that keeps the conditions right), so large amounts of the useful protein can be made.
 
 ### Examples of genetic engineering
 
 | Example | Desired gene | Why it is useful |
 | --- | --- | --- |
-| **GM bacteria make human insulin** | Human insulin gene | Bacteria are grown in large fermenters and make human insulin to treat people with diabetes. This gives a reliable supply and avoids using insulin from animals. |
+| **GM bacteria make human insulin** | Human insulin gene | Grown in large fermenters to make insulin for people with diabetes. This gives a reliable supply and avoids using insulin from animals. |
 | **GM crops resistant to insect pests** | A gene from the bacterium *Bacillus thuringiensis* (Bt) | The crop makes a protein that kills insect pests, so fewer chemical insecticides are needed and crop losses are reduced. |
-| **GM crops resistant to herbicides** | A gene that makes the crop resistant to a herbicide | Farmers can spray a herbicide to kill weeds without killing the crop, so the crop gets more light, water and nutrients. |
+| **GM crops resistant to herbicides** | A gene that makes the crop resistant to a herbicide | Farmers can spray a herbicide to kill weeds without killing the crop. |
 | **GM crops with improved nutrition** | Genes for making beta-carotene (for example golden rice) | The crop provides extra vitamin A in the diet, which can help prevent deficiency diseases. |
 | **GM plants tolerant to environmental stress** | Genes for drought or salt tolerance | Crops can survive in drier or saltier conditions, which can improve food security. |
 | **GM mammals producing human proteins in milk** | A human gene for a useful protein | The animal produces the protein in its milk, which can be used as a medicine. |
@@ -31,10 +35,10 @@ Bacteria are often used as host cells because they reproduce quickly, so large a
 
 ### Advantages of genetic engineering
 
-- **Increased yields and food security:** crops can be designed to resist pests or diseases, grow faster or tolerate drought.
-- **Medicines in large amounts:** GM bacteria can produce human insulin, growth hormone and other proteins quickly and in large quantities.
+- **More food and higher yields:** crops can be designed to resist pests or diseases, grow faster or tolerate drought.
+- **Medicines in large amounts:** GM bacteria can make human insulin, growth hormone and other proteins quickly and in large quantities.
 - **Better nutrition:** GM crops can contain extra vitamins or other nutrients.
-- **Fewer pesticides or herbicides:** pest-resistant crops may reduce the need for chemical sprays.
+- **Fewer pesticides or herbicides:** pest-resistant crops may need fewer chemical sprays.
 - **Less waste:** crops can be made to ripen more slowly or to resist damage, so less food is wasted.
 - **Ethical benefit:** human proteins such as insulin made by GM bacteria avoid the need to use insulin from animals.
 
@@ -42,7 +46,7 @@ Bacteria are often used as host cells because they reproduce quickly, so large a
 
 - **Effects on wild populations:** pollen from GM crops could spread to wild plants, and genes could pass into wild populations. Insects that are not pests could be harmed by pest-resistant crops.
 - **Possible health risks:** a new gene could produce a protein that causes an allergic reaction or is toxic to some people.
-- **Ecological effects:** the spread of herbicide-resistant genes to weeds could create "superweeds".
+- **Ecological effects:** herbicide-resistant genes could spread to weeds, creating "superweeds".
 - **Cost and access:** GM seeds and technology can be expensive, which may be difficult for small farmers, especially in lower-income countries.
 - **Ethical concerns:** some people think it is wrong to alter the genetic material of living organisms, or worry about "playing God".
 - **Economic concerns:** a few large companies may control GM seeds and the chemicals used with them.
@@ -50,7 +54,7 @@ Bacteria are often used as host cells because they reproduce quickly, so large a
 
 ### Making a decision about genetic engineering
 
-When asked to evaluate genetic engineering, you should:
+When asked to evaluate genetic engineering:
 
 - give **both advantages and disadvantages**;
 - link each point to a clear consequence (for example, pest resistance → fewer pesticides → less pollution);
@@ -61,8 +65,8 @@ When asked to evaluate genetic engineering, you should:
 
 | Term | Meaning |
 | --- | --- |
-| Genetic engineering | Modifying the genome of an organism by transferring a gene from one organism to another |
-| Genetically modified organism (GMO) | An organism whose genome has been altered by genetic engineering |
+| Genetic engineering | Changing the genome of an organism by transferring a gene from one organism to another |
+| Genetically modified organism (GMO) | An organism whose genome has been changed by genetic engineering |
 | Transgenic organism | An organism that contains a gene transferred from a different species |
 | Recombinant DNA | DNA made by joining DNA from two different sources |
 | Vector | A carrier used to transfer a gene into a host cell, such as a bacterial plasmid or a virus |
@@ -89,9 +93,9 @@ When asked to evaluate genetic engineering, you should:
 
 **Worked example 3. Interpreting a yield comparison.** A farmer grows a pest-resistant GM maize variety and a non-GM maize variety on the same field. The GM maize yields 9.6 tonnes per hectare and the non-GM maize yields 8.0 tonnes per hectare. Calculate the percentage increase in yield for the GM maize.
 
-1. Increase in yield:
+1. Work out the increase in yield:
 $$9.6 - 8.0 = 1.6\ \text{tonnes per hectare}$$
-2. Percentage increase:
+2. Percentage increase is the increase divided by the original, times 100:
 $$\frac{1.6}{8.0} \times 100 = 20\%$$
 The GM maize gave a 20% higher yield.
 
@@ -111,7 +115,7 @@ Genetic engineering is examined with **describe** questions (3–4 marks) for th
 - **3–4 marks (describe):** Name each step: identify the desired gene → cut it out with enzymes → cut open a vector (plasmid) → insert the gene into the vector to form recombinant DNA → transfer the vector into the host cell → the host cell reproduces and makes the protein.
 - **4–6 marks (evaluate):** Give at least two advantages and two disadvantages, each with a consequence, and finish with a judgement. Use words such as "however", "on the other hand" and "therefore".
 
-AQA mark schemes accept "plasmid" or "virus" for the vector. "Do not accept 'the gene is put into the bacterium' with no mention of a vector" on some questions, so always name the vector and the host. For the insulin example, "human insulin gene" and "GM bacteria" should be in the answer. For "suggest", remember that GM bacteria must be grown in suitable conditions (nutrients, temperature, oxygen in a fermenter). Units are needed for calculations: percentage increase has a % sign.
+AQA mark schemes accept "plasmid" or "virus" for the vector. Do not accept "the gene is put into the bacterium" with no mention of a vector on some questions, so always name the vector and the host. For the insulin example, "human insulin gene" and "GM bacteria" should be in the answer. For "suggest", remember that GM bacteria must be grown in suitable conditions (nutrients, temperature, oxygen in a fermenter). Units are needed for calculations: percentage increase has a % sign.
 
 ## Common examiner mistakes
 

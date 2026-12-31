@@ -2,17 +2,25 @@
 
 ## What you need to know
 
-A **fossil** is the remains of an organism from many thousands of years ago that is found in rock. Fossils are one of the main pieces of **evidence for evolution**: they show that species that lived long ago were different from species alive today, and that many of those ancient species are now **extinct**. By arranging fossils in order of rock age, scientists can build up a picture of how life on Earth changed over millions of years.
+A **fossil** is the remains or traces of a living thing from a very long time ago, found in rock.
+
+Fossils are one of the main pieces of **evidence for evolution**: they show that species that lived long ago were different from species alive today, and that many of those ancient species are now **extinct**. By putting fossils in order of the age of the rock they are in, scientists can build up a picture of how life on Earth changed over millions of years.
 
 This sub-point is in both GCSE Biology 8461 and Combined Science: Trilogy 8464.
 
-### How fossils form
+### Why do most dead things not become fossils?
 
-Most dead organisms decay completely because bacteria and other decomposers break them down. A fossil only forms when the normal process of decay is stopped or slowed. AQA asks for the ways fossils can form:
+Normally, when a living thing dies, bacteria and other decomposers break it down. This is **decay**. For a fossil to form, decay must be stopped or slowed down. That is unusual, which is why fossils are rare.
+
+**Analogy:** a dead leaf on a garden path usually rots away within weeks. A leaf trapped in tree sap, frozen in ice, or buried deep in mud where there is no oxygen is protected, so it may last for millions of years.
+
+### How fossils form: four ways
+
+AQA asks for the ways fossils can form. Learn these four ways.
 
 1. **From hard parts that do not decay easily.** Bones, shells, teeth and woody stems can survive in rock long after the soft parts have rotted away. For example, dinosaur bones and ammonite shells are preserved like this.
-2. **From parts that have not decayed because decay conditions are absent.** Decay needs warmth, oxygen and water. Remains can survive in cold conditions (ice), in acidic peat bogs, in amber (tree resin), or in tar. For example, a woolly mammoth frozen in ice is still preserved.
-3. **When parts of the organism are replaced by other minerals as they decay.** Water carrying dissolved minerals soaks into the remains and the minerals slowly replace the original material. The shape of the organism is kept, but the material is now rock-like. This is how many fossil bones and wood fragments are formed.
+2. **From parts that have not decayed because the conditions for decay are absent.** Decay needs warmth, oxygen and water. Remains can survive in cold conditions (ice), in acidic peat bogs, in amber (hardened tree resin), or in tar. For example, a woolly mammoth frozen in ice is still preserved.
+3. **When parts of the organism are replaced by minerals as they decay.** Water carrying dissolved minerals soaks into the remains and the minerals slowly replace the original material. The shape of the organism is kept, but the material is now rock-like. This is how many fossil bones and wood fragments form.
 4. **As preserved traces of organisms.** These are not body fossils. They include footprints, burrows, rootlet traces and trails left in soft mud that later hardened into rock. They show how an animal moved or how a plant rooted in the ground.
 
 Fossils are usually found in **sedimentary rock**, where layers of mud, sand or silt bury the remains. The deeper layers are usually older, so the **order of rock layers** gives a relative sequence of life. Radioactive dating can give the age of some rocks in years.
@@ -95,14 +103,14 @@ Fossils questions are usually short-answer (1 to 3 marks) or a 4-mark explanatio
 
 ## Common examiner mistakes
 
-- **Saying all fossils are bones.** Fossils can be shells, teeth, wood, trace fossils such as footprints, or an organism replaced by minerals. Soft parts rarely fossilise.
-- **Forgetting the conditions for fossil formation.** A common mistake is writing only "it died and got buried". Marks are usually for the **hard parts not decaying** or **no decay conditions** or **mineral replacement**.
-- **Confusing trace fossils with body fossils.** A footprint is a trace fossil, not a body fossil.
-- **Saying the top layer is the oldest.** In rock layers the bottom layer is usually the oldest, unless the rocks have been tilted or folded.
-- **Writing that fossils prove a species evolved into a particular living species on their own.** Fossils show evidence of change over time; they do not always show a direct ancestor line.
-- **Thinking the fossil record is complete.** Many organisms decayed before fossilising, so there are gaps.
-- **Mixing up "extinct" with "endangered".** Extinct means no living members remain; endangered means the species is at risk of extinction.
-- **Missing the mark for "stone tools".** Tools are evidence of the development of human culture and hunting, not direct body fossils.
+- **Mistake:** saying all fossils are bones. **Correct version:** fossils can be shells, teeth, wood, trace fossils such as footprints, or an organism replaced by minerals. Soft parts rarely fossilise.
+- **Mistake:** forgetting the conditions for fossil formation (writing only "it died and got buried"). **Correct version:** marks are for the hard parts not decaying, or no decay conditions, or mineral replacement.
+- **Mistake:** confusing trace fossils with body fossils. **Correct version:** a footprint is a trace fossil, not a body fossil.
+- **Mistake:** saying the top layer is the oldest. **Correct version:** in rock layers the bottom layer is usually the oldest, unless the rocks have been tilted or folded.
+- **Mistake:** writing that a fossil proves a species evolved into a particular living species on its own. **Correct version:** fossils show evidence of change over time; they do not always show a direct ancestor line.
+- **Mistake:** thinking the fossil record is complete. **Correct version:** many organisms decayed before fossilising, so there are gaps.
+- **Mistake:** mixing up "extinct" with "endangered". **Correct version:** extinct means no living members remain; endangered means the species is at risk of extinction.
+- **Mistake:** missing the mark for "stone tools". **Correct version:** tools are evidence of the development of human culture and hunting, not direct body fossils.
 
 ## Self-check quiz
 
@@ -122,9 +130,9 @@ channel: Freesciencelessons
 ```
 
 ```youtube
-id: lA1jJEqBxoc
-title: Fossils: how do they form and what do they tell us? | AQA GCSE Biology
-channel: Study Slices
+id: _AkfWlXK20A
+title: GCSE Biology - Fossils & Extinction (2027/28 exams)
+channel: Cognito
 ```
 
 ## Self-check answers

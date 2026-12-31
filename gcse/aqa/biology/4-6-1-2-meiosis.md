@@ -2,31 +2,54 @@
 
 ## What you need to know
 
-**Meiosis** is the type of cell division that produces **gametes** (sex cells). Gametes are needed for sexual reproduction. Meiosis happens in the parts of the body that make gametes:
+Every new human starts as **one cell** made when an egg cell and a sperm cell join. Those two sex cells are called **gametes**. If each gamete had the full 46 chromosomes, the baby would have 92 — and the number would double in every generation. So gametes must carry **half** the normal number of chromosomes.
 
-- in humans and other animals, in the **ovaries** (egg cells) and **testes** (sperm cells);
-- in flowering plants, in the **ovules** (female gametes) and **anthers** (pollen grains carrying male gametes).
+**Meiosis** is the cell division that makes gametes. It makes four cells, each with half the chromosomes. This page explains how it works, step by step.
+
+### Start with the words
+
+- A **chromosome** is a long, coiled piece of **DNA**. DNA holds the instructions for the organism.
+- Body cells have **two sets** of chromosomes: one set from each parent. Humans have **46 chromosomes** (23 pairs). A cell with two sets is called **diploid**.
+- A gamete has **one set**: 23 chromosomes in humans. A cell with one set is called **haploid**.
+- **Homologous chromosomes** are a pair of chromosomes that carry the same genes: one came from the mother, one from the father.
+
+Think of a diploid cell as a **library with two copies of every book**. Meiosis is the job of packing **one copy of each book** into each of four small boxes (the gametes).
 
 ### What happens in meiosis
 
-Before meiosis starts, the cell copies all of its DNA, so each chromosome now has two identical **chromatids** joined together. Then there are **two cell divisions**:
+Before meiosis starts, the cell copies all of its DNA. So each chromosome now has two identical copies called **chromatids**, joined together.
 
-1. **First division (meiosis I):** The **chromosomes pair up** with their matching partner (homologous chromosomes). Sections of DNA can be swapped between a pair of chromosomes — this is called **crossing over**. The chromosome pairs then separate, and the cell divides into **two cells**. Each new cell has one chromosome from each pair.
-2. **Second division (meiosis II):** The **chromatids** in each chromosome separate. The two cells divide again to make **four gametes**.
+**First division (meiosis I):**
 
-The result is **four gametes**, each with **half** the number of chromosomes of the parent cell. These cells are **haploid**. In a human, the parent cell has 46 chromosomes (diploid, two sets), and each gamete has **23 chromosomes** (haploid, one set).
+1. The chromosomes line up in **pairs** (homologous chromosomes pair up).
+2. The chromosomes in each pair can swap small sections of DNA. This is called **crossing over**, and it mixes up the alleles.
+3. The chromosome pairs separate and move to opposite ends of the cell.
+4. The cell divides into **two cells**. Each new cell gets **one chromosome from each pair**.
 
-### Why the gametes are genetically different
+**Second division (meiosis II):**
 
-The four gametes from one meiosis are **not identical**. Three things cause this:
+5. In each of the two cells, the **chromatids** now separate.
+6. The two cells divide again, giving **four gametes**.
+7. Each gamete is **haploid**: it has half the chromosomes of the parent cell (23 in humans).
+
+So **one diploid cell makes four haploid gametes**. The four gametes are **genetically different**.
+
+### Where meiosis happens
+
+- In humans, in the **ovaries** (egg cells) and the **testes** (sperm cells).
+- In flowering plants, in the **ovules** (female gametes) and the **anthers** (pollen grains, which carry the male gametes).
+
+### Why the four gametes are different
+
+Think of **shuffling two packs of cards** and then dealing four hands. Each hand is different. Three things cause the variation:
 
 - **Crossing over:** when chromosomes pair up, they swap sections of DNA, so each chromosome carries a new combination of alleles.
-- **Independent assortment:** each pair of chromosomes lines up at random during the first division, so different combinations of chromosomes go into the gametes.
-- **Random separation:** the chromatids separate at random during the second division.
+- **Independent assortment:** each chromosome pair lines up at random in the first division, so different mixtures of chromosomes go to the gametes.
+- **Random separation:** the chromatids separate at random in the second division.
 
-### Fertilisation restores the diploid number
+### How fertilisation fixes the chromosome number
 
-At **fertilisation**, a male gamete nucleus and a female gamete nucleus fuse. Each gamete carries one set of chromosomes (23 in humans), so the resulting **zygote** has two sets (23 + 23 = 46 chromosomes). The zygote is **diploid**. It divides by **mitosis** to grow into a new organism, so every body cell of the offspring has 46 chromosomes.
+At **fertilisation**, a male gamete nucleus and a female gamete nucleus join. Each gamete is haploid (23 chromosomes), so the resulting **zygote** has two sets again: 23 + 23 = 46 chromosomes. The zygote is **diploid**. It then grows by **mitosis**, so every body cell of the offspring has 46 chromosomes.
 
 ### Meiosis compared with mitosis
 
@@ -37,7 +60,7 @@ At **fertilisation**, a male gamete nucleus and a female gamete nucleus fuse. Ea
 | Number of daughter cells | Four | Two |
 | Chromosome number in daughter cells | Half (haploid, e.g. 23 in humans) | Same as parent (diploid, e.g. 46 in humans) |
 | Genetically different? | Yes — all four are genetically different | No — both are genetically identical to the parent cell |
-| Where it happens | Ovaries and testes (and anthers and ovules in plants) | Throughout the body (or in a single parent organism for asexual reproduction) |
+| Where it happens | Ovaries and testes (and anthers and ovules in plants) | Throughout the body (or in a single parent for asexual reproduction) |
 
 > **Remember:** meiosis makes **four non-identical haploid** cells; mitosis makes **two identical diploid** cells.
 
@@ -58,7 +81,7 @@ At **fertilisation**, a male gamete nucleus and a female gamete nucleus fuse. Ea
 
 ## Worked examples
 
-**Worked example 1. Chromosome numbers in a human.** A human body cell has 46 chromosomes. How many chromosomes are in a human sperm cell, and how many are in a zygote?
+**Worked example 1. Chromosome numbers in a human (2 marks).** A human body cell has 46 chromosomes. How many chromosomes are in a human sperm cell, and how many are in a zygote?
 
 1. Meiosis halves the chromosome number, so a sperm cell is **haploid**:
 $$\text{sperm cell} = \frac{46}{2} = 23\ \text{chromosomes}$$
@@ -98,14 +121,14 @@ The topic is mainly **AO1** (knowledge of the process) and **AO2** (deducing chr
 
 ## Common examiner mistakes
 
-- Writing that meiosis produces **two** cells. Meiosis has two divisions and produces **four** gametes.
-- Writing that meiosis makes genetically **identical** cells. Mitosis makes identical cells; meiosis makes **genetically different** gametes.
-- Forgetting to **halve** the chromosome number. Gametes are haploid: 46 becomes 23 in humans.
-- Confusing **chromosomes** and **chromatids**. After DNA copying, each chromosome has two chromatids; the chromatids separate in the second division.
-- Saying the chromosomes separate in the second division when the question asks about the first division. Homologous **pairs** separate first; **chromatids** separate second.
-- Calling gametes diploid or zygotes haploid. Gametes are haploid; the zygote is diploid.
-- Forgetting that fertilisation is what restores the diploid number: 23 + 23 = 46.
-- Describing meiosis as "cell division that makes sex cells" but not saying it happens in the **testes/ovaries** or **anthers/ovules**. Naming the correct organ earns marks in "where does meiosis happen" questions.
+- **Mistake:** meiosis produces **two** cells. **Correct version:** meiosis has two divisions and produces **four** gametes.
+- **Mistake:** meiosis makes genetically **identical** cells. **Correct version:** mitosis makes identical cells; meiosis makes **genetically different** gametes.
+- **Mistake:** forgetting to **halve** the chromosome number. **Correct version:** gametes are haploid: 46 becomes 23 in humans.
+- **Mistake:** confusing **chromosomes** and **chromatids**. **Correct version:** after DNA copying, each chromosome has two chromatids; the chromatids separate in the second division.
+- **Mistake:** saying chromosomes separate in the second division when the question asks about the first. **Correct version:** homologous **pairs** separate first; **chromatids** separate second.
+- **Mistake:** calling gametes diploid or zygotes haploid. **Correct version:** gametes are haploid; the zygote is diploid.
+- **Mistake:** forgetting that fertilisation restores the diploid number. **Correct version:** 23 + 23 = 46 at fertilisation.
+- **Mistake:** describing meiosis as "cell division that makes sex cells" but not saying where it happens. **Correct version:** name the **testes/ovaries** or **anthers/ovules**.
 
 ## Self-check quiz
 

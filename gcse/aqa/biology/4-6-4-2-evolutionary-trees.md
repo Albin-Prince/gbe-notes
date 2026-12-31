@@ -2,40 +2,52 @@
 
 ## What you need to know
 
-An **evolutionary tree** is a diagram that shows how groups of organisms are related to each other and how they may have evolved from common ancestors. Evolutionary trees are also called **phylogenetic trees**. They are part of classification: organisms that share a recent common ancestor are placed close together on the tree and in similar groups. This sub-point is in both GCSE Biology 8461 and Combined Science: Trilogy 8464.
+### What is an evolutionary tree?
+
+All living things are thought to share **common ancestors**. An **evolutionary tree** is a diagram that shows how groups of organisms are related to each other, and how they may have evolved from common ancestors. Evolutionary trees are also called **phylogenetic trees**.
+
+Think of a family tree. You and your cousin are related because you share grandparents. If you share a grandparent who lived very recently, you are closely related. If you share an ancestor from hundreds of years ago, you are more distantly related. An evolutionary tree works in the same way, but it shows whole species and groups and stretches back millions of years.
+
+Evolutionary trees are part of classification: organisms that share a recent common ancestor are placed close together on the tree and in similar groups. This sub-point is in both GCSE Biology 8461 and Combined Science: Trilogy 8464.
 
 ### How to read an evolutionary tree
 
 An evolutionary tree is drawn like a branching diagram. It has three main features:
 
 - **Branches** represent groups of organisms (for example, a species, a genus or a larger group). The label at the end of a branch is the organism or group.
-- **Branching points** (also called nodes) represent **common ancestors**. A branching point is the point in the past where two lines of descent split from one shared ancestor.
+- **Branching points** (also called **nodes**) represent **common ancestors**. A branching point is where two lines of descent split from one shared ancestor.
 - **The time axis** (if the tree has one) shows how long ago the branching happened. Branches near the bottom or older end of the tree split earlier; branches near the top or younger end split more recently.
 
-A tree with a recent branching point between two organisms means they share a **recent common ancestor**. A tree with an older branching point means they share a **more distant common ancestor**.
+If two organisms meet at a **recent branching point**, they share a **recent common ancestor** and are closely related. If they meet at an **older branching point**, they share a **more distant common ancestor** and are less closely related.
 
 ### What evolutionary trees show and do not show
 
-- They show **relationships**: which groups are more closely related and which are more distantly related.
-- They show **common ancestry**: all the organisms on the tree came from a shared ancestor at the base.
-- They show **order of branching**: which groups split off first and which split later.
-- They do **not** mean that one modern organism evolved directly from another modern organism. For example, a tree showing humans and chimpanzees does not say humans evolved from chimpanzees. Both evolved from a common ancestor.
-- They are **hypotheses** based on evidence. As new evidence is found, the tree can change.
+They **do** show:
+
+- **Relationships:** which groups are more closely related and which are more distantly related.
+- **Common ancestry:** all the organisms on the tree came from a shared ancestor at the base.
+- **Order of branching:** which groups split off first and which split later.
+
+They **do not** show:
+
+- **One modern organism evolving directly from another.** A tree showing humans and chimpanzees does not say that humans evolved from chimpanzees. Both evolved from a common ancestor.
+- **That the organisms at the top are "more evolved".** All living species have had the same time to evolve since the common ancestor.
+- **A fixed answer.** Trees are **hypotheses** based on evidence. As new evidence is found, the tree can change.
 
 ### Evidence used to build evolutionary trees
 
 Scientists build evolutionary trees using several types of evidence:
 
-- **Fossils.** Fossils show the structure of organisms that lived in the past and when they existed. Fossils that have features of two groups can show a common ancestor or a link between groups.
-- **Anatomy (body structure).** Organisms with similar body plans, skeletons or organs are likely to be related. For example, the forelimbs of humans, bats and whales have the same basic bone pattern.
-- **DNA and proteins.** Comparing DNA base sequences and protein sequences shows how closely related organisms are. The more similar the sequences, the more recently they shared a common ancestor. DNA evidence is now a major part of classification.
-- **Development.** Similarities in how embryos develop can also suggest a close relationship.
+1. **Fossils.** Fossils show the structure of organisms that lived in the past and when they existed. A fossil that has features of two groups can show a common ancestor or a link between the groups.
+2. **Anatomy (body structure).** Organisms with similar body plans, skeletons or organs are likely to be related. For example, the forelimbs of humans, bats and whales have the same basic bone pattern.
+3. **DNA and proteins.** Comparing DNA base sequences and protein sequences shows how closely related organisms are. The more similar the sequences, the more recently they shared a common ancestor. DNA evidence is now a major part of classification.
+4. **Development.** Similarities in how embryos develop can also suggest a close relationship.
 
 ### An example: the great apes
 
-An evolutionary tree for humans and other apes shows that humans and chimpanzees share a recent common ancestor. Gorillas split from the line leading to humans and chimpanzees earlier, and orang-utans split earlier still. The tree does not say that chimpanzees are "less evolved"; all living species have evolved for the same length of time from the common ancestor.
+An evolutionary tree for humans and other apes shows that humans and chimpanzees share a recent common ancestor. Gorillas split from the line leading to humans and chimpanzees earlier, and orang-utans split earlier still. The tree does not say that chimpanzees are "less evolved". All living species have evolved for the same length of time from the common ancestor.
 
-### Classification and evolutionary trees
+### Linking classification and evolutionary trees
 
 - The **Linnaean system** groups organisms into Kingdom, Phylum, Class, Order, Family, Genus and Species.
 - An **evolutionary tree** shows the relationships between these groups.
@@ -63,24 +75,28 @@ An evolutionary tree for humans and other apes shows that humans and chimpanzees
 ## Worked examples
 
 **Worked example 1. Reading a branching point (2 marks).**
+
 *On a tree, species A and B split from each other 2 million years ago. Species C split from the line leading to A and B 10 million years ago. Which two species are more closely related: A and B, or A and C?*
 
 - A and B (1 mark).
-- They share a more recent common ancestor because their branching point is more recent (2 million years ago, not 10 million years ago) (1 mark).
+- They share a more recent common ancestor because their branching point is more recent: 2 million years ago, not 10 million years ago (1 mark).
 
 **Worked example 2. Common ancestor (2 marks).**
+
 *What does a branching point on an evolutionary tree represent?*
 
 - A common ancestor of the groups that split from that point (1 mark).
 - The point where their lines of descent diverged (1 mark).
 
 **Worked example 3. Explaining human and chimpanzee relationships (2 marks).**
+
 *Explain why a student is wrong to say that humans evolved from chimpanzees.*
 
 - Humans and chimpanzees share a common ancestor (1 mark).
 - They both evolved from that ancestor along separate branches; neither modern species evolved from the other (1 mark).
 
 **Worked example 4. Using evidence (3 marks).**
+
 *Two species of whale have 99% similar DNA. Another species has 90% similar DNA. What does this suggest about the tree for these whales?*
 
 - The two species with 99% similarity are more closely related (1 mark).
@@ -93,21 +109,21 @@ Evolutionary tree questions often give you a diagram and ask you to read it. The
 
 - **Command word "state" or "give":** one word or short phrase from the tree. Example: "Name the common ancestor of species B and C." Answer: the label at the branching point between B and C.
 - **Command word "describe":** say what the tree shows. "Describe the relationship between the organisms." Use "share a common ancestor", "more closely related", "branching point", "more recent".
-- **Command word "explain":** link the evidence to the relationship. "Explain why species A and B are placed in the same genus." Answer: "They share a more recent common ancestor / they have similar DNA and characteristics (1 mark); so the tree places them in the same group (1 mark)."
+- **Command word "explain":** link the evidence to the relationship. Example: "Explain why species A and B are placed in the same genus." Answer: "They share a more recent common ancestor / they have similar DNA and characteristics (1 mark); so the tree places them in the same group (1 mark)."
 - **Mark-scheme wording:** AQA accepts "common ancestor" or "ancestor" at a branching point. Do not accept "one evolved from the other" for two modern species on the same tree.
 - **Diagram questions:** count the branching points. The group with the more recent split is more closely related. Quote the labels exactly as they appear on the tree.
 - **Evaluating evidence:** DNA evidence is strong because it shows similarity in base sequences; fossils show timing and structure.
 
 ## Common examiner mistakes
 
-- **Say that one modern species evolved from another.** Humans and chimpanzees share a common ancestor; humans did not evolve from modern chimpanzees.
-- **Confusing a branching point with a modern species.** A branching point is a common ancestor, not a living organism.
-- **Thinking a tree shows only direct lines of descent.** Every branch shows descent from the common ancestor at the base.
-- **Reading a tree as if the organisms at the top are "more evolved".** All living species have had the same time to evolve since the common ancestor.
-- **Ignoring the time labels or scale.** A recent branching point means a recent common ancestor. An older branching point means a more distant common ancestor.
-- **Thinking the tree never changes.** New fossil, anatomical or DNA evidence can change the tree.
-- **Mixing up classification groups with the tree.** Kingdom, Phylum and the other Linnaean groups are classification groups; the tree shows how the groups are related.
-- **Forgetting the evidence for relationships.** Marks usually need a reference to fossils, anatomy or DNA.
+- **Mistake:** saying one modern species evolved from another. **Correct version:** humans and chimpanzees share a common ancestor; humans did not evolve from modern chimpanzees.
+- **Mistake:** confusing a branching point with a modern species. **Correct version:** a branching point is a common ancestor, not a living organism.
+- **Mistake:** thinking a tree shows only direct lines of descent. **Correct version:** every branch shows descent from the common ancestor at the base.
+- **Mistake:** reading a tree as if the organisms at the top are "more evolved". **Correct version:** all living species have had the same time to evolve since the common ancestor.
+- **Mistake:** ignoring the time labels or scale. **Correct version:** a recent branching point means a recent common ancestor; an older branching point means a more distant common ancestor.
+- **Mistake:** thinking the tree never changes. **Correct version:** new fossil, anatomical or DNA evidence can change the tree.
+- **Mistake:** mixing up classification groups with the tree. **Correct version:** Kingdom, Phylum and the other Linnaean groups are classification groups; the tree shows how the groups are related.
+- **Mistake:** forgetting the evidence for relationships. **Correct version:** marks usually need a reference to fossils, anatomy or DNA.
 
 ## Self-check quiz
 
@@ -126,19 +142,13 @@ title: Evolutionary Trees - GCSE Biology
 channel: Launchpad Learning
 ```
 
-```youtube
-id: Ez5sNEgxgy8
-title: EVOLUTIONARY TREES GCSE Biology 9-1 | Combined Science (Revision & Qs)
-channel: emmatheteachie
-```
-
 ## Self-check answers
 
-1. An evolutionary tree is a branching diagram that shows how groups of organisms are related and how they evolved from common ancestors. (1 mark.)
-2. A common ancestor of the groups that split there. (1 mark.)
-3. The pair with the 5-million-year-old branching point, because they share a more recent common ancestor. (1 mark.)
-4. New evidence, for example new fossils or new DNA data, can show different relationships and change the tree. (1 mark.)
-5. Any two from: fossils, anatomy (body structure), DNA/protein sequences, development. (2 marks.)
-6. False. Humans and chimpanzees share a common ancestor; both evolved from that ancestor along separate branches. (2 marks: 1 for "false", 1 for the explanation.)
-7. The three domains are Archaea, Bacteria and Eukaryota; the three-domain system is Separate Biology only. (1 mark.)
-8. The more similar the DNA base sequences, the more closely related the species are and the more recent their common ancestor. (1 mark.)
+1. An evolutionary tree is a branching diagram that shows how groups of organisms are related and how they evolved from common ancestors. (1 mark)
+2. A common ancestor of the groups that split there. (1 mark)
+3. The pair with the 5-million-year-old branching point, because they share a more recent common ancestor. (1 mark)
+4. New evidence, for example new fossils or new DNA data, can show different relationships and change the tree. (1 mark)
+5. Any two from: fossils, anatomy (body structure), DNA/protein sequences, development. (2 marks)
+6. False. Humans and chimpanzees share a common ancestor; both evolved from that ancestor along separate branches. (2 marks: 1 for "false", 1 for the explanation)
+7. The three domains are Archaea, Bacteria and Eukaryota; the three-domain system is Separate Biology only. (1 mark)
+8. The more similar the DNA base sequences, the more closely related the species are and the more recent their common ancestor. (1 mark)
