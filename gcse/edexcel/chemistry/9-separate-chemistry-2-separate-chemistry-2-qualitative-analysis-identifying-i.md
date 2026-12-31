@@ -62,7 +62,7 @@ Do not use hydrochloric acid before a halide test: it contains chloride ions and
 
 The ionic equation is:
 
-$$\text{CO}_3^{2-}\text{(s)} + 2\text{H}^+\text{(aq)} \rightarrow \text{CO}_2\text{(g)} + \text{H}_2\text{O(l)}$$
+$$\text{CO}_3^{2-}\text{(aq)} + 2\text{H}^+\text{(aq)} \rightarrow \text{CO}_2\text{(g)} + \text{H}_2\text{O(l)}$$
 
 ### 5. Test for sulfate ions, $\text{SO}_4^{2-}$
 

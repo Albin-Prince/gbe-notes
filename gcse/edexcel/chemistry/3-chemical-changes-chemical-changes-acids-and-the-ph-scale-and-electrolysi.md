@@ -100,7 +100,7 @@ In an **aqueous** solution (a solution in water) there are ions from the dissolv
 
 At the **cathode** (negative):
 
-- If the metal is **less reactive than hydrogen** (for example $\text{Cu}^{2+}$, $\text{Ag}^+$ or $\text{Zn}^{2+}$), the metal is deposited.
+- If the metal is **less reactive than hydrogen** (for example $\text{Cu}^{2+}$ or $\text{Ag}^+$), the metal is deposited.
 - If the metal is **more reactive than hydrogen** (for example $\text{Na}^+$, $\text{K}^+$ or $\text{Ca}^{2+}$), hydrogen gas is produced:
 
 $$2\text{H}^+\text{(aq)} + 2\text{e}^- \rightarrow \text{H}_2\text{(g)}$$
@@ -163,7 +163,7 @@ In **concentrated sodium chloride solution** (brine), hydrogen forms at the cath
 **Worked example 1 (exam style, 4 marks).** A student electrolyses aqueous copper sulfate using inert graphite electrodes. Predict the product at each electrode and write the half equation for the reaction at the cathode.
 
 - At the **cathode**, copper is produced, because copper is less reactive than hydrogen (1 mark).
-- $\text{Cu}^{2+} + 2\text{e}^- \rightarrow \text{Cu}$ (1 mark for correct ions and electrons; 1 mark for a balanced equation with state symbols).
+- $\text{Cu}^{2+}\text{(aq)} + 2\text{e}^- \rightarrow \text{Cu(s)}$ (1 mark for correct ions and electrons; 1 mark for a balanced equation with state symbols).
 - At the **anode**, oxygen is produced, because sulfate ions are present and there is no halide ion (1 mark).
 
 **Worked example 2 (exam style, 3 marks).** Explain why the blue colour of the copper sulfate solution fades during the electrolysis in Worked example 1.
