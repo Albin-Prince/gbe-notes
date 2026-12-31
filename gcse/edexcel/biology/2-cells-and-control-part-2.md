@@ -54,7 +54,7 @@ Neurones do not touch. There is a tiny gap between them called a **synapse**. An
 
 Think of it like passing a message across a river: the messenger cannot jump, so the message is put in a bottle (vesicle), floated across (diffusion) and read by the person on the other bank (receptor). Because the bottles only float one way and the receptors are only on the next bank, the message travels in **one direction only**.
 
-![A reflex arc showing the pathway from stimulus to response](images/edexcel/biology/edexcel-bio-reflex-arc.png)
+![A reflex arc showing the pathway from stimulus to response](images/edexcel/biology/edex-bio-reflex-arc.png)
 
 ### 4. Reflex arcs
 
@@ -62,7 +62,7 @@ A **reflex action** is a fast, automatic response that protects the body. You pu
 
 The pathway is called a **reflex arc**. Learn the order:
 
-$$\\text{stimulus} \\rightarrow \\text{receptor} \\rightarrow \\text{sensory neurone} \\rightarrow \\text{relay neurone (in the spinal cord)} \\rightarrow \\text{motor neurone} \\rightarrow \\text{effector (muscle)} \\rightarrow \\text{response}$$
+$$\text{stimulus} \rightarrow \text{receptor} \rightarrow \text{sensory neurone} \rightarrow \text{relay neurone (in the spinal cord)} \rightarrow \text{motor neurone} \rightarrow \text{effector (muscle)} \rightarrow \text{response}$$
 
 Steps in a reflex action (for example, pulling your hand away from a hot object):
 

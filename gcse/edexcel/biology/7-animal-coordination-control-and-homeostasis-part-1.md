@@ -53,7 +53,7 @@ Four hormones control the cycle (7.5, Higher tier):
 - **LH** (luteinising hormone), from the pituitary gland, causes ovulation on day 14.
 - **Progesterone**, from the empty egg follicle (the corpus luteum) after ovulation, keeps the uterus lining thick. It also stops FSH and LH, so no new egg matures while a pregnancy may be starting.
 
-![Hormones in the menstrual cycle](images/edexcel/biology/edexcel-bio-menstrual-cycle.png)
+![Hormones in the menstrual cycle](images/edexcel/biology/edex-bio-menstrual-cycle.png)
 
 ### 3. Contraception and fertility treatment (7.6–7.8)
 

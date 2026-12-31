@@ -148,9 +148,9 @@ Together they help a doctor decide whether to give **lifestyle advice** (a healt
 8. Give one limitation of using BMI alone to judge whether a person has too much body fat.
 
 ```youtube
-id: r8zVXKbtbFs
-title: GCSE Biology - Regulating Glucose | Glucose & Glycogen & Glucagon | Blood Glucose Graphs
-channel: Cognito
+id: H6DrSG_KQjo
+title: GCSE Biology Revision "Lifestyle and Disease"
+channel: Freesciencelessons
 ```
 
 ```youtube

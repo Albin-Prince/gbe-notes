@@ -29,7 +29,7 @@ At **fertilisation**, a sperm or pollen nucleus joins an egg nucleus to make a *
 - Bases pair in a fixed way: **A with T**, **C with G** (complementary base pairs).
 - The pairs are held by weak **hydrogen bonds**, so the strands can unzip for copying.
 
-![DNA double helix with complementary base pairs](images/edexcel/biology/edexcel-bio-dna.png)
+![DNA double helix with complementary base pairs](images/edexcel/biology/edex-bio-dna.png)
 
 The **genome** is all the DNA of an organism. A **gene** is a section of DNA that codes for the sequence of amino acids in a protein. An **allele** is one version of a gene. Do not mix these three words up: genome = the whole book, gene = one recipe, allele = one spelling of that recipe.
 

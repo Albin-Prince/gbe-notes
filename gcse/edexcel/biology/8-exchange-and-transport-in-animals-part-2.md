@@ -21,7 +21,7 @@ This two-loop design keeps oxygen-rich blood coming from the lungs separate from
 
 ### 2. Inside the heart (8.8)
 
-![The human heart and its main vessels](images/edexcel/biology/edexcel-bio-heart.png)
+![The human heart and its main vessels](images/edexcel/biology/edex-bio-heart.png)
 
 The heart has four chambers and several main blood vessels.
 

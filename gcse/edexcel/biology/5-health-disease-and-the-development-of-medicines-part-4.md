@@ -14,6 +14,8 @@ Many marks in this topic come from using numbers, not from learning facts. You n
 
 Here is each skill from the start.
 
+Think of each formula as a recipe. The numbers are the ingredients and the units are the measuring jug: if you use the wrong amount or the wrong jug, the dish fails even when you follow every step. So each skill below starts with the units.
+
 ### 1. BMI: body mass index
 
 BMI compares a person's mass with their height. It is a quick way to judge whether a person is a healthy mass for their height.
@@ -173,15 +175,15 @@ $$\text{mean} = \frac{\text{sum of values}}{\text{number of values}}$$
 8. Give one limitation of using BMI to judge a person's health.
 
 ```youtube
-id: jRzIhanvvVU
-title: GCSE Biology - Health & Disease (2027/28 exams)
+id: rJJrR8h-DtA
+title: GCSE Biology - How to convert between nm, um, mm, m and km (2026/27 exams)
 channel: Cognito
 ```
 
 ```youtube
-id: uQt5bRIkD4g
-title: GCSE Biology Revision "Antibiotics"
-channel: Freesciencelessons
+id: MTxNPBupKMo
+title: GCSE Maths - Percentage Increase and Decrease (Multiplier Method) (2026/27 exams)
+channel: Cognito
 ```
 
 ## Self-check answers

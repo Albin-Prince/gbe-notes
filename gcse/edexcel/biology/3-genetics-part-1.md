@@ -43,7 +43,7 @@ Think of DNA as a recipe book. The book is the **genome**; each recipe is a **ge
 - The two strands are held together by **complementary base pairs**: **A pairs with T**, and **C pairs with G**.
 - The base pairs are joined by weak **hydrogen bonds**, so the strands can unzip when the DNA is copied.
 
-![DNA double helix with complementary base pairs](images/edexcel/biology/edexcel-bio-dna.png)
+![DNA double helix with complementary base pairs](images/edexcel/biology/edex-bio-dna.png)
 
 - The **genome** is the entire DNA of an organism.
 - A **gene** is a short section of DNA that codes for the sequence of amino acids in one protein. Proteins carry out almost every job in a cell.

@@ -51,13 +51,13 @@ The **50th percentile** is the middle line: half of children are above it and ha
 
 Watch a real chart like watching a train on a track: a train that stays on its track is fine. A train that jumps several tracks has a problem that needs checking.
 
-![The stages of mitosis and the cell cycle](images/edexcel/biology/edexcel-bio-mitosis.png)
+![The stages of mitosis and the cell cycle](images/edexcel/biology/edex-bio-mitosis.png)
 
 ### 3. The maths you need
 
 **Percentage increase** shows how much a value has grown compared with the starting value:
 
-$$\\text{percentage increase} = \\frac{\\text{change}}{\\text{original value}} \\times 100\\%$$
+$$\text{percentage increase} = \frac{\text{change}}{\text{original value}} \times 100\%$$
 
 Always do it in three steps:
 
@@ -67,7 +67,7 @@ Always do it in three steps:
 
 **Percentage of a value** (for example, "what is 15% of 40 kg?"):
 
-$$15\\% \\text{ of } 40 = \\frac{15}{100} \\times 40 = 6\\ \\text{kg}$$
+$$15\% \text{ of } 40 = \frac{15}{100} \times 40 = 6\ \text{kg}$$
 
 **Reading a percentile chart:** find the child's age on the x-axis, go straight up to the point, then go straight across to the y-axis to read the value. To read a percentile: find the child's age and value on the chart, see which line the point sits on and read its label.
 
@@ -90,15 +90,15 @@ $$15\\% \\text{ of } 40 = \\frac{15}{100} \\times 40 = 6\\ \\text{kg}$$
 
 **Worked example 1 (2 marks).** A child grows from 120 cm to 132 cm in one year. Calculate the percentage increase in height.
 
-1. Change = $132 - 120 = 12\\ \\text{cm}$
-2. Percentage increase = $\\frac{12}{120} \\times 100\\% = 10\\%$
+1. Change = $132 - 120 = 12\ \text{cm}$
+2. Percentage increase = $\frac{12}{120} \times 100\% = 10\%$
 
 **Answer: 10%** (2 marks: correct working, correct answer with %).
 
 **Worked example 2 (2 marks).** A baby weighs 4.5 kg at birth and 6.3 kg at 6 months. Calculate the percentage increase in weight.
 
-1. Change = $6.3 - 4.5 = 1.8\\ \\text{kg}$
-2. Percentage increase = $\\frac{1.8}{4.5} \\times 100\\% = 40\\%$
+1. Change = $6.3 - 4.5 = 1.8\ \text{kg}$
+2. Percentage increase = $\frac{1.8}{4.5} \times 100\% = 40\%$
 
 **Answer: 40%** (2 marks).
 
@@ -168,7 +168,7 @@ channel: Cognito
 2. At the **meristems** in the tips of shoots and roots. (1 mark)
 3. To **monitor a child's growth** over time by comparing weight, length or head size with other children of the same age and sex. (1 mark)
 4. He is **heavier than 25%** of boys of the same age and sex, and lighter than 75%. (2 marks)
-5. Change = $7\\ \\text{cm}$; $\\frac{7}{140} \\times 100\\% = 5\\%$. (2 marks: working, answer with %)
+5. Change = $7\ \text{cm}$; $\frac{7}{140} \times 100\% = 5\%$. (2 marks: working, answer with %)
 6. The baby has crossed several percentile lines downwards, which may show a **growth problem** such as poor feeding or illness. The baby should be **checked by a doctor or health visitor**. (2 marks)
 7. Plants grow at **meristems** in the tips of shoots and roots and keep growing throughout life. Animals grow **all over** the body and growth **stops at adulthood** (also animals have limited regrowth). (2 marks)
 8. The new cell **elongates** (gets longer) and then **differentiates** into a specialised plant cell. (2 marks)

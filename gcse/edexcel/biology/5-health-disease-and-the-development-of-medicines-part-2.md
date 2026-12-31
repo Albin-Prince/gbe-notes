@@ -45,7 +45,7 @@ If a pathogen gets past the barriers, it enters your body and starts to cause da
 5. The antigens also trigger the production of **memory lymphocytes** that stay in the blood for a long time.
 6. If the same pathogen enters again, the memory lymphocytes divide quickly and make many antibodies at once. This is the **secondary response**. It is faster and stronger than the first response, so the pathogen is destroyed before symptoms develop.
 
-![The immune response and immunisation](images/edexcel/biology/edexcel-bio-immune-response.png)
+![The immune response and immunisation](images/edexcel/biology/edex-bio-immune-response.png)
 
 **Why the first response is slow:** before the first infection, the body has very few lymphocytes that make the right antibody. It takes time to find the right lymphocyte, make lots of it and produce enough antibodies. That time is why you feel ill. After the first infection, memory lymphocytes are already waiting.
 

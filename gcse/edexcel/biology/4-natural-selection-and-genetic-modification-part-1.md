@@ -32,7 +32,7 @@ You need the vocabulary of this chapter because exam questions expect the exact 
 4. Some individuals have variants that help them **survive better** in their environment. They are more likely to survive and **reproduce**, so they pass on their advantageous alleles.
 5. Over many generations, the **frequency of the advantageous alleles increases** and the population evolves.
 
-![Natural selection in beetles](images/edexcel/biology/edexcel-bio-natural-selection.png)
+![Natural selection in beetles](images/edexcel/biology/edex-bio-natural-selection.png)
 
 ### 4. Natural selection in real life: antibiotic resistance (4.3)
 

@@ -66,7 +66,7 @@ Think of the vessels as roads: arteries are the fast motorways leaving the city 
 
 The heart is a muscular pump with **double circulation**: the right side pumps oxygen-poor blood to the lungs and the left side pumps oxygen-rich blood to the body. In one circuit the blood travels heart → lungs → heart, and in the second it travels heart → body → heart.
 
-![The human heart and its main vessels](images/edexcel/biology/edexcel-bio-heart.png)
+![The human heart and its main vessels](images/edexcel/biology/edex-bio-heart.png)
 
 Main parts:
 

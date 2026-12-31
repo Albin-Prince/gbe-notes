@@ -61,7 +61,7 @@ The body has two lines of defence. The first line stops pathogens getting in; th
 
 The immune response is shown here:
 
-![The immune response and immunisation](images/edexcel/biology/edexcel-bio-immune-response.png)
+![The immune response and immunisation](images/edexcel/biology/edex-bio-immune-response.png)
 
 ### 6. Preventing and treating disease
 

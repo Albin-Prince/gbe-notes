@@ -12,6 +12,8 @@ $$ \text{6CO}_2 + \text{6H}_2\text{O} \xrightarrow{\text{light energy, chlorophy
 
 Core practical 6.5 asks: **how does light intensity affect the rate of photosynthesis?** To answer it, you must be able to (1) change light intensity in a controlled way, (2) measure the rate of photosynthesis as a number, and (3) keep every other factor the same. A **rate** is how much happens in a certain time, for example bubbles of oxygen per minute.
 
+Think of the lamp as a shower head spraying water over a plant. Hold the shower head close and the spray hits the plant hard; move it farther away and the same spray spreads out, so the plant gets less water. Light from a lamp spreads out in the same way, so distance changes how much light reaches the plant.
+
 ### How to change and measure light intensity
 
 1. Put a lamp a measured distance (for example 10, 20, 30, 40 or 50 cm) from the plant or algal balls. The **distance from the lamp** is the independent variable.

@@ -6,6 +6,8 @@
 
 Many marks in this topic are lost not because the student knows nothing, but because a word is used loosely or two ideas are muddled. This leaf teaches each idea in the topic again, briefly and from zero, and then lists the mistakes that examiners see most often. Read the ideas first, then the mistakes: each mistake makes sense once you know the correct version.
 
+Think of the ideas in this topic as tools in a toolbox. You cannot use a tool safely until you know its correct name and what it is for. This page names each tool correctly, then shows the mix-ups that lose marks.
+
 ### 1. Cell division: mitosis
 
 A **cell** copies itself and splits to make new cells. The full life of a cell from one division to the next is the **cell cycle**. It has three stages:
@@ -18,7 +20,7 @@ A **cell** copies itself and splits to make new cells. The full life of a cell f
 
 Compare this with **meiosis**, which happens only in the sex organs and makes **four haploid gametes** (sperm or egg cells) that are all genetically different. Mitosis and meiosis are not the same thing.
 
-![The stages of mitosis and the cell cycle](images/edexcel/biology/edexcel-bio-mitosis.png)
+![The stages of mitosis and the cell cycle](images/edexcel/biology/edex-bio-mitosis.png)
 
 ### 2. Differentiation, stem cells and cancer
 
@@ -38,7 +40,7 @@ A **stem cell** is a cell that has not specialised. It can divide to make more s
 
 A **stimulus** is a change in the environment. A **receptor** detects it. The impulse travels in this order:
 
-$$\\text{stimulus} \\rightarrow \\text{receptor} \\rightarrow \\text{sensory neurone} \\rightarrow \\text{relay neurone (spinal cord)} \\rightarrow \\text{motor neurone} \\rightarrow \\text{effector (muscle or gland)} \\rightarrow \\text{response}$$
+$$\text{stimulus} \rightarrow \text{receptor} \rightarrow \text{sensory neurone} \rightarrow \text{relay neurone (spinal cord)} \rightarrow \text{motor neurone} \rightarrow \text{effector (muscle or gland)} \rightarrow \text{response}$$
 
 Between two neurones is a **synapse**, a tiny gap. The electrical impulse cannot jump the gap. The first neurone releases a **neurotransmitter**, which **diffuses** across the space and binds to **receptors** on the next neurone, starting a new impulse.
 

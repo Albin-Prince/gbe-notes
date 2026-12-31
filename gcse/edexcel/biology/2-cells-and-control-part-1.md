@@ -27,7 +27,7 @@ Mitosis itself has four named stages. Learn them in order:
 | **Anaphase** | Spindle fibres pull the two halves (chromatids) of each chromosome to opposite ends of the cell. | **A**part |
 | **Telophase** | Two new nuclear membranes form, one around each set of chromosomes. The chromosomes uncoil again. | **T**wo nuclei |
 
-![The stages of mitosis and the cell cycle](images/edexcel/biology/edexcel-bio-mitosis.png)
+![The stages of mitosis and the cell cycle](images/edexcel/biology/edex-bio-mitosis.png)
 
 **Result:** mitosis gives **two daughter cells** that are **genetically identical** to each other and to the parent cell. Both are diploid. Mitosis is used for:
 
@@ -68,11 +68,11 @@ The nervous system detects changes and coordinates responses.
 
 A reflex arc (for example, pulling your hand away from a hot plate) follows this fixed order:
 
-$$\\text{stimulus} \\rightarrow \\text{receptor} \\rightarrow \\text{sensory neurone} \\rightarrow \\text{relay neurone (CNS)} \\rightarrow \\text{motor neurone} \\rightarrow \\text{effector (muscle)} \\rightarrow \\text{response}$$
+$$\text{stimulus} \rightarrow \text{receptor} \rightarrow \text{sensory neurone} \rightarrow \text{relay neurone (CNS)} \rightarrow \text{motor neurone} \rightarrow \text{effector (muscle)} \rightarrow \text{response}$$
 
 Between two neurones there is a tiny gap called a **synapse**. An electrical impulse cannot jump the gap, so the end of the first neurone releases a chemical called a **neurotransmitter**. The neurotransmitter diffuses across the gap and binds to receptors on the next neurone, starting a new impulse. Because of this one-way chemical relay, impulses travel in one direction only.
 
-![A reflex arc showing the pathway from stimulus to response](images/edexcel/biology/edexcel-bio-reflex-arc.png)
+![A reflex arc showing the pathway from stimulus to response](images/edexcel/biology/edex-bio-reflex-arc.png)
 
 ### 4. Growth and percentiles
 
