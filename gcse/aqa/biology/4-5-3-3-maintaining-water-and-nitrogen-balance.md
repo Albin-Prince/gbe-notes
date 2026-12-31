@@ -2,15 +2,22 @@
 
 ## What you need to know
 
-The body must keep the concentration of **water** and **ions** (salts) in the blood and tissue fluid constant. If there is too much water, cells swell and can burst; if there is too little, cells lose water and cannot work properly. The body must also remove the waste product **urea**, which is toxic if it builds up. The **kidneys** carry out these jobs by filtering the blood and producing urine. This sub-point is **Separate Biology only** (it is not assessed in Combined Science: Trilogy).
+Your body must keep the amounts of **water** and **ions** (salts) in the blood and tissue fluid steady. If there is too much water, cells swell and can burst; if there is too little, cells lose water and cannot work properly. The body must also remove the waste product **urea**, because it is toxic if it builds up.
+
+The **kidneys** do both jobs. They filter the blood and produce **urine**.
+
+> **Analogy:** Think of the kidneys as a water-treatment plant. Dirty water comes in, the plant removes the waste and returns the clean water to the system, and the unwanted material leaves as waste. The body decides how much water to keep, not the plant.
+
+This sub-point is **Separate Biology only** (it is not assessed in Combined Science: Trilogy).
 
 ### Where urea comes from
 
-- The body cannot store **excess amino acids**.
-- In the **liver**, excess amino acids are broken down in a process called **deamination**.
-- The amino group is converted to **ammonia**, and then to **urea**, which is much less toxic.
-- Urea is carried in the blood to the **kidneys**, which remove it in urine.
-- The rest of the amino acid molecule is used as fuel for respiration or stored.
+1. Proteins in food are digested into **amino acids**.
+2. The body uses amino acids it needs. It cannot store **excess amino acids**.
+3. In the **liver**, excess amino acids are broken down in a process called **deamination**.
+4. The amino group is turned into **ammonia**, and then into **urea**, which is much less toxic.
+5. Urea is carried in the blood to the **kidneys**, which remove it in urine.
+6. The rest of the amino acid molecule is used as fuel for respiration or stored.
 
 ### How the kidneys work
 
@@ -21,7 +28,12 @@ The body must keep the concentration of **water** and **ions** (salts) in the bl
 
 ### Control of water content by ADH
 
-**ADH** (antidiuretic hormone) is released by the **pituitary gland**. It controls how much water the kidneys reabsorb. This is a **negative feedback** loop.
+**ADH** (antidiuretic hormone) is a hormone released by the **pituitary gland**. It controls how much water the kidneys reabsorb. The control is a **negative feedback** loop.
+
+1. The **hypothalamus** in the brain detects the water content of the blood.
+2. The **pituitary gland** releases **more** ADH when the blood is too concentrated (water too low), or **less** ADH when the blood is too dilute (water too high).
+3. ADH makes the kidneys reabsorb more or less water.
+4. Blood water content returns to normal.
 
 | Blood water concentration | What happens | Urine produced |
 | --- | --- | --- |
@@ -38,7 +50,7 @@ If the kidneys stop working (**kidney failure**), urea and other waste products 
 
 | Treatment | How it works | Advantages and drawbacks |
 | --- | --- | --- |
-| **Dialysis** | Blood is passed through a dialysis machine containing a **partially permeable membrane**. Dialysis fluid has the same concentration of glucose and salts as healthy blood but contains **no urea**, so urea diffuses from the blood into the fluid. | Does not cure kidney failure: treatment is needed several times a week, each session takes a few hours and the person must follow a strict diet. No donor is needed. |
+| **Dialysis** | Blood is passed through a dialysis machine containing a **partially permeable membrane**. The dialysis fluid has the same concentration of glucose and salts as healthy blood but contains **no urea**, so urea diffuses from the blood into the fluid. | Does not cure kidney failure: treatment is needed several times a week, each session takes a few hours and the person must follow a strict diet. No donor is needed. |
 | **Kidney transplant** | A healthy kidney from a donor (a person who has died or a living donor) is put into the patient. | Gives a more normal life and does not need regular dialysis, but there is a shortage of donor kidneys and the patient must take **immunosuppressant drugs** for life to stop the body rejecting the new kidney. |
 
 ## Key terms
@@ -106,14 +118,14 @@ Typical mark-scheme wording:
 
 ## Common examiner mistakes
 
-- **Saying ADH makes more urine.** ADH makes the kidneys reabsorb **more water**, so **less** (a small volume of concentrated) urine is produced.
-- **Saying ADH is released by the kidneys.** ADH is released by the **pituitary gland**; the **kidneys** are the target organ.
-- **Saying the kidneys make urea.** Urea is made in the **liver** by **deamination** of excess amino acids.
-- **Saying dialysis removes all waste by active transport.** Urea leaves the blood by **diffusion** through a partially permeable membrane.
-- **Saying dialysis fluid has no glucose or salts.** It has the **same** concentration of glucose and salts as healthy blood, so useful substances do not diffuse out.
-- **Forgetting immunosuppressant drugs.** A kidney transplant patient must take them for life to stop rejection.
-- **Mixing up glucose and urea reabsorption.** All glucose is reabsorbed in a healthy kidney; the amount of water and ions reabsorbed varies with the body's needs.
-- **Writing "filtration" and "reabsorption" as the same thing.** Filtration removes small molecules from the blood at the start; reabsorption returns useful substances to the blood.
+- **Mistake:** "ADH makes more urine." **Correct version:** ADH makes the kidneys reabsorb **more water**, so **less** (a small volume of concentrated) urine is produced.
+- **Mistake:** "ADH is released by the kidneys." **Correct version:** ADH is released by the **pituitary gland**; the **kidneys** are the target organ.
+- **Mistake:** "The kidneys make urea." **Correct version:** Urea is made in the **liver** by **deamination** of excess amino acids.
+- **Mistake:** "Dialysis removes all waste by active transport." **Correct version:** Urea leaves the blood by **diffusion** through a partially permeable membrane.
+- **Mistake:** "Dialysis fluid has no glucose or salts." **Correct version:** It has the **same** concentration of glucose and salts as healthy blood, so useful substances do not diffuse out.
+- **Mistake:** Forgetting immunosuppressant drugs. **Correct version:** A kidney transplant patient must take them for life to stop rejection.
+- **Mistake:** Mixing up glucose and urea reabsorption. **Correct version:** All glucose is reabsorbed in a healthy kidney; the amount of water and ions reabsorbed varies with the body's needs.
+- **Mistake:** Treating filtration and reabsorption as the same thing. **Correct version:** Filtration removes small molecules from the blood at the start; reabsorption returns useful substances to the blood.
 
 ## Self-check quiz
 

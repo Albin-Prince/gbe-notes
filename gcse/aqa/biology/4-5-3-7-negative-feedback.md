@@ -2,7 +2,9 @@
 
 ## What you need to know
 
-**Negative feedback** is a control mechanism that keeps a value in the body close to a normal level (a **set point**). If a level rises above normal, the body responds to bring it **down**; if a level falls below normal, the body responds to bring it **up**. The response always **opposes** the original change.
+**Negative feedback** is a control mechanism that keeps a value in the body close to a normal level (a **set point**). If a level rises above normal, the body responds to bring it **down**. If a level falls below normal, the body responds to bring it **up**. The response always **opposes** the original change.
+
+Think of a room thermostat. If the room gets too hot, the heater switches off and the room cools down. If the room gets too cold, the heater switches on and the room warms up. The system always pushes back towards the set temperature.
 
 Negative feedback is important because it keeps the internal environment steady (**homeostasis**). This protects enzymes and cells from temperatures or concentrations that are too high or too low. A level does not stay perfectly constant: it fluctuates in a narrow range around the set point.
 
@@ -10,8 +12,8 @@ This sub-point is **Higher tier only**, so it is assessed on Higher tier papers 
 
 ### The general pattern of a negative feedback loop
 
-1. A **receptor** or coordination centre detects that a level has moved away from normal.
-2. A **coordination centre** processes the information and triggers a response.
+1. A **receptor** detects that a level has moved away from normal.
+2. A **coordination centre** (such as the brain or pancreas) processes the information and triggers a response.
 3. An **effector** (a muscle or gland) carries out the response.
 4. The response brings the level **back towards normal**, so the original stimulus is reduced and the response stops.
 
@@ -35,13 +37,13 @@ This is also controlled by negative feedback.
 
 ### Example 3: Thyroxine and metabolic rate
 
-**Thyroxine** is a hormone made by the **thyroid gland**. It **stimulates the basal metabolic rate** (the rate at which cells use energy at rest). It also plays an important role in **growth and development**.
+**Thyroxine** is a hormone made by the **thyroid gland** (a gland in the neck). It **stimulates the basal metabolic rate** (the rate at which cells use energy at rest). It also plays an important role in **growth and development**.
 
 Thyroxine levels are controlled by negative feedback:
 
-1. If the metabolic rate falls, the **hypothalamus** detects this and releases **TRH** (thyrotrophin releasing hormone).
+1. If the metabolic rate falls, the **hypothalamus** (a part of the brain) detects this and releases **TRH** (thyrotrophin releasing hormone).
 2. TRH stimulates the **pituitary gland** to release **TSH** (thyroid stimulating hormone).
-3. TSH stimulates the **thyroid gland** to release **thyroxine**.
+3. TSH travels in the blood and stimulates the **thyroid gland** to release **thyroxine**.
 4. Thyroxine raises the **metabolic rate** of body cells back towards normal.
 5. When thyroxine levels are **high**, excess thyroxine **inhibits** the release of TRH from the hypothalamus and TSH from the pituitary gland.
 6. Less TSH means less thyroxine is made, so thyroxine levels fall back towards normal.
@@ -50,7 +52,7 @@ You may be asked to **interpret a simple diagram** of this loop. Trace the arrow
 
 ### Example 4: Adrenaline (not negative feedback)
 
-**Adrenaline** is produced by the **adrenal glands** in times of **fear or stress**. It prepares the body for **"fight or flight"**:
+**Adrenaline** is produced by the **adrenal glands** (glands above the kidneys) in times of **fear or stress**. It prepares the body for **"fight or flight"**:
 
 - It increases the **heart rate**.
 - It boosts the delivery of **oxygen and glucose** to the brain and muscles.
@@ -133,14 +135,14 @@ Mark-scheme wording to learn:
 
 ## Common examiner mistakes
 
-- **Saying negative feedback makes a change bigger.** Negative feedback reverses the change and brings the level back towards normal.
-- **Saying thyroxine is made by the pituitary gland.** The thyroid gland makes thyroxine; the pituitary makes TSH.
-- **Saying TSH is made by the thyroid.** TSH comes from the pituitary; the thyroid responds to it by releasing thyroxine.
-- **Mixing up TRH and TSH.** TRH comes from the hypothalamus and stimulates the pituitary; TSH comes from the pituitary and stimulates the thyroid.
-- **Confusing thyroxine and adrenaline.** Thyroxine controls basal metabolic rate and is controlled by negative feedback; adrenaline is released in fear or stress for "fight or flight".
-- **Saying adrenaline lowers heart rate or stores glucose.** Adrenaline increases heart rate and releases glucose to supply the brain and muscles.
-- **Saying a level stays exactly constant.** Negative feedback keeps a factor within a narrow range around a set point; it does not stop all change.
-- **Forgetting a response in a feedback answer.** A full explanation needs the stimulus, the hormone, the target, the effect and the return to normal.
+- **Mistake:** saying negative feedback makes a change bigger. **Correct version:** negative feedback reverses the change and brings the level back towards normal.
+- **Mistake:** saying thyroxine is made by the pituitary gland. **Correct version:** the thyroid gland makes thyroxine; the pituitary makes TSH.
+- **Mistake:** saying TSH is made by the thyroid. **Correct version:** TSH comes from the pituitary; the thyroid responds to it by releasing thyroxine.
+- **Mistake:** mixing up TRH and TSH. **Correct version:** TRH comes from the hypothalamus and stimulates the pituitary; TSH comes from the pituitary and stimulates the thyroid.
+- **Mistake:** confusing thyroxine and adrenaline. **Correct version:** thyroxine controls basal metabolic rate and is controlled by negative feedback; adrenaline is released in fear or stress for "fight or flight".
+- **Mistake:** saying adrenaline lowers heart rate or stores glucose. **Correct version:** adrenaline increases heart rate and releases glucose to supply the brain and muscles.
+- **Mistake:** saying a level stays exactly constant. **Correct version:** negative feedback keeps a factor within a narrow range around a set point; it does not stop all change.
+- **Mistake:** forgetting a response in a feedback answer. **Correct version:** a full explanation needs the stimulus, the hormone, the target, the effect and the return to normal.
 
 ## Self-check quiz
 
@@ -157,12 +159,6 @@ Mark-scheme wording to learn:
 id: _Mts354VC7A
 title: GCSE Biology Revision "Negative Feedback"
 channel: Freesciencelessons
-```
-
-```youtube
-id: Vi83Aeu9FbA
-title: Thyroxine - GCSE Biology
-channel: Launchpad Learning
 ```
 
 ## Self-check answers

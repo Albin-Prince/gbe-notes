@@ -2,7 +2,9 @@
 
 ## What you need to know
 
-Plant hormones are used in **agriculture** (growing crops and livestock) and **horticulture** (growing plants in gardens, nurseries and greenhouses) to control plant growth. You need to describe the effects of plant hormones and the different ways people use them. This sub-point is **Separate Biology only** and **Higher tier only**, so it is assessed on Higher tier Biology papers only.
+Plant hormones are chemicals made by a plant to control its growth. People also **use** these same chemicals as tools. They are used in **agriculture** (growing crops and livestock) and **horticulture** (growing plants in gardens, nurseries and greenhouses). You need to describe the effects of plant hormones and the different ways people use them. This sub-point is **Separate Biology only** and **Higher tier only**, so it is assessed on Higher tier Biology papers only.
+
+Think of plant hormones as a set of remote controls for a plant: one makes fruit ripen, one wakes seeds up, and one makes roots grow.
 
 | Hormone | Natural effect in the plant | Use by people |
 | --- | --- | --- |
@@ -100,14 +102,14 @@ Mark-scheme wording to learn:
 
 ## Common examiner mistakes
 
-- **Confusing ethene with ethane.** Ethene controls ripening; ethane is a fuel alkane and is not a plant hormone.
-- **Mixing up gibberellins and ethene.** Gibberellins end seed dormancy, promote flowering and increase fruit size; ethene controls ripening.
-- **Saying ethene causes seeds to germinate.** Gibberellins initiate seed germination.
-- **Saying rooting powder is a fertiliser.** It contains auxin, which stimulates roots to grow on cuttings.
-- **Saying auxin weed killers only kill weeds by poisoning them instantly.** High auxin causes abnormal, uncontrolled growth that disrupts and kills the weed.
-- **Forgetting the effect on biodiversity.** Weed killers reduce plant diversity, which reduces food and habitats for other organisms.
-- **Giving only one side in an evaluate question.** Include benefits and drawbacks, then a conclusion.
-- **Saying auxin is used to increase fruit size.** Gibberellins increase fruit size; auxin is used for weed killers, rooting powders and tissue culture.
+- **Mistake:** confusing ethene with ethane. **Correct version:** ethene controls ripening; ethane is a fuel alkane and is not a plant hormone.
+- **Mistake:** mixing up gibberellins and ethene. **Correct version:** gibberellins end seed dormancy, promote flowering and increase fruit size; ethene controls ripening.
+- **Mistake:** saying ethene causes seeds to germinate. **Correct version:** gibberellins initiate seed germination.
+- **Mistake:** saying rooting powder is a fertiliser. **Correct version:** it contains auxin, which stimulates roots to grow on cuttings.
+- **Mistake:** saying auxin weed killers only kill weeds by poisoning them instantly. **Correct version:** high auxin causes abnormal, uncontrolled growth that disrupts and kills the weed.
+- **Mistake:** forgetting the effect on biodiversity. **Correct version:** weed killers reduce plant diversity, which reduces food and habitats for other organisms.
+- **Mistake:** giving only one side in an evaluate question. **Correct version:** include benefits and drawbacks, then a conclusion.
+- **Mistake:** saying auxin is used to increase fruit size. **Correct version:** gibberellins increase fruit size; auxin is used for weed killers, rooting powders and tissue culture.
 
 ## Self-check quiz
 

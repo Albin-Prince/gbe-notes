@@ -2,33 +2,38 @@
 
 ## What you need to know
 
-Blood glucose concentration must be kept within a narrow range. Too much glucose can damage blood vessels, kidneys, eyes and nerves; too little glucose (hypoglycaemia) leaves cells without the fuel they need for respiration, causing confusion, shaking and, in severe cases, unconsciousness. The **pancreas** monitors blood glucose concentration and releases the hormones **insulin** and **glucagon**. The control of blood glucose is an example of **negative feedback**.
+Every cell needs **glucose** (a sugar) as fuel for **respiration**, the reactions that release energy. Glucose travels to the cells in the blood. The amount of glucose in the blood, the **blood glucose concentration**, must be kept within a narrow range.
 
-### When blood glucose is too high
+- Too much glucose can damage blood vessels, kidneys, eyes and nerves.
+- Too little glucose (hypoglycaemia) leaves cells without fuel. This causes confusion, shaking and, in severe cases, unconsciousness.
 
-This happens after a meal containing carbohydrates.
+The **pancreas** (an organ behind the stomach) monitors the blood glucose concentration. It releases two hormones to control it: **insulin** and **glucagon**. The control works by **negative feedback**: a change triggers a response that reverses the change.
 
-1. The pancreas detects the rise in blood glucose concentration.
-2. The pancreas releases **insulin** into the blood.
-3. Insulin causes **liver and muscle cells** to take up **glucose** from the blood.
-4. In the liver and muscles, excess glucose is converted to **glycogen** for storage.
-5. Blood glucose concentration falls back to normal.
+> **Analogy:** Think of the blood as a fuel tank and the pancreas as the fuel gauge. If the tank is too full, insulin moves fuel into storage; if it is too low, glucagon takes fuel back out of storage.
 
-### When blood glucose is too low
+### When blood glucose is too high (after a meal)
 
-This happens after exercise or when a person has not eaten for a while.
+1. A meal containing carbohydrate is digested and glucose enters the blood, so blood glucose concentration **rises**.
+2. The **pancreas** detects the rise.
+3. The pancreas releases **insulin** into the blood.
+4. Insulin causes **liver and muscle cells** to take up glucose from the blood.
+5. In liver and muscle cells, excess glucose is converted to **glycogen**, a storage carbohydrate.
+6. Blood glucose concentration falls **back to normal**.
 
-1. The pancreas detects the fall in blood glucose concentration.
-2. The pancreas releases **glucagon** into the blood.
-3. Glucagon causes **liver cells** to break down stored **glycogen** into glucose.
-4. Glucose is released into the blood.
-5. Blood glucose concentration rises back to normal.
+### When blood glucose is too low (during exercise or between meals)
 
-> **Remember:** **glycogen** is the storage form of glucose, and **glucagon** is the hormone that raises blood glucose. The two names are easy to confuse: gluc**agon** raises glucose; insul**in** lets glucose **in** to cells.
+1. Respiration in cells uses glucose, so blood glucose concentration **falls**.
+2. The **pancreas** detects the fall.
+3. The pancreas releases **glucagon** into the blood.
+4. Glucagon causes **liver cells** to break down stored **glycogen** into glucose.
+5. The glucose is released into the blood.
+6. Blood glucose concentration rises **back to normal**.
 
-### Negative feedback
+> **Do not mix up these two names:** **glycogen** is the storage form of glucose, and **glucagon** is the hormone that raises blood glucose. Remember: gluc**agon** raises glucose; insul**in** lets glucose **in** to cells.
 
-The control of blood glucose is a **negative feedback** loop because a change away from normal triggers a response that reverses the change. The pancreas is both the **receptor** (it detects the glucose concentration) and the **coordinating centre**, and the liver and muscle cells are the **effectors**.
+### Negative feedback in this system
+
+The pancreas acts as both the **receptor** (it detects the glucose concentration) and the **coordinating centre**. The liver and muscle cells are the **effectors**. Because the response always reverses the original change, the system is negative feedback.
 
 ### Diabetes
 
@@ -36,7 +41,7 @@ The control of blood glucose is a **negative feedback** loop because a change aw
 
 | Type | Cause | Treatment and management |
 | --- | --- | --- |
-| **Type 1 diabetes** | The pancreas does not produce enough (or any) insulin. It often starts in young people and may be caused by the immune system destroying insulin-producing cells. | Insulin injections, regular blood glucose monitoring, a healthy balanced diet and regular exercise |
+| **Type 1 diabetes** | The pancreas does not produce enough (or any) insulin. It often starts in young people and may be caused by the immune system destroying the insulin-producing cells. | Insulin injections, regular blood glucose monitoring, a healthy balanced diet and regular exercise |
 | **Type 2 diabetes** | Body cells become **resistant** to insulin, so insulin does not work properly. It is linked to obesity, lack of exercise, older age and family history. | A healthy diet, regular exercise and medicines (for example tablets that help insulin work or reduce glucose absorption); some people eventually need insulin. It can be prevented or delayed by a healthy lifestyle. |
 
 If blood glucose is uncontrolled, high levels can damage blood vessels, kidneys, eyes and nerves, and low levels can cause hypoglycaemia.
@@ -104,14 +109,14 @@ Typical mark-scheme wording:
 
 ## Common examiner mistakes
 
-- **Saying insulin raises blood glucose.** Insulin **lowers** blood glucose; glucagon **raises** it.
-- **Confusing glycogen and glucagon.** Glycogen is the storage carbohydrate; glucagon is the hormone.
-- **Saying insulin breaks down glycogen.** Insulin makes cells take up glucose and store it as glycogen. **Glucagon** makes liver cells break down glycogen into glucose.
-- **Naming only the liver as the target of insulin.** Insulin acts on **liver and muscle cells**.
-- **Forgetting the pancreas.** Always name the pancreas as the gland that detects blood glucose and releases the hormones.
-- **Calling diabetes a communicable disease.** Diabetes is a **non-communicable** disease.
-- **Saying Type 1 diabetes is caused by eating too much sugar.** Type 1 is caused by a lack of insulin production; Type 2 is linked to obesity, inactivity, age and family history.
-- **Not stating the outcome.** Finish a negative-feedback answer with "so blood glucose concentration returns to normal".
+- **Mistake:** "Insulin raises blood glucose." **Correct version:** Insulin **lowers** blood glucose; glucagon **raises** it.
+- **Mistake:** Confusing glycogen and glucagon. **Correct version:** Glycogen is the storage carbohydrate; glucagon is the hormone.
+- **Mistake:** "Insulin breaks down glycogen." **Correct version:** Insulin makes cells take up glucose and store it as glycogen. **Glucagon** makes liver cells break down glycogen into glucose.
+- **Mistake:** Naming only the liver as the target of insulin. **Correct version:** Insulin acts on **liver and muscle cells**.
+- **Mistake:** Forgetting the pancreas. **Correct version:** Always name the pancreas as the gland that detects blood glucose and releases the hormones.
+- **Mistake:** Calling diabetes a communicable disease. **Correct version:** Diabetes is a **non-communicable** disease.
+- **Mistake:** Saying Type 1 diabetes is caused by eating too much sugar. **Correct version:** Type 1 is caused by a lack of insulin production; Type 2 is linked to obesity, inactivity, age and family history.
+- **Mistake:** Not stating the outcome. **Correct version:** Finish a negative-feedback answer with "so blood glucose concentration returns to normal".
 
 ## Self-check quiz
 

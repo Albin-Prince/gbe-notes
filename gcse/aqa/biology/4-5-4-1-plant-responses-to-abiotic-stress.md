@@ -2,7 +2,7 @@
 
 ## What you need to know
 
-Plants cannot move away from a change in their environment, so they respond by **growing** or by changing their physiology. A growth response to a directional stimulus (such as light or gravity) is called a **tropism**. Tropisms help plants get the light they need for photosynthesis and the water and minerals they need from the soil, so they increase the plant's chance of survival. This sub-point is **Separate Biology only**, so it is not assessed in Combined Science: Trilogy.
+Plants cannot walk away from a change in their environment, so they respond by **growing** or by changing their physiology. A growth response to a directional stimulus (such as light or gravity) is called a **tropism**. Tropisms help plants get the light they need for photosynthesis and the water and minerals they need from the soil, so they increase the plant's chance of survival. This sub-point is **Separate Biology only**, so it is not assessed in Combined Science: Trilogy.
 
 ### Phototropism and gravitropism
 
@@ -17,10 +17,12 @@ Plants cannot move away from a change in their environment, so they respond by *
 
 **Auxin** is a plant hormone that controls growth responses. It is produced in the **tips** of shoots and roots and moves by diffusion (and active transport) to other cells.
 
+Think of auxin as a "stretch signal". It makes cells on one side of a plant organ get longer than cells on the other side. When one side gets longer than the other, the organ bends.
+
 AQA's key statement is: **unequal distributions of auxin cause unequal growth rates in plant roots and shoots.**
 
-- **In a shoot:** auxin moves to the **shaded side** (or the lower side in a horizontal shoot). In shoots, a higher concentration of auxin **stimulates cell elongation**. Cells on that side become longer than cells on the other side, so the shoot **bends towards the light** (or upwards).
-- **In a root:** when the root is horizontal, auxin gathers on the **lower side**. In roots, a high concentration of auxin **inhibits cell elongation**. The upper cells elongate more than the lower cells, so the root **bends downwards** towards gravity.
+- **In a shoot:** auxin moves to the **shaded side** (or the lower side in a horizontal shoot). In shoots, a higher concentration of auxin **stimulates cell elongation** (cells get longer). Cells on that side become longer than cells on the other side, so the shoot **bends towards the light** (or upwards).
+- **In a root:** when the root is horizontal, auxin gathers on the **lower side**. In roots, a high concentration of auxin **inhibits cell elongation** (slows it down). The upper cells elongate more than the lower cells, so the root **bends downwards** towards gravity.
 
 Draw the mechanism in three steps: **auxin moves to one side → cells on the two sides elongate unequally → the organ bends**.
 
@@ -30,7 +32,7 @@ Abiotic factors are non-living factors, such as light, gravity, water supply and
 
 - Shoots grow towards light so they receive more light for photosynthesis.
 - Roots grow towards gravity and towards water so they anchor the plant and take up water and mineral ions.
-- If water is in short supply, plants can close their **stomata** to reduce water loss and may lose leaves; roots may grow more deeply.
+- If water is in short supply, plants can close their **stomata** (tiny holes in leaves) to reduce water loss and may lose leaves; roots may grow more deeply.
 
 ### Other plant hormones (Higher tier only)
 
@@ -131,14 +133,14 @@ For required practical 8, examiners look for a sensible independent/dependent/co
 
 ## Common examiner mistakes
 
-- **Saying auxin stimulates cell elongation in roots.** High auxin inhibits elongation in roots; it stimulates elongation in shoots.
-- **Saying shoots bend away from light.** Shoots show positive phototropism and bend towards light.
-- **Saying roots show negative gravitropism.** Roots grow towards gravity (positive gravitropism); shoots grow away from gravity (negative gravitropism).
-- **Saying auxin is produced in the leaves.** Auxin is produced in the tips of shoots and roots.
-- **Forgetting "unequal distribution".** The mark often depends on auxin moving to one side and causing unequal growth rates.
-- **Saying auxin kills cells.** Auxin changes the rate of cell elongation; the cells on one side grow less or more than the other side.
-- **Drawing shaded or sketchy biological drawings.** Use a sharp pencil, no shading, clear labels and a title.
-- **Confusing gibberellins and ethene.** Gibberellins initiate seed germination; ethene controls fruit ripening and cell division. Both are Higher tier only.
+- **Mistake:** saying auxin stimulates cell elongation in roots. **Correct version:** high auxin inhibits elongation in roots; it stimulates elongation in shoots.
+- **Mistake:** saying shoots bend away from light. **Correct version:** shoots show positive phototropism and bend towards light.
+- **Mistake:** saying roots show negative gravitropism. **Correct version:** roots grow towards gravity (positive gravitropism); shoots grow away from gravity (negative gravitropism).
+- **Mistake:** saying auxin is produced in the leaves. **Correct version:** auxin is produced in the tips of shoots and roots.
+- **Mistake:** forgetting "unequal distribution". **Correct version:** the mark often depends on auxin moving to one side and causing unequal growth rates.
+- **Mistake:** saying auxin kills cells. **Correct version:** auxin changes the rate of cell elongation; the cells on one side grow less or more than the other side.
+- **Mistake:** drawing shaded or sketchy biological drawings. **Correct version:** use a sharp pencil, no shading, clear labels and a title.
+- **Mistake:** confusing gibberellins and ethene. **Correct version:** gibberellins initiate seed germination; ethene controls fruit ripening and cell division. Both are Higher tier only.
 
 ## Self-check quiz
 

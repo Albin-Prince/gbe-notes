@@ -2,29 +2,57 @@
 
 ## What you need to know
 
+### The big idea in one picture
+
+Imagine a house with a thermostat. The heating switches on when the house gets too cold and off when the house gets too warm. The temperature still goes up and down a little, but it stays close to the setting you chose. Your body does the same job, but it has to balance many things at once.
+
 **Homeostasis** is the regulation of the internal conditions of a cell or organism to maintain **optimum conditions for function** in response to **internal and external changes**.
 
-Your cells and enzymes work best within a narrow range of conditions. If conditions move too far from the optimum, enzymes can denature or reactions become too slow, so the body must keep them steady.
+In plain words: the body keeps the conditions inside it steady, and near the best level for its cells to work, even when things change inside or outside the body.
 
-Homeostasis controls, for example:
+- *Internal conditions* means things inside your body, like blood glucose (sugar) level or body temperature.
+- *External conditions* means things outside, like the temperature of the room or whether you are exercising.
+- *Optimum conditions* means the best conditions for chemicals (especially enzymes) to work.
 
-- **blood glucose concentration**;
+### Why does the body need to do this?
+
+The cells of your body are full of chemical reactions. Huge numbers of these reactions are controlled by **enzymes**. Enzymes are proteins that speed up reactions. They work best at a particular temperature and a particular pH (acidity).
+
+Think of an enzyme as a key with a special shape. If the temperature gets too high, the enzyme changes shape and stops working. Scientists say it **denatures**. If the temperature is too low, the reactions are too slow. If the pH is wrong, the enzyme also stops working.
+
+Homeostasis keeps the conditions near the optimum so the enzymes keep working. It controls, for example:
+
+- **blood glucose concentration** (the amount of sugar in the blood);
 - **body temperature**;
-- **water and ion (salt) content** of the body.
+- the **water and ion (salt) content** of the body.
 
-### Control systems
+### The three parts of every control system
 
-All control systems that respond to changes have the same three parts:
+All control systems that respond to change have the same three parts. Learn this order: **receptor → coordination centre → effector**.
 
-1. **Receptors** detect a **stimulus** (a change in the internal or external environment). For example, temperature receptors in the skin detect a change in temperature.
-2. **Coordination centres** process the information received from receptors and send commands to effectors. Examples are the brain, the spinal cord and the pancreas.
-3. **Effectors** produce a response. Effectors are **muscles** (which contract) or **glands** (which secrete hormones or other substances).
+1. **Receptors** detect a **stimulus** (a change in the internal or external environment). A stimulus is simply anything that changes. For example, temperature receptors in the skin detect a change in temperature.
+2. **Coordination centres** process the information from the receptors and send commands to effectors. Examples are the brain, the spinal cord and the pancreas.
+3. **Effectors** produce a response. Effectors are **muscles** (which contract) or **glands** (which secrete, or release, a substance such as a hormone).
 
-The response is usually an example of **negative feedback**. A change away from the normal level triggers a response that reverses the change and brings the level back towards normal.
+Think of it as a goalkeeper's shout: the eyes (receptors) see the ball (the stimulus), the voice box and brain (coordination centre) decide and shout, and the defender's legs (effectors) move.
 
-### Nervous and hormonal coordination
+### Negative feedback
 
-The body uses two coordination systems to control homeostasis:
+The response is usually an example of **negative feedback**. Negative feedback means: a change away from the normal level triggers a response that reverses the change and brings the level back towards normal.
+
+The thermostat is a good analogy. The room gets too cool (change) → the thermostat detects it → the boiler switches on → the room warms up again. The response works against the original change.
+
+In the body it works like this:
+
+1. A change happens, for example the body gets too hot.
+2. A receptor detects the change.
+3. The coordination centre processes the information.
+4. An effector responds, for example the blood vessels near the skin widen and sweat is released.
+5. The response reverses the change, so the body temperature falls back towards normal.
+
+### Two communication systems: nervous and hormonal
+
+The body uses two systems to carry messages between the coordination centre and the effectors.
 
 | Feature | Nervous system | Endocrine (hormonal) system |
 | --- | --- | --- |
@@ -34,9 +62,9 @@ The body uses two coordination systems to control homeostasis:
 | Pathway | Neurones connect receptors, the CNS and effectors | Glands release hormones into the blood to target organs |
 | Example | Reflex arc pulling your hand from a hot object | Insulin lowering blood glucose |
 
-### Examples of homeostatic control
+### Examples of homeostatic control (you will study these later in the course)
 
-**Blood glucose concentration.** The pancreas monitors blood glucose. If it is too high, the pancreas releases **insulin**, which makes liver and muscle cells take up glucose and store it as glycogen. If it is too low, the pancreas releases **glucagon**, which makes the liver break down glycogen into glucose. (Details are in 4.5.3.2.)
+**Blood glucose concentration.** The pancreas monitors the amount of glucose in the blood. If it is too high, the pancreas releases **insulin**, which makes liver and muscle cells take up glucose and store it as **glycogen**. If it is too low, the pancreas releases **glucagon**, which makes the liver break down glycogen into glucose. (Details are in 4.5.3.2.)
 
 **Body temperature.** The **thermoregulatory centre** in the hypothalamus detects the temperature of the blood and receives impulses from temperature receptors in the skin. When the body is too hot, blood vessels near the skin dilate (**vasodilation**) and sweat glands release **sweat**, which cools the body as it evaporates. When the body is too cold, blood vessels near the skin constrict (**vasoconstriction**) and muscles **shiver**, releasing heat from respiration. (Details are in 4.5.2.4.)
 
@@ -64,10 +92,10 @@ The body uses two coordination systems to control homeostasis:
 
 **Worked example 1. Blood glucose data.** A student's blood glucose concentration is $4.8\ \text{mmol/L}$ before a meal and $6.4\ \text{mmol/L}$ one hour after the meal.
 
-1. Change in concentration: $6.4 - 4.8 = 1.6\ \text{mmol/L}$.
-2. Percentage increase:
+1. Work out the change: $6.4 - 4.8 = 1.6\ \text{mmol/L}$.
+2. Work out the percentage increase:
 $$\frac{1.6}{4.8} \times 100 = 33.3\%$$
-3. The student's body detects the rise. The pancreas releases insulin, and liver and muscle cells take up glucose and store it as glycogen, so the concentration falls back towards normal.
+3. Explain what the body does next. The rise in blood glucose is the stimulus. The pancreas (coordination centre) detects it and releases insulin. Liver and muscle cells (effectors) take up glucose and store it as glycogen. Blood glucose falls back towards normal. This is negative feedback.
 
 **Worked example 2 (exam style, 3 marks).** Describe the role of receptors, coordination centres and effectors in a control system.
 

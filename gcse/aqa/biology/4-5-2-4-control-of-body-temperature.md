@@ -2,50 +2,73 @@
 
 ## What you need to know
 
-Human body temperature is kept close to **37 °C**. This is an example of **homeostasis**: the regulation of internal conditions to keep conditions optimum for the body's enzymes. If the temperature rises too high, enzymes can **denature**; if it falls too low, reactions become too slow. This sub-point is **Separate Biology only** (it is not assessed in Combined Science: Trilogy).
+Your body works best when its inside temperature stays close to **37 °C**. This is the temperature at which your **enzymes** (the proteins that speed up the chemical reactions in your cells) work fastest. If the body gets too hot, enzymes lose their shape and stop working. If it gets too cold, the reactions become too slow. The body must therefore keep its temperature steady. Keeping internal conditions steady is called **homeostasis**.
 
-### The thermoregulatory centre
+> **Analogy:** Think of your body as a house with a thermostat. The thermostat senses the temperature and switches the heating or the air-conditioning on and off to keep the room near its set point. Your brain does the same job for your body, with 37 °C as the set point.
 
-- The **thermoregulatory centre** is in the **brain** (in a region called the hypothalamus). It contains receptors that monitor the **temperature of the blood** flowing through the brain.
-- There are also **temperature receptors in the skin**. They detect the temperature of the environment and send **impulses** (electrical signals) along neurones to the thermoregulatory centre.
-- The thermoregulatory centre acts as the **coordination centre**. It compares the information it receives with 37 °C and sends impulses to **effectors** (blood vessels, sweat glands and muscles) to bring the temperature back to normal.
-- The responses are controlled by **negative feedback**: a change away from 37 °C triggers a response that reverses the change and returns the body to its normal temperature.
+This sub-point is **Separate Biology only** (it is not assessed in Combined Science: Trilogy).
 
-### Responses when the body is too hot
+### How the body detects and controls temperature
+
+The control system has three parts: a **receptor** (detects the change), a **coordination centre** (decides what to do) and an **effector** (carries out the response).
+
+1. **Receptors in the skin** detect the temperature of the environment outside the body.
+2. Receptors in the **brain**, in a region called the **hypothalamus**, measure the temperature of the **blood** flowing through the brain. This region is called the **thermoregulatory centre**.
+3. The thermoregulatory centre compares the information with **37 °C**.
+4. It sends **electrical impulses** along neurones to the **effectors**: blood vessels near the skin, sweat glands and muscles.
+5. The effectors make a change that brings the body temperature back toward 37 °C.
+
+The response always works against the original change. A rise in temperature triggers cooling; a fall triggers warming. This is called **negative feedback**: the change is detected, a response reverses it, and the value returns to normal.
+
+### When the body is too hot
+
+1. The thermoregulatory centre detects that the blood is too warm.
+2. Blood vessels close to the skin surface **widen**. This is called **vasodilation**.
+3. More blood flows near the skin surface, so more energy is lost to the surroundings by **radiation**.
+4. **Sweat glands** release sweat onto the skin. Water in the sweat **evaporates**, which takes energy from the skin and cools the body.
+5. The tiny muscles attached to body hairs relax, so the hairs lie flat and air can move over the skin.
 
 | Response | What happens | How it cools the body |
 | --- | --- | --- |
-| **Vasodilation** | Blood vessels close to the surface of the skin **dilate** (widen) | More blood flows through the vessels near the skin, so more energy is transferred by **radiation** to the surroundings |
-| **Sweating** | Sweat glands release sweat onto the skin | Water in the sweat **evaporates**, which takes energy from the skin and cools the body |
-| Hair erector muscles relax | Body hairs lie flat | Air can circulate near the skin, so heat is not trapped |
+| **Vasodilation** | Blood vessels near the skin surface widen | More blood flows near the skin, so more energy is transferred by radiation |
+| **Sweating** | Sweat glands release sweat; water evaporates | Evaporation takes energy from the skin |
+| Hairs lie flat | Hair erector muscles relax | Air circulates near the skin, so heat is not trapped |
 
-### Responses when the body is too cold
+### When the body is too cold
+
+1. The thermoregulatory centre detects that the blood is too cold.
+2. Blood vessels close to the skin surface **narrow**. This is called **vasoconstriction**.
+3. Less blood flows near the skin surface, so less energy is lost by radiation.
+4. Muscles contract and relax quickly. This is called **shivering**.
+5. Shivering increases the rate of **respiration** in muscle cells, which transfers energy that warms the body.
+6. The hair erector muscles contract, so body hairs stand upright and trap a layer of insulating air near the skin.
+7. Sweating decreases, so less energy is lost by evaporation.
 
 | Response | What happens | How it warms the body |
 | --- | --- | --- |
-| **Vasoconstriction** | Blood vessels close to the surface of the skin **constrict** (narrow) | Less blood flows near the skin, so less energy is lost by radiation |
-| **Shivering** | Muscles contract and relax quickly | **Respiration** in muscle cells increases and transfers energy to warm the body |
-| Hair erector muscles contract | Body hairs stand upright | A layer of insulating air is trapped near the skin |
-| Sweating decreases | Less sweat is released | Less energy is lost by evaporation |
+| **Vasoconstriction** | Blood vessels near the skin surface narrow | Less blood flows near the skin, so less energy is lost by radiation |
+| **Shivering** | Muscles contract and relax rapidly | More respiration in muscle cells transfers energy to warm the body |
+| Hairs stand up | Hair erector muscles contract | A layer of insulating air is trapped near the skin |
+| Less sweating | Fewer sweat drops are released | Less energy is lost by evaporation |
 
-> **Remember:** vasodilation is **widening** of blood vessels, so more heat is lost. Vasoconstriction is **narrowing** of blood vessels, so less heat is lost. Do not mix the two words up.
+> **Do not mix up the two words:** vaso**dilation** = vessels get **wider** (used when too hot). Vaso**constriction** = vessels get **narrower** (used when too cold).
 
-### Why sweating depends on the environment
+### Why humidity matters
 
-Sweating only cools the body effectively when the sweat can evaporate. In hot, humid air no energy is taken from the skin when sweat changes from liquid to gas, so sweating cools the body much less. In a hot, dry place evaporation is fast, but the body can lose water quickly and become dehydrated.
+Sweating only cools the body if the water in sweat can **evaporate**. In hot, humid air the air already holds a lot of water vapour, so evaporation is slow and sweating cools the body much less. In a hot, dry place evaporation is fast, but the body can quickly lose too much water and become dehydrated.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Homeostasis | The regulation of the internal conditions of a cell or organism to keep conditions optimum for function in response to internal and external changes |
-| Thermoregulatory centre | The coordination centre in the brain (hypothalamus) that monitors blood temperature and coordinates responses |
-| Temperature receptor | A receptor in the skin that detects the temperature of the environment and sends impulses to the brain |
+| Homeostasis | Keeping the internal conditions of the body steady around the values that work best |
+| Thermoregulatory centre | The coordination centre in the brain (in the hypothalamus) that monitors blood temperature and controls responses |
+| Temperature receptor | A receptor in the skin that detects the temperature of the environment |
 | Effector | A muscle or gland that carries out a response |
-| Vasodilation | Widening of blood vessels close to the skin surface, so more blood flows near the skin and more heat is lost |
-| Vasoconstriction | Narrowing of blood vessels close to the skin surface, so less blood flows near the skin and less heat is lost |
-| Sweating | Release of sweat from sweat glands; evaporation of water from sweat takes energy from the skin and cools the body |
-| Shivering | Rapid contraction and relaxation of muscles, which increases respiration and releases energy to warm the body |
+| Vasodilation | Widening of blood vessels close to the skin surface, so more heat is lost |
+| Vasoconstriction | Narrowing of blood vessels close to the skin surface, so less heat is lost |
+| Sweating | Release of sweat from sweat glands; evaporation of water from the sweat takes energy from the skin and cools the body |
+| Shivering | Rapid contraction and relaxation of muscles, which increases respiration and transfers energy to warm the body |
 | Negative feedback | A control mechanism in which a response reverses a change and brings a value back towards normal |
 | Denature | Loss of the shape of an enzyme's active site, so the enzyme can no longer catalyse its reaction |
 
@@ -70,43 +93,43 @@ Explain how shivering helps to keep body temperature constant when the body gets
 
 - Muscles contract and relax rapidly (1 mark).
 - This increases the rate of **respiration** in muscle cells (1 mark).
-- Respiration releases energy (transfers energy to the muscles and blood) which warms the body; this is an example of negative feedback because it reverses the fall in temperature (1 mark).
+- Respiration transfers energy to the muscles and blood, which warms the body; this is negative feedback because it reverses the fall in temperature (1 mark).
 
 **Worked example 4. Data question (3 marks).**
 Two people sit in a room at 32 °C. Person A sweats heavily. Person B has dry skin. After 30 minutes Person A's skin temperature has fallen by 1.5 °C but Person B's has not fallen. Suggest why.
 
-- Water in the sweat on Person A's skin evaporates (1 mark).
+- Water in the sweat on Person A's skin **evaporates** (1 mark).
 - Evaporation takes energy from the skin, so the skin cools (1 mark).
 - Person B has no sweat to evaporate, so there is no cooling by evaporation (1 mark).
 
 ## Exam technique and mark-scheme wording
 
-AQA examines this sub-point with short-answer questions (1–3 marks) and 4- or 6-mark extended responses that ask you to describe or explain how the body responds to a change in temperature. Common command words are **state**, **name**, **describe** and **explain**.
+AQA examines this sub-point with 1–3 mark short answers and 4- or 6-mark extended answers on how the body responds to a change in temperature. Common command words are **state**, **name**, **describe** and **explain**.
 
 - **1 mark:** Name a structure or a response. Example: "Name the part of the brain that monitors blood temperature." Answer: "The thermoregulatory centre (hypothalamus)."
-- **2 marks:** Give two separate points, or a point plus its effect. Example: "Give two responses to a rise in body temperature." Answer: "Vasodilation of blood vessels near the skin surface and sweating."
-- **3 marks:** A cause–effect chain with a named effector and a named effect. Use the pattern: **stimulus → coordination centre → effector → effect → result**.
-- **4–6 marks:** A full negative feedback loop. Start with the change, name the thermoregulatory centre and the receptor, name each response with its effect, and finish by saying the temperature returns to normal. Use connectives such as "because", "so" and "this means that".
+- **2 marks:** Give two separate points, or a point plus its effect.
+- **3 marks:** Give a cause–effect chain with a named effector and its effect. Use the pattern: **stimulus → coordination centre → effector → effect → result**.
+- **4–6 marks:** Write the full negative feedback loop. Start with the change, name the thermoregulatory centre, name each response with its effect, and finish by saying the temperature returns to normal. Use "because", "so" and "this means that".
 
 Typical mark-scheme wording you can expect:
 
 - "Blood vessels close to the skin surface dilate (allow widen) (1 mark) so more blood flows near the skin (1 mark) so more heat is lost by radiation (1 mark)."
 - "Sweat evaporates from the skin (1 mark), which takes energy from the body (1 mark) and cools the body (1 mark)."
 - "Do not accept 'blood vessels move closer to the skin' or 'sweat cools the body' without mentioning evaporation."
-- For temperature-control questions the mark scheme usually expects the phrase **"returns to normal"** or **"negative feedback"** for the final mark.
+- The final mark often needs the phrase **"returns to normal"** or **"negative feedback"**.
 
-If a question gives a table or graph of body temperature, quote figures with units and always say whether the temperature is **above** or **below** 37 °C before describing the response.
+If a question gives a table or graph of body temperature, quote figures with units and say whether the temperature is **above** or **below** 37 °C before describing the response.
 
 ## Common examiner mistakes
 
-- **Saying the blood vessels move closer to the skin.** The vessels do not move; the vessels close to the skin surface **widen** (vasodilation) or **narrow** (vasoconstriction).
-- **Confusing vasodilation and vasoconstriction.** Vasodilation = wider vessels = more heat lost (used when too hot). Vasoconstriction = narrower vessels = less heat lost (used when too cold).
-- **Saying sweat "cools the body" without mentioning evaporation.** The mark is for water in sweat **evaporating** and taking energy from the skin.
-- **Thinking the skin temperature receptors are in the brain.** The thermoregulatory centre is in the brain and monitors **blood** temperature; the receptors for the environment are in the **skin**.
-- **Forgetting the nervous pathway.** Responses are impulses from the thermoregulatory centre to effectors (blood vessels, sweat glands, muscles); do not call the response a hormone response.
-- **Saying shivering "produces heat energy from nothing".** Energy comes from the increased rate of **respiration** in muscle cells.
-- **Writing that enzymes "denature" when the body is cold.** In the cold enzymes work too slowly; they denature when the body is too hot.
-- **Not stating the outcome.** Finish by saying the body temperature returns to 37 °C (normal); this earns the negative-feedback mark.
+- **Mistake:** "Blood vessels move closer to the skin." **Correct version:** Vessels do not move. They **widen** (vasodilation) or **narrow** (vasoconstriction).
+- **Mistake:** Mixing up vasodilation and vasoconstriction. **Correct version:** Vasodilation = wider vessels = more heat lost (used when too hot). Vasoconstriction = narrower vessels = less heat lost (used when too cold).
+- **Mistake:** "Sweat cools the body." **Correct version:** Water in sweat **evaporates** and takes energy from the skin, which cools the body.
+- **Mistake:** Saying temperature receptors for the environment are in the brain. **Correct version:** The thermoregulatory centre is in the brain and monitors **blood** temperature; the receptors for the environment are in the **skin**.
+- **Mistake:** Forgetting the nervous pathway. **Correct version:** Responses are **impulses** from the thermoregulatory centre to effectors (blood vessels, sweat glands, muscles); this is not a hormone response.
+- **Mistake:** "Shivering makes heat energy from nothing." **Correct version:** Shivering increases **respiration** in muscle cells, and respiration releases energy.
+- **Mistake:** Saying enzymes denature when the body is cold. **Correct version:** In the cold enzymes work too slowly; they **denature** when the body is too hot.
+- **Mistake:** Stopping after the effector. **Correct version:** Finish with "so body temperature returns to 37 °C (normal)" to earn the negative-feedback mark.
 
 ## Self-check quiz
 
@@ -140,4 +163,4 @@ channel: Freesciencelessons
 5. Sweat glands release sweat onto the skin (1 mark). Water in the sweat **evaporates**, which takes energy from the skin (1 mark), so the body cools. (2 marks)
 6. Any two: **vasoconstriction** (blood vessels near the skin narrow, so less heat is lost by radiation); **shivering** (muscles contract quickly, increasing respiration and releasing energy); **hair erector muscles contract** (hairs stand up and trap insulating air); **sweating decreases** (less heat lost by evaporation). (2 marks, 1 mark each)
 7. Muscles contract and relax quickly (1 mark), which increases the rate of **respiration** in muscle cells (1 mark). Respiration transfers energy to the muscles and blood, warming the body (1 mark).
-8. At a high temperature the body responds by sweating (vasodilation and sweating), but the question says the skin is dry, so very little evaporation can take place (1 mark). Evaporation is the part of sweating that takes energy from the skin, so with no evaporation there is little cooling (1 mark). The temperature stays high, which makes the fever worse because the negative feedback response is not working (1 mark).
+8. At a high temperature the body would normally respond by sweating, but the question says the skin is dry, so very little evaporation can take place (1 mark). Evaporation is the part of sweating that takes energy from the skin, so with no evaporation there is little cooling (1 mark). The temperature stays high, which makes the fever worse because the negative feedback response is not working (1 mark).

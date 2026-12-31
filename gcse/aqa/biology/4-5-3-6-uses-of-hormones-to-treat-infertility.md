@@ -19,18 +19,20 @@ You need to know the roles of the four main hormones before you can explain fert
 
 **Fertility drugs** are given to a woman who does not ovulate regularly. They contain **FSH and LH**. These hormones **stimulate the maturation of several eggs** and **trigger ovulation**, so the woman may then become pregnant in the normal way.
 
-- FSH causes several eggs to mature in the ovaries.
-- LH triggers the release of the eggs (ovulation).
-- Because several eggs may be released, fertility drugs increase the chance of **multiple births** (twins, triplets or more), which are a risk to both the mother and the babies.
+1. FSH is in the drug, so it causes several eggs to mature in the ovaries.
+2. LH is in the drug, so it triggers ovulation and the eggs are released.
+3. If sperm are present, one of the eggs may be fertilised and the woman may become pregnant naturally.
+
+Because several eggs may be released, fertility drugs increase the chance of **multiple births** (twins, triplets or more), which are a risk to both the mother and the babies.
 
 ### In vitro fertilisation (IVF)
 
-**IVF** stands for **in vitro fertilisation**. "In vitro" means in glass, in a laboratory, outside the body. The steps you must learn are:
+**IVF** stands for **in vitro fertilisation**. "In vitro" means in glass, in a laboratory, outside the body. Think of it as bringing the sperm and egg together in a separate, safe place instead of inside the body.
 
 1. The mother is given **FSH and LH** to stimulate the maturation of several eggs.
 2. The **eggs are collected** from the mother's ovaries.
 3. The eggs are **fertilised by sperm** from the father **in the laboratory** (in a dish).
-4. The fertilised eggs **develop into embryos**.
+4. The fertilised eggs **develop into embryos** (tiny balls of cells).
 5. At the stage when they are **tiny balls of cells**, **one or two embryos** are inserted into the mother's uterus (womb).
 
 The embryo then implants in the uterus lining and develops into a fetus. Advances in microscopy have helped IVF develop, because scientists can check fertilised eggs and embryos at the earliest stages.
@@ -116,14 +118,14 @@ For evaluation marks, refer to **both** benefits and drawbacks. Saying that IVF 
 
 ## Common examiner mistakes
 
-- **Saying fertility drugs contain only FSH.** They contain FSH and LH; FSH matures the eggs and LH triggers ovulation.
-- **Saying FSH triggers ovulation.** LH triggers ovulation; FSH matures the egg.
-- **Saying IVF fertilises the egg inside the body.** In IVF, fertilisation occurs in the laboratory, outside the body.
-- **Saying the embryo is inserted straight after fertilisation.** It is allowed to develop into a tiny ball of cells before one or two embryos are inserted into the uterus.
-- **Saying IVF always works.** Success rates are not high, and several cycles may be needed.
-- **Forgetting the risks of multiple births.** Fertility treatment increases the chance of twins or triplets, which are a risk to mother and babies.
-- **Giving only benefits or only drawbacks in an evaluate question.** A balanced answer needs both sides and a conclusion.
-- **Confusing IVF with cloning.** IVF produces a baby from a sperm and an egg; cloning produces a genetically identical copy of one parent.
+- **Mistake:** saying fertility drugs contain only FSH. **Correct version:** they contain FSH and LH; FSH matures the eggs and LH triggers ovulation.
+- **Mistake:** saying FSH triggers ovulation. **Correct version:** LH triggers ovulation; FSH matures the egg.
+- **Mistake:** saying IVF fertilises the egg inside the body. **Correct version:** in IVF, fertilisation occurs in the laboratory, outside the body.
+- **Mistake:** saying the embryo is inserted straight after fertilisation. **Correct version:** it is allowed to develop into a tiny ball of cells before one or two embryos are inserted into the uterus.
+- **Mistake:** saying IVF always works. **Correct version:** success rates are not high, and several cycles may be needed.
+- **Mistake:** forgetting the risks of multiple births. **Correct version:** fertility treatment increases the chance of twins or triplets, which are a risk to mother and babies.
+- **Mistake:** giving only benefits or only drawbacks in an evaluate question. **Correct version:** a balanced answer needs both sides and a conclusion.
+- **Mistake:** confusing IVF with cloning. **Correct version:** IVF produces a baby from a sperm and an egg; cloning produces a genetically identical copy of one parent.
 
 ## Self-check quiz
 

@@ -2,7 +2,11 @@
 
 ## What you need to know
 
-The eye is a sense organ that detects light. Light enters the eye, is **refracted** (bent) by the cornea and lens, and is focused onto the **retina**. Light receptor cells in the retina send electrical impulses along the optic nerve to the brain, which makes sense of the image.
+### The big idea in one picture
+
+Your eye is a light detector. Light travels in straight lines from an object into your eye. The eye bends the light so that it lands on a layer of light-sensitive cells at the back. Those cells turn the light into electrical impulses, which travel to the brain. The brain makes sense of the impulses and you "see" the object.
+
+A useful analogy is a camera. The cornea and lens are like the camera lens that focuses the light. The retina is like the camera sensor or film. The optic nerve is like the cable that carries the picture to a computer (the brain). The iris is like an adjustable shutter that controls how much light gets in.
 
 This sub-point is **Separate Biology only**. It is not assessed in Combined Science: Trilogy.
 
@@ -21,6 +25,8 @@ This sub-point is **Separate Biology only**. It is not assessed in Combined Scie
 | **Ciliary muscles** | Contract and relax to change the shape of the lens |
 | **Suspensory ligaments** | Connect the lens to the ciliary muscles; slacken or tighten as the muscles change the lens shape |
 
+**Refraction** means the bending of light as it passes from one material into another. The cornea and the lens both refract light.
+
 ### The iris reflex (pupil reflex)
 
 The iris contains two sets of muscles: **circular muscles** and **radial muscles**. They work in opposition to change the size of the pupil and control how much light enters the eye.
@@ -28,7 +34,7 @@ The iris contains two sets of muscles: **circular muscles** and **radial muscles
 - **Bright light:** the **circular muscles contract** and the **radial muscles relax**, so the pupil gets **smaller** (constricts). This lets less light into the eye and protects the retina.
 - **Dim light:** the **radial muscles contract** and the **circular muscles relax**, so the pupil gets **larger** (dilates). This lets more light into the eye so you can see better.
 
-The iris reflex is an automatic reflex action that protects the retina from damage by bright light.
+The iris reflex is an automatic reflex action that protects the retina from damage by bright light. It is a reflex arc: the light receptors in the retina detect the stimulus, the CNS coordinates the response, and the iris muscles are the effectors.
 
 ### Accommodation
 
@@ -40,6 +46,8 @@ The iris reflex is an automatic reflex action that protects the retina from dama
 | **Far object** | Relax (move outwards) | Tighten (pull tight) | Thinner, flatter (less curved) | Refracts light **less** strongly |
 
 The lens needs to refract **more** for a near object because the light rays are spreading out more and need to be bent sharply to focus on the retina. For a distant object the rays are almost parallel, so less refraction is needed.
+
+A simple way to remember it: **near = tight squeeze = fat lens**. The ciliary muscles squeeze (contract), the ligaments go slack, and the lens becomes thick and round.
 
 ### Vision defects and their correction
 

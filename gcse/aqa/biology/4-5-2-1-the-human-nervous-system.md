@@ -2,19 +2,31 @@
 
 ## What you need to know
 
-The nervous system lets you react to your surroundings and coordinates your behaviour. It is made of the **central nervous system** and the **neurones** that connect it to receptors and effectors.
+### The big idea in one picture
+
+Your body needs a fast messaging system. When you touch something hot, you must move your hand before you have time to think. The nervous system is that fast messaging system: a network of special cells that carry electrical signals around the body.
+
+A good analogy is a relay race. One runner carries the message in, a runner in the middle passes it on, and a runner carries it out to the finishing line. In the body, the "runners" are **neurones** and the "message" is an **electrical impulse**.
+
+### The key words you need first
+
+- A **stimulus** (plural: stimuli) is a change in the environment. For example, heat, light or a sound.
+- A **receptor** is a cell or organ that detects a stimulus.
+- An **effector** is the part that produces the response. Effectors are **muscles** (which contract) or **glands** (which secrete a substance).
+- A **neurone** is a nerve cell. It is long and thin so it can carry an electrical impulse from one place to another.
+- An **electrical impulse** is the signal that travels along a neurone.
 
 ### The central nervous system (CNS)
 
-The **central nervous system** is the **brain** and the **spinal cord**. Information from receptors travels to the CNS as **electrical impulses**. The CNS processes the information and coordinates a response.
+The **central nervous system** is the **brain** and the **spinal cord**.
 
-### Neurones and the pathway of information
+Information from receptors travels to the CNS as electrical impulses. The CNS **processes** the information and **coordinates** a response. Think of the CNS as the control room: information comes in, a decision is made, and a command goes out.
 
-- **Sensory neurones** carry electrical impulses from **receptors** to the CNS.
-- **Relay neurones** (interneurones) carry impulses inside the CNS and link sensory neurones to motor neurones.
-- **Motor neurones** carry electrical impulses from the CNS to **effectors**.
+### The three types of neurone
 
-**Effectors** are muscles or glands. A muscle contracts, or a gland secretes a chemical, to produce the response.
+1. **Sensory neurones** carry electrical impulses from **receptors** to the CNS. They bring information in.
+2. **Relay neurones** (also called interneurones) carry impulses inside the CNS. They link sensory neurones to motor neurones.
+3. **Motor neurones** carry electrical impulses from the CNS to **effectors**. They take the command out.
 
 The full pathway is:
 
@@ -34,9 +46,18 @@ The pathway is called a **reflex arc**:
 
 The reflex arc is rapid because the impulse does not go through the conscious thinking part of the brain. The brain is still informed of the response a moment later, so you feel the pain after your hand has started to move.
 
+A useful analogy is an emergency stop button. The button (receptor) sends a signal straight to the machine's safety circuit (spinal cord) and the brake (effector) acts at once. The main computer (brain) finds out a moment later.
+
 ### Synapses
 
-Where two neurones meet there is a tiny gap called a **synapse**. An electrical impulse arriving at the end of one neurone causes a chemical called a **neurotransmitter** to be released into the gap. The neurotransmitter **diffuses** across the synapse and triggers an electrical impulse in the next neurone. This makes the impulse travel in **one direction only**.
+Where two neurones meet there is a tiny gap called a **synapse**. An electrical impulse cannot jump the gap. Instead:
+
+1. The electrical impulse arrives at the end of the first neurone.
+2. This causes a chemical called a **neurotransmitter** to be released into the gap.
+3. The neurotransmitter **diffuses** across the synapse.
+4. It triggers an electrical impulse in the next neurone.
+
+Think of a ferry crossing a river. The electrical signal cannot cross the water, so a chemical ferry carries the message to the other side. This also makes the impulse travel in **one direction only**, because the ferry only picks up passengers on one bank.
 
 ### How neurones are adapted to their job
 
@@ -67,11 +88,11 @@ Where two neurones meet there is a tiny gap called a **synapse**. An electrical 
 
 **Reliability:** repeat each test at least three times, calculate the mean and ignore anomalies. Compare the means and consider the range of results.
 
-**Conversion equation.** The ruler falls freely, so the reaction time is:
+**Conversion equation (physics link).** The ruler falls freely, so the reaction time is:
 
 $$t = \sqrt{\frac{2d}{g}}$$
 
-where $d$ is the drop distance in metres and $g = 9.8\ \text{m/s}^2$.
+where $d$ is the drop distance in metres and $g = 9.8\ \text{m/s}^2$. Your teacher may give you a conversion table instead. The important biology point is that a **larger drop distance means a longer (slower) reaction time**.
 
 ## Key terms
 

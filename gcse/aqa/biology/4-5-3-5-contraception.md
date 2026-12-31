@@ -2,17 +2,22 @@
 
 ## What you need to know
 
-**Contraception** means methods that prevent pregnancy. Some methods are **hormonal** (they use hormones to stop an egg maturing or being released) and some are **non-hormonal** (they act as a barrier, stop implantation or prevent sperm meeting an egg). You need to know how the main methods work and be able to **evaluate** them, giving benefits and drawbacks.
+**Contraception** means methods that stop a woman becoming pregnant. There are two big groups:
+
+- **Hormonal methods** use hormones to stop an egg maturing or being released. Think of them as turning off the egg-making factory.
+- **Non-hormonal methods** work as a barrier, stop implantation, or stop sperm meeting an egg.
+
+You need to know how the main methods work and be able to **evaluate** them, giving benefits and drawbacks.
 
 ### Hormonal methods
 
 | Method | What it contains | How it prevents pregnancy |
 | --- | --- | --- |
-| Combined oral pill | Oestrogen and progesterone | Oestrogen **inhibits FSH** so no eggs mature; progesterone thickens cervical mucus and alters the uterus lining |
+| Combined oral pill | Oestrogen and progesterone | Oestrogen **inhibits FSH**, so no eggs mature; progesterone thickens cervical mucus and alters the uterus lining |
 | Progesterone-only pill | Progesterone | Thickens cervical mucus and thins the uterus lining; may stop ovulation |
-| Contraceptive patch | Slow-release progesterone | Inhibits maturation and release of eggs |
-| Contraceptive implant | Slow-release progesterone | Inhibits maturation and release of eggs for months or years |
-| Contraceptive injection | Slow-release progesterone | Inhibits maturation and release of eggs for weeks or months |
+| Contraceptive patch | Slow-release progesterone | Inhibits the maturation and release of eggs |
+| Contraceptive implant | Slow-release progesterone | Inhibits the maturation and release of eggs for months or years |
+| Contraceptive injection | Slow-release progesterone | Inhibits the maturation and release of eggs for weeks or months |
 | Hormone-releasing intrauterine device (IUD) | Progesterone | Releases hormone to prevent implantation; may also thicken mucus |
 
 The key exam point is that **oral contraceptives contain hormones that inhibit FSH production, so no eggs mature**. Slow-release methods (implant, injection, patch) release progesterone to **inhibit the maturation and release of eggs** for a number of months or years.
@@ -107,14 +112,14 @@ Mark-scheme wording to learn:
 
 ## Common examiner mistakes
 
-- **Saying the pill protects against STIs.** Only barrier methods such as condoms reduce the risk of STIs.
-- **Saying the pill contains FSH.** It contains oestrogen and/or progesterone; oestrogen **inhibits** FSH.
-- **Saying the pill kills sperm.** Hormonal methods stop eggs maturing or being released; spermicides kill or disable sperm.
-- **Saying sterilisation is temporary.** Sterilisation is intended to be permanent.
-- **Saying fertilisation happens in the uterus.** Fertilisation happens in the oviduct; contraceptives prevent sperm and egg meeting or prevent implantation in the uterus.
-- **Saying hormonal methods have no side effects.** They can cause headaches, mood changes, weight change and irregular bleeding.
-- **Writing one side only in an evaluation.** An "evaluate" question needs advantages, disadvantages and a conclusion.
-- **Confusing fertility awareness with sterilisation.** Fertility awareness avoids sex around ovulation; sterilisation is a surgical, permanent method.
+- **Mistake:** saying the pill protects against STIs. **Correct version:** only barrier methods such as condoms reduce the risk of STIs.
+- **Mistake:** saying the pill contains FSH. **Correct version:** it contains oestrogen and/or progesterone; oestrogen **inhibits** FSH.
+- **Mistake:** saying the pill kills sperm. **Correct version:** hormonal methods stop eggs maturing or being released; spermicides kill or disable sperm.
+- **Mistake:** saying sterilisation is temporary. **Correct version:** sterilisation is intended to be permanent.
+- **Mistake:** saying fertilisation happens in the uterus. **Correct version:** fertilisation happens in the oviduct; contraceptives prevent sperm and egg meeting or prevent implantation in the uterus.
+- **Mistake:** saying hormonal methods have no side effects. **Correct version:** they can cause headaches, mood changes, weight change and irregular bleeding.
+- **Mistake:** writing one side only in an evaluation. **Correct version:** an "evaluate" question needs advantages, disadvantages and a conclusion.
+- **Mistake:** confusing fertility awareness with sterilisation. **Correct version:** fertility awareness avoids sex around ovulation; sterilisation is a surgical, permanent method.
 
 ## Self-check quiz
 

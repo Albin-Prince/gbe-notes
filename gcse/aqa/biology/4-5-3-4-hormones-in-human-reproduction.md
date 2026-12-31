@@ -2,36 +2,40 @@
 
 ## What you need to know
 
-Hormones control **puberty** and the **menstrual cycle**. The menstrual cycle takes about **28 days** and is controlled by four hormones: **FSH**, **LH**, **oestrogen** and **progesterone**.
+A **hormone** is a chemical messenger. It is made in one part of the body, travels in the blood, and acts on a target organ. Hormones are much slower than nerve signals, but their effects last longer.
 
 ### Puberty
 
-Puberty is the stage when the body becomes sexually mature. It is controlled by hormones:
+**Puberty** is the stage when a child's body changes into an adult body that can reproduce. It is switched on by hormones.
 
-- **Testosterone** from the **testes**: stimulates sperm production and male secondary sexual characteristics (growth of facial and body hair, muscle and bone growth, voice breaking, growth of the penis and testes).
-- **Oestrogen** from the **ovaries**: stimulates egg maturation and female secondary sexual characteristics (breast development, growth of body hair, widening of the hips, start of periods).
+- In boys, the **testes** (the male sex organs) make **testosterone**. Testosterone makes sperm and causes male features: growth of facial and body hair, muscle and bone growth, the voice breaking (getting deeper), and growth of the penis and testes.
+- In girls, the **ovaries** (the female sex organs) make **oestrogen**. Oestrogen makes eggs mature and causes female features: breast development, growth of body hair, wider hips, and the start of periods.
 
 ### The menstrual cycle
 
-The menstrual cycle is a sequence of events that prepares the uterus for a possible pregnancy. It takes about 28 days.
+The **menstrual cycle** is a roughly **28-day** loop that prepares the **uterus** (womb) for a possible baby. Think of it as a room being cleaned, then furnished, then waiting for a guest. If no guest arrives, the furniture is taken out and the cycle starts again.
 
-| Stage (approximate days) | What happens |
+| Days (approximate) | What happens |
 | --- | --- |
-| Days 1–5: **menstruation** | The lining of the uterus breaks down and is lost as a period |
-| Days 6–13: lining builds up | The lining of the uterus thickens again |
-| Around day 14: **ovulation** | An egg is released from an ovary |
-| Days 15–28: lining maintained | The lining stays thick, waiting for a fertilised egg to implant |
+| Days 1–5 | **Menstruation** (a period): the lining of the uterus breaks down and leaves the body. |
+| Days 6–13 | The lining of the uterus builds up again and gets thicker. |
+| Around day 14 | **Ovulation**: an egg is released from an ovary. |
+| Days 15–28 | The lining stays thick, waiting for a fertilised egg to implant. |
 
 ### The four hormones
 
-1. **FSH** (follicle-stimulating hormone) is released by the **pituitary gland**. It causes an egg to mature in an ovary and stimulates the ovary to release **oestrogen**.
-2. **Oestrogen** is released by the **ovaries**. It thickens the lining of the uterus and **inhibits FSH**, so no more eggs mature while one is developing. At high levels around the middle of the cycle, oestrogen stimulates the release of **LH**.
-3. **LH** (luteinising hormone) is released by the **pituitary gland**. It peaks around day 14 and triggers **ovulation** — the release of the mature egg from the ovary.
-4. **Progesterone** is released by the **ovaries** after ovulation. It **maintains the lining of the uterus** and **inhibits FSH and LH**, so no new egg matures while the lining is being maintained. If no pregnancy happens, progesterone levels fall, the lining breaks down and menstruation occurs.
+Four hormones control the cycle. FSH and LH come from the **pituitary gland**, a small gland at the base of the brain. Oestrogen and progesterone come from the **ovaries**.
 
-### Higher tier: interactions between the hormones
+1. **FSH** (follicle stimulating hormone) is released by the pituitary gland. It causes an egg to mature inside an ovary. It also makes the ovary release **oestrogen**.
+2. **Oestrogen** is released by the ovaries. It thickens the lining of the uterus. It also **inhibits** FSH, which means it slows FSH down, so no more eggs mature while one is developing. Near the middle of the cycle, high oestrogen stimulates the release of **LH**.
+3. **LH** (luteinising hormone) is released by the pituitary gland. It peaks around day 14 and triggers **ovulation**, the release of the mature egg from the ovary.
+4. **Progesterone** is released by the ovaries after ovulation. It **maintains** the lining of the uterus. It inhibits both FSH and LH, so no new egg starts to mature. If no pregnancy happens, progesterone falls, the lining is no longer maintained, it breaks down, and menstruation starts again.
 
-You should be able to use a graph of hormone concentration against time (days) to explain the cycle:
+> **Remember:** FSH matures the egg. LH releases the egg. Oestrogen builds the lining. Progesterone keeps the lining.
+
+### Higher tier: reading a hormone graph
+
+You should be able to use a graph of hormone concentration against time (days) to explain the cycle.
 
 - FSH is high at the start and falls as oestrogen rises.
 - Oestrogen rises as the egg matures, peaks just before ovulation, and stimulates the LH surge.
@@ -42,40 +46,38 @@ You should be able to use a graph of hormone concentration against time (days) t
 
 | Term | Meaning |
 | --- | --- |
+| Hormone | A chemical messenger carried in the blood that acts on a target organ |
 | Puberty | The stage when the body becomes sexually mature, controlled by hormones |
-| Menstrual cycle | The approximately 28-day cycle in which the uterus lining builds up and breaks down, and an egg is released |
+| Menstrual cycle | The roughly 28-day cycle in which the uterus lining builds up and breaks down, and an egg is released |
 | Menstruation | The loss of the uterus lining (a period) |
 | Ovulation | The release of a mature egg from an ovary, around day 14 |
-| FSH | Follicle-stimulating hormone from the pituitary gland; matures an egg and stimulates oestrogen release |
+| FSH | Follicle stimulating hormone from the pituitary gland; matures an egg and stimulates oestrogen release |
 | LH | Luteinising hormone from the pituitary gland; triggers ovulation |
 | Oestrogen | Hormone from the ovaries; thickens the uterus lining and stimulates LH release |
 | Progesterone | Hormone from the ovaries; maintains the uterus lining and inhibits FSH and LH |
 | Testosterone | Hormone from the testes; controls male secondary sexual characteristics and sperm production |
 | Pituitary gland | The "master gland" in the brain that releases FSH and LH |
+| Inhibit | To slow down or stop a process |
 
 ## Worked examples
 
-**Worked example 1. Explaining the role of FSH (2 marks).**
-Describe the role of FSH in the menstrual cycle.
+**Worked example 1. Explaining the role of FSH (2 marks).** Describe the role of FSH in the menstrual cycle.
 
 - FSH causes an egg to mature in an ovary (1 mark).
 - It also stimulates the ovary to release **oestrogen** (1 mark).
 
-**Worked example 2. Graph question (3 marks).**
-A graph of a woman's menstrual cycle shows that LH concentration is low on day 10, reaches a sharp peak on day 14 and is low again by day 20. Explain what the LH peak causes.
+**Worked example 2. Graph question (3 marks).** A graph shows that LH concentration is low on day 10, reaches a sharp peak on day 14 and is low again by day 20. Explain what the LH peak causes.
 
 - The LH peak around day 14 triggers **ovulation** (1 mark).
 - The mature egg is released from the ovary (1 mark).
 - The egg can now be fertilised if sperm are present (1 mark).
 
-**Worked example 3. Four-mark exam question.**
-Explain how the levels of oestrogen and progesterone change during the menstrual cycle.
+**Worked example 3. Four-mark exam question.** Explain how the levels of oestrogen and progesterone change during the menstrual cycle.
 
 - Oestrogen is released by the ovaries and rises as the egg matures (1 mark), reaching a peak just before ovulation and stimulating the release of LH (1 mark).
-- Progesterone is released by the ovaries after ovulation (1 mark) and maintains the lining of the uterus; if no pregnancy occurs its level falls and the lining breaks down (1 mark).
+- Progesterone is released by the ovaries after ovulation (1 mark) and maintains the lining of the uterus; if no pregnancy occurs, its level falls, the lining breaks down, and a period starts (1 mark).
 
-**Worked example 4. Data question (2 marks).**
-In a 28-day cycle, ovulation happens on day 14. Calculate the number of days from the start of menstruation (day 1) to ovulation, and the number of days from ovulation to the start of the next period (day 28).
+**Worked example 4. Data question (2 marks).** In a 28-day cycle, ovulation happens on day 14. Calculate the number of days from the start of menstruation (day 1) to ovulation, and the number of days from ovulation to the start of the next period (day 28).
 
 - Day 1 to day 14 = **13 days** (1 mark).
 - Day 14 to day 28 = **14 days** (1 mark).
@@ -84,10 +86,10 @@ In a 28-day cycle, ovulation happens on day 14. Calculate the number of days fro
 
 AQA examines this sub-point with 1–3 mark questions naming hormones and their roles, and 4- or 6-mark questions explaining how the hormones interact or interpreting a graph of hormone levels. Higher-tier questions often ask you to explain the interactions between FSH, LH, oestrogen and progesterone.
 
-- **1 mark:** Name a hormone or its source. Example: "Name the hormone that triggers ovulation." Answer: "LH."
-- **2 marks:** A hormone and its effect. Example: "Explain the role of progesterone after ovulation." — "It maintains the lining of the uterus (1 mark) and inhibits FSH and LH (1 mark)."
-- **4 marks:** Describe the sequence: FSH matures the egg → oestrogen thickens the lining → LH triggers ovulation → progesterone maintains the lining.
-- **6 marks:** Explain the **interactions**, including the negative feedback where oestrogen inhibits FSH, progesterone inhibits FSH and LH, and low progesterone leads to menstruation. Use the words "stimulates", "inhibits", "thickens" and "maintains".
+- **1 mark:** name a hormone or its source. Example: "Name the hormone that triggers ovulation." Answer: "LH."
+- **2 marks:** give a hormone and its effect. Example: "Explain the role of progesterone after ovulation." Answer: "It maintains the lining of the uterus (1 mark) and inhibits FSH and LH (1 mark)."
+- **4 marks:** give the sequence: FSH matures the egg → oestrogen thickens the lining → LH triggers ovulation → progesterone maintains the lining.
+- **6 marks:** explain the **interactions**, including the negative feedback where oestrogen inhibits FSH, progesterone inhibits FSH and LH, and low progesterone leads to menstruation. Use the words "stimulates", "inhibits", "thickens" and "maintains".
 
 Typical mark-scheme wording:
 
@@ -98,14 +100,14 @@ Typical mark-scheme wording:
 
 ## Common examiner mistakes
 
-- **Mixing up FSH and LH.** **FSH** matures the egg; **LH** triggers ovulation.
-- **Mixing up oestrogen and progesterone.** Oestrogen is produced before ovulation and thickens the lining; progesterone is produced after ovulation and maintains the lining.
-- **Saying progesterone causes ovulation.** LH causes ovulation.
-- **Saying oestrogen only ever inhibits.** At low levels oestrogen thickens the lining and inhibits FSH; at high levels it stimulates the LH surge.
-- **Saying the pituitary gland releases oestrogen and progesterone.** The **ovaries** release oestrogen and progesterone; the **pituitary** releases FSH and LH.
-- **Saying the egg is released on day 1.** Ovulation is around **day 14**; menstruation starts on day 1.
-- **Forgetting the negative feedback.** Progesterone inhibits FSH and LH, so no new egg matures while the lining is maintained.
-- **Writing "period" for "ovulation".** A period is the breakdown of the uterus lining (menstruation); ovulation is the release of the egg.
+- **Mistake:** mixing up FSH and LH. **Correct version:** FSH matures the egg; LH triggers ovulation.
+- **Mistake:** mixing up oestrogen and progesterone. **Correct version:** oestrogen is produced before ovulation and thickens the lining; progesterone is produced after ovulation and maintains the lining.
+- **Mistake:** saying progesterone causes ovulation. **Correct version:** LH causes ovulation.
+- **Mistake:** saying oestrogen only ever inhibits. **Correct version:** at low levels oestrogen thickens the lining and inhibits FSH; at high levels it stimulates the LH surge.
+- **Mistake:** saying the pituitary gland releases oestrogen and progesterone. **Correct version:** the ovaries release oestrogen and progesterone; the pituitary releases FSH and LH.
+- **Mistake:** saying the egg is released on day 1. **Correct version:** ovulation is around day 14; menstruation starts on day 1.
+- **Mistake:** forgetting the negative feedback. **Correct version:** progesterone inhibits FSH and LH, so no new egg matures while the lining is maintained.
+- **Mistake:** writing "period" for "ovulation". **Correct version:** a period is the breakdown of the uterus lining (menstruation); ovulation is the release of the egg.
 
 ## Self-check quiz
 

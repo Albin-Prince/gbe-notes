@@ -2,13 +2,17 @@
 
 ## What you need to know
 
-The **brain** is part of the **central nervous system** and is made of billions of interconnected neurones. It processes information from receptors, coordinates responses and is responsible for thought, memory and emotion.
+### The big idea in one picture
+
+Your brain is the control centre of your body. It is made of **billions of interconnected neurones** (nerve cells). It receives information from your senses, decides what to do, and sends commands to the rest of the body. It is also where your thoughts, memories and feelings happen.
 
 This sub-point is **Separate Biology only**. It is not assessed in Combined Science: Trilogy.
 
+Think of the brain as a large school with different departments. Each department has its own job, but they all work together. The cerebrum is the classrooms where thinking happens. The cerebellum is the PE department that keeps you balanced and coordinated. The medulla is the caretaker who keeps the heating and lights running without anyone thinking about it. The hypothalamus is the thermostat, and the pituitary gland is the messenger that sends chemical instructions out.
+
 ### The main parts of the brain
 
-You need to know the location and function of the main parts:
+You need to know the location and function of the main parts.
 
 | Part of the brain | Position | Main function |
 | --- | --- | --- |
@@ -18,20 +22,24 @@ You need to know the location and function of the main parts:
 | **Hypothalamus** | Just above the brain stem | Controls body temperature and water balance; links the nervous system to the endocrine system |
 | **Pituitary gland** | Just below the hypothalamus | The "master gland": releases hormones (for example ADH, FSH and LH) that control other glands and body processes |
 
+**Involuntary** means it happens without you deciding. You do not have to remember to make your heart beat or to breathe. The medulla does that for you.
+
 ### Investigating the brain
 
-Because the brain is so complex, scientists use several methods to find out which parts do what:
+The brain is so complex that scientists use several different methods to find out which part does what.
 
 1. **Studying patients with brain damage.** If an accident, stroke or tumour damages one part of a patient's brain, the functions they lose suggest what that part normally does. For example, a patient who cannot balance after damage to the cerebellum shows that the cerebellum coordinates balance. This method is not perfect: damage is often widespread and each patient is different, so the results can be hard to interpret.
 2. **Electrically stimulating parts of the brain during surgery.** Sometimes patients are woken during brain surgery and asked to report what they feel when small areas are stimulated. This can map areas to functions, such as movement or speech. The surgery is risky, and patients must give informed consent.
 3. **Using brain scans.** Scans such as **MRI** and **fMRI** show the structure of the brain and which areas are active during a task. They are non-invasive, but they are expensive, and scans only show activity at one moment.
+
+**Non-invasive** means the method does not involve cutting into the body.
 
 ### Risks and ethical issues
 
 Research on the brain raises ethical issues:
 
 - Brain surgery carries risks such as infection, bleeding and damage to healthy tissue.
-- Patients must give **informed consent** before any procedure or scan.
+- Patients must give **informed consent** before any procedure or scan. This means they are told the purpose, risks and benefits and then agree.
 - Scans can reveal information about a person's health or thinking, so privacy must be respected.
 - Treating damage to the brain is difficult because brain cells do not repair themselves well, and the brain is so complex that a small injury can have a large effect.
 
