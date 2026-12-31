@@ -210,8 +210,8 @@ After collecting data, judge the method. Ask: were the variables controlled well
 8. A rate experiment gives $30\ \text{cm}^3$ of gas in $20\ \text{s}$. Calculate the mean rate. Include the unit.
 
 ```youtube
-id: beHZw0kH8js
-title: GCSE Science Revision "Precision"
+id: UO7S57qUoK4
+title: GCSE Working Scientifically "Repeatability and Reproducibility"
 channel: Freesciencelessons
 ```
 

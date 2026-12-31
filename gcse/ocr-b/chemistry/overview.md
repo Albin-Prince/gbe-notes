@@ -204,9 +204,9 @@ Each chapter is split into two or three notes. Read the "What you need to know" 
 8. Name the two chemistry PAGs that are J258 only and are taught in C5.
 
 ```youtube
-id: Jp-FUibrmBY
-title: All of OCR CHEMISTRY Paper 1 in 30 minutes - GCSE Science Revision (Gateway)
-channel: Science Shorts
+id: slNg9FTMXRY
+title: How to answer exam questions 1
+channel: Freesciencelessons
 ```
 
 ## Self-check answers

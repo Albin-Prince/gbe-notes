@@ -6,6 +6,8 @@
 
 **Potable water** is water that is safe to drink. It must have low levels of dissolved salts and microbes, and a suitable pH. About two-thirds of Earth's water is frozen, and much of the rest is salty, so only a small amount is fresh water.
 
+**Analogy:** distilling water is like boiling a kettle and catching the steam on a cold plate: the pure water leaves as steam and the dissolved salts stay behind.
+
 ### Treating fresh water
 
 Most drinking water comes from a suitable fresh source such as a river, lake or underground aquifer (a layer of rock that holds water). The water is treated in several steps:

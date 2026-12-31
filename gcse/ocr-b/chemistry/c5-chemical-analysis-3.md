@@ -4,6 +4,8 @@
 
 This note owns the three required practicals of Chapter C5: **PAG 3 Paper chromatography** (J258; J260 PAG C3), **PAG 5 Identification of species** (Separate Chemistry only) and **PAG 6 Titration** (Separate Chemistry only). Each is taught in full with variables, method, results, conclusion, evaluation and hazards.
 
+**Analogy:** chromatography is like a race on paper: the solvent is the track, and each dye runs at its own speed, so the fastest one finishes furthest from the start line.
+
 ### Core practical PAG 3: paper chromatography (J258; J260 PAG C3)
 
 **Aim:** use paper chromatography to separate the dyes in inks and identify the dyes in an unknown ink.
