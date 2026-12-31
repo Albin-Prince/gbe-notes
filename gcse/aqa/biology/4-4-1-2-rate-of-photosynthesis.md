@@ -2,142 +2,170 @@
 
 ## What you need to know
 
-The **rate of photosynthesis** is the amount of glucose made (or oxygen released) per unit time. It is affected by four main factors:
+### What "rate" means
 
-- **light intensity**
-- **carbon dioxide concentration**
-- **temperature**
-- **amount of chlorophyll**
+The **rate** of photosynthesis is how fast the plant makes glucose. We measure it as the amount of glucose made, or the volume of oxygen released, in a set time. For example: "12 bubbles of oxygen per minute".
 
-When the supply of one factor is increased, the rate increases only until another factor becomes limiting. This is why graphs of rate against a factor often rise and then level off.
+Think of baking a cake. The rate is how many cakes you make per hour. If you run out of flour, you cannot make more cakes, however hot the oven is. Something else is holding you back. In the same way, a plant can only photosynthesise as fast as its slowest input allows.
 
-### Limiting factors
+### The four limiting factors
 
-A **limiting factor** is the factor that is in shortest supply and is holding back the rate of the process.
+Four things affect the rate of photosynthesis:
 
-- At night, **light intensity** is the limiting factor because there is no light at all.
-- During the day, light intensity is usually not limiting, so **carbon dioxide concentration** or **temperature** limits the rate.
-- If a plant has pale or variegated leaves (less chlorophyll), the **amount of chlorophyll** may limit the rate.
+1. **light intensity** — how much light falls on the leaf;
+2. **carbon dioxide concentration** — how much carbon dioxide is around the leaf;
+3. **temperature** — how warm the leaf is;
+4. **amount of chlorophyll** — how much green pigment the leaf has.
+
+A **limiting factor** is the factor in shortest supply. It is the one holding back the rate, like the missing flour in the bakery.
+
+At any moment, one of these is the limiting factor. Speeding up the others will not help until you fix the one in short supply.
 
 ### How each factor affects the rate
 
-**Light intensity.** Light provides the energy for photosynthesis. As light intensity increases, the rate increases, until another factor such as carbon dioxide concentration or temperature becomes limiting. On a graph, the line rises steadily and then levels off (plateaus).
+#### Light intensity
 
-**Carbon dioxide concentration.** Carbon dioxide is a reactant. As its concentration increases, the rate increases until light intensity or temperature becomes limiting. In a greenhouse, carbon dioxide can be added by burning a paraffin heater or using a carbon dioxide generator to raise the rate.
+1. Light supplies the energy for photosynthesis.
+2. As light intensity increases, the rate increases, because chlorophyll can absorb more light energy.
+3. This carries on only until another factor, such as carbon dioxide or temperature, becomes limiting.
+4. On a graph, the line goes up and then levels off. A flat part is called a **plateau**.
 
-**Temperature.** Photosynthesis is controlled by enzymes. As temperature rises towards about $40\ °\text{C}$, the rate increases because the enzymes work faster. Above an optimum of around $45\ °\text{C}$, the enzymes are **denatured**, so the rate falls quickly. The optimum temperature for a plant depends on its environment.
+#### Carbon dioxide concentration
 
-**Amount of chlorophyll.** Chlorophyll absorbs light energy. Plants with less chlorophyll, such as pale or variegated leaves, absorb less light, so their rate of photosynthesis is lower.
+1. Carbon dioxide is a reactant, so it is needed to make glucose.
+2. As carbon dioxide concentration increases, the rate increases.
+3. It increases only until light or temperature becomes limiting.
+4. On a graph, the line rises and then levels off for the same reason.
 
-### Interpreting graphs (Higher tier)
+In a greenhouse, growers can raise carbon dioxide by using a paraffin heater or a carbon dioxide generator. This makes plants grow faster.
 
-On a graph of rate against light intensity, the plateau means that light is no longer the limiting factor. To identify the limiting factor:
+#### Temperature
 
-1. Look at what the graph is plotted against. The factor on the x-axis is the one being changed.
-2. When the line slopes upwards, the factor on the x-axis is limiting.
-3. When the line levels off, another factor is limiting. Read the graph labels or the question to see which factor could be responsible (for example a low carbon dioxide concentration or a low temperature).
-4. If carbon dioxide concentration increases and the plateau rises, carbon dioxide was limiting the rate at that light intensity.
+1. Photosynthesis is controlled by **enzymes**. Enzymes are proteins that speed up reactions; they work best at their optimum temperature.
+2. As temperature rises towards about 40 °C, the enzymes work faster, so the rate increases.
+3. Above the optimum (around 45 °C), the enzymes are **denatured**. Their shape changes and the reaction slows down or stops.
+4. On a graph, the line goes up, reaches a peak and then falls sharply.
 
-**Higher tier – inverse square law.** Light intensity is inversely proportional to the square of the distance from the lamp:
+#### Amount of chlorophyll
+
+Chlorophyll absorbs light energy. A pale leaf or a variegated leaf (one with white patches) has less chlorophyll, so it absorbs less light. Its rate of photosynthesis is lower.
+
+### Reading graphs of rate against a factor (Higher tier)
+
+To find the limiting factor from a graph:
+
+1. Look at the label on the x-axis. That is the factor the scientist is changing.
+2. If the line is **going up**, the factor on the x-axis is the limiting factor.
+3. If the line is **flat**, the factor on the x-axis is no longer limiting. Another factor is now in short supply.
+4. To find which factor, look at the graph labels or the question. For example, if a higher carbon dioxide level gives a higher plateau, carbon dioxide was limiting.
+
+### The inverse square law (Higher tier)
+
+Light intensity falls as you move a lamp farther away. It is not a simple straight-line relationship. Light intensity is **inversely proportional to the square of the distance**:
 
 $$\text{light intensity} \propto \frac{1}{\text{distance}^2}$$
 
-So if the distance from the lamp is doubled, the light intensity falls to one quarter, and if the distance is halved, the light intensity becomes four times greater. For example, a lamp at $10\ \text{cm}$ gives four times the light intensity of the same lamp at $20\ \text{cm}$.
+This means:
 
-### Required practical 6: Light intensity and the rate of photosynthesis
+- double the distance → light intensity falls to $\frac{1}{2^2} = \frac{1}{4}$ of its value;
+- halve the distance → light intensity becomes $2^2 = 4$ times bigger;
+- triple the distance → light intensity falls to $\frac{1}{3^2} = \frac{1}{9}$ of its value.
 
-**Note:** this is Required practical 6 for GCSE Biology 8461. In Combined Science: Trilogy it is required practical 5.
+Write "square of the distance". "Inversely proportional to distance" is wrong.
 
-**Aim:** investigate the effect of light intensity on the rate of photosynthesis using pondweed (*Elodea*).
+### Required practical 6: light intensity and the rate of photosynthesis
+
+In GCSE Biology this is required practical 6. In Combined Science: Trilogy it is required practical 5.
+
+**Aim:** to find how light intensity affects the rate of photosynthesis, using pondweed (*Elodea*).
 
 **Method:**
 
-1. Put pondweed in a beaker of water containing **sodium hydrogencarbonate solution**. This supplies carbon dioxide so that carbon dioxide does not limit the rate.
-2. Place a lamp a measured distance from the beaker, measured with a metre ruler from the lamp to the pondweed (for example $10\ \text{cm}$).
-3. Leave the pondweed for a few minutes to adjust, then count the number of oxygen **bubbles** released in one minute. Repeat three times and calculate a mean.
-4. Change the distance (for example 10, 20, 30, 40 and $50\ \text{cm}$) and repeat the count at each distance.
-5. Control the temperature: a hot lamp warms the water, so place a heat screen between the lamp and the beaker, or stand the beaker in a water bath.
-6. Plot a graph of mean bubbles per minute against distance, or against light intensity.
+1. Put a piece of pondweed in a beaker of water containing **sodium hydrogencarbonate solution**. This gives the pondweed plenty of carbon dioxide, so carbon dioxide does not limit the rate.
+2. Place a lamp a measured distance from the beaker. Measure with a ruler from the lamp to the pondweed, for example 10 cm.
+3. Leave the pondweed for a few minutes to settle down to the new conditions.
+4. Count the number of oxygen **bubbles** released in one minute. Repeat three times and work out the mean.
+5. Move the lamp to a new distance, for example 20, 30, 40 and 50 cm. Repeat the count after settling each time.
+6. Keep the temperature the same. A hot lamp warms the water, so put a heat screen between the lamp and the beaker, or stand the beaker in a water bath.
+7. Plot a graph of mean bubbles per minute against distance.
 
 **Variables:**
 
-- **Independent variable:** distance of the lamp from the pondweed.
-- **Dependent variable:** rate of photosynthesis, measured as the number of bubbles per minute (or volume of oxygen collected in a gas syringe, in $\text{cm}^3/\text{min}$).
-- **Control variables:** type and length of pondweed, volume and concentration of sodium hydrogencarbonate solution, temperature, time left to adjust.
+- **Independent variable:** the distance of the lamp from the pondweed.
+- **Dependent variable:** the rate of photosynthesis, measured as bubbles per minute. You can also collect the oxygen in a gas syringe and measure $\text{cm}^3/\text{min}$.
+- **Control variables:** the type and length of pondweed, the volume and concentration of the sodium hydrogencarbonate solution, the temperature, and the time left to settle.
 
-**Improvements:** collect the gas in a gas syringe to measure volume more accurately, repeat readings and calculate a mean to reduce random error, and allow the pondweed to acclimatise at each distance.
+**How to improve the results:** repeat each reading and take a mean to reduce random error, and allow the pondweed time to settle at each new distance. Measuring the gas volume in a gas syringe is more accurate than counting bubbles.
 
-**Expected result:** as distance increases, light intensity decreases and the rate of photosynthesis falls. As the lamp moves closer, the rate increases until another factor (such as carbon dioxide or temperature) becomes limiting and the graph levels off.
+**What to expect:** as the lamp gets farther away, the rate falls. As it gets closer, the rate rises, then levels off when another factor becomes limiting.
 
-**Safety:** the lamp gets hot, so do not touch the bulb and keep flammable materials away. Keep electrical equipment away from splashes of water and wash your hands afterwards.
+**Safety:** the lamp gets hot. Do not touch the bulb, keep flammable things away, keep electricity away from splashes, and wash your hands afterwards.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Rate of photosynthesis | The amount of glucose made or oxygen released per unit time |
-| Limiting factor | The factor in shortest supply that limits the rate of a process |
-| Light intensity | The amount of light energy falling on a surface per unit time |
-| Carbon dioxide concentration | The amount of carbon dioxide available as a reactant for photosynthesis |
-| Denatured | When the active site of an enzyme changes shape at high temperature so the reaction slows or stops |
-| Inverse square law | Light intensity is inversely proportional to the square of the distance from the light source |
-| Sodium hydrogencarbonate | A solution that supplies carbon dioxide so it does not limit the rate in the pondweed practical |
-| Acclimatise | Allowing the pondweed time to adjust to new conditions before taking readings |
-| Anaerobic | Without oxygen, for example in respiration |
+| Rate of photosynthesis | How fast glucose is made, or oxygen is released, in a set time |
+| Limiting factor | The factor in shortest supply that is holding back the rate |
+| Light intensity | How much light energy falls on an area each second |
+| Carbon dioxide concentration | How much carbon dioxide is available as a reactant |
+| Denatured | An enzyme whose shape has changed at high temperature, so it no longer works |
+| Plateau | The flat part of a graph, where the rate stops increasing |
+| Inverse square law | Light intensity is inversely proportional to the square of the distance |
+| Sodium hydrogencarbonate | A solution that supplies extra carbon dioxide in the pondweed practical |
 | Control variable | A variable kept the same so it does not affect the result |
+| Independent variable | The variable the scientist changes |
+| Dependent variable | The variable the scientist measures |
 
 ## Worked examples
 
-**Worked example 1. Bubble rate.** At $10\ \text{cm}$ from the lamp, pondweed produces 48 bubbles in 3 minutes. At $30\ \text{cm}$ it produces 15 bubbles in 3 minutes.
+**Worked example 1 (data question, 2 marks). Pondweed releases 48 bubbles in 3 minutes at 10 cm from a lamp. Calculate the rate in bubbles per minute.**
 
-$$\text{rate at } 10\ \text{cm} = \frac{48}{3} = 16\ \text{bubbles/min}$$
+1. Rate = number of bubbles ÷ time.
+2. $48 \div 3 = \mathbf{16\ bubbles/min}$.
 
-$$\text{rate at } 30\ \text{cm} = \frac{15}{3} = 5\ \text{bubbles/min}$$
+**Worked example 2 (Higher tier, 3 marks). A lamp at 20 cm gives a rate of 36 bubbles per minute. Predict the rate at 40 cm. Assume light intensity is the only limiting factor.**
 
-The distance is three times greater, but the rate is about 3.2 times lower, not three times lower. This is because light intensity follows the inverse square law, and other factors such as carbon dioxide may also become limiting.
+1. The distance doubles, so light intensity falls to $\frac{1}{2^2} = \frac{1}{4}$.
+2. Rate at 40 cm $= 36 \times \frac{1}{4} = \mathbf{9\ bubbles/min}$.
+3. In real data the answer may be a little different because carbon dioxide or temperature may also limit the rate.
 
-**Worked example 2 (Higher tier). Using the inverse square law.** A lamp placed $20\ \text{cm}$ from pondweed gives a rate of 36 bubbles per minute. Predict the rate at $40\ \text{cm}$, assuming light intensity is the only limiting factor.
-
-1. The distance doubles, so the light intensity falls to $\frac{1}{2^2} = \frac{1}{4}$ of its original value.
-2. Rate at $40\ \text{cm} = 36 \times \frac{1}{4} = 9\ \text{bubbles/min}$.
-3. In practice, the rate may be slightly higher than 9 if carbon dioxide is not limiting at low light, or the graph may plateau at close distances if another factor becomes limiting.
-
-**Worked example 3 (exam style, 3 marks).** Explain why the rate of photosynthesis levels off on a graph of rate against light intensity.
+**Worked example 3 (3 marks). Explain why the graph of rate against light intensity levels off at high light intensity.**
 
 - At high light intensity, light is no longer the limiting factor (1 mark).
 - Another factor, such as carbon dioxide concentration or temperature, is now in short supply (1 mark).
-- So increasing light intensity can no longer increase the rate of photosynthesis (1 mark).
+- So adding more light cannot increase the rate (1 mark).
 
-**Worked example 4 (exam style, 4 marks).** Describe how you would use pondweed to investigate the effect of light intensity on the rate of photosynthesis. Include how you would make the results reliable.
+**Worked example 4 (4 marks). Describe how you would use pondweed to investigate the effect of light intensity on the rate of photosynthesis, and how to make the results reliable.**
 
-- Place pondweed in sodium hydrogencarbonate solution and put a lamp at a measured distance from it (1 mark).
+- Place pondweed in sodium hydrogencarbonate solution and put a lamp at a measured distance (1 mark).
 - Count the oxygen bubbles released in one minute (1 mark).
 - Change the distance and repeat, keeping the pondweed, temperature and solution the same (1 mark).
-- Repeat each distance three times and calculate a mean to make the result reliable; use a heat screen to keep temperature constant (1 mark).
+- Repeat each distance three times and take a mean; use a heat screen to control temperature (1 mark).
 
 ## Exam technique and mark-scheme wording
 
-AQA examines this sub-point in Paper 1, usually with 1–3 mark data or method questions and longer 4–6 mark questions on limiting factors, graphs and the required practical.
+AQA examines this sub-point in Paper 1. Questions are usually 1 to 3 marks on a graph or method, with 4 to 6 mark questions on limiting factors and the required practical.
 
-- **Command words:** "State one limiting factor", "Describe the pattern shown by the graph", "Explain why the rate levels off", "Suggest how the student could improve the investigation", "Calculate the rate".
-- **1 mark:** one correct factor or fact, for example "Name the factor that limits photosynthesis at night." Answer: "Light intensity."
-- **2 marks:** two points, such as "Name the independent and dependent variables in the pondweed practical." Independent: lamp distance (1 mark). Dependent: number of bubbles per minute (1 mark).
-- **3 marks:** a point with reasons, or an ordered method. Example: "Explain why carbon dioxide concentration can limit photosynthesis at high light intensity." Answer: "Light is no longer limiting (1 mark); carbon dioxide is needed as a reactant (1 mark); so increasing light has no effect because there is not enough carbon dioxide to make more glucose (1 mark)."
-- **4–6 marks:** full method or graph interpretation. Give a clear cause-and-effect chain: "as ... increases, ... increases because ...; then ... becomes limiting, so the rate levels off". Mark schemes reward each linked step and a named limiting factor.
-- **Graph questions:** quote data from the graph ("at $20\ \text{cm}$ the rate is 12 bubbles/min; at $40\ \text{cm}$ it is 3 bubbles/min"), describe the trend, then explain it. If a graph plateaus, always name the limiting factor; do not just say "it stopped".
-- **Required practical wording:** "sodium hydrogencarbonate solution", "control the temperature with a heat screen", "repeat and calculate a mean", "measure the volume of oxygen using a gas syringe". "Allow" the answer "use a wider range of distances".
-- **Higher tier:** if asked about the inverse square law, show the squaring: doubling the distance quarters the light intensity. Do not write "light intensity is inversely proportional to distance" (it is the square of distance).
+- **Command words:** "State one limiting factor", "Describe the pattern on the graph", "Explain why the rate levels off", "Suggest how to improve the investigation", "Calculate the rate".
+- **1 mark:** one factor or fact. Example: "Name the factor that limits photosynthesis at night." Answer: "Light intensity."
+- **2 marks:** two points, such as the independent and dependent variables.
+- **3 marks:** a point with a reason, or an ordered method. Example: "Explain why carbon dioxide concentration can limit photosynthesis at high light intensity." Answer: "Light is no longer limiting (1 mark); carbon dioxide is needed as a reactant (1 mark); so more light cannot make more glucose (1 mark)."
+- **4 to 6 marks:** give a cause-and-effect chain: "as ... increases, ... increases because ...; then ... becomes limiting, so the rate levels off." Name the limiting factor.
+- **Graph questions:** quote numbers from the graph (for example "at 20 cm the rate is 12 bubbles/min; at 40 cm it is 3 bubbles/min"), then describe the trend and explain it. If a graph plateaus, always name the limiting factor. Do not just write "it stopped".
+- **Required practical wording:** "sodium hydrogencarbonate solution", "control the temperature with a heat screen", "repeat and calculate a mean", "measure the volume of oxygen with a gas syringe".
+- **Higher tier:** if you use the inverse square law, show the squaring. Write "inversely proportional to the square of the distance", not "inversely proportional to the distance".
 
 ## Common examiner mistakes
 
-- Confusing lamp distance with light intensity. As the distance from the lamp increases, the light intensity **decreases**.
-- Saying "the rate stopped because it ran out of energy". Name the **limiting factor** instead.
-- Writing that temperature only increases the rate. Very high temperature **denatures** the enzymes, so the rate falls.
-- Forgetting to mention the **enzyme** when explaining temperature effects.
-- Saying the graph level off because the plant "has enough energy" or "is full". It levels off because another factor is limiting.
-- Writing that light intensity is inversely proportional to distance. It is inversely proportional to distance **squared** (Higher tier).
-- Forgetting to control temperature in the pondweed practical, even though the lamp heats the water.
-- Writing "number of bubbles" without dividing by time, or forgetting the unit (bubbles per minute, or $\text{cm}^3/\text{min}$).
+- **Mistake:** "Moving the lamp farther away increases light intensity." **Right:** farther away means less light intensity, so the rate falls.
+- **Mistake:** "The rate stopped because it ran out of energy." **Right:** name the limiting factor. The graph levelled off because another factor became limiting.
+- **Mistake:** "High temperature always increases the rate." **Right:** above the optimum, the enzymes are denatured and the rate falls.
+- **Mistake:** explaining temperature without mentioning enzymes. **Right:** say the enzymes controlling photosynthesis work faster, then denature at high temperature.
+- **Mistake:** "The line is flat because the plant has had enough." **Right:** the line is flat because another factor is limiting.
+- **Mistake:** "Light intensity is inversely proportional to distance." **Right:** it is inversely proportional to the square of the distance (Higher tier).
+- **Mistake:** not controlling temperature in the pondweed practical. **Right:** the lamp warms the water, so use a heat screen or water bath.
+- **Mistake:** reporting "number of bubbles" without a time, or without a unit. **Right:** give the rate with the unit, such as bubbles per minute or $\text{cm}^3/\text{min}$.
 
 ## Self-check quiz
 
@@ -145,8 +173,8 @@ AQA examines this sub-point in Paper 1, usually with 1–3 mark data or method q
 2. Name three factors that affect the rate of photosynthesis.
 3. At night, which factor limits the rate of photosynthesis? Give a reason.
 4. Explain why the rate of photosynthesis falls at very high temperatures.
-5. A graph of rate against light intensity levels off at high light intensity. State what this shows and name two possible limiting factors.
-6. A lamp is moved from $15\ \text{cm}$ to $45\ \text{cm}$ from pondweed. By what factor does the light intensity change?
+5. A graph of rate against light intensity levels off. What does this show? Name two possible limiting factors.
+6. A lamp moves from 15 cm to 45 cm from pondweed. By what factor does the light intensity change?
 7. In the pondweed practical, why is sodium hydrogencarbonate solution used?
 8. Describe two ways to make the results of the pondweed practical more reliable.
 
@@ -164,11 +192,11 @@ channel: Freesciencelessons
 
 ## Self-check answers
 
-1. A limiting factor is the factor in shortest supply that is holding back the rate of the process (1 mark).
+1. A limiting factor is the factor in shortest supply that is holding back the rate (1 mark).
 2. Any three from: light intensity, carbon dioxide concentration, temperature, amount of chlorophyll (3 marks).
-3. Light intensity (1 mark), because there is no light energy to drive photosynthesis at night (1 mark).
-4. At very high temperature the enzymes controlling photosynthesis are denatured (1 mark), so the rate falls (1 mark).
-5. It shows that light intensity is no longer the limiting factor (1 mark). Possible limiting factors: carbon dioxide concentration (1 mark) and temperature (1 mark) (accept amount of chlorophyll).
-6. The distance increases by a factor of 3, so light intensity falls to $\frac{1}{3^2} = \frac{1}{9}$ of its original value (2 marks; allow 9 times lower).
-7. It supplies carbon dioxide so that carbon dioxide concentration is not a limiting factor (1 mark).
-8. Repeat each distance at least three times and calculate a mean (1 mark); control temperature with a heat screen or water bath; measure the gas volume with a gas syringe; use the same pondweed and solution (any second point, 1 mark).
+3. Light intensity (1 mark), because there is no light energy at night (1 mark).
+4. The enzymes controlling photosynthesis are denatured at very high temperature (1 mark), so the rate falls (1 mark).
+5. It shows that light intensity is no longer limiting (1 mark). Possible limiting factors: carbon dioxide concentration (1 mark) and temperature (1 mark). Accept amount of chlorophyll.
+6. The distance increases by a factor of 3, so light intensity falls to $\frac{1}{3^2} = \frac{1}{9}$ of its value (2 marks; allow "9 times lower").
+7. It supplies carbon dioxide so that carbon dioxide concentration does not limit the rate (1 mark).
+8. Repeat each distance three times and take a mean (1 mark); control the temperature with a heat screen or water bath, or measure the gas volume with a gas syringe, or use the same pondweed and solution (any second point, 1 mark).
