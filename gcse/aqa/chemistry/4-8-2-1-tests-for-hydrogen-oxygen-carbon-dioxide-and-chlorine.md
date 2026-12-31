@@ -2,7 +2,13 @@
 
 ## What you need to know
 
-Chemists often need to identify a gas produced in a reaction. You must know the test and the positive result for four common gases: **hydrogen**, **oxygen**, **carbon dioxide** and **chlorine**. These tests are required for both Combined Science: Trilogy and GCSE Chemistry.
+This sub-point is in both **Combined Science: Trilogy** and **GCSE Chemistry** (Combined and Separate).
+
+### Start from zero: gases and why we test them
+
+A **gas** is a state of matter whose particles are spread far apart and move freely, so the gas fills whatever container it is in. Many chemical reactions make a gas. A **gas test** is a simple chemical test used to identify a gas.
+
+Each gas has its own "signature" reaction, like a fingerprint. Chemists often need to identify a gas produced in a reaction. You must know the test and the positive result for four common gases: **hydrogen**, **oxygen**, **carbon dioxide** and **chlorine**.
 
 ### The four gas tests
 
@@ -13,10 +19,12 @@ Chemists often need to identify a gas produced in a reaction. You must know the 
 | Carbon dioxide, $\text{CO}_2$ | Bubble the gas through **limewater** (calcium hydroxide solution) | Limewater turns **cloudy** or **milky** |
 | Chlorine, $\text{Cl}_2$ | Hold **damp blue litmus paper** at the mouth of the test tube | The paper is **bleached white** (it may turn red first) |
 
+A **splint** is a thin piece of wood. A **lighted splint** is burning; a **glowing splint** has no flame, only a small glowing ember at the tip.
+
 ### Making sense of the results
 
 - **Hydrogen** is flammable. When it mixes with air and meets a flame it burns quickly, causing the squeaky pop. Hydrogen is the only gas in this list that gives a pop with a lighted splint.
-- **Oxygen** supports combustion. A glowing splint has a small ember that relights in oxygen-rich air.
+- **Oxygen** supports combustion (burning). A glowing splint has a small ember that relights in oxygen-rich air, just like blowing gently on an ember makes it glow brighter.
 - **Limewater** is a solution of calcium hydroxide. Carbon dioxide reacts with it to form insoluble calcium carbonate, which turns the liquid cloudy. The word equation is:
   $$\text{calcium hydroxide} + \text{carbon dioxide} \rightarrow \text{calcium carbonate} + \text{water}$$
   This can be written as:
@@ -86,14 +94,14 @@ Questions on gas tests are usually 1 to 2 marks for recalling a test and its res
 
 ## Common examiner mistakes
 
-- **Giving only the name of the gas.** "It is hydrogen" earns no mark for a test question; you must describe the test and the result.
-- **Mixing up the splints.** A **lighted** splint tests for hydrogen (squeaky pop); a **glowing** splint tests for oxygen (relights).
-- **Saying hydrogen relights a glowing splint.** Hydrogen burns with a pop with a lighted splint. Oxygen relights a glowing splint.
-- **Using limewater for oxygen or hydrogen.** Limewater is the test for carbon dioxide only.
-- **Forgetting that chlorine must bleach damp litmus paper.** Dry litmus paper does not give the bleaching result; say the paper is damp.
-- **Saying "limewater turns clear".** It starts clear (colourless) and turns cloudy or milky when carbon dioxide is present.
-- **Testing escaped gas.** If the gas has been lost from the tube before the splint is added, you will not get the positive result.
-- **Missing the order for chlorine.** Blue litmus may turn red first and then be bleached white; both observations can be described.
+- Mistake: "The gas is hydrogen." Correct version: for a test question, describe the test and the result: hold a lighted splint at the mouth of the tube; squeaky pop.
+- Mistake: "Use a glowing splint to test for hydrogen." Correct version: a lighted splint tests for hydrogen (squeaky pop); a glowing splint tests for oxygen (relights).
+- Mistake: "Hydrogen relights a glowing splint." Correct version: hydrogen burns with a pop with a lighted splint; oxygen relights a glowing splint.
+- Mistake: "Use limewater to test for oxygen or hydrogen." Correct version: limewater is the test for carbon dioxide only.
+- Mistake: "Chlorine bleaches dry litmus paper." Correct version: the litmus paper must be damp, because chlorine reacts with water to make the acid that turns it red and then bleaches it white.
+- Mistake: "Limewater turns clear when carbon dioxide is present." Correct version: limewater starts clear and turns cloudy or milky.
+- Mistake: "Hold the splint inside the test tube." Correct version: hold the splint at the mouth of the test tube, using a fresh sample of gas.
+- Mistake: "Chlorine turns litmus paper white straight away." Correct version: the blue litmus may turn red first, then be bleached white; both observations can be described.
 
 ## Self-check quiz
 

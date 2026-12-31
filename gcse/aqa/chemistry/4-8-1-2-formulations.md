@@ -2,9 +2,21 @@
 
 ## What you need to know
 
-A **pure substance** is a single element or a single compound that is not mixed with any other substance. It has one fixed melting point and one fixed boiling point. If you add an impurity, the melting point falls, the boiling point rises, and the substance melts and boils over a range of temperatures.
+This sub-point is in both **Combined Science: Trilogy** and **GCSE Chemistry** (Combined and Separate).
 
-A **formulation** is a **mixture** made by combining substances in carefully measured amounts so that it does the job it was designed for. Each ingredient in a formulation has a specific purpose. A formulation is not pure, because it contains more than one substance, but it is made in a controlled way and tested so that every batch is the same.
+### Start from zero: pure substances and mixtures
+
+A **pure substance** is a single element or a single compound that is not mixed with any other substance. It has one fixed melting point and one fixed boiling point. If you add an **impurity** (an unwanted substance), the melting point falls, the boiling point rises, and the substance melts and boils over a range of temperatures.
+
+A **mixture** is two or more substances that are together but not chemically joined. Most of the products you use every day are mixtures, not pure substances: paint, medicines, shampoo, fertilisers and alloys.
+
+### What a formulation is
+
+A **formulation** is a **mixture** made by combining substances in carefully measured amounts so that it does the job it was designed for. Each ingredient in a formulation has a specific purpose.
+
+Think of a cake recipe. You measure flour, eggs, sugar and butter in set amounts, and each one has a job (flour gives structure, sugar gives sweetness). A cake is a mixture, not a pure substance, but it is made to a fixed recipe so that every cake turns out the same. A formulation is the same idea: a **recipe** for a useful product.
+
+A formulation is not pure, because it contains more than one substance. But it is made in a controlled way and tested so that every batch is the same.
 
 ### Why chemists make formulations
 
@@ -36,10 +48,20 @@ In everyday language, "pure orange juice" means juice with nothing added. In che
 
 ### Testing a formulation
 
-- A pure substance has a sharp melting point (for example pure ice melts at exactly 0 °C). A formulation or mixture usually melts over a range of temperatures.
-- Chromatography can show how many substances are in a mixture and help identify them.
-- Chemical tests can check that the expected ions or molecules are present.
-- Manufacturers check every batch against a specification to make sure the proportions are correct.
+1. **Melting point:** a pure substance has a sharp melting point (for example pure ice melts at exactly 0 °C). A formulation or mixture usually melts over a range of temperatures.
+2. **Chromatography:** this can show how many substances are in a mixture and help identify them (each substance gives its own spot).
+3. **Chemical tests:** these can check that the expected ions or molecules are present.
+4. **Batch checks:** manufacturers test every batch against a specification to make sure the proportions are correct.
+
+### Calculating amounts in a formulation
+
+The amount of an ingredient is often given as a **percentage by mass**. This means "how many grams of the ingredient are in every 100 g of the product".
+
+$$\text{percentage by mass} = \frac{\text{mass of ingredient}}{\text{total mass of product}} \times 100$$
+
+To find the mass of an ingredient when you know the percentage:
+
+$$\text{mass of ingredient} = \frac{\text{percentage}}{100} \times \text{total mass}$$
 
 ## Key terms
 
@@ -55,7 +77,7 @@ In everyday language, "pure orange juice" means juice with nothing added. In che
 | Binder | The ingredient in paint that holds the pigment to the surface |
 | Additive | A substance added in a small amount to change a property, such as drying time or shelf life |
 | Alloy | A mixture of a metal with one or more other elements, made to improve its properties |
-| Melting point range | The temperature range over which a mixture melts; a broad range suggests impurities or a mixture |
+| Percentage by mass | The mass of an ingredient in 100 g of the product |
 | Impurity | A substance present that is not meant to be there; it lowers the melting point and raises the boiling point |
 
 ## Worked examples
@@ -77,7 +99,7 @@ $$12\% \text{ of } 50\ \text{kg} = \frac{12}{100} \times 50 = 6.0\ \text{kg}$$
 
 The bag contains $6.0\ \text{kg}$ of nitrogen. (1 mark for the calculation, 1 mark for the answer with the unit.)
 
-**Worked example 4 (exam style, 3 marks).** A solid has a sharp melting point and melts completely at $80\ °\text{C}$. A second solid melts between $68\ °\text{C}$ and $84\ °\text{C}$. Which solid is more likely to be a pure substance? Explain your answer.
+**Worked example 4 (exam style, 3 marks).** A solid has a sharp melting point and melts completely at $80\ ^\circ\text{C}$. A second solid melts between $68\ ^\circ\text{C}$ and $84\ ^\circ\text{C}$. Which solid is more likely to be a pure substance? Explain your answer.
 
 The first solid is likely to be a pure substance (1 mark). A pure substance melts at a single fixed temperature (1 mark). The second solid melts over a range of temperatures, which suggests it is a mixture or formulation (1 mark).
 
@@ -95,14 +117,14 @@ Mark-scheme style points to remember: allow "formulation is a mixture" only when
 
 ## Common examiner mistakes
 
-- **Saying a formulation is pure or a compound.** A formulation is a mixture of substances that are not chemically joined. It is not a pure substance and not a single compound.
-- **Giving only "a mixture" as the definition.** That earns no mark on its own; you must say it is made in carefully measured amounts for a specific purpose.
-- **Confusing everyday "pure" with chemical "pure".** Pure orange juice is a mixture; in chemistry a pure substance is one element or compound.
-- **Thinking a formulation has random amounts.** The proportions are deliberately chosen and controlled, and every batch is checked.
-- **Forgetting a named ingredient and its job.** "Paint is a formulation" is too vague for a 2- or 3-mark question; name pigment, binder or solvent and say what each does.
-- **Mixing up melting-point rules.** An impurity lowers the melting point and raises the boiling point, and gives a range rather than a sharp point.
-- **Leaving the unit or % off a calculation answer.** $20$ alone is not a percentage; write $20\%$.
-- **Writing about the wrong topic.** A formulation question is about mixtures of useful products, not about atomic structure or bonding. Keep the answer on the chemistry of mixtures.
+- Mistake: "A formulation is pure." Correct version: a formulation is a mixture of substances that are not chemically joined, so it is not a pure substance.
+- Mistake: "A formulation is a compound." Correct version: its ingredients are mixed, not chemically joined, so it is a mixture.
+- Mistake: "A formulation is just a mixture." Correct version: it is a mixture made in carefully measured amounts, with each ingredient there for a purpose.
+- Mistake: "Pure orange juice is a pure substance." Correct version: orange juice is a mixture of water, sugars and acids; in chemistry "pure" means one element or one compound.
+- Mistake: "A formulation has random amounts of each ingredient." Correct version: the proportions are deliberately chosen and controlled, and every batch is checked.
+- Mistake: "Paint is a formulation, so it has no named ingredients." Correct version: name pigment (colour), binder (holds it on) or solvent (makes it spread).
+- Mistake: "An impurity raises the melting point." Correct version: an impurity lowers the melting point and raises the boiling point, and gives a range.
+- Mistake: "The percentage is 20." Correct version: write the unit or symbol, $20\%$; for a mass answer write the unit, for example $6.0\ \text{kg}$.
 
 ## Self-check quiz
 

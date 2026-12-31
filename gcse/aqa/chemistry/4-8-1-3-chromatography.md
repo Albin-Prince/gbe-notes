@@ -2,11 +2,21 @@
 
 ## What you need to know
 
+This sub-point is in both **Combined Science: Trilogy** and **GCSE Chemistry** (Combined and Separate).
+
+### Start from zero: mixtures and dissolving
+
+A **mixture** is two or more substances that are together but not chemically joined. Ink, paint and food colourings are mixtures of different coloured substances (called dyes). A **solvent** is a liquid that dissolves a substance. A substance that dissolves is **soluble**; one that does not dissolve is **insoluble**.
+
 **Paper chromatography** is a method used to separate mixtures of soluble substances, such as inks, food colourings and dyes. It can show how many substances are in a mixture and help identify them by comparing them with known substances.
+
+### How chromatography works
+
+Think of a race where two runners are tied together with different lengths of rope. They move along the track at different speeds, so they finish at different distances. In chromatography, the "track" is the paper and the "runners" are the substances in the mixture.
 
 Chromatography works because the substances in a mixture travel at different rates through a material.
 
-- The **stationary phase** is the material the substances move through. In paper chromatography it is the chromatography paper.
+- The **stationary phase** is the material the substances move through. It stays still. In paper chromatography it is the chromatography paper.
 - The **mobile phase** is the solvent that moves through the paper. The solvent carries the substances along with it.
 
 A substance that dissolves well in the solvent and is not held strongly by the paper travels a long way. A substance that is less soluble, or is attracted strongly to the paper, travels only a short way.
@@ -26,6 +36,12 @@ A substance that dissolves well in the solvent and is not held strongly by the p
 7. Let the paper dry. Measure the distance from the baseline to the centre of each spot, and the distance from the baseline to the solvent front.
 8. Calculate the $R_f$ value for each spot and compare the pattern with known substances.
 
+**Variables:**
+
+- **Independent variable:** the substance being tested (the different inks or dyes).
+- **Dependent variable:** the distance moved by each coloured spot (or its $R_f$ value).
+- **Control variables:** the type of paper, the solvent, the size of the spots, the temperature and the distance the solvent is allowed to travel.
+
 **Safety:** wear eye protection. Some solvents are flammable or harmful, so keep flames away and use a fume cupboard if needed. Handle the glass beaker carefully.
 
 **Expected result:** different dyes travel different distances. A pure substance produces **one spot**. A mixture produces **more than one spot**, because its substances separate as they travel. For example, black ink may separate into blue, red and yellow spots. Inks can be identified by comparing the spots with known inks run on the same paper with the same solvent.
@@ -36,7 +52,15 @@ The **retention factor** ($R_f$ value) compares how far a substance moves with h
 
 $$R_f = \frac{\text{distance moved by substance}}{\text{distance moved by solvent front}}$$
 
-Both distances are measured from the **baseline** to the **centre of the spot** and to the **solvent front**. The $R_f$ value has no units, and it is always less than 1 because a spot cannot travel further than the solvent front.
+Use these steps every time:
+
+1. Find the **baseline** (the pencil line where the spots started).
+2. Measure from the baseline to the **centre of the spot**.
+3. Measure from the baseline to the **solvent front**.
+4. Divide the first distance by the second.
+5. Give the answer as a decimal between 0 and 1. Do **not** write a unit.
+
+The $R_f$ value has no units, and it is always less than 1 because a spot cannot travel further than the solvent front.
 
 Under the same conditions (same paper, same solvent and same temperature), a particular substance always has the same $R_f$ value. This makes $R_f$ useful for identification. You must use the same conditions when comparing an unknown with a known substance, otherwise the $R_f$ values will not match.
 
@@ -51,15 +75,17 @@ Under the same conditions (same paper, same solvent and same temperature), a par
 | Term | Meaning |
 | --- | --- |
 | Chromatography | A method that separates dissolved substances so they can be identified |
+| Solute | A substance that is dissolved in a solvent |
+| Solvent | A liquid that dissolves a substance; it is the mobile phase in chromatography |
+| Soluble | Able to dissolve in a solvent |
 | Stationary phase | The material the substances move through; the chromatography paper in paper chromatography |
 | Mobile phase | The solvent that moves through the stationary phase and carries the substances |
 | Baseline | The pencil line near the bottom of the paper where the samples are spotted |
 | Solvent front | The highest point reached by the solvent on the paper |
 | $R_f$ value | The distance moved by a substance divided by the distance moved by the solvent front |
 | Locating agent | A substance sprayed on a chromatogram to make colourless spots visible |
-| Pure substance | A single element or compound; it gives one spot in chromatography |
-| Mixture | Two or more substances together; it may give more than one spot |
 | Chromatogram | The pattern of spots produced after chromatography |
+| Pure substance | A single element or compound; it gives one spot in chromatography |
 
 ## Worked examples
 
@@ -97,15 +123,14 @@ AQA examines chromatography through short-answer questions (1 to 3 marks), requi
 
 ## Common examiner mistakes
 
-- **Using a pen instead of a pencil for the baseline.** Pen ink dissolves in the solvent and adds extra spots. Always use pencil.
-- **Putting the solvent level above the baseline.** The sample dissolves into the solvent in the beaker, so it does not travel up the paper.
-- **Forgetting to mark the solvent front before the paper dries.** Without it you cannot calculate $R_f$.
-- **Measuring the spot from its edge or from the top of the paper.** Measure from the baseline to the centre of the spot and from the baseline to the solvent front.
-- **Writing $R_f$ upside down.** Put the distance moved by the substance on top and the distance moved by the solvent front underneath.
-- **Giving units for $R_f$.** It is a ratio of two lengths, so the units cancel. $R_f$ has no units and is less than 1.
-- **Saying "the same colour means the same substance".** Two substances can have the same colour; compare $R_f$ values run under the same conditions.
-- **Saying a mixture gives one spot.** A mixture separates into more than one spot; a pure substance gives one spot.
-- **Writing "paper is the mobile phase".** The paper is the stationary phase; the solvent is the mobile phase.
+- Mistake: "Use a pen to draw the baseline." Correct version: use a pencil, because pencil is insoluble and pen ink would dissolve and add extra spots.
+- Mistake: "The solvent level can be above the baseline." Correct version: the solvent must be below the baseline, or the samples dissolve into the solvent in the beaker.
+- Mistake: "Mark the solvent front after the paper has dried, or not at all." Correct version: mark the solvent front with a pencil as soon as the paper is removed, or you cannot calculate $R_f$.
+- Mistake: "Measure the spot from its edge or from the top of the paper." Correct version: measure from the baseline to the centre of the spot, and from the baseline to the solvent front.
+- Mistake: "$R_f = \dfrac{\text{distance moved by solvent front}}{\text{distance moved by substance}}$." Correct version: put the distance moved by the substance on top and the solvent front underneath; $R_f$ is always less than 1.
+- Mistake: "The $R_f$ value is $0.70\ \text{cm}$." Correct version: $R_f$ is a ratio of two lengths, so it has no units.
+- Mistake: "The spots have the same colour, so they are the same substance." Correct version: compare $R_f$ values run under the same conditions; different substances can share a colour.
+- Mistake: "A mixture gives one spot." Correct version: a mixture separates into more than one spot; a pure substance gives one spot.
 
 ## Self-check quiz
 
@@ -135,8 +160,8 @@ channel: Cognito
 1. To separate the substances in a mixture (for example inks or dyes) and help identify them (1 mark).
 2. Stationary phase: the chromatography paper (1 mark). Mobile phase: the solvent (1 mark).
 3. Pencil is insoluble, so it does not dissolve in the solvent or move up the paper and interfere with the spots (1 mark).
-4. If the solvent is above the baseline, the samples dissolve into the solvent in the beaker instead of being carried up the paper (1 mark), so they do not separate (1 mark).
+4. If the solvent is above the baseline, the samples dissolve into the solvent in the beaker instead of being carried up the paper (1 mark), so they do not separate (2 marks).
 5. $R_f = \frac{3.6}{6.0} = 0.60$ (2 marks: one for substitution, one for the answer; no units).
 6. The ink is a mixture of at least two substances, because it separates into two spots (1 mark).
-7. A spot from the unknown has the same $R_f$ value as the known substance when run on the same paper with the same solvent (1 mark); this suggests the unknown contains that substance (1 mark).
+7. A spot from the unknown has the same $R_f$ value as the known substance when run on the same paper with the same solvent (1 mark); this suggests the unknown contains that substance (2 marks).
 8. Keep flames away from the solvent / use a fume cupboard / wear eye protection (1 mark for any sensible precaution).

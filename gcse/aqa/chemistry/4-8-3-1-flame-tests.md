@@ -2,11 +2,25 @@
 
 ## What you need to know
 
-A **flame test** is a quick way to identify some **metal ions** (positive ions, or cations) in a compound. You heat a small sample in the hot blue flame of a Bunsen burner and observe the colour of the flame. Each metal ion gives a characteristic colour.
+### Starting from zero: atoms and ions
+
+Everything is made of tiny particles called **atoms**. An atom has a centre called the **nucleus**, which holds positively charged **protons** and neutral **neutrons**, and around it are negatively charged **electrons**.
+
+In a neutral atom, the number of protons equals the number of electrons, so the charges cancel out. A **metal atom** tends to **lose** one or more of its outer electrons. When it loses electrons, it is left with more protons than electrons, so it gains an overall **positive charge**. A charged atom is called an **ion**, and a positive ion is called a **cation**. For example:
+
+$$\text{Na} \rightarrow \text{Na}^+ + \text{e}^-$$
+
+A **metal ion** is simply a metal atom that has lost electrons. Metal ions are what a flame test looks for.
+
+### What a flame test is
+
+A **flame test** is a quick way to find out which metal ion is in a compound. You put a small sample in the hot blue flame of a Bunsen burner and watch the colour of the flame. Each metal ion makes a characteristic colour.
+
+**Analogy.** A flame test is like recognising a friend by their voice on the phone. You cannot see the friend, but the "voice" (the flame colour) tells you who is there. Each metal ion has its own "voice" of colour.
 
 This sub-point is **Separate Chemistry only**. It is not assessed in Combined Science: Trilogy, where you only test for the four common gases (hydrogen, oxygen, carbon dioxide and chlorine).
 
-### How to carry out a flame test
+### How to carry out a flame test (numbered steps)
 
 1. **Clean the nichrome wire.** Dip the wire into concentrated hydrochloric acid, then heat it in the blue Bunsen flame until the flame shows no colour. This removes any ions left from earlier tests.
 2. **Load the sample.** Dip the clean wire into the solid sample, or into a solution of the sample. For a solid, moistening the wire with concentrated hydrochloric acid helps the sample stick and helps the ions vaporise.
@@ -27,11 +41,17 @@ Learn the exact colour words. Examiners accept "crimson" or "red" for lithium, b
 
 ### How a flame test works
 
-The heat from the flame gives energy to electrons in the gas-phase metal ions. The electrons move to higher energy levels, then fall back down again and emit the extra energy as light. Different metal ions emit light at different wavelengths (colours), which is why each ion has its own flame colour. This same idea is used in **flame emission spectroscopy** (4.8.3.5), where a machine measures the light precisely.
+1. The flame is hot, so it gives **energy** to the electrons in the metal ions.
+2. The electrons absorb the energy and move to **higher energy levels** (further from the nucleus).
+3. The electrons are unstable there, so they fall back down to their original level.
+4. As they fall, they give out the extra energy as **light**.
+5. Different metal ions have different energy gaps, so they give out different colours (different wavelengths) of light.
+
+This is the same idea used in **flame emission spectroscopy** (4.8.3.5), where a machine measures the light precisely.
 
 ### Limitations of flame tests
 
-- A flame test only identifies the **metal ion** (cation). It gives no information about the negative ion (anion).
+- A flame test only identifies the **metal ion** (cation). It gives no information about the negative ion (anion). For example, a yellow flame shows sodium ions, not whether the compound is sodium chloride or sodium nitrate.
 - If a mixture contains several metal ions, the colours can mask one another. A strong yellow sodium flame can hide a weaker colour from another ion.
 - Some flame colours are similar or faint, so the result can be hard to judge by eye.
 - Compounds must be clean and the wire must be cleaned between tests to avoid false results.
@@ -47,12 +67,13 @@ The heat from the flame gives energy to electrons in the gas-phase metal ions. T
 
 | Term | Meaning |
 | --- | --- |
-| Flame test | A test that uses the colour of a flame to identify a metal ion |
+| Atom | The smallest particle of an element; it has a nucleus of protons and neutrons with electrons around it |
+| Ion | A charged atom or group of atoms, formed by losing or gaining electrons |
 | Cation | A positive ion, such as a metal ion |
 | Metal ion | An atom that has lost electrons to form a positive ion, such as $\text{Na}^+$ |
+| Flame test | A test that uses the colour of a flame to identify a metal ion |
 | Nichrome wire | A heat-resistant wire used to hold a sample in a flame test |
 | Concentrated hydrochloric acid | Acid used to clean the wire and to moisten solid samples |
-| Blue Bunsen flame | The hot, roaring flame used to heat the sample |
 | Contamination | Unwanted ions left on the wire from a previous sample, which spoil the result |
 | Crimson red | The flame colour of lithium ions |
 | Lilac | The flame colour of potassium ions |
@@ -67,7 +88,7 @@ The heat from the flame gives energy to electrons in the gas-phase metal ions. T
 - Hold the wire in the hot blue Bunsen flame (1 mark).
 - Record the flame colour. A lilac flame shows potassium ions, $\text{K}^+$ (1 mark).
 
-**Worked example 2 (deduction).** Four unlabelled white solids contain one metal ion each. Their flame test results are shown below. Identify the metal ion in each solid.
+**Worked example 2 (deduction, 4 marks).** Four unlabelled white solids contain one metal ion each. Their flame test results are shown below. Identify the metal ion in each solid.
 
 | Solid | Flame colour | Metal ion |
 | --- | --- | --- |
@@ -78,11 +99,17 @@ The heat from the flame gives energy to electrons in the gas-phase metal ions. T
 
 Each identification is worth 1 mark. Calcium salts are often white or colourless, but a copper(II) salt in solution would usually be blue; the flame test still identifies the metal ion.
 
-**Worked example 3 (data).** A class carried out 40 flame tests on known samples. They recorded the correct colour in 34 of the tests. Calculate the percentage of tests that were correct.
+**Worked example 3 (data handling, 2 marks).** A class carried out 40 flame tests on known samples. They recorded the correct colour in 34 of the tests. Calculate the percentage of tests that were correct.
 
 $$\text{percentage correct} = \frac{34}{40} \times 100 = 85\%$$
 
-The result is 85%. The 6 incorrect tests may be due to a dirty wire, a weak flame, similar colours (for example mistaking orange-red for crimson red) or several metal ions in the same sample.
+The result is 85% (1 mark for the method, 1 mark for the answer). The 6 incorrect tests may be due to a dirty wire, a weak flame, similar colours (for example mistaking orange-red for crimson red) or several metal ions in the same sample.
+
+**Worked example 4 (explain, 3 marks).** Explain why a flame test can identify a metal ion but cannot tell you which compound is present.
+
+- The flame colour comes from the metal ion only (1 mark).
+- Different metal ions give different colours because their electrons release different amounts of energy as light (1 mark).
+- The test gives no information about the negative ion (anion), so it cannot tell you which compound it is (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -103,14 +130,22 @@ If a question gives you results for several unknown compounds, identify each met
 
 ## Common examiner mistakes
 
-- **Saying the flame test identifies the compound.** It identifies the metal ion only. A lilac flame shows potassium ions, not specifically potassium chloride.
-- **Using the wrong colour word.** Yellow is sodium, lilac is potassium, crimson red is lithium, orange-red is calcium, green-blue is copper(II). Do not write "purple" for potassium or "blue" for copper.
-- **Forgetting to clean the wire between tests.** A dirty wire gives a contaminated, mixed colour.
-- **Heating the sample in a yellow (safety) flame.** Use the blue Bunsen flame, which is hotter and has no yellow colour of its own that would hide the result.
-- **Saying "burn the metal".** The test uses a metal ion in a sample; write "heat the sample in a blue flame".
-- **Claiming the flame test works for all ions.** It only tests for the metal ion, and some ions are not identified by flame colour at all.
-- **Writing that sodium gives a "red" flame.** Sodium is yellow; lithium is crimson red and calcium is orange-red.
-- **Ignoring mixtures.** If a sample is a mixture, the flame colour can be misleading because one colour can mask another.
+- **Mistake:** A flame test identifies the compound.
+  **Correct version:** A flame test identifies the metal ion only. A lilac flame shows potassium ions, not specifically potassium chloride.
+- **Mistake:** Using the wrong colour word, for example "purple" for potassium or "blue" for copper.
+  **Correct version:** Yellow is sodium, lilac is potassium, crimson red is lithium, orange-red is calcium, green-blue is copper(II).
+- **Mistake:** Not cleaning the wire between tests.
+  **Correct version:** Clean the wire with concentrated hydrochloric acid and heat it until no colour is seen, so ions from the last sample do not contaminate the result.
+- **Mistake:** Heating the sample in a yellow (safety) flame.
+  **Correct version:** Use the blue Bunsen flame, which is hotter and has no yellow colour of its own that would hide the result.
+- **Mistake:** Writing "burn the metal".
+  **Correct version:** Write "heat the sample in a blue flame". The test uses a metal ion in a sample.
+- **Mistake:** Sodium gives a "red" flame.
+  **Correct version:** Sodium is yellow; lithium is crimson red and calcium is orange-red.
+- **Mistake:** Saying the flame test works for every ion.
+  **Correct version:** It only tests for the metal ion, and some metal ions are not identified by flame colour at all.
+- **Mistake:** Ignoring mixtures.
+  **Correct version:** In a mixture, one flame colour can mask another, so the result can be misleading.
 
 ## Self-check quiz
 
@@ -127,12 +162,6 @@ If a question gives you results for several unknown compounds, identify each met
 id: Bd0A44Iv2OI
 title: GCSE Chemistry Revision "Flame Tests" (Triple)
 channel: Freesciencelessons
-```
-
-```youtube
-id: G5u48g2US78
-title: Flame Tests - AQA Triple Chemistry Required Practical
-channel: L Tull
 ```
 
 ## Self-check answers

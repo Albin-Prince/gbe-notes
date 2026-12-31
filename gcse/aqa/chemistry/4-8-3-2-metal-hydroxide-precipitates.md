@@ -2,13 +2,21 @@
 
 ## What you need to know
 
-Adding **sodium hydroxide solution** to a solution of a metal salt forms an insoluble **metal hydroxide**. This is a **precipitate**: a solid that appears when two solutions react. The colour of the precipitate identifies the metal ion.
+### Starting from zero: solutions, ions and precipitates
+
+When a solid **dissolves** in water, it breaks into **ions** that spread out in the water. This mixture is called a **solution**. The solid that dissolved is the **solute**, and the liquid it dissolved in is the **solvent** (here, water). A substance that dissolves is **soluble**; one that does not dissolve is **insoluble**.
+
+**Analogy.** Imagine a crowded room where everyone is moving around freely. That is like ions in a solution. Now imagine two people meet and hold hands tightly, making a "couple" that cannot move. The couple sinks to the floor. That solid on the floor is a **precipitate**.
+
+A **precipitate** is an insoluble solid that appears when two solutions are mixed and their ions react to make an insoluble compound. We write a precipitate as **(s)** in an equation.
+
+Adding **sodium hydroxide solution** to a solution of a metal salt forms an insoluble **metal hydroxide**. The colour of the precipitate identifies the metal ion.
 
 You also need the test for **ammonium ions**, $\text{NH}_4^+$, which uses sodium hydroxide solution and damp red litmus paper.
 
 This sub-point is **Separate Chemistry only**. It is not assessed in Combined Science: Trilogy.
 
-### Carrying out the metal hydroxide test
+### Carrying out the metal hydroxide test (numbered steps)
 
 1. Dissolve a small amount of the salt in water in a clean test tube. (Or use the solution given.)
 2. Add a few drops of sodium hydroxide solution and gently shake the tube.
@@ -32,7 +40,7 @@ $$\text{M}^{n+}\text{(aq)} + n\text{OH}^-\text{(aq)} \rightarrow \text{M(OH)}_n\
 
 Lithium, sodium and potassium salts give **no precipitate**, because Group 1 hydroxides are soluble.
 
-### Worked example of an equation
+### Example equations
 
 For copper(II) ions:
 
@@ -46,6 +54,8 @@ For magnesium ions:
 
 $$\text{Mg}^{2+}\text{(aq)} + 2\text{OH}^-\text{(aq)} \rightarrow \text{Mg(OH)}_2\text{(s)}$$
 
+The number of hydroxide ions matches the charge on the metal ion, so the charges cancel out. For example, $\text{Cu}^{2+}$ needs two $\text{OH}^-$.
+
 ### Distinguishing the white precipitates
 
 Aluminium, magnesium and calcium ions all give a **white** precipitate with sodium hydroxide. To tell them apart:
@@ -53,7 +63,7 @@ Aluminium, magnesium and calcium ions all give a **white** precipitate with sodi
 - Add **excess** sodium hydroxide. Aluminium hydroxide dissolves to give a colourless solution; magnesium and calcium hydroxides do not dissolve.
 - Use other tests: a flame test gives calcium an orange-red flame (magnesium gives no flame colour), and a sulfate test can also help.
 
-### Test for ammonium ions
+### Test for ammonium ions (numbered steps)
 
 Ammonium salts contain $\text{NH}_4^+$ ions. To test for them:
 
@@ -76,6 +86,9 @@ Wear eye protection. Sodium hydroxide solution is corrosive, especially at highe
 
 | Term | Meaning |
 | --- | --- |
+| Solution | A mixture formed when a solute dissolves in a solvent (usually water) |
+| Soluble | Able to dissolve in water |
+| Insoluble | Not able to dissolve in water |
 | Precipitate | An insoluble solid formed when two solutions react |
 | Sodium hydroxide solution | The reagent added to test for metal ions and ammonium ions |
 | Metal hydroxide | The insoluble compound formed from a metal ion and hydroxide ions |
@@ -85,7 +98,6 @@ Wear eye protection. Sodium hydroxide solution is corrosive, especially at highe
 | Green precipitate | The precipitate colour of iron(II) ions |
 | Damp red litmus paper | Paper used to test for ammonia gas; it turns blue in the presence of ammonia |
 | Ammonium ion | $\text{NH}_4^+$, a positive ion that releases ammonia gas when warmed with sodium hydroxide |
-| Soluble | Able to dissolve in water |
 
 ## Worked examples
 
@@ -110,11 +122,13 @@ The red-brown colour is characteristic of iron(III) (1 mark). A white precipitat
 - Ammonia turns damp red litmus paper blue (1 mark).
 - This shows that ammonium ions, $\text{NH}_4^+$, are present in the solid (1 mark).
 
-**Worked example 4 (calculation, Higher tier link).** Excess sodium hydroxide is added to a solution containing $0.010\ \text{mol}$ of copper(II) sulfate. Calculate the mass of copper(II) hydroxide precipitate formed. ($M_r$ of $\text{Cu(OH)}_2 = 97.5$)
+**Worked example 4 (calculation, Higher tier link, 2 marks).** Excess sodium hydroxide is added to a solution containing $0.010\ \text{mol}$ of copper(II) sulfate. Calculate the mass of copper(II) hydroxide precipitate formed. ($M_r$ of $\text{Cu(OH)}_2 = 97.5$)
 
 From the equation, 1 mol $\text{Cu}^{2+}$ forms 1 mol $\text{Cu(OH)}_2$, so $0.010\ \text{mol}$ of precipitate forms.
 
 $$\text{mass} = \text{moles} \times M_r = 0.010 \times 97.5 = 0.975\ \text{g}$$
+
+(1 mark for using the 1 : 1 ratio or the correct moles; 1 mark for the answer with the unit g.)
 
 ## Exam technique and mark-scheme wording
 
@@ -134,14 +148,22 @@ For a "describe the test" question, always include the reagent, the observation 
 
 ## Common examiner mistakes
 
-- **Writing "blue solution" or "blue colour" instead of "blue precipitate".** The product is an insoluble solid, so use the word **precipitate**.
-- **Confusing iron(II) and iron(III).** Iron(II) gives a **green** precipitate; iron(III) gives a **red-brown** precipitate.
-- **Saying a white precipitate proves aluminium.** Magnesium and calcium hydroxides are also white. You must add **excess** sodium hydroxide and see whether the precipitate dissolves.
-- **Forgetting to add excess sodium hydroxide** when the question asks to distinguish aluminium from magnesium or calcium.
-- **Not warming the mixture in the ammonium test.** Without warming, ammonia stays dissolved and the litmus paper may not change colour.
-- **Using blue litmus paper for the ammonium test.** You need damp **red** litmus paper, which turns blue when ammonia is present.
-- **Saying Group 1 ions form a white precipitate.** Sodium, potassium and lithium salts give no precipitate with sodium hydroxide because their hydroxides are soluble.
-- **Missing the state symbols in ionic equations.** Metal hydroxide precipitates are marked $(s)$; the metal ion and hydroxide ion are $(aq)$.
+- **Mistake:** Writing "blue solution" or "blue colour" instead of "blue precipitate".
+  **Correct version:** Write "blue precipitate". The product is an insoluble solid, so use the word **precipitate**.
+- **Mistake:** Confusing iron(II) and iron(III).
+  **Correct version:** Iron(II) gives a **green** precipitate; iron(III) gives a **red-brown** precipitate.
+- **Mistake:** Saying a white precipitate proves aluminium.
+  **Correct version:** Magnesium and calcium hydroxides are also white. Add **excess** sodium hydroxide and see whether the precipitate dissolves; only aluminium hydroxide dissolves.
+- **Mistake:** Not adding excess sodium hydroxide when the question asks to distinguish aluminium from magnesium or calcium.
+  **Correct version:** Add excess sodium hydroxide and state that aluminium hydroxide dissolves to give a colourless solution, while the others do not.
+- **Mistake:** Not warming the mixture in the ammonium test.
+  **Correct version:** Warm gently. Without warming, ammonia stays dissolved and the litmus paper may not change colour.
+- **Mistake:** Using blue litmus paper for the ammonium test.
+  **Correct version:** Use damp **red** litmus paper, which turns blue when ammonia is present.
+- **Mistake:** Saying Group 1 ions form a white precipitate.
+  **Correct version:** Sodium, potassium and lithium salts give no precipitate with sodium hydroxide because their hydroxides are soluble.
+- **Mistake:** Missing the state symbols in ionic equations.
+  **Correct version:** Metal hydroxide precipitates are marked $(s)$; the metal ion and hydroxide ion are $(aq)$.
 
 ## Self-check quiz
 
@@ -158,12 +180,6 @@ For a "describe the test" question, always include the reagent, the observation 
 id: dBvpd9RhX8E
 title: GCSE Chemistry Revision "Metal Hydroxide Precipitates" (Triple)
 channel: Freesciencelessons
-```
-
-```youtube
-id: 95ecpdSLHu0
-title: Testing for positive metal ions - hydroxide precipitates - AQA Chemistry Required Practical
-channel: L Tull
 ```
 
 ## Self-check answers

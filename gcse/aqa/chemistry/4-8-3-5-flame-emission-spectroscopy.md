@@ -2,29 +2,63 @@
 
 ## What you need to know
 
-This sub-point is **Separate Chemistry only** (not assessed in Combined Science: Trilogy). It is part of topic 4.8.3, Identifying ions by chemical and spectroscopic means.
+### Separate Chemistry only
 
-**Flame emission spectroscopy** is an instrumental method that identifies metal ions in a solution and can also measure how much of each metal ion is present. It works in a similar way to a flame test, but a machine detects and measures the light instead of a person looking at the flame colour.
+This sub-point is **Separate Chemistry only**. It is examined in GCSE Chemistry (8462) only and is **not** assessed in Combined Science: Trilogy (8464). It is the last part of topic 4.8.3, *Identifying ions by chemical and spectroscopic means*.
 
-### How flame emission spectroscopy works
+### The problem: how do you tell which metal is in a solution?
 
-1. The sample is made into a solution or introduced as a fine spray into a flame.
-2. The flame **vaporises** the sample and heats the metal ions.
-3. The ions **absorb energy** from the flame. Their electrons move up to **higher energy levels**.
-4. When the electrons fall back to lower energy levels, the ions **emit light** at particular wavelengths. The wavelengths depend on the metal ion, so each metal ion has its own set of emission lines (its "fingerprint").
-5. The light passes through a prism or diffraction grating, which separates it into its different wavelengths to form an **emission spectrum**.
-6. A detector measures the **wavelength** and **intensity** of the light.
-   - The **wavelengths** (positions of the lines) identify the metal ion.
-   - The **intensity** (how bright the line is) shows the **concentration** of that metal ion in the sample. A more concentrated solution gives a more intense line.
-7. The instrument is **calibrated** using solutions of known concentration, so the intensity reading can be converted into a concentration.
+You have already met the **flame test**. You dip a clean wire into a solution, hold it in a blue flame, and watch the colour: sodium gives yellow, potassium gives lilac, copper(II) gives green-blue.
+
+Flame tests work, but they have limits. A person has to judge the colour by eye. If two metals are mixed, their colours blend together. A bright yellow sodium flame can hide the red from lithium. And a flame test can only say *which* metal is there — it cannot say *how much*.
+
+**Flame emission spectroscopy** solves these problems. It uses the same flame colours, but a **machine** detects and measures the light instead of a person looking.
+
+### Start from zero: atoms, ions and electrons
+
+- Everything is made of **atoms**. An atom is the smallest particle of an element.
+- The middle of an atom is the **nucleus**, which holds positively charged particles called **protons** and neutral particles called **neutrons**.
+- Moving around the nucleus are **electrons**. Each electron carries a negative charge. Electrons occupy fixed **energy levels** (often drawn as shells around the nucleus).
+- A **metal ion** is an atom (or group of atoms) that has lost or gained electrons. Metal atoms lose electrons to form **positive ions** (cations), for example $\text{Na}^+$ and $\text{Cu}^{2+}$.
+- In an ion, the electrons can only sit at certain energy levels. They cannot have any energy in between.
+- The lowest allowed energy level is called the **ground state**. If an electron absorbs energy, it jumps up to a **higher energy level**. The ion is now in an **excited state**.
+
+### Analogy: a ball on a staircase
+
+Think of the energy levels as steps on a staircase. An electron is like a ball that can sit on any step, but not float between steps.
+
+If someone gives the ball energy, it jumps up to a higher step. The ball is unstable up there. It falls back down. When it lands, it gives out the extra energy as a flash of light. The size of the step it falls tells you the colour of the light.
+
+### How flame emission spectroscopy works (numbered steps)
+
+1. The sample is turned into a **solution**, or sprayed as a fine mist into a flame.
+2. The flame **vaporises** the sample (turns it into a gas) and heats the metal ions.
+3. The ions **absorb energy** from the flame. Their electrons move up to **higher energy levels** (excited state).
+4. The electrons fall back to lower energy levels. As they fall, the ions **emit light** at particular **wavelengths**. The size of the energy drop fixes the wavelength.
+5. A **prism** or **diffraction grating** separates the light into its different wavelengths. This pattern of lines is called an **emission spectrum**.
+6. A **detector** measures the **wavelength** and the **intensity** (brightness) of each line.
+7. The instrument is **calibrated** with solutions of known concentration. The reading is then converted into a concentration.
+
+### What each reading tells you
+
+| What the detector measures | What it tells you |
+| --- | --- |
+| Wavelength (position of the line) | **Which** metal ion is present — each ion gives its own set of lines, like a fingerprint or barcode |
+| Intensity (brightness of the line) | **How much** of that metal ion is present — a more concentrated solution gives a more intense line |
 
 ### What the results look like
 
-An emission spectrum is a printout with sharp lines at particular wavelengths, sometimes shown as a graph of intensity against wavelength. For example, a sodium sample gives a strong line in the yellow part of the spectrum, while a lithium sample gives a strong line in the red part. Because each metal ion has lines at fixed wavelengths, the pattern identifies the ion even when the solution contains several different metal ions.
+An emission spectrum is a printout of sharp lines at particular wavelengths, often drawn as a graph of intensity against wavelength.
 
-### Flame test colours you should know
+- A sodium sample gives a strong line in the **yellow** part of the spectrum.
+- A lithium sample gives a strong line in the **red** part.
+- A potassium sample gives lines including one in the **lilac** region.
 
-Flame emission spectroscopy uses the same characteristic emission as a flame test. You should still know the flame test colours:
+The wavelengths of the lines are fixed for each ion. So the pattern identifies the ion, even when the solution contains several different metal ions. This is why the method works for mixtures where a flame test fails.
+
+### Flame test colours you must still know
+
+Flame emission spectroscopy uses the same emission as a flame test, so you still need the flame test colours:
 
 | Metal ion | Flame colour |
 | --- | --- |
@@ -34,12 +68,12 @@ Flame emission spectroscopy uses the same characteristic emission as a flame tes
 | Calcium, $\text{Ca}^{2+}$ | Orange-red |
 | Copper(II), $\text{Cu}^{2+}$ | Green-blue |
 
-### Advantages of flame emission spectroscopy over a flame test
+### Advantages over a flame test
 
-- It is more **sensitive**, so it can detect smaller amounts of a metal ion.
-- It is more **accurate and precise**: the detector measures the wavelength and intensity rather than a person judging a colour by eye.
-- It can identify metal ions in a **mixture**, because the spectrum shows the lines from each ion.
-- It can **measure concentration**, not just identify the ion.
+- It is more **sensitive**: it can detect smaller amounts of a metal ion.
+- It is more **accurate and precise**: the detector measures wavelength and intensity, instead of a person judging colour by eye.
+- It can identify ions in a **mixture**, because the spectrum shows separate lines from each ion.
+- It can **measure concentration**, not only identify the ion.
 - It can be **automated**, so many samples can be analysed quickly.
 
 ### Limitations
@@ -47,7 +81,7 @@ Flame emission spectroscopy uses the same characteristic emission as a flame tes
 - The instrument is expensive to buy and maintain.
 - It needs trained staff and a reliable electricity supply.
 - It must be **calibrated** with standard solutions of known concentration.
-- It only analyses **metal ions** (cations) that give a suitable emission in a flame; it does not identify anions such as chloride or sulfate. Those need chemical tests.
+- It only analyses **metal ions** (cations) that give a suitable emission in a flame. It does not identify anions such as chloride or sulfate. Those need chemical tests.
 
 ## Key terms
 
@@ -76,7 +110,15 @@ The intensity (brightness) of the emission line from sodium is measured (1 mark)
 
 **Worked example 3 (calculation, 3 marks).** A calibration graph for sodium ions is a straight line through the origin. A standard solution of $0.50\ \text{mol/dm}^3$ gives an emission intensity of $24$ units. A sample of the same solution type gives an intensity of $36$ units. Calculate the concentration of sodium ions in the sample.
 
-$$\text{Concentration} = \frac{36}{24} \times 0.50 = 0.75\ \text{mol/dm}^3$$
+**Step 1. Check the relationship.** The graph is a straight line through the origin, so intensity is proportional to concentration. That means the ratio of the intensities equals the ratio of the concentrations.
+
+**Step 2. Find the ratio.**
+
+$$\frac{\text{intensity of sample}}{\text{intensity of standard}} = \frac{36}{24} = 1.5$$
+
+**Step 3. Multiply the standard concentration by the ratio.**
+
+$$c_{\text{sample}} = 1.5 \times 0.50 = 0.75\ \text{mol/dm}^3$$
 
 The sample contains $0.75\ \text{mol/dm}^3$ of sodium ions. (1 mark for the ratio $36/24 = 1.5$; 1 mark for the calculation; 1 mark for the unit.)
 
@@ -98,14 +140,29 @@ AQA examines this sub-point with short-answer questions (1 to 3 marks) on how th
 
 ## Common examiner mistakes
 
-- **Saying the machine just "measures the flame colour".** The instrument separates the emitted light into wavelengths and measures their intensity; this is why it is more precise than a person judging colour.
-- **Forgetting the wavelength-intensity link.** Wavelength identifies the ion; intensity gives the concentration. Mixing these up loses marks.
-- **Saying the electrons move between ions.** It is electrons **within** the metal ions that absorb energy and move to higher energy levels.
-- **Writing that the light is absorbed.** In flame emission spectroscopy the heated ions **emit** light. Absorption is a different technique.
-- **Claiming the method identifies anions.** Flame emission spectroscopy identifies metal ions (cations) only. Anions such as chloride, sulfate and carbonate need chemical tests.
-- **Saying it needs no calibration.** To turn an intensity reading into a concentration, the instrument must be calibrated with solutions of known concentration.
-- **Missing the comparison points.** A "give two advantages over a flame test" question needs two distinct advantages with reasons, for example "more sensitive, so it detects smaller amounts" and "identifies ions in a mixture, because each ion has its own lines".
-- **Using wrong flame colours.** Sodium is yellow, potassium is lilac, lithium is crimson red, calcium is orange-red and copper(II) is green-blue. Learn these exactly.
+**Mistake:** Saying the machine just "measures the flame colour".
+**Correct version:** The instrument separates the emitted light into wavelengths and measures their intensity. This is why it is more precise than a person judging colour.
+
+**Mistake:** Mixing up what wavelength and intensity tell you.
+**Correct version:** Wavelength identifies the ion; intensity gives the concentration.
+
+**Mistake:** Saying the electrons move between ions.
+**Correct version:** It is electrons **within** the metal ions that absorb energy and move to higher energy levels.
+
+**Mistake:** Writing that the light is absorbed by the sample.
+**Correct version:** In flame emission spectroscopy the heated ions **emit** light. Absorption is a different technique.
+
+**Mistake:** Claiming the method identifies anions such as chloride or sulfate.
+**Correct version:** Flame emission spectroscopy identifies metal ions (cations) only. Anions need chemical tests.
+
+**Mistake:** Saying it needs no calibration.
+**Correct version:** To turn an intensity reading into a concentration, the instrument must be calibrated with solutions of known concentration.
+
+**Mistake:** Giving two advantages that are really the same point.
+**Correct version:** A "give two advantages over a flame test" question needs two distinct advantages with reasons, for example "more sensitive, so it detects smaller amounts" and "identifies ions in a mixture, because each ion has its own lines".
+
+**Mistake:** Using wrong flame colours.
+**Correct version:** Sodium is yellow, potassium is lilac, lithium is crimson red, calcium is orange-red and copper(II) is green-blue. Learn these exactly.
 
 ## Self-check quiz
 
@@ -138,5 +195,5 @@ channel: Freesciencelessons
 4. The intensity shows the concentration of that metal ion in the sample (1 mark).
 5. Any two of: more sensitive; more accurate/precise; can identify ions in a mixture; can measure concentration; can be automated (2 marks, one per advantage with a reason).
 6. To relate the measured intensity to a known concentration (1 mark), so the concentration of an unknown sample can be found from the calibration curve (1 mark).
-7. $\text{Concentration} = \frac{27}{18} \times 0.10 = 0.15\ \text{mol/dm}^3$ (2 marks: one for method, one for the unit).
+7. $c_{\text{sample}} = \frac{27}{18} \times 0.10 = 0.15\ \text{mol/dm}^3$ (2 marks: one for method, one for the unit).
 8. Flame emission spectroscopy only gives characteristic emission from metal ions (1 mark); chloride is a non-metal anion and does not produce these emission lines, so it must be identified by a chemical test such as adding acidified silver nitrate (1 mark).

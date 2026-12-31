@@ -2,13 +2,17 @@
 
 ## What you need to know
 
+### Starting from zero: what an instrumental method is
+
+In topic 4.8.3 you met **chemical tests**: you add a chemical to a sample and watch for a change, such as a flame colour or a precipitate. In an **instrumental method**, a machine (an instrument) does the "looking" for you.
+
+**Instrumental methods** are analytical techniques that use a machine to identify or measure substances. Examples include **flame emission spectroscopy** (covered in note 4.8.3.5), **mass spectrometry** and **infrared spectroscopy**.
+
+**Analogy.** A chemical test is like tasting a spoonful of soup to guess what is in it. An instrumental method is like putting the soup in a laboratory machine that prints out a list of every ingredient and how much of each is there. The machine is more precise, but it costs more and needs a trained person to use it.
+
 This sub-point is **Separate Chemistry only** (not assessed in Combined Science: Trilogy). It is part of topic 4.8.3, Identifying ions by chemical and spectroscopic means.
 
-**Instrumental methods** are analytical techniques that use a machine (an instrument) to identify or measure substances. Examples include **flame emission spectroscopy** (covered in note 4.8.3.5), **mass spectrometry** and **infrared spectroscopy**.
-
-### How instrumental methods work
-
-An instrumental method usually follows the same pattern:
+### How instrumental methods work (numbered steps)
 
 1. A small sample is prepared and placed in the instrument.
 2. The instrument does something to the sample, for example vaporises it in a flame, bombards it with electrons, or passes infrared radiation through it.
@@ -98,14 +102,22 @@ AQA examines this sub-point with short-answer questions on advantages and limita
 
 ## Common examiner mistakes
 
-- **Giving a benefit without saying why it matters.** "It is sensitive" on its own is weaker than "it is sensitive, so it can detect very small amounts".
-- **Forgetting the limitations.** A good evaluation question needs both advantages and disadvantages; saying an instrument is always better loses evaluation marks.
-- **Repeating the same advantage twice.** "Fast" and "quick" are one point, not two.
-- **Thinking instruments always give the identity on their own.** The printout must be compared with reference data or calibration standards to identify or measure a substance.
-- **Confusing flame emission spectroscopy with a flame test.** Both heat the sample in a flame, but the instrument measures the wavelength and intensity of the emitted light.
-- **Missing units or calibration in calculation questions.** Use the units shown in the question and show how you used the standard reading.
-- **Writing "it is automatic" as the only point.** Automation is only an advantage because it means many samples can be tested quickly and consistently; link it to the benefit.
-- **Confusing sensitivity with accuracy.** Sensitivity is about detecting small amounts; accuracy is about how close a result is to the true value. Both are separate advantages.
+- **Mistake:** Giving a benefit without saying why it matters.
+  **Correct version:** Link the benefit to its effect: "it is sensitive, so it can detect very small amounts".
+- **Mistake:** Forgetting the limitations.
+  **Correct version:** Give both advantages and disadvantages; saying an instrument is always better loses evaluation marks.
+- **Mistake:** Repeating the same advantage twice.
+  **Correct version:** "Fast" and "quick" are one point, not two. Give two different advantages.
+- **Mistake:** Thinking instruments always give the identity on their own.
+  **Correct version:** The printout must be compared with reference data or calibration standards to identify or measure a substance.
+- **Mistake:** Confusing flame emission spectroscopy with a flame test.
+  **Correct version:** Both heat the sample in a flame, but the instrument measures the wavelength and intensity of the emitted light.
+- **Mistake:** Missing units or the calibration step in calculation questions.
+  **Correct version:** Use the units shown in the question and show how you used the standard reading.
+- **Mistake:** Writing "it is automatic" as the only point.
+  **Correct version:** Link automation to its benefit: many samples can be tested quickly and consistently.
+- **Mistake:** Confusing sensitivity with accuracy.
+  **Correct version:** Sensitivity is about detecting small amounts; accuracy is about how close a result is to the true value.
 
 ## Self-check quiz
 
@@ -119,15 +131,9 @@ AQA examines this sub-point with short-answer questions on advantages and limita
 8. State one reason why a school laboratory might still use a flame test instead of an instrumental method.
 
 ```youtube
-id: MeDK5SVVz1Q
-title: Instrumental Methods and Flame Emission Spectroscopy | AQA GCSE Chemistry Revision
-channel: GCSE Science Revision
-```
-
-```youtube
-id: nkyM36NhGY8
-title: Instrumental Methods: why use machines instead of tests? | AQA GCSE Chemistry (Separate only)
-channel: Study Slices
+id: 1BCc_RrrSSw
+title: GCSE Chemistry - Flame Emission Spectroscopy (Flame Photometry) (2026/27 exams)
+channel: Cognito
 ```
 
 ## Self-check answers

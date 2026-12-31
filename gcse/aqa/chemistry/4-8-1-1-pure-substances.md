@@ -2,26 +2,40 @@
 
 ## What you need to know
 
-In chemistry, a **pure substance** is a single element or compound that is **not mixed with any other substance**. For example, pure water contains only $\text{H}_2\text{O}$ molecules, and pure copper contains only copper atoms.
-
-This is different from the everyday meaning of "pure". "Pure orange juice" or "pure honey" with nothing added is still a **mixture** of many different substances, so in chemistry it is **not pure**.
-
 This sub-point is in both **Combined Science: Trilogy** and **GCSE Chemistry** (Combined and Separate).
+
+### Start from zero: what everything is made of
+
+Everything around you is made of tiny particles. The smallest particle of an element is an **atom**. An **element** is a substance made of only one type of atom, such as copper or oxygen. A **compound** is made when atoms of different elements are joined together chemically, such as water ($\text{H}_2\text{O}$). A **mixture** is two or more substances that are together but not chemically joined, such as sea water.
+
+### What "pure" means in chemistry
+
+In chemistry, a **pure substance** is a single element or a single compound that is **not mixed with any other substance**.
+
+- Pure water contains only $\text{H}_2\text{O}$ molecules.
+- Pure copper contains only copper atoms.
+- Sea water is a mixture, so it is **not** pure.
+
+This is different from the everyday meaning of "pure". "Pure orange juice" means juice with nothing added. But orange juice still contains water, sugars, acids and vitamins, so it is a **mixture** of many substances. In chemistry, it is **not pure**.
+
+Think of it like a fruit bowl. A bowl with only apples is "pure" (one substance). A fruit salad with apples, grapes and melon is a mixture (not pure), even if nobody added anything to the bowl.
 
 ### How to tell if a substance is pure
 
-A pure substance has a **single chemical identity**, so it has a fixed, **sharp melting point** and a fixed, **sharp boiling point**. When a pure solid is heated, its temperature stays constant at the melting point while it melts (assuming the pressure is constant). When a pure liquid boils, the temperature stays constant at the boiling point.
+A pure substance has particles arranged in one regular pattern, so it has a fixed, **sharp melting point** and a fixed, **sharp boiling point**. "Sharp" means the temperature stays at one value while the substance changes state.
 
 | Substance | Pure melting point | Pure boiling point |
 | --- | --- | --- |
 | Water | $0\ ^\circ\text{C}$ | $100\ ^\circ\text{C}$ |
 | Ethanol | $-114\ ^\circ\text{C}$ | $78\ ^\circ\text{C}$ |
 
-The exact melting and boiling points act like a fingerprint that can be used to **identify** a pure substance: if you measure the melting point and it matches the published value, the sample is likely to be the pure substance.
+The exact melting and boiling points act like a **fingerprint** of the substance. If you measure the melting point of a sample and it matches the published value, the sample is likely to be the pure substance.
 
 ### How impurities change the melting and boiling points
 
-If a substance contains **impurities**, the particles of the impurity disrupt the structure of the substance.
+An **impurity** is an unwanted substance mixed with a substance. The particles of the impurity do not fit neatly into the pure substance's regular structure, so they disrupt it. Think of a neat row of chairs where a few people sit sideways: the row no longer lines up cleanly.
+
+Because of this disruption:
 
 - The **melting point is lowered** (the solid melts at a lower temperature than the pure substance).
 - The **boiling point is raised** (the liquid boils at a higher temperature than the pure substance).
@@ -31,12 +45,10 @@ This applies to mixtures of solids, such as salty ice. Salt lowers the melting p
 
 A pure substance melts sharply at one temperature; an impure substance melts over a range (for example from 78 °C to 83 °C). The wider the range, the more impure the sample is likely to be.
 
-### How to test for purity: measuring melting point
-
-Common school method (using a water bath or melting-point apparatus):
+### How to test for purity: measuring the melting point
 
 1. Put a small amount of the sample into a thin-walled capillary tube or melting-point tube.
-2. Heat the sample slowly, using an oil bath or electrical melting-point apparatus, and stir or use a digital thermometer to measure the temperature accurately.
+2. Heat the sample slowly, using an oil bath or electrical melting-point apparatus, and measure the temperature accurately with a digital thermometer.
 3. Record the temperature at which the sample **starts** to melt and the temperature at which it has **completely melted**.
 4. Compare the result with the published melting point for the pure substance.
 
@@ -56,7 +68,7 @@ A substance can be pure even if it does not colour, so chromatography is not the
 - In **drinking water**, impurities such as dissolved salts, microbes and pollutants must be removed.
 - In **medicines**, the active ingredient must be pure and present in the correct dose, because impurities can be harmful.
 - In **food**, the "purity" of ingredients affects taste, safety and shelf life.
-- In **industry**, a product with a low melting-point range may show a batch is contaminated, so the process must be checked.
+- In **industry**, a product with a low, wide melting range may show a batch is contaminated, so the process must be checked.
 
 ## Key terms
 
@@ -64,13 +76,14 @@ A substance can be pure even if it does not colour, so chromatography is not the
 | --- | --- |
 | Pure substance | A single element or compound that is not mixed with any other substance |
 | Impurity | An unwanted substance mixed with a substance |
+| Element | A substance made of only one type of atom |
+| Compound | Two or more elements chemically joined together in fixed proportions |
+| Mixture | Two or more substances mixed together but not chemically joined |
 | Melting point | The temperature at which a solid turns into a liquid at a given pressure |
 | Boiling point | The temperature at which a liquid turns into a gas at a given pressure |
 | Sharp melting point | A single exact temperature at which a pure solid melts |
 | Melting range | The temperature range from when a solid starts to melt to when it has completely melted |
-| Mixture | Two or more substances mixed together but not chemically joined |
 | Chromatogram | The paper or result showing separated spots in chromatography |
-| Formulation | A mixture made to a useful recipe; it is not a pure substance |
 | Fixed point | A temperature at which a substance changes state at a sharp, constant value |
 
 ## Worked examples
@@ -102,11 +115,13 @@ Which solid is pure? Explain your answer."
 "A solid starts to melt at $74.0\ ^\circ\text{C}$ and finishes melting at $79.5\ ^\circ\text{C}$. Calculate the melting range and state whether the solid is likely to be pure."
 
 1. Range $= 79.5 - 74.0 = 5.5\ ^\circ\text{C}$.
-2. A range of $5.5\ ^\circ\text{C}$ is wide, so the solid is likely to be **impure** (a pure solid melts sharply, usually within about 1 °C).
+2. A range of $5.5\ ^\circ\text{C}$ is wide, so the solid is likely to be **impure** (a pure solid melts sharply, usually within about 1 °C). (2 marks: 1 for the calculation, 1 for the conclusion.)
 
 **Worked example 4. Exam style (1 mark).**
 
-"State what is meant by a pure substance in chemistry." Answer: a single element or compound that is not mixed with any other substance. (1 mark)
+"State what is meant by a pure substance in chemistry."
+
+Answer: a single element or compound that is not mixed with any other substance. (1 mark)
 
 ## Exam technique and mark-scheme wording
 
@@ -121,14 +136,14 @@ AQA 8462 tests pure substances in Combined Science and GCSE Chemistry papers, ty
 
 ## Common examiner mistakes
 
-- Using the everyday meaning of pure: "pure orange juice is pure". In chemistry, pure means a single element or compound, so juice is a mixture.
-- Saying impurities raise the melting point. Impurities **lower** the melting point and **raise** the boiling point.
-- Saying a pure substance melts over a range. A pure substance melts at one sharp temperature.
-- Confusing the direction for boiling and melting: for an impurity, melting point goes down, boiling point goes up.
-- Forgetting that an impure solid melts over a **range** (the plateau slopes on a heating curve).
-- Writing that a pure substance "must be an element" only. A pure substance can be an element **or** a compound, such as water or carbon dioxide.
-- Saying chromatography is the only way to test purity. Melting/boiling point is the main physical test; chromatography is used for mixtures of soluble substances.
-- Not mentioning the unit $^\circ\text{C}$ or the pressure when stating a boiling point.
+- Mistake: "Pure orange juice is pure because nothing was added." Correct version: in chemistry, pure means a single element or compound, so orange juice is a mixture and not pure.
+- Mistake: "Impurities raise the melting point." Correct version: impurities lower the melting point and raise the boiling point.
+- Mistake: "A pure substance melts over a range of temperatures." Correct version: a pure substance melts at one sharp temperature; a mixture melts over a range.
+- Mistake: "For impurities, the melting point goes up and the boiling point goes down." Correct version: melting point goes down, boiling point goes up.
+- Mistake: "An impure solid's heating curve has a flat plateau." Correct version: an impure solid melts over a range, so the plateau slopes upwards on a heating curve.
+- Mistake: "A pure substance must be an element." Correct version: a pure substance can be an element or a compound, such as water or carbon dioxide.
+- Mistake: "Chromatography is the only way to test purity." Correct version: melting point and boiling point are the main physical tests; chromatography is used for mixtures of soluble substances.
+- Mistake: "The melting point is 80." Correct version: always give the unit, $80\ ^\circ\text{C}$, and give the pressure when stating a boiling point.
 
 ## Self-check quiz
 
