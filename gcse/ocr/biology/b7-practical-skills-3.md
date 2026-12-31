@@ -2,7 +2,7 @@
 
 ## What you need to know
 
-This note is the exam-application lesson for Topic B7. It teaches the physics of practical work from zero: how to handle data, draw and read graphs, do the Gateway maths skills, judge evidence, and write extended answers that pick up every mark. The practical methods themselves (PAG 1 to PAG 8) are in the two earlier notes.
+This note is the exam-application lesson for Topic B7. It teaches practical work from zero: how to handle data, draw and read graphs, do the Gateway maths skills, judge evidence, and write extended answers that pick up every mark. The practical methods themselves (PAG 1 to PAG 8) are in the two earlier notes.
 
 **Everyday analogy:** a practical investigation is like building a case in a court. The evidence (your measurements) must be collected fairly, written down correctly, checked by repeating, and then explained with reasons. A lawyer who says "it is true" without evidence loses the case. In the same way, "the result was higher" earns no marks unless you quote data and explain why.
 

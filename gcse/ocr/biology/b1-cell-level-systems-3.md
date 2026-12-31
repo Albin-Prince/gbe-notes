@@ -202,14 +202,14 @@ In the dark the plant cannot photosynthesise (no light energy is absorbed by chl
 8. A lamp is moved from 40 cm to 20 cm from pondweed. State the factor by which the light intensity increases. (Higher tier)
 
 ```youtube
-id: 2fPwfvbBRT0
-title: GCSE Biology - Food Tests Practicals (2027/28 exams)
+id: cucQtak-jco
+title: GCSE Biology - Photosynthesis (2027/28 exams)
 channel: Cognito
 ```
 
 ```youtube
-id: n9He_FK6nao
-title: GCSE Biology - Enzymes - How Temperature and pH Affect Rate of Reaction (2026/27 exams)
+id: xzDAZUZido0
+title: Aerobic & Anaerobic Respiration (2027/28 Exams)
 channel: Cognito
 ```
 

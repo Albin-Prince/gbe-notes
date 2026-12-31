@@ -198,7 +198,7 @@ channel: Cognito
 1. Having enough safe, nutritious food for everyone, all the time (1).
 2. Any two: increasing human population; changing diets (for example more meat); new pests and pathogens; environmental changes such as drought, floods or climate change; unsustainable farming methods; the cost of seeds, fuel, fertilisers or water (2 marks).
 3. The control organism may eat non-target (useful) species, may escape and become a pest itself, or may fail to control the pest (1).
-4. (1) The desired gene is cut out with a restriction enzyme; (2) the plasmid vector is cut open with the same enzyme; (3) ligase joins the gene into the vector; (4) the vector is inserted into host cells; (5) host cells with the vector are selected with a marker gene (order 2 marks; all five steps present 1–2 further marks).
+4. (1) The desired gene is cut out with a restriction enzyme; (2) ligase joins the gene into the vector; (3) the vector is inserted into host cells; (4) host cells with the vector are selected with a marker gene. (2 marks for the correct order; allow 1 mark if two steps are in the right place.) Note: before ligase can join the gene, the plasmid vector must be cut open with the same restriction enzyme, so the sticky ends match.
 5. A vector is a carrier that carries the gene into the host cell (1). Example: a plasmid (or a virus, or a gene gun in plants) (1).
 6. $\frac{13{,}200}{120{,}000} \times 100\% = 11\%$ (2 marks: working 1, answer 1).
 7. Using the same few parents over many generations reduces genetic variation (1), which leads to inbreeding; the animals are more likely to inherit genetic defects, have reduced fertility and be unable to resist new diseases (1).

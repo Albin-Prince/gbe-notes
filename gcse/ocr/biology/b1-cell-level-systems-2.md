@@ -190,7 +190,7 @@ The food contains a reducing sugar, such as glucose (1 mark). Use a colorimeter,
 5. **Giving the Benedict's positive colour as "red" only.** The colours go from green to yellow to orange to brick-red as sugar increases. "Blue" is the negative result.
 6. **Giving "protein" as purple with iodine.** Purple is the Biuret positive for protein. Iodine turns blue-black with starch.
 7. **Forgetting the conditions for food tests.** Benedict's must be **heated** in a water bath; iodine, Biuret and the emulsion test are done at room temperature.
-8. **Saying a fat is a polymer in the same way as starch.** Lipids are made from glycerol and fatty acids; the brief treats them as a separate group, not as a chain of one monomer.
+8. **Saying a fat is a polymer in the same way as starch.** Lipids are made of one glycerol joined to three fatty acids; they are not a simple chain of one repeating monomer like starch.
 
 ## Self-check quiz
 
@@ -210,8 +210,8 @@ channel: Cognito
 ```
 
 ```youtube
-id: cucQtak-jco
-title: GCSE Biology - Photosynthesis (2027/28 exams)
+id: n9He_FK6nao
+title: GCSE Biology - Enzymes - How Temperature and pH Affect Rate of Reaction (2026/27 exams)
 channel: Cognito
 ```
 

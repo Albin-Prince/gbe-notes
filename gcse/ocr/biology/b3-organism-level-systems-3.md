@@ -175,8 +175,8 @@ Explain two effects on the body if the kidneys stop working properly.
 8. A student counts 20 beats in 15 seconds. Calculate the pulse rate in beats per minute.
 
 ```youtube
-id: r8zVXKbtbFs
-title: GCSE Biology - Regulating Glucose | Glucose & Glycogen & Glucagon | Blood Glucose Graphs
+id: IGsQi0JZUTw
+title: GCSE Biology - How We Control Our Body Temperature
 channel: Cognito
 ```
 

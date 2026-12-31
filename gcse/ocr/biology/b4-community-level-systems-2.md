@@ -198,8 +198,8 @@ Typically only about **10%** of biomass passes from one level to the next. Becau
 8. Explain why a pyramid of numbers can look different from a pyramid of biomass.
 
 ```youtube
-id: D1In8W2qev4
-title: GCSE Biology - Trophic Levels - Producers, Consumers, Herbivores & Carnivores (2026/27 exams)
+id: wSNSGcOqb38
+title: GCSE Biology - Carbon Cycle & Water Cycle (2027/28 exams)
 channel: Cognito
 ```
 

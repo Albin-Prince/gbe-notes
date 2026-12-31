@@ -196,8 +196,8 @@ The oxygen concentration is an **abiotic factor**, and the mayflies show **inter
 8. A wood has 500 oak trees. A disease kills 100 of them. Calculate the percentage decrease in the number of oak trees.
 
 ```youtube
-id: wSNSGcOqb38
-title: GCSE Biology - Carbon Cycle & Water Cycle (2027/28 exams)
+id: IwVdrk_M1hU
+title: GCSE Biology - Competition & Interdependence (2027/28 exams)
 channel: Cognito
 ```
 
