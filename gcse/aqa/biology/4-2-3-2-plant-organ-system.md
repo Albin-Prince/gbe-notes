@@ -2,15 +2,24 @@
 
 ## What you need to know
 
-Plants need to move substances from one organ to another. **Water and mineral ions** travel **up** the plant in the **xylem**. **Dissolved sugars and amino acids** travel from the leaves to the rest of the plant in the **phloem**. The roots, stem and leaves work together as a **plant organ system**.
+### Why plants need a transport system
+
+A plant has no heart and no blood. Instead it has two sets of pipes, the **xylem** and the **phloem**.
+
+- **Water and mineral ions** travel **up** the plant in the **xylem**.
+- **Dissolved sugars and amino acids** travel from the leaves to the rest of the plant in the **phloem**.
+
+The roots, stem and leaves work together as a **plant organ system**. An organ system is a group of organs that work together for one big job — here, moving substances around the plant and supporting it.
+
+**Analogy:** think of the plant as a tall block of flats. Xylem is the water pipe that brings water up from the ground to every flat. Phloem is the lift that carries food made on the roof down to the flats that need it.
 
 ### Root hair cells
 
-**Root hair cells** are specialised cells on the surface of roots. They have:
+**Root hair cells** are specialised cells on the surface of roots. "Specialised" means they have a shape and parts that suit their job.
 
-- a long, thin extension that gives a **large surface area** for absorbing water and mineral ions;
-- a thin cell membrane so water and ions can cross easily;
-- many **mitochondria** to release energy for **active transport** of mineral ions.
+- They have a long, thin extension that gives a **large surface area** for absorbing water and mineral ions.
+- They have a thin cell membrane so water and ions can cross easily.
+- They have many **mitochondria** to release energy for **active transport** of mineral ions.
 
 Water enters root hair cells by **osmosis**, because the soil solution is usually more dilute than the cell sap. Mineral ions are taken up by **active transport** when their concentration in the soil is lower than inside the root.
 
@@ -24,7 +33,12 @@ Water enters root hair cells by **osmosis**, because the soil solution is usuall
 
 ### Transpiration
 
-**Transpiration** is the loss of water vapour from a plant's leaves. Water evaporates from the cells inside the leaf and diffuses out through the **stomata**. This evaporation pulls more water up the xylem from the roots in a continuous column called the **transpiration stream**.
+**Transpiration** is the loss of water vapour from a plant's leaves. Here is how it works, in steps.
+
+1. Water evaporates from the cells inside the leaf into the air spaces.
+2. Water vapour diffuses out of the leaf through the **stomata**.
+3. This loss of water pulls more water up the xylem from the roots.
+4. The continuous column of water moving up the xylem is called the **transpiration stream**.
 
 The rate of transpiration is affected by:
 

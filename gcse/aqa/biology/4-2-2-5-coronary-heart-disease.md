@@ -2,19 +2,35 @@
 
 ## What you need to know
 
-The **coronary arteries** are blood vessels that supply oxygenated blood to the muscle tissue of the heart itself. The heart muscle needs oxygen for aerobic respiration so that it can keep contracting.
+Your heart is a muscle. Its job is to pump blood around your body. Like every muscle, the heart needs a steady supply of **oxygen** and nutrients, and it needs them all the time because it never stops working.
 
-**Coronary heart disease (CHD)** is a **non-communicable disease**. It happens when layers of **fatty material** (mainly cholesterol) build up inside the coronary arteries. This narrows the lumen of the arteries, so less blood and oxygen reach the heart muscle. The disease develops over many years.
+A helpful picture is a **factory pump**. The pump sends water to the whole town, but the pump itself still needs its own fuel pipes to keep working. Your heart has its own fuel pipes too. They are called the **coronary arteries**.
+
+### The coronary arteries
+
+The **coronary arteries** are blood vessels that supply oxygenated blood to the muscle tissue of the heart itself. They are not the same as the big arteries that carry blood away from the heart to the body. The coronary arteries feed the heart muscle.
+
+The heart muscle uses the oxygen for **aerobic respiration** (the reaction that releases energy from glucose). That energy lets the heart muscle keep contracting.
+
+### What is coronary heart disease?
+
+**Coronary heart disease (CHD)** is a **non-communicable disease**. That means it cannot spread from person to person.
+
+Think of an old water pipe that slowly fills with limescale. The pipe gets narrower, so less water gets through. CHD works in a similar way:
+
+1. **Fatty material builds up.** Layers of fatty material, mainly **cholesterol**, build up inside the coronary arteries over many years.
+2. **The artery narrows.** This is called **atherosclerosis**. The lumen (the inside space of the artery) becomes narrower.
+3. **Less blood and oxygen reach the heart muscle.** The heart muscle has to work harder and gets less oxygen.
 
 ### Effects of coronary heart disease
 
-- **Narrowed coronary arteries:** less oxygen reaches the heart muscle. This can cause pain in the chest (angina) during exercise.
+- **Narrowed coronary arteries:** less oxygen reaches the heart muscle. This can cause pain in the chest, called **angina**, especially during exercise.
 - **Blocked coronary artery:** a blood clot can form on the fatty deposit and block the artery completely. The heart muscle beyond the blockage gets no oxygen, so those muscle cells cannot respire and may die. This is a **heart attack**.
 - If a large part of the heart muscle is damaged, the heart cannot pump blood properly around the body.
 
 ### Risk factors for coronary heart disease
 
-Some risk factors can be changed (lifestyle), and some cannot.
+A **risk factor** is something that increases the chance of developing a disease. Some risk factors can be changed (lifestyle), and some cannot.
 
 | Lifestyle risk factors (can be changed) | Non-lifestyle risk factors (cannot be changed) |
 | --- | --- |
@@ -23,6 +39,8 @@ Some risk factors can be changed (lifestyle), and some cannot.
 | Obesity | Family history / inherited genes |
 | Lack of exercise | |
 | High blood pressure | |
+
+How the main lifestyle factors raise the risk:
 
 - **Smoking:** carbon monoxide in tobacco smoke reduces the amount of oxygen the blood can carry, and nicotine raises heart rate and blood pressure. Chemicals in smoke damage the lining of the coronary arteries, making fatty deposits more likely.
 - **High-fat diet:** a diet high in saturated fat raises the level of **cholesterol** in the blood, which can form fatty deposits in the arteries.
@@ -39,7 +57,7 @@ There is no simple cure, but treatments can reduce the risk of a heart attack an
 | **Stents** | A small metal mesh tube inserted into the narrowed coronary artery and expanded to hold it open | Restores blood flow to the heart muscle straight away; relieves symptoms quickly; short recovery time | Surgery carries risks: infection, bleeding, blood clots forming in the stent, damage to the artery; may need to be replaced |
 | **Coronary artery bypass surgery** | A healthy blood vessel taken from another part of the body (for example the leg, arm or chest) is used to bypass the blocked coronary artery | Can be very effective for severe blockages; improves blood supply to the heart muscle | Major surgery with a long recovery; risk of infection and complications; expensive; not suitable for all patients |
 
-**Lifestyle changes** — stopping smoking, eating a balanced diet low in saturated fat, losing weight and taking regular exercise — reduce the risk of CHD and can be used alongside medical treatments. Placing a stent or doing bypass surgery does **not** stop the underlying disease getting worse unless the risk factors are also reduced.
+**Lifestyle changes** — stopping smoking, eating a balanced diet low in saturated fat, losing weight and taking regular exercise — reduce the risk of CHD and can be used alongside medical treatments. Placing a stent or doing bypass surgery does **not** stop the underlying disease getting worse unless the risk factors are also reduced. Think of it like fixing a blocked pipe but still pouring grease down the sink.
 
 ### Evaluating treatments
 
@@ -71,9 +89,13 @@ When evaluating a treatment, give **both benefits and risks**, and link them to 
 
 **Worked example 2 (3 marks). A patient has a blood cholesterol concentration of $6.4\ \text{mmol/dm}^3$. After taking statins it falls to $4.8\ \text{mmol/dm}^3$. Calculate the percentage decrease.**
 
-$$\text{decrease} = 6.4 - 4.8 = 1.6\ \text{mmol/dm}^3$$
+Step 1: find the decrease.
 
-$$\text{percentage decrease} = \frac{1.6}{6.4} \times 100 = 25\%$$
+$$6.4 - 4.8 = 1.6\ \text{mmol/dm}^3$$
+
+Step 2: divide by the original value and multiply by $100$.
+
+$$\frac{1.6}{6.4} \times 100 = 25\%$$
 
 The cholesterol concentration fell by $25\%$. (1 mark for the decrease, 1 mark for the division by the original value, 1 mark for the answer.)
 
@@ -114,14 +136,14 @@ Do not accept "stents cure CHD" or "statins remove fatty deposits". They treat t
 
 ## Common examiner mistakes
 
-- Saying coronary heart disease happens when arteries anywhere in the body are blocked. It is specifically the **coronary arteries** that supply the heart muscle.
-- Writing that the heart muscle receives no oxygen because the heart stops. In CHD, the coronary artery is narrowed or blocked so blood cannot reach the heart muscle.
-- Confusing the jobs of stents and statins. Stents mechanically hold an artery open; statins are drugs that lower cholesterol.
-- Saying statins are surgery or that stents are tablets. Keep the nature of each treatment correct.
-- Listing only benefits in an "evaluate" question. You need risks or limitations as well.
-- Saying a stent cures coronary heart disease. The underlying disease can continue if lifestyle risk factors are not reduced.
-- Saying non-lifestyle risk factors such as age or family history can be avoided. These cannot be changed; only lifestyle factors such as smoking, diet and exercise can.
-- Writing "fat blocks the artery" without saying it builds up inside the coronary artery and reduces blood flow/oxygen supply.
+- **Mistake:** Saying coronary heart disease happens when arteries anywhere in the body are blocked. **Right:** it is the **coronary arteries** that supply the heart muscle.
+- **Mistake:** Writing that the heart muscle receives no oxygen because the heart stops. **Right:** the coronary artery is narrowed or blocked, so blood cannot reach the heart muscle.
+- **Mistake:** Confusing the jobs of stents and statins. **Right:** stents mechanically hold an artery open; statins are drugs that lower cholesterol.
+- **Mistake:** Saying statins are surgery or that stents are tablets. **Right:** keep the nature of each treatment correct.
+- **Mistake:** Listing only benefits in an "evaluate" question. **Right:** you need risks or limitations as well.
+- **Mistake:** Saying a stent cures coronary heart disease. **Right:** the underlying disease can continue if lifestyle risk factors are not reduced.
+- **Mistake:** Saying non-lifestyle risk factors such as age or family history can be avoided. **Right:** these cannot be changed; only lifestyle factors such as smoking, diet and exercise can.
+- **Mistake:** Writing "fat blocks the artery" without saying it builds up inside the coronary artery and reduces blood flow/oxygen supply.
 
 ## Self-check quiz
 

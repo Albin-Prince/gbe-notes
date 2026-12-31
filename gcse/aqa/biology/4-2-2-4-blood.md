@@ -2,43 +2,54 @@
 
 ## What you need to know
 
-**Blood** is a tissue. It is made of a liquid called **plasma** with cells and cell fragments suspended in it. Blood carries substances around the body and protects the body against infection.
+Your body is made of trillions of cells. Every cell needs supplies, such as **oxygen** and **glucose** (a type of sugar used for energy). Cells also make waste, such as **carbon dioxide**. Because your cells are not all next to your lungs or your stomach, the body needs a transport system. That system is your **blood**.
 
-There are four main parts of blood: **plasma**, **red blood cells**, **white blood cells** and **platelets**.
+**Blood is a tissue.** A tissue is a group of similar cells working together. Blood is special because its cells float in a liquid.
 
-### Plasma
+A simple way to picture blood is a **busy city delivery service**:
 
-Plasma is the pale yellow liquid part of blood. It carries:
+- the **plasma** is the road that everything travels along;
+- the **red blood cells** are delivery vans carrying oxygen;
+- the **white blood cells** are security guards defending the city;
+- the **platelets** are the repair crew that seals up damage.
+
+So blood has four main parts: **plasma**, **red blood cells**, **white blood cells** and **platelets**.
+
+### Plasma — the liquid part
+
+**Plasma** is the pale yellow liquid part of blood. It is mostly water. It is the "river" that carries everything else around the body. Plasma carries:
 
 - red blood cells, white blood cells and platelets;
-- dissolved substances from the digestive system to cells, such as **glucose** and **amino acids**;
-- **carbon dioxide** from cells to the lungs;
-- **urea** from the liver to the kidneys;
+- dissolved food from the digestive system to cells, such as **glucose** and **amino acids**;
+- **carbon dioxide** from cells to the lungs, where it is breathed out;
+- **urea**, a waste product made in the liver, to the kidneys to be removed in urine;
 - **hormones**, **antibodies** and **antitoxins**;
-- **heat** around the body.
+- **heat** around the body to help keep the body at the correct temperature.
 
-### Red blood cells
+### Red blood cells — the oxygen carriers
 
-Red blood cells carry **oxygen** from the lungs to the cells that need it for aerobic respiration.
+Red blood cells carry **oxygen** from the lungs to every cell. Cells need oxygen for **aerobic respiration** (the reaction that releases energy from glucose).
 
-- They are **biconcave discs**: a disc shape with a dip on each side. This gives a **large surface area to volume ratio** so oxygen can diffuse in and out quickly.
-- They have **no nucleus**, so there is more room inside the cell for **haemoglobin**.
-- They are packed with **haemoglobin**, a red protein that binds oxygen.
+Red blood cells are cleverly shaped for this job. Think of them as delivery vans made as efficient as possible:
 
-In the lungs, haemoglobin binds oxygen to form **oxyhaemoglobin**. In body tissues, where the oxygen concentration is low, oxyhaemoglobin breaks down and releases oxygen to the cells:
+1. **Biconcave disc shape.** A red blood cell is a disc with a dip in the middle on both sides. This gives it a **large surface area to volume ratio**. A large surface compared with its volume means oxygen can diffuse in and out quickly.
+2. **No nucleus.** A mature human red blood cell has no nucleus. The nucleus would take up space, so having no nucleus makes more room for **haemoglobin**.
+3. **Packed with haemoglobin.** **Haemoglobin** is a red protein that binds to oxygen. In the lungs, where oxygen is plentiful, haemoglobin binds oxygen to form **oxyhaemoglobin**. In body tissues, where oxygen is low, oxyhaemoglobin releases the oxygen to the cells.
+
+The reaction is reversible, which means it can go both ways:
 
 $$\text{haemoglobin} + \text{oxygen} \rightleftharpoons \text{oxyhaemoglobin}$$
 
-### White blood cells
+### White blood cells — the body's defenders
 
-White blood cells are part of the immune system. They have a **nucleus**. There are two main jobs:
+White blood cells are part of the **immune system** (the body's defence against disease). They have a **nucleus**. They defend the body against **pathogens** (microorganisms that cause disease). They do two main jobs:
 
-- some white blood cells **engulf** pathogens (microorganisms that cause disease) and digest them — this is **phagocytosis**;
-- some white blood cells produce **antibodies** that stick to pathogens and help destroy them, and produce **antitoxins** that neutralise toxins released by bacteria.
+1. Some white blood cells **engulf** pathogens and digest them. This is called **phagocytosis**. Picture a security guard swallowing an intruder.
+2. Some white blood cells make **antibodies** and **antitoxins**. Antibodies stick to pathogens and help destroy them. Antitoxins neutralise the **toxins** (poisons) that bacteria release.
 
-### Platelets
+### Platelets — the repair crew
 
-Platelets are small **cell fragments** that have no nucleus. They help blood to **clot** at a wound. When a blood vessel is damaged, platelets and a mesh of protein fibres (fibrin) form a clot that seals the wound, forming a scab. This reduces blood loss and helps stop pathogens entering the body.
+**Platelets** are small **cell fragments** with no nucleus. They are not whole cells. When a blood vessel is damaged, platelets and a mesh of protein fibres called **fibrin** form a **clot**. The clot seals the wound and becomes a scab. This does two useful things: it reduces blood loss and it stops pathogens getting into the body.
 
 ### Comparing the parts of blood
 
@@ -76,9 +87,11 @@ Platelets are small **cell fragments** that have no nucleus. They help blood to 
 
 **Worked example 2 (4 marks). A blood sample has a total volume of $5.0\ \text{dm}^3$. Plasma makes up $55\%$ of the blood. Calculate the volume of plasma in the sample in $\text{cm}^3$.**
 
+Step 1: find $55\%$ of $5.0\ \text{dm}^3$:
+
 $$\text{volume of plasma} = \frac{55}{100} \times 5.0 = 2.75\ \text{dm}^3$$
 
-Since $1\ \text{dm}^3 = 1000\ \text{cm}^3$:
+Step 2: change $\text{dm}^3$ to $\text{cm}^3$. Since $1\ \text{dm}^3 = 1000\ \text{cm}^3$:
 
 $$2.75 \times 1000 = 2750\ \text{cm}^3$$
 
@@ -90,22 +103,26 @@ The sample contains $2750\ \text{cm}^3$ of plasma. (1 mark for $2.75\ \text{dm}^
 - Some produce antibodies that bind to antigens on pathogens and help destroy them (1 mark).
 - Some produce antitoxins that neutralise toxins released by bacteria (1 mark).
 
-**Worked example 4 (2 marks). A blood sample is analysed and the white blood cell count is $8.0 \times 10^9$ cells per $\text{dm}^3$. A patient with an infection has $1.4 \times 10^{10}$ cells per $\text{dm}^3$. Calculate the increase as a percentage of the healthy count.**
+**Worked example 4 (2 marks). A healthy blood sample has $8.0 \times 10^9$ white blood cells per $\text{dm}^3$. A patient with an infection has $1.4 \times 10^{10}$ cells per $\text{dm}^3$. Calculate the increase as a percentage of the healthy count.**
 
-Increase $= 1.4 \times 10^{10} - 8.0 \times 10^9 = 1.4 \times 10^{10} - 0.8 \times 10^{10} = 0.6 \times 10^{10}$ cells per $\text{dm}^3$.
+First find the increase:
 
-$$\text{percentage increase} = \frac{0.6 \times 10^{10}}{8.0 \times 10^9} \times 100 = 75\%$$
+$$1.4 \times 10^{10} - 8.0 \times 10^9 = 1.4 \times 10^{10} - 0.8 \times 10^{10} = 0.6 \times 10^{10}$$
+
+Then the percentage increase:
+
+$$\frac{0.6 \times 10^{10}}{8.0 \times 10^9} \times 100 = 75\%$$
 
 The white blood cell count increased by $75\%$. (1 mark for the increase, 1 mark for the percentage.)
 
 ## Exam technique and mark-scheme wording
 
-AQA examines this sub-point with 1 to 3 mark recall questions (name a part of blood; state its job) and 3 to 4 mark "explain how..." questions linking structure to function. Extended answers (4–6 marks) often ask you to explain how blood is adapted to carry oxygen or how the body defends itself against pathogens.
+AQA examines this sub-point with 1 to 3 mark recall questions (name a part of blood; state its job) and 3 to 4 mark "explain how..." questions that link structure to function. Extended answers (4–6 marks) often ask you to explain how blood is adapted to carry oxygen or how the body defends itself against pathogens.
 
 - **1 mark:** Name or state. "Name the liquid part of blood." Answer: "Plasma." / "Name the protein in red blood cells that carries oxygen." Answer: "Haemoglobin."
-- **2 marks:** Give two points. "Give two substances carried in plasma." Answer: "Glucose and urea." (or carbon dioxide, amino acids, hormones, antibodies, antitoxins, heat)
+- **2 marks:** Give two points. "Give two substances carried in plasma." Answer: "Glucose and urea." (also allow carbon dioxide, amino acids, hormones, antibodies, antitoxins, heat)
 - **3 marks:** A structure–function link or a two-step sequence. Use the words **biconcave**, **no nucleus**, **haemoglobin**, **oxyhaemoglobin** and **surface area to volume ratio**.
-- **4 marks:** A calculation or a fuller explanation. Always write the formula, substitute, and give the unit. For blood volumes, convert $\text{dm}^3$ to $\text{cm}^3$ when asked ($1\ \text{dm}^3 = 1000\ \text{cm}^3$).
+- **4 marks:** A calculation or a fuller explanation. Always write the formula or method, substitute, and give the unit. For blood volumes, convert $\text{dm}^3$ to $\text{cm}^3$ when asked ($1\ \text{dm}^3 = 1000\ \text{cm}^3$).
 
 Mark-scheme wording to aim for:
 
@@ -119,21 +136,21 @@ Allow "red blood cells carry oxygen" only when the question asks for a simple fu
 
 ## Common examiner mistakes
 
-- Saying red blood cells have a nucleus. They have **no nucleus** in humans (mature red blood cells), leaving more room for haemoglobin.
-- Saying red blood cells are spherical or flat. They are **biconcave discs**, which increases the surface area to volume ratio.
-- Confusing plasma with platelets or saying plasma is a cell. Plasma is the liquid part of blood.
-- Writing that white blood cells carry oxygen. Red blood cells carry oxygen; white blood cells defend against pathogens.
-- Mixing up antibodies and antitoxins. Antibodies bind to pathogens/antigens; antitoxins neutralise toxins.
-- Saying platelets are whole cells. Platelets are **cell fragments**.
-- Saying platelets make antibodies or engulf pathogens. They help blood **clot**.
-- Forgetting to convert units. If the question asks for $\text{cm}^3$ and you have $\text{dm}^3$, multiply by $1000$. If it asks for a percentage, divide by the original value and multiply by $100$.
+- **Mistake:** Saying red blood cells have a nucleus. **Right:** human red blood cells have no nucleus, which leaves more room for haemoglobin.
+- **Mistake:** Saying red blood cells are spherical or flat. **Right:** they are biconcave discs, which increases the surface area to volume ratio.
+- **Mistake:** Confusing plasma with platelets, or calling plasma a cell. **Right:** plasma is the liquid part of blood; platelets are small cell fragments.
+- **Mistake:** Writing that white blood cells carry oxygen. **Right:** red blood cells carry oxygen; white blood cells defend against pathogens.
+- **Mistake:** Mixing up antibodies and antitoxins. **Right:** antibodies bind to pathogens/antigens; antitoxins neutralise toxins.
+- **Mistake:** Saying platelets are whole cells. **Right:** platelets are cell fragments.
+- **Mistake:** Saying platelets make antibodies or engulf pathogens. **Right:** platelets help blood clot.
+- **Mistake:** Forgetting to convert units. **Right:** if you have $\text{dm}^3$ and the question asks for $\text{cm}^3$, multiply by $1000$. For a percentage, divide by the original value and multiply by $100$.
 
 ## Self-check quiz
 
 1. Name the four main parts of blood.
 2. Which part of blood carries oxygen, and which protein inside it binds the oxygen?
 3. Give two ways a red blood cell is adapted to carry oxygen.
-4. Name two substances carried in plasma that are waste products.
+4. Name two waste products carried in plasma.
 5. State two ways white blood cells protect the body from disease.
 6. What is the function of platelets?
 7. A blood sample contains $4.5\ \text{dm}^3$ of blood. Given that $55\%$ is plasma, calculate the volume of plasma in $\text{cm}^3$.
@@ -153,7 +170,7 @@ channel: Cognito
 
 ## Self-check answers
 
-1. Plasma, red blood cells, white blood cells and platelets. (4 marks, or 1 mark each)
+1. Plasma, red blood cells, white blood cells and platelets. (1 mark each, 4 marks)
 2. Red blood cells carry oxygen; the protein is **haemoglobin**. (2 marks)
 3. Any two of: biconcave shape for a large surface area to volume ratio; no nucleus to make room for haemoglobin; packed with haemoglobin to bind oxygen. (2 marks)
 4. Any two of: carbon dioxide, urea. (1 mark each)

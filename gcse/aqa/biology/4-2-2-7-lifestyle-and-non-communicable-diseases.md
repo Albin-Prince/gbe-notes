@@ -2,7 +2,9 @@
 
 ## What you need to know
 
-**Non-communicable diseases** cannot spread from person to person. They are often long-lasting and are caused by a combination of **lifestyle**, **environment** and **genes**. This sub-point focuses on the lifestyle **risk factors** that increase the chance of developing these diseases, and on how to evaluate the evidence and the benefits of changing lifestyle.
+Some diseases cannot spread from person to person. These are called **non-communicable diseases**. They usually last a long time. Many of them are linked to the way a person lives. That way of living is called their **lifestyle**.
+
+Think of your body as a **car**. Some cars break down because of the way they are driven and the fuel they are given. You cannot "catch" a worn-out engine from another car, but the way you drive makes it much more likely. In the same way, lifestyle choices can make some diseases much more likely.
 
 A **risk factor** is something that increases the chance of developing a disease. Risk factors do not always cause the disease on their own, but they make it more likely.
 
@@ -28,6 +30,8 @@ A **risk factor** is something that increases the chance of developing a disease
 ### How cancer develops
 
 **Cancer** is caused by uncontrolled **cell division**, which produces a **tumour**.
+
+Think of cell division as a photocopier. Normally it makes copies only when the body needs them. If the photocopier gets stuck on "copy", it makes far too many copies and forms a lump.
 
 - **Benign** tumours grow slowly and stay in one place; they are not cancer.
 - **Malignant** tumours invade neighbouring tissues and can spread through the blood to other parts of the body, forming **secondary tumours**.
@@ -76,9 +80,13 @@ Scientists study large groups of people over many years. They compare the health
 
 **Worked example 2 (3 marks). A study follows two groups of adults for 10 years. In the group of 2,000 non-smokers, 40 developed lung cancer. In the group of 2,000 smokers, 160 developed lung cancer. Calculate the lung cancer rate per 1,000 people in each group and the relative risk for smokers.**
 
+Step 1: calculate each rate per 1,000 people.
+
 Non-smokers: $\frac{40}{2000} \times 1000 = 20$ cases per 1,000 people.
 
 Smokers: $\frac{160}{2000} \times 1000 = 80$ cases per 1,000 people.
+
+Step 2: compare the two rates.
 
 Relative risk $= \frac{80}{20} = 4$. Smokers were **4 times more likely** to develop lung cancer than non-smokers. (1 mark for each rate, 1 mark for the comparison.)
 
@@ -121,14 +129,14 @@ For "evaluate" questions, agree, disagree or compare, and support each point wit
 
 ## Common examiner mistakes
 
-- Writing that a risk factor definitely causes the disease. A risk factor **increases the chance** of disease; other factors are usually involved.
-- Saying a correlation proves the cause. You must mention that another factor may be responsible or the study may not control every variable.
-- Confusing benign and malignant tumours. Benign tumours do not invade or spread; malignant tumours do.
-- Saying smoking only causes lung cancer. It also causes cardiovascular disease, stroke, bronchitis and other cancers.
-- Claiming that type 2 diabetes is caused by eating too much sugar alone. Obesity, diet, lack of exercise and genetics all contribute through insulin resistance.
-- Saying alcohol is broken down in the stomach. It is broken down in the **liver**.
-- Writing "carcinogen" when you mean a pathogen. A carcinogen causes cancer; a pathogen causes communicable disease.
-- Listing only benefits or only problems in an "evaluate" answer. Include both sides and a short conclusion.
+- **Mistake:** Writing that a risk factor definitely causes the disease. **Right:** a risk factor **increases the chance** of disease; other factors are usually involved.
+- **Mistake:** Saying a correlation proves the cause. **Right:** you must mention that another factor may be responsible or the study may not control every variable.
+- **Mistake:** Confusing benign and malignant tumours. **Right:** benign tumours do not invade or spread; malignant tumours do.
+- **Mistake:** Saying smoking only causes lung cancer. **Right:** it also causes cardiovascular disease, stroke, bronchitis and other cancers.
+- **Mistake:** Claiming that type 2 diabetes is caused by eating too much sugar alone. **Right:** obesity, diet, lack of exercise and genetics all contribute through insulin resistance.
+- **Mistake:** Saying alcohol is broken down in the stomach. **Right:** it is broken down in the **liver**.
+- **Mistake:** Writing "carcinogen" when you mean a pathogen. **Right:** a carcinogen causes cancer; a pathogen causes communicable disease.
+- **Mistake:** Listing only benefits or only problems in an "evaluate" answer. **Right:** include both sides and a short conclusion.
 
 ## Self-check quiz
 

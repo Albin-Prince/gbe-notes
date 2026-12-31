@@ -2,52 +2,66 @@
 
 ## What you need to know
 
-**Cancer** is a non-communicable disease. It happens when the **genes that control cell division** are changed by a **mutation**. The cells then divide again and again in an **uncontrolled** way, forming a lump called a **tumour**.
+### Start with what a cell is
 
-Normal cells only divide when the body needs new cells. They stop dividing when they touch other cells and repair damaged DNA before they divide. When a mutation changes a gene that controls the cell cycle, a cell can keep dividing even when the body does not need new cells. This is why cancer is described as **uncontrolled cell division**.
+Your body is made of millions of tiny units called **cells**. Each cell contains a set of instructions called **genes**, made of a chemical called **DNA**. You can think of the genes as the instruction manual that tells a cell when to grow, what job to do, and when to divide.
+
+Cells divide to make new cells. They do this by **mitosis**: one cell copies its DNA and splits into two identical cells. This is how you grow and how your body repairs itself.
+
+### What a mutation is
+
+A **mutation** is a change in the DNA. It is like a typo in the instruction manual. Mutations happen by chance and can also be caused by things like smoking or UV light.
+
+Most mutations do nothing. Some change how a cell works. If a mutation changes a gene that **controls cell division**, the cell may stop obeying the normal "stop dividing" instructions.
+
+### How cancer starts
+
+**Cancer** is a non-communicable disease caused by **uncontrolled cell division**. Here is the story in steps.
+
+1. A gene that controls cell division gets a mutation.
+2. The cell ignores the normal signals that tell it to stop dividing.
+3. The cell keeps dividing again and again, even when the body does not need new cells.
+4. The extra cells build up into a lump called a **tumour**.
+
+**Analogy:** normal cells are like cars that stop at a red light. A mutation in a division-control gene is like cutting the brake cable. The car no longer stops when it should.
+
+This is why the key phrase in the mark scheme is **uncontrolled cell division**, not just "cells divide fast".
 
 ### Benign tumours
 
-A **benign** tumour:
+A **benign** tumour is not cancer. It is a lump that grows slowly and stays in one place, usually tucked inside a membrane or capsule.
 
-- grows slowly;
-- stays in one place, usually inside a membrane or capsule;
-- does not invade other tissues;
-- does not spread to other parts of the body;
-- is usually not dangerous, although it can cause problems if it presses on an organ or a nerve.
+- It does not **invade** (spread into) nearby tissues.
+- It does not break away and travel to other parts of the body.
+- It is usually harmless, but it can cause trouble if it presses on an organ or a nerve.
 
 ### Malignant tumours
 
-A **malignant** tumour is a cancer. It:
+A **malignant** tumour is a cancer. It grows quickly and **invades** nearby tissues, damaging them. Malignant cells can also break off and travel in the **blood** or lymph to another part of the body. There they may form a second tumour called a **secondary tumour**. The original tumour is called the **primary tumour**.
 
-- grows quickly;
-- **invades** neighbouring tissues and damages them;
-- can break off cells that travel in the **blood** or lymph to other parts of the body;
-- forms a second tumour, called a **secondary tumour**, in another organ.
-
-Secondary tumours are often why cancer becomes hard to treat. The original tumour is called the **primary tumour**.
+**Analogy:** a benign tumour is like a stone in a garden — it stays where it is. A malignant tumour is like a weed that sends seeds to other parts of the garden.
 
 ### Risk factors for cancer
 
-The risk of cancer depends on **genetic factors** and **lifestyle factors**. A **risk factor** is something that increases the chance of a disease developing. It does not mean the disease will definitely happen.
+A **risk factor** is something that increases the chance of a disease. It does not mean the disease will definitely happen.
 
-| Type of factor | Examples | Effect |
+| Type of factor | Examples | How it increases risk |
 | --- | --- | --- |
-| Genetic | Inherited faulty genes such as BRCA1 and BRCA2; a family history of some cancers | Faulty alleles increase the chance of mutations in the genes that control cell division |
-| Lifestyle | Smoking, ultraviolet (UV) light from the Sun or sunbeds, alcohol, a diet high in processed meat, obesity, lack of exercise | Increase the chance of mutations occurring or increase the rate of cell division in some tissues |
-| Environment | Radon gas, asbestos, some chemicals | Substances that damage DNA or increase cell division |
+| Genetic | Inherited faulty genes such as BRCA1 and BRCA2; a family history of some cancers | Faulty alleles make mutations in cell-division genes more likely |
+| Lifestyle | Smoking, UV light from the Sun or sunbeds, alcohol, a diet high in processed meat, obesity, lack of exercise | Increase the chance of mutations or increase the rate of cell division in some tissues |
+| Environmental | Radon gas, asbestos, some chemicals | Substances that damage DNA or increase cell division |
 
-Substances that cause cancer are called **carcinogens**. For example, the tar in tobacco smoke contains carcinogens that damage the DNA of lung cells, which is why smoking increases the risk of lung cancer. UV light damages the DNA of skin cells, which is why too much Sun exposure increases the risk of skin cancer.
+A substance that causes cancer is called a **carcinogen**. Tar in tobacco smoke contains carcinogens that damage the DNA of lung cells, which is why smoking increases the risk of lung cancer. UV light damages the DNA of skin cells, which is why too much Sun exposure increases the risk of skin cancer.
 
 ### Treating cancer (useful context)
 
-The specification point 4.2.2.8 focuses on what cancer is and how its incidence is affected by risk factors. You may also meet questions about treatment, which include:
+The specification point focuses on what cancer is and how risk factors affect its incidence. You may also meet questions on treatment:
 
-- **surgery** to remove a tumour;
-- **radiotherapy** using radiation, such as X-rays, to kill cancer cells;
-- **chemotherapy** using drugs that stop cancer cells dividing or kill them.
+- **Surgery** removes a tumour.
+- **Radiotherapy** uses radiation, such as X-rays, to kill cancer cells.
+- **Chemotherapy** uses drugs that stop cancer cells dividing or kill them.
 
-Radiotherapy and chemotherapy also damage some healthy, fast-dividing cells, which causes side effects such as tiredness, hair loss and nausea. Treatment depends on the type, position and stage of the cancer.
+Radiotherapy and chemotherapy also damage some healthy, fast-dividing cells. This causes side effects such as tiredness, hair loss and nausea. Treatment depends on the type, position and stage of the cancer.
 
 > **Remember:** a mutation causes a cell to divide uncontrollably. A benign tumour stays in one place. A malignant tumour invades tissues and can spread through the blood to form secondary tumours.
 

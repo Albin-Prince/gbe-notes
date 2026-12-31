@@ -2,20 +2,32 @@
 
 ## What you need to know
 
-**Health** is a state of complete **physical**, **mental** and **social** well-being, and not just the absence of disease. A person is healthy when their body and mind work well and they can take part in normal life and relationships.
+What does it mean to be **healthy**? Many people would say "not being ill". But health is bigger than that.
+
+**Health** is a state of complete **physical**, **mental** and **social** well-being, and not just the absence of disease. That means:
+
+- **physical** well-being: your body works properly;
+- **mental** well-being: you feel able to cope and think clearly;
+- **social** well-being: you can take part in normal life, school, work and relationships.
+
+A simple way to remember it is the **three-link chain**. If one link breaks, the whole chain is weaker. A person who is physically ill may feel low (mental) and may not see friends (social). So all three parts matter.
 
 ### Communicable and non-communicable diseases
+
+A **disease** is a condition in which the body does not work normally. Diseases can be sorted into two large groups. Think of it like a **cold spreading through a classroom** compared with **a worn-out shoe**: one can pass from person to person, the other cannot.
 
 | Type of disease | What it means | Examples |
 | --- | --- | --- |
 | **Communicable** | Caused by **pathogens** such as bacteria, viruses, fungi or protists. They can spread from one organism to another | Influenza, measles, malaria, rose black spot |
 | **Non-communicable** | Cannot spread between people. Often caused by lifestyle, environment and genes, and often last a long time | Coronary heart disease, type 2 diabetes, cancer, lung disease |
 
-Diseases caused by pathogens can spread in many ways: by direct contact, by droplets in the air, by contaminated food or water, by vectors such as mosquitoes, and through animals.
+Communicable diseases can spread in many ways: by direct contact, by droplets in the air, by contaminated food or water, by vectors such as mosquitoes, and through animals.
 
 ### Lifestyle risk factors and disease
 
-A **risk factor** is something that increases the chance of developing a disease. Many non-communicable diseases have lifestyle risk factors, but the disease is not always caused by lifestyle alone.
+A **risk factor** is something that increases the chance of developing a disease. Think of it like walking on a wet floor: the wet floor does not make you fall, but it makes a fall much more likely.
+
+Many non-communicable diseases have lifestyle risk factors, but the disease is not always caused by lifestyle alone.
 
 | Lifestyle factor | How it increases disease risk | Diseases linked to it |
 | --- | --- | --- |
@@ -27,7 +39,7 @@ A **risk factor** is something that increases the chance of developing a disease
 
 ### How diseases can interact
 
-Diseases do not always happen on their own. One disease can make another more likely:
+Diseases do not always happen on their own. One disease can make another more likely. Think of the immune system as the **security team** at a football match. If some of the guards are removed, other troublemakers get in more easily.
 
 - If one disease weakens the **immune system** (for example HIV/AIDS), the person is more likely to catch other communicable diseases.
 - Some **cancers** are triggered by infections, for example liver cancer linked to hepatitis and cervical cancer linked to human papillomavirus (HPV).
@@ -37,7 +49,7 @@ Diseases do not always happen on their own. One disease can make another more li
 
 ### Human and financial costs
 
-Diseases have costs both to people and to society:
+Diseases have costs both to people and to society. Think of it as **ripples in a pond**: the illness starts with one person, but the ripples reach the family, the community and the whole country.
 
 - **To the individual and their family:** pain, disability, reduced quality of life, anxiety and stress, time off work or school, loss of income, caring responsibilities, and in serious cases death.
 - **To a local community:** more pressure on local NHS services such as GP surgeries, clinics and hospitals; strain on carers and families.
@@ -82,7 +94,13 @@ Scientists study risk factors using long-term studies, surveys and data on death
 
 **Worked example 3 (2 marks). In one country there were 60,000 deaths in a year. Of these, 9,000 were caused by smoking-related diseases. Calculate the percentage of all deaths caused by smoking-related diseases.**
 
-$$\text{percentage} = \frac{9000}{60000} \times 100 = 15\%$$
+Step 1: divide the smoking-related deaths by all deaths.
+
+$$\frac{9000}{60000} = 0.15$$
+
+Step 2: multiply by $100$ to make a percentage.
+
+$$0.15 \times 100 = 15\%$$
 
 $15\%$ of all deaths were caused by smoking-related diseases. (1 mark for the calculation, 1 mark for the answer.)
 
@@ -114,14 +132,14 @@ When a question says "discuss", you must give points on **both sides** or in bot
 
 ## Common examiner mistakes
 
-- Defining health as "not being ill" or "being fit". Health includes physical, mental and **social** well-being.
-- Saying non-communicable diseases cannot be prevented. Many are linked to lifestyle risk factors that can be changed.
-- Confusing communicable and non-communicable diseases. Communicable diseases spread; non-communicable diseases do not.
-- Claiming a correlation proves causation. A link between a risk factor and a disease may be caused by other factors.
-- Writing only about cost to the individual in a question asking about the nation or the NHS. Read the question to see whose costs it asks for.
-- Saying one disease causes another only by "making you weak". Link it to the immune system, to damage to organs, or to the specific risk.
-- Forgetting that some diseases are linked to infection, such as HPV and cervical cancer, or that mental and physical health are connected.
-- Giving a percentage answer without a unit or without showing the calculation. Show the division and write the `%` sign.
+- **Mistake:** Defining health as "not being ill" or "being fit". **Right:** health includes physical, mental and **social** well-being.
+- **Mistake:** Saying non-communicable diseases cannot be prevented. **Right:** many are linked to lifestyle risk factors that can be changed.
+- **Mistake:** Confusing communicable and non-communicable diseases. **Right:** communicable diseases spread; non-communicable diseases do not.
+- **Mistake:** Claiming a correlation proves causation. **Right:** a link between a risk factor and a disease may be caused by other factors.
+- **Mistake:** Writing only about cost to the individual in a question asking about the nation or the NHS. **Right:** read the question to see whose costs it asks for.
+- **Mistake:** Saying one disease causes another only by "making you weak". **Right:** link it to the immune system, to damage to organs, or to the specific risk.
+- **Mistake:** Forgetting that some diseases are linked to infection, such as HPV and cervical cancer, or that mental and physical health are connected.
+- **Mistake:** Giving a percentage answer without a unit or without showing the calculation. **Right:** show the division and write the `%` sign.
 
 ## Self-check quiz
 

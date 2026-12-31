@@ -2,7 +2,13 @@
 
 ## What you need to know
 
-A plant is a **multicellular organism**. Its cells are grouped into **tissues**, tissues form **organs**, and organs form **organ systems**. A leaf is an organ that contains several different tissues. You need to know the structure of each tissue and how that structure helps it do its job.
+### Cells, tissues and organs
+
+A plant is a **multicellular organism**. That means it is made of many cells working together. Cells with the same job group together to make a **tissue**. Different tissues group together to make an **organ**. A leaf is an organ: it contains several tissues, and each tissue does a different job.
+
+**Analogy:** think of a leaf as a tiny solar-powered factory. The upper layers let light in, the palisade cells are the solar panels, the spongy layer is the ventilation system, and the veins are the delivery pipes. Every part has a job.
+
+You need to know the structure of each leaf tissue and how that structure helps it work.
 
 ### Tissues in a leaf
 
