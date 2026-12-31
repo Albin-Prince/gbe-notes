@@ -139,7 +139,6 @@ $$R_f = \frac{\text{distance moved by the spot}}{\text{distance moved by the sol
 | End point | When the indicator changes colour permanently in a titration |
 | Excess | More than is needed, so all of the other reactant is used up |
 | Filtrate | The liquid that passes through a filter |
-| Aseptic | Working cleanly to keep out unwanted micro-organisms |
 
 ## Worked examples
 

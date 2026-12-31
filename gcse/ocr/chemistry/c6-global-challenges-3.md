@@ -149,7 +149,7 @@ Calculate the atom economy for hydrogen. ($A_r$: H = 1, C = 12, O = 16) (4 marks
 **Model answer:**
 1. $M_r(\text{CH}_4) = 16$; $M_r(\text{H}_2\text{O}) = 18$; $M_r(\text{H}_2) = 2$. (1 mark)
 2. Total RFM of all reactants: $16 + 2 \times 18 = 52$. (1 mark)
-3. RFM of useful product (the hydrogen): $4 \times 2 = 8$.
+3. RFM of useful product (the hydrogen): $4 \times 2 = 8$. (1 mark)
 4. $\text{atom economy} = \frac{8}{52} \times 100 = 15.4\%$. (1 mark for substitution; 1 mark for the answer)
 
 **Comment:** the atom economy is low because most of the reactant atoms end up in carbon dioxide, a waste product.
