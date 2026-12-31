@@ -2,15 +2,17 @@
 
 ## What you need to know
 
-**Specialised cells** are cells that have a structure that is adapted to carry out one particular job. Cells become specialised by **differentiation** (see note 4.1.1.4).
+Every cell in your body started from one cell. As the body grew, cells changed to do different jobs. A cell that has changed to do one job really well is called a **specialised cell**.
 
-A cell is adapted by changing its shape, its organelles or its contents. For example, a cell that needs lots of energy will have many mitochondria, and a cell that absorbs substances quickly will have a large surface area.
+Think about a toolbox. A hammer and a screwdriver are both tools, but each is shaped for its own job. Cells work the same way: a sperm cell is shaped for swimming, a root hair cell is shaped for soaking up water, and a muscle cell is shaped for pulling.
 
-You must be able to **explain how the structure of each specialised cell is adapted to its function**.
+Cells become specialised by changing their **shape**, the **organelles** they contain, or the **substances** inside them. A cell that needs lots of energy grows many mitochondria. A cell that needs to absorb things quickly grows a large surface area.
+
+In the exam you must be able to **explain how the structure of each specialised cell is adapted to its function**. Each point needs two parts: the **feature** and **how it helps**.
 
 ### Sperm cell
 
-A sperm cell is the male gamete (sex cell). Its job is to carry the male genetic material to the egg cell and fertilise it.
+A sperm cell is the male **gamete** (sex cell). Its job is to carry the male genetic material to the egg cell and fertilise it.
 
 | Adaptation | How it helps |
 | --- | --- |
@@ -27,15 +29,15 @@ A nerve cell carries **electrical impulses** around the body.
 | Adaptation | How it helps |
 | --- | --- |
 | Long axon (a long thin fibre) | Carries the impulse over long distances in the body |
-| Branched endings (nerve endings) | Connect to other neurones, muscles or glands so the impulse can be passed on |
+| Branched endings | Connect to other neurones, muscles or glands so the impulse can pass on |
 | Many mitochondria | Provide energy for the cell |
-| Cell membrane with special proteins | Allows the electrical impulse to pass along the cell |
+| Cell membrane with special proteins | Allows the electrical impulse to travel along the cell |
 
-Some neurones also have a fatty **myelin sheath** around the axon, which insulates it and speeds up the impulse.
+Some neurones also have a fatty **myelin sheath** around the axon. It insulates the axon and speeds up the impulse.
 
 ### Muscle cell
 
-Muscle cells are specialised to **contract**.
+Muscle cells are specialised to **contract** (shorten).
 
 | Adaptation | How it helps |
 | --- | --- |
@@ -45,7 +47,7 @@ Muscle cells are specialised to **contract**.
 
 ### Root hair cell
 
-Root hair cells are found in plant roots and absorb **water and mineral ions** from the soil.
+Root hair cells are found in plant roots. They absorb **water and mineral ions** from the soil.
 
 | Adaptation | How it helps |
 | --- | --- |
@@ -54,16 +56,16 @@ Root hair cells are found in plant roots and absorb **water and mineral ions** f
 | Many mitochondria | Provide energy for **active transport** of mineral ions |
 | Large permanent vacuole | Takes in water by osmosis |
 
-Root hair cells have **no chloroplasts** because they are underground and do not receive light.
+Root hair cells have **no chloroplasts** because they are underground and get no light.
 
 ### Xylem cells
 
-Xylem cells carry **water and mineral ions** from the roots to the leaves.
+Xylem cells carry **water and mineral ions** from the roots up to the leaves.
 
 | Adaptation | How it helps |
 | --- | --- |
 | Hollow tubes (the cells are dead) | Water flows through the centre with no living contents to block it |
-| Walls thickened with a strong material called lignin | Support the plant and stop the tube collapsing |
+| Walls thickened with a strong material called **lignin** | Support the plant and stop the tube collapsing |
 | No end walls between cells | Form a continuous tube for water to move up the plant |
 
 ### Phloem cells
@@ -77,7 +79,9 @@ Phloem cells carry **dissolved sugars** (and other nutrients) around the plant.
 
 ### Surface area to volume ratio
 
-Specialised cells such as root hair cells, sperm cells and red blood cells work better when they have a **large surface area to volume ratio (SA:V)**. As an object gets bigger, its volume increases faster than its surface area, so its SA:V falls.
+Cells that need to exchange substances quickly (like root hair cells) work better with a **large surface area to volume ratio (SA:V)**. The ratio compares how much outside surface a shape has with how much space is inside it.
+
+As an object gets bigger, its volume grows faster than its surface area. So a big cell has a **smaller** SA:V than a small cell, and it exchanges substances more slowly for its size. That is one reason why cells stay small.
 
 ## Key terms
 
@@ -87,7 +91,7 @@ Specialised cells such as root hair cells, sperm cells and red blood cells work 
 | Differentiation | The process by which a cell becomes specialised |
 | Gamete | A sex cell, such as a sperm cell or egg cell |
 | Acrosome | The part of a sperm cell head that contains enzymes to digest the egg membrane |
-| Flagellum | A tail-like structure that allows a cell to move |
+| Flagellum | A tail-like structure that lets a cell move |
 | Neurone | A nerve cell that carries electrical impulses |
 | Axon | The long fibre of a neurone that carries the impulse |
 | Root hair cell | A plant root cell with a long extension that gives a large surface area for absorption |
@@ -103,11 +107,11 @@ Specialised cells such as root hair cells, sperm cells and red blood cells work 
 - It has many mitochondria to release energy by aerobic respiration for the tail to move (1 mark).
 - The acrosome contains enzymes that digest through the membrane of the egg so the sperm can enter (1 mark).
 
-**Worked example 2. Surface area to volume ratio.** Two cubes of cells are compared. Cube A has sides of $1\ \text{cm}$. Cube B has sides of $2\ \text{cm}$. Calculate the surface area, volume and SA:V ratio of each.
+**Worked example 2. Surface area to volume ratio.** Two cube-shaped cells are compared. Cube A has sides of $1\ \text{cm}$. Cube B has sides of $2\ \text{cm}$. Calculate the surface area, volume and SA:V ratio of each.
 
 1. Cube A: surface area $= 6 \times 1^2 = 6\ \text{cm}^2$. Volume $= 1^3 = 1\ \text{cm}^3$. SA:V $= 6:1$.
 2. Cube B: surface area $= 6 \times 2^2 = 24\ \text{cm}^2$. Volume $= 2^3 = 8\ \text{cm}^3$. SA:V $= 24:8 = 3:1$.
-3. Cube A has the larger surface area to volume ratio ($6:1$ compared with $3:1$). Smaller cells exchange substances more quickly relative to their volume.
+3. Cube A has the larger surface area to volume ratio ($6:1$ compared with $3:1$). Smaller cells exchange substances faster for their volume.
 
 **Worked example 3 (exam style, 2 marks).** Explain how a root hair cell is adapted for absorbing mineral ions.
 
@@ -116,16 +120,16 @@ Specialised cells such as root hair cells, sperm cells and red blood cells work 
 
 **Worked example 4 (exam style, 4 marks).** Explain two ways a xylem cell is adapted to transport water up a plant.
 
-- Xylem cells are hollow tubes with no living contents (1 mark), so water can flow through them without obstruction (1 mark).
-- They have thick walls made of lignin (1 mark), which support the plant and stop the tubes collapsing under tension (1 mark).
+- Xylem cells are hollow tubes with no living contents (1 mark), so water can flow through without obstruction (1 mark).
+- They have thick walls made of lignin (1 mark), which support the plant and stop the tubes collapsing (1 mark).
 
 ## Exam technique and mark-scheme wording
 
 - **"How is the cell adapted to its function?"** answers need two parts for each mark point: the **feature** and **how it helps**. "It has a tail" earns 0 marks on its own; "it has a tail so it can swim to the egg" earns 1 mark.
 - **Name the specific structure.** Say "mitochondria for respiration", "acrosome enzymes that digest the egg membrane", "root hair extension gives a large surface area", "lignin in xylem walls", "sieve plates in phloem".
-- **Typical tariffs:** 1 mark for naming an adaptation; 2 marks for an adaptation plus its link to function; 3–4 marks for explaining two adaptations in full; up to 6 marks in an extended-response question comparing two cells.
-- **Use linked connectives:** "so", "which means that", "this allows", "because". AQA mark schemes reward the causal link.
-- **Data questions** may give you surface area and volume figures. Show the division to find the SA:V ratio, and state which cell is more efficient at exchanging substances.
+- **Typical marks:** 1 mark for naming an adaptation; 2 marks for an adaptation plus its link to function; 3–4 marks for explaining two adaptations in full; up to 6 marks in an extended answer comparing two cells.
+- **Use linking words:** "so", "which means that", "this allows", "because". AQA mark schemes reward the causal link.
+- **Data questions** may give surface area and volume figures. Show the division to find the SA:V ratio, then state which cell exchanges substances more efficiently.
 - **Do not confuse** the job of the cell with the adaptation. "Root hair cells absorb water" is the function; "the hair gives a large surface area" is the adaptation.
 
 ## Common examiner mistakes
@@ -136,7 +140,7 @@ Specialised cells such as root hair cells, sperm cells and red blood cells work 
 - **Saying xylem cells are living.** Mature xylem cells are dead and hollow; phloem cells are living.
 - **Confusing xylem and phloem.** Xylem carries water and mineral ions up the plant; phloem carries dissolved sugars up and down the plant.
 - **Forgetting mitochondria in sperm, muscle and root hair cells.** Energy from aerobic respiration is part of the mark scheme for these cells.
-- **Mixing up SA:V.** A larger SA:V means faster exchange per unit volume. Do not say a large cell has a large SA:V just because it has a big surface area.
+- **Mixing up SA:V.** A larger SA:V means faster exchange for each unit of volume. Do not say a large cell has a large SA:V just because it has a big surface area.
 - **Saying muscle cells contract because they have "strong walls".** The contraction comes from protein fibres inside the cell, powered by mitochondria.
 
 ## Self-check quiz
@@ -151,20 +155,14 @@ Specialised cells such as root hair cells, sperm cells and red blood cells work 
 8. Cube X has sides of $1\ \text{cm}$. Cube Y has sides of $3\ \text{cm}$. Calculate the SA:V ratio of each cube.
 
 ```youtube
-id: LNLz7mswPkQ
-title: GCSE Biology - Differentiation and Specialised Cells (2026/27 exams)
+id: mr5-igb4BfA
+title: Specialised cells - GCSE Biology
 channel: Cognito
-```
-
-```youtube
-id: 4R2eNs9iphw
-title: GCSE Biology Revision "Animal Cell Specialisation"
-channel: Freesciencelessons
 ```
 
 ## Self-check answers
 
-1. A specialised cell is a cell that has a structure adapted to carry out one particular job (or function). (1 mark)
+1. A specialised cell is a cell whose structure is adapted to carry out one particular job (function). (1 mark)
 2. Any two of: **tail/flagellum** moves the sperm to the egg; **many mitochondria** release energy for movement; **acrosome enzymes** digest the egg membrane; **streamlined head** reduces friction. (2 marks: one for each adaptation with its link)
 3. To release energy by **aerobic respiration** for the tail to move (swim). (1 mark)
 4. The **long axon** carries electrical impulses long distances; branched endings connect to other cells; many mitochondria provide energy. (1 mark)

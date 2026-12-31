@@ -2,38 +2,61 @@
 
 ## What you need to know
 
-### What is differentiation?
+### What does "differentiation" mean?
 
-**Differentiation** is the process by which an unspecialised cell becomes **specialised** for a particular job. During differentiation, a cell develops the structures and organelles it needs for its function, such as contractile proteins in a muscle cell or a long axon in a nerve cell.
+When a cell is new, it has not yet got a job. It can still become any kind of cell. When it changes to become a particular type of cell with a particular job, we say it has **differentiated**.
 
-Unspecialised cells that can differentiate are called **stem cells** (see note 4.1.2.3).
+**Differentiation** is the process by which an unspecialised cell becomes **specialised** for a particular function.
 
-### When does differentiation happen?
+Think of a new worker in a company. On the first day they could be trained for any job. Once they are trained as the chef, the mechanic or the doctor, they are specialised. Cells do the same: a young cell is trained to do one job, and its structure changes to suit that job.
 
-- **Animals:** Most animal cells differentiate at an **early stage** of development (in the embryo). This is when cells become the different types of tissue, such as muscle, nerve and blood. In a mature animal, most cells can no longer differentiate. Cell division is mainly restricted to **repair and replacement** of damaged or worn-out cells.
-- **Plants:** Many plant cells keep the ability to differentiate **throughout their life**. Plant growth and repair happen at **meristems** – regions of unspecialised, dividing cells, found at the tips of shoots and roots and in the stem. This is why a plant cutting can grow new roots and shoots, and why plants can regrow lost parts.
+The cells that can still differentiate are called **stem cells** (see 4.1.2.3).
+
+### How does a cell change?
+
+During differentiation, a cell develops the structures it needs for its job. For example:
+
+1. A muscle cell makes contractile protein fibres so it can shorten.
+2. A nerve cell grows a long axon so it can carry impulses far.
+3. A root hair cell grows a long extension so it has a large surface area to absorb water.
+
+Once a cell has specialised, it usually keeps that job. It cannot easily become a different kind of cell.
+
+### Animals: differentiation happens early
+
+Most animal cells differentiate at an **early stage** of development, while the animal is still an **embryo**. The embryo is the tiny ball of cells that grows into a baby.
+
+By the time an animal is mature, most of its cells have already specialised. Cell division in a mature animal is mainly for **repair and replacement** of damaged or worn-out cells (for example, skin cells and blood cells).
+
+This is why animals cannot usually regrow whole body parts. A cut heals, but a lost limb does not grow back.
+
+### Plants: differentiation continues all through life
+
+Many plant cells keep the ability to differentiate **throughout their life**. Growth and repair happen at the **meristems**. A meristem is a region of unspecialised cells that keep dividing by mitosis. Meristems are found at the **tips of shoots and roots** and in the stem.
+
+This is why:
+
+- a plant can regrow a lost shoot or root;
+- a gardener can take a cutting from a stem and it will grow new roots;
+- plants can be cloned by tissue culture.
 
 ### Same genes, different cells
 
-All the cells in a multicellular organism (except the gametes) are produced by **mitosis** from the zygote, so they contain the **same genes** (the same DNA). However, a muscle cell and a nerve cell look and behave very differently because **only some of the genes are expressed** (switched on) in each cell type.
+All the cells in a multicellular organism are made by **mitosis** from the zygote (the first cell formed when a sperm fertilises an egg). That means every cell has the **same genes** (the same DNA).
 
-- Gene expression means the gene is used to make a protein.
-- The proteins made in a cell determine its structure and function.
-- So a muscle cell makes muscle proteins, while a nerve cell makes nerve cell proteins, even though both cells hold all of the organism's genes.
+So why does a muscle cell look so different from a nerve cell? Because **only some genes are expressed** (switched on) in each type of cell. A gene is expressed when it is used to make a protein. The proteins a cell makes decide its structure and its job.
 
-### Differentiation in plants
+- A muscle cell switches on the genes for muscle proteins.
+- A nerve cell switches on the genes for nerve cell proteins.
+- Both cells still contain all the genes; the rest are switched off.
 
-Plant cells stay unspecialised in the **meristems** and differentiate into the cells the plant needs:
+### Plant cells that differentiate
 
-- cells in the leaf, such as palisade cells and guard cells
-- cells in the root, such as root hair cells
-- cells in the stem, such as xylem and phloem
+In a plant, unspecialised cells in the meristems can differentiate into:
 
-### Why differentiation matters
-
-- It allows multicellular organisms to have **specialised tissues and organs** that do different jobs.
-- In animals, specialised cells cannot usually change into other cell types, which is why some organs (such as the heart or spinal cord) cannot regenerate after serious damage.
-- In plants, the continued ability to differentiate, combined with cloning, is used in **cloning plants** and in **plant tissue culture**.
+- leaf cells, such as palisade cells and guard cells;
+- root cells, such as root hair cells;
+- stem cells, such as xylem and phloem.
 
 ## Key terms
 
@@ -43,12 +66,12 @@ Plant cells stay unspecialised in the **meristems** and differentiate into the c
 | Specialised cell | A cell with a structure adapted to carry out a particular function |
 | Stem cell | An unspecialised cell that can divide and differentiate into other types of cell |
 | Gene | A section of DNA that codes for a protein |
-| Gene expression | The process of using a gene to make a protein; only some genes are expressed in a given cell |
+| Gene expression | Using a gene to make a protein; only some genes are expressed in a given cell |
 | Meristem | A region of a plant where unspecialised cells divide by mitosis and can differentiate |
 | Mitosis | Cell division that makes two genetically identical cells |
 | Embryo | An early stage of development in which animal cells differentiate |
-| Cloning | Making genetically identical copies of an organism or a cell |
 | Zygote | The cell formed when a sperm cell fertilises an egg cell |
+| Cloning | Making genetically identical copies of an organism or a cell |
 
 ## Worked examples
 
@@ -79,8 +102,8 @@ Plant cells stay unspecialised in the **meristems** and differentiate into the c
 - **"Explain why..."** questions on animals versus plants need the contrast: animal cells differentiate early and lose the ability; plant cells keep the ability at meristems.
 - **Use the phrase "same genes, different genes expressed".** AQA mark schemes reward "all cells contain the same genes" and "only some genes are expressed".
 - **Do not say genes are "lost"** when a cell specialises. The genes are still there; they are just switched off or not expressed.
-- **Command words:** "State" (a definition), "Describe" (the process or the difference between animals and plants), "Explain" (link to function, regeneration or cell structure).
-- **Data/application questions** may describe a cloning experiment or tissue culture. Apply the same idea: unspecialised cells divide by mitosis and then differentiate into the required cell type.
+- **Command words:** "State" (a definition), "Describe" (the process, or the difference between animals and plants), "Explain" (link to function, regeneration or cell structure).
+- **Application questions** may describe a cloning experiment or tissue culture. Apply the same idea: unspecialised cells divide by mitosis and then differentiate into the required cell type.
 
 ## Common examiner mistakes
 
@@ -108,12 +131,6 @@ Plant cells stay unspecialised in the **meristems** and differentiate into the c
 id: LNLz7mswPkQ
 title: GCSE Biology - Differentiation and Specialised Cells (2026/27 exams)
 channel: Cognito
-```
-
-```youtube
-id: hMjLhTOYBZs
-title: GCSE Biology: Revision Guide | Cell Differentiation and Specialised Cells
-channel: Flash Revision Lab
 ```
 
 ## Self-check answers

@@ -2,48 +2,46 @@
 
 ## What you need to know
 
-Animal cells and plant cells are **eukaryotic** cells. They contain many of the same structures, called **organelles**, but plant cells have three extra structures: a cell wall, a large permanent vacuole and chloroplasts.
+An animal cell and a plant cell are both **eukaryotic** cells. That means they both have a **nucleus**. A plant cell has everything an animal cell has, plus three extra parts.
 
-You must be able to **label** a diagram of an animal cell and a plant cell and **state the function** of each part. You must also be able to explain how each structure is related to its function.
+The small parts inside a cell are called **organelles**. Think of the cell as a tiny factory: each organelle is a machine or a room with its own job. The nucleus is the manager's office, the mitochondria are the power stations, and the ribosomes are the assembly lines for making proteins.
 
-### Structures in animal cells
+You must be able to **label** a diagram of both cells and **state the function** of each part. You must also be able to explain **how the structure helps it do its job**.
 
-| Organelle | Function | How the structure helps |
+### Parts found in both animal and plant cells
+
+| Part | What it does | How the structure helps |
 | --- | --- | --- |
-| Nucleus | Controls the activities of the cell and contains the genetic material (DNA) as chromosomes | It is large and holds the DNA that codes for the proteins the cell makes |
-| Cytoplasm | Where most chemical reactions of the cell take place | It is a watery gel that contains enzymes and dissolved substances |
-| Cell membrane | Controls what enters and leaves the cell | It is **partially permeable**, so it lets small molecules such as oxygen diffuse through but not large ones |
-| Mitochondria | Site of **aerobic respiration**, which releases energy for the cell | They have folded inner membranes that give a large surface area for respiration enzymes |
-| Ribosomes | Site of **protein synthesis** | They are tiny structures where amino acids are joined into proteins |
+| Nucleus | Controls the activities of the cell and contains the genetic material (DNA) as chromosomes | It is a large compartment that holds the DNA which codes for the proteins the cell makes |
+| Cytoplasm | The jelly-like liquid where most chemical reactions of the cell take place | It contains the enzymes and dissolved substances needed for the reactions |
+| Cell membrane | Controls what enters and leaves the cell | It is **partially permeable**: small molecules such as oxygen can pass through, but large ones cannot |
+| Mitochondria | The site of **aerobic respiration**, which releases energy for the cell | They have folded inner membranes that give a large surface area for the respiration enzymes |
+| Ribosomes | The site of **protein synthesis** (making proteins) | They are tiny structures where amino acids are joined together into proteins |
 
-Animal cells may also have small amounts of other substances in the cytoplasm, such as glycogen granules, but you do not need to name these for the exam.
+### Extra parts found only in plant cells
 
-### Extra structures in plant cells
-
-Plant cells have all the structures above, plus:
-
-| Organelle | Function | How the structure helps |
+| Part | What it does | How the structure helps |
 | --- | --- | --- |
-| Cell wall | Made of **cellulose**. It supports and protects the cell and gives it a fixed shape | It is rigid, which helps the plant cell keep its shape and stops it bursting when it takes in water |
-| Large permanent vacuole | Filled with **cell sap** (a solution of sugar and salts). It helps keep the cell firm (turgid) | The pressure of the cell sap pushes outwards on the cell wall, supporting the plant |
-| Chloroplasts | Site of **photosynthesis**. They contain **chlorophyll**, which absorbs light | They are packed with chlorophyll so the cell can trap light energy to make glucose |
+| Cell wall | Made of **cellulose**. It supports and protects the cell and gives it a fixed shape | It is rigid, so it holds the cell's shape and stops it bursting when water enters |
+| Large permanent vacuole | Filled with **cell sap** (a solution of sugars and salts). It helps keep the cell firm (turgid) | The pressure of the cell sap pushes outwards on the cell wall and supports the plant |
+| Chloroplasts | The site of **photosynthesis**. They contain the green pigment **chlorophyll**, which traps light energy | They are packed with chlorophyll so the cell can trap light to make glucose |
 
-Note: plant roots and some other plant cells do not contain chloroplasts because they are underground and receive no light. This is an important exception to remember.
+**Important exception:** root cells and some other plant cells have **no chloroplasts**. Roots are underground, get no light, and so cannot photosynthesise. Only green parts of the plant need chloroplasts.
 
-### Size of eukaryotic cells
+### Sizes
 
-Eukaryotic cells are usually about $10$–$100\ \mu\text{m}$ long. Plant cells are often larger than animal cells because of the large vacuole. You can use a microscope to see these cells and measure their size (see note 4.1.1.5 Microscopy).
+Eukaryotic cells are usually about $10$–$100\ \mu\text{m}$ long. Plant cells are often a little larger than animal cells because of the large vacuole. You can see these cells using a microscope (see 4.1.1.5 Microscopy).
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
-| Organelle | A specialised part of a cell with a particular function, such as a mitochondrion |
-| Nucleus | The organelle that contains the chromosomes and controls the cell |
-| Cytoplasm | The gel-like substance where chemical reactions happen |
+| Organelle | A specialised part of a cell with a particular job, such as a mitochondrion |
+| Nucleus | The part that contains the chromosomes and controls the cell |
+| Cytoplasm | The jelly-like substance where chemical reactions happen |
 | Cell membrane | The partially permeable membrane that controls movement in and out of the cell |
 | Mitochondrion | The organelle where aerobic respiration takes place, releasing energy |
-| Ribosome | The organelle where proteins are synthesised |
+| Ribosome | The organelle where proteins are made (protein synthesis) |
 | Cell wall | The rigid cellulose layer around a plant cell that supports and protects it |
 | Vacuole | A large space filled with cell sap that helps keep a plant cell firm |
 | Chloroplast | The organelle containing chlorophyll where photosynthesis takes place |
@@ -58,31 +56,31 @@ Eukaryotic cells are usually about $10$–$100\ \mu\text{m}$ long. Plant cells a
 - **Chloroplast** (1 mark): contains chlorophyll and absorbs light energy for photosynthesis (1 mark).
 - Alternatively: **large permanent vacuole** (1 mark): filled with cell sap and helps keep the cell turgid (1 mark).
 
-**Worked example 2 (exam style, 3 marks).** Explain how a sperm cell is adapted to carry out its function. (This links back to 4.1.1.3 but uses the same organelle knowledge.)
+**Worked example 2 (exam style, 3 marks).** Explain how a sperm cell is adapted to carry out its function.
 
 - It has a **tail (flagellum)** that moves with a whip-like action to help it swim to the egg (1 mark).
 - It has **many mitochondria** to release energy by aerobic respiration for movement (1 mark).
-- Its tip contains **enzymes** (in the acrosome) that digest a path through the outer layer of the egg (1 mark).
+- Its tip contains **enzymes** that digest a path through the outer layer of the egg (1 mark).
 
 **Worked example 3. Converting cell measurements.** A plant cell is $80\ \mu\text{m}$ long. Give its length in millimetres and in metres in standard form.
 
 1. $1\ \text{mm} = 1000\ \mu\text{m}$, so $80\ \mu\text{m} \div 1000 = 0.08\ \text{mm}$.
-2. $1\ \mu\text{m} = 1 \times 10^{-6}\ \text{m}$, so $80 \times 1 \times 10^{-6} = 8 \times 10^{-5}\ \text{m}$.
+2. $1\ \mu\text{m} = 1 \times 10^{-6}\ \text{m}$, so $80 \times 10^{-6} = 8 \times 10^{-5}\ \text{m}$.
 3. Answer: $0.08\ \text{mm}$ or $8 \times 10^{-5}\ \text{m}$.
 
-**Worked example 4 (exam style, 2 marks).** A student views a root tip cell and says "all plant cells have chloroplasts". Explain why the student is wrong.
+**Worked example 4 (exam style, 2 marks).** A student looks at a cell from a root tip and says, "all plant cells have chloroplasts". Explain why the student is wrong.
 
-- Root cells are underground and receive no light, so they do not need chloroplasts (1 mark).
-- Chloroplasts are only found in plant cells that photosynthesis, such as palisade cells in leaves (1 mark).
+- Root cells are underground and receive no light, so they do not photosynthesise and do not need chloroplasts (1 mark).
+- Chloroplasts are only found in plant cells that photosynthesise, such as palisade cells in leaves (1 mark).
 
 ## Exam technique and mark-scheme wording
 
-- **Label questions:** AQA often gives a diagram and asks you to write the name of a structure from a list or write the function next to a label. Write the name clearly and check your spelling (for example "mitochondria", "ribosomes", "chloroplasts", "vacuole").
+- **Label questions:** AQA often gives a diagram and asks you to name a structure. Write the name clearly and check your spelling: "mitochondria", "ribosomes", "chloroplasts", "vacuole".
 - **"State the function of..."** is a 1-mark recall question. Learn a short accurate function for each organelle: nucleus controls the cell and contains DNA; mitochondria are the site of aerobic respiration; ribosomes are the site of protein synthesis; chloroplasts are the site of photosynthesis.
-- **"Explain how..."** questions need a **linked** answer in the form *feature + how it helps the job*. For example: "the cell membrane is partially permeable (feature) so it controls which substances enter and leave the cell (how it helps)".
-- **"Plant vs animal" compare questions** are worth 2–4 marks. Give structures in plant cells only (cell wall, chloroplasts, large permanent vacuole) and, if asked for similarities, the shared structures (nucleus, cytoplasm, cell membrane, mitochondria, ribosomes).
-- **Data questions** often give a table of cell sizes or numbers of organelles. Quote figures with units and state a comparison. For example: "the plant cell is longer than the animal cell by ... µm".
-- **AO2 questions** may describe an unfamiliar cell (for example a cell from a leaf or a root) and ask which organelles it has. Use the clues in the question: light exposure suggests chloroplasts, a rigid shape suggests a cell wall.
+- **"Explain how..."** questions need a **linked** answer: the feature plus how it helps. For example: "the cell membrane is partially permeable (feature) so it controls which substances enter and leave the cell (how it helps)".
+- **"Plant vs animal" compare questions** are worth 2–4 marks. Name the plant-only structures (cell wall, chloroplasts, large permanent vacuole) and, if asked for similarities, the shared structures (nucleus, cytoplasm, cell membrane, mitochondria, ribosomes).
+- **Data questions** often give a table of cell sizes. Quote figures with units and make a clear comparison, for example: "the plant cell is longer than the animal cell by ... µm".
+- **AO2 questions** may describe an unfamiliar cell. Use the clues: light exposure suggests chloroplasts; a rigid shape suggests a cell wall.
 
 ## Common examiner mistakes
 
