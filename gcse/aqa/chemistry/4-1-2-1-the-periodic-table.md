@@ -2,11 +2,17 @@
 
 ## What you need to know
 
-The **periodic table** arranges all the elements in order of increasing **atomic number** (the number of protons in the nucleus). The modern periodic table was developed from Mendeleev's table (see 4.1.2.2), but the key organising idea now is atomic number, not relative atomic mass.
+### Start from zero: what is the periodic table?
+
+There are over 100 known elements. The **periodic table** is a chart that puts them all in order. It is the map of chemistry: once you can read it, you can predict how an element will behave.
+
+The **modern periodic table** arranges the elements in order of increasing **atomic number** (the number of protons in the nucleus). For example, hydrogen has atomic number 1, helium 2, lithium 3, and so on.
+
+Think of the table as a seating plan for a concert. People who are in the same **column** sit together in one block and behave in a similar way. People in the same **row** are all at the same distance from the stage. The rows and columns of the periodic table are arranged the same way.
 
 The table is a grid with two main features:
 
-- **Groups** are the vertical columns. The group number tells you how many electrons are in the outer shell of an atom (for the main-group elements in groups 1, 2, 7 and 0).
+- **Groups** are the vertical columns. For the main groups, the group number tells you how many electrons are in the outer shell of an atom. Groups are numbered 1, 2, 3 and so on up to 0 on the right.
 - **Periods** are the horizontal rows. The period number tells you how many occupied electron shells an atom has.
 
 Elements are placed in the same group because they have the **same number of electrons in their outer shell**. Outer-shell electrons take part in bonding and chemical reactions, so elements in the same group have **similar chemical properties**.
@@ -24,21 +30,26 @@ Elements are placed in the same group because they have the **same number of ele
 - **Period 1** contains hydrogen (top left) and helium (top right).
 - **Period 2** starts with lithium and ends with neon.
 - **Period 3** starts with sodium and ends with argon.
-- **Period 4** starts with potassium and calcium and then crosses the transition metals.
+- **Period 4** starts with potassium and calcium, then crosses the transition metals.
 
 ### Using electronic structure to find the position
 
-You can use the electronic structure to place an element in the periodic table:
+Steps to place any main-group element in the table from its electronic structure:
 
-- The number of **occupied shells** tells you the **period**.
-- The number of **electrons in the outer shell** tells you the **group** (for main groups).
-- The total number of electrons in a neutral atom equals the **atomic number**, which identifies the element.
+1. Add up the electrons to get the atomic number. That number tells you which element it is.
+2. Count the number of occupied shells. That number is the **period**.
+3. Count the electrons in the outer shell. That number is the **group** (for main-group elements).
 
-For example, magnesium has atomic number 12 and electronic structure 2,8,2. It has 3 occupied shells, so it is in period 3. It has 2 outer-shell electrons, so it is in group 2. It is the element with 12 protons.
+For example, magnesium has atomic number 12 and electronic structure 2,8,2. It has 3 occupied shells, so it is in period 3. It has 2 outer-shell electrons, so it is in group 2. Its atomic number 12 means it has 12 protons.
 
 ### Metals and non-metals
 
-Metals are found on the **left and in the centre** of the periodic table and towards the bottom. Non-metals are found towards the **right and top**. Hydrogen is a non-metal at the top left. Metals lose electrons to form positive ions; non-metals gain electrons to form negative ions, or share electrons (covalent bonding). The zig-zag line from boron to astatine roughly marks the boundary (see 4.1.2.3).
+Metals are found on the **left and in the centre** of the periodic table. Non-metals are found towards the **right and top**. Hydrogen is a non-metal, even though it sits at the top left.
+
+- Metals **lose** electrons to form positive ions.
+- Non-metals **gain** electrons to form negative ions, or **share** electrons by covalent bonding.
+
+The zig-zag line from boron down to astatine roughly marks the boundary between metals and non-metals (see 4.1.2.3).
 
 ### Predicting properties from position
 
@@ -48,7 +59,7 @@ Because elements in the same group have the same outer-shell electron arrangemen
 - Group 7 non-metals all react with metals to form salts called halides.
 - Group 0 gases are all unreactive because their outer shells are full.
 
-Across a period, the outer shell fills with electrons and the elements change from metals on the left to non-metals on the right. This happens because the number of outer-shell electrons increases across the period, while the number of shells stays the same.
+Across a period, the outer shell fills with electrons. The elements change from metals on the left to non-metals on the right. This happens because the number of outer-shell electrons increases across the period, while the number of shells stays the same.
 
 ## Key terms
 
@@ -63,61 +74,76 @@ Across a period, the outer shell fills with electrons and the elements change fr
 | Alkali metal | An element in group 1 (lithium, sodium, potassium and so on) |
 | Halogen | An element in group 7 (fluorine, chlorine, bromine, iodine) |
 | Noble gas | An element in group 0 with a full outer shell, such as helium, neon or argon |
-| Metal | An element that reacts to form positive ions; found to the left and centre of the periodic table |
+| Metal | An element that loses electrons to form positive ions; found to the left and centre of the periodic table |
 
 ## Worked examples
 
 **Worked example 1. Finding an element's position.** An element has 17 protons. Identify the element and state its group and period.
 
-1. Atomic number 17 means 17 electrons and 17 protons. Using the periodic table (or filling shells) the element is **chlorine**.
-2. Electronic structure: 2,8,7. There are 3 occupied shells, so chlorine is in **period 3**.
-3. There are 7 outer-shell electrons, so chlorine is in **group 7**.
+1. Atomic number 17 means 17 protons and, in a neutral atom, 17 electrons. Using the periodic table, the element is **chlorine** (1 mark).
+2. Electronic structure: 2,8,7. There are 3 occupied shells, so chlorine is in **period 3** (1 mark).
+3. There are 7 outer-shell electrons, so chlorine is in **group 7** (1 mark).
 
 **Worked example 2. Using electronic structure.** An atom has the electronic structure 2,8,6. Name the element and explain its position in the periodic table.
 
-- Total electrons $= 2 + 8 + 6 = 16$, so the atomic number is 16. The element is **sulfur**.
-- 3 occupied shells $\rightarrow$ **period 3**.
-- 6 outer-shell electrons $\rightarrow$ **group 6**.
+- Total electrons $= 2 + 8 + 6 = 16$, so the atomic number is 16. The element is **sulfur** (1 mark).
+- 3 occupied shells $\rightarrow$ **period 3** (1 mark).
+- 6 outer-shell electrons $\rightarrow$ **group 6** (1 mark).
 - Sulfur is a non-metal, found towards the top right of the periodic table.
 
 **Worked example 3. Explaining similar properties (2 marks).** Explain why lithium and potassium are both placed in group 1.
 
 - Both atoms have one electron in their outer shell (1 mark).
-- They therefore have similar chemical properties, for example both react with water to form a metal hydroxide and hydrogen (1 mark).
+- They therefore have similar chemical properties: both react with water to form a metal hydroxide and hydrogen (1 mark).
 
 **Worked example 4 (exam style, 3 marks).** An atom of element X has the electronic structure 2,8,8,1. State which period and group X is in, and explain how you know.
 
 - Period 4, because there are 4 occupied electron shells (1 mark).
 - Group 1, because there is 1 electron in the outer shell (1 mark).
-- Elements in group 1 have similar properties because they all have one outer-shell electron, which they lose to form a $+1$ ion; X is potassium (1 mark).
+- Elements in group 1 react in similar ways because they all have one outer-shell electron, which they lose to form a $+1$ ion. (X is potassium.) (1 mark)
 
 ## Exam technique and mark-scheme wording
 
 Questions on the periodic table are short-answer questions, usually worth 1 to 3 marks. You may have to label groups and periods on a diagram, identify an element from its atomic number or electronic structure, or explain a similarity in properties.
 
-- **"State the group and period of..." (2 marks):** Give two separate answers. For example, "Group 7, period 3". The mark scheme gives 1 mark for the group and 1 mark for the period, so a wrong group can still leave you with the period mark.
-- **"Explain why elements in the same group have similar properties" (2 marks):** The two ideas are: "same number of outer-shell electrons" (1 mark) and "so they bond in the same way / form the same type of ion / react similarly" (1 mark). "Same number of electrons" alone does not get the mark; it must say **outer-shell** (or outermost) electrons.
-- **"Explain how the position is related to electronic structure" (2 marks):** Number of occupied shells = period; number of outer-shell electrons = group.
-- **"Use the periodic table to identify..." (1 mark):** Write the element name or symbol exactly. Use the atomic number, not the relative atomic mass, to identify the element.
-- **Avoid vague answers:** "Because they are in the same column" repeats the question; the mark is for the outer-shell electron explanation.
-- **AO focus:** Recalling groups and periods is AO1; predicting properties or explaining trends is AO2.
+- **"State the group and period of..." (2 marks).** Give two separate answers, for example "Group 7, period 3". The mark scheme gives 1 mark for the group and 1 mark for the period, so a wrong group can still leave you with the period mark.
+- **"Explain why elements in the same group have similar properties" (2 marks).** The two ideas are "same number of outer-shell electrons" (1 mark) and "so they bond in the same way / form the same type of ion / react similarly" (1 mark). "Same number of electrons" alone does not earn the mark; it must say **outer-shell** (or outermost) electrons.
+- **"Explain how position is related to electronic structure" (2 marks).** Number of occupied shells = period; number of outer-shell electrons = group.
+- **"Use the periodic table to identify..." (1 mark).** Write the element name or symbol exactly as it appears. Use the atomic number, not the relative atomic mass, to identify the element.
+- **Avoid vague answers.** "Because they are in the same column" repeats the question; the mark is for the outer-shell electron explanation.
+- **AO focus.** Recalling groups and periods is AO1; predicting properties or explaining trends is AO2.
 
 ## Common examiner mistakes
 
-- Swapping groups and periods. Groups are vertical columns; periods are horizontal rows.
-- Saying elements in the same group have "the same number of electrons". They have the same number of **outer-shell** electrons but different total numbers of electrons.
-- Confusing group number with period number. Sodium (2,8,1) is group 1 and period 3, not group 3 and period 1.
-- Saying elements in the same group have "the same atomic mass" or "similar mass". Similar properties come from outer-shell electrons, not mass.
-- Thinking that group number always equals outer electrons for every part of the table. Transition metals do not follow the simple group-number rule.
-- Classifying an element as a metal just because it is a solid, or as a non-metal because it is a gas. Position and electron loss/gain decide metal or non-metal (bromine is a liquid non-metal; carbon is a solid non-metal).
-- Placing hydrogen with the alkali metals because it is in the same group on some diagrams. Hydrogen is a non-metal with 1 outer electron.
-- Saying group 0 elements are reactive because they have a full outer shell; a full outer shell makes them unreactive.
+Mistake: Swapping groups and periods.
+Correct version: Groups are vertical columns; periods are horizontal rows.
+
+Mistake: Saying elements in the same group have "the same number of electrons".
+Correct version: They have the same number of **outer-shell** electrons, but different total numbers of electrons.
+
+Mistake: Confusing the group number with the period number.
+Correct version: Sodium (2,8,1) is in group 1 and period 3, not group 3 and period 1.
+
+Mistake: Saying elements in the same group have "similar mass" or "the same atomic mass".
+Correct version: Similar properties come from having the same number of outer-shell electrons, not from mass.
+
+Mistake: Assuming the group number always equals the number of outer electrons for every element.
+Correct version: The simple rule works for main-group elements; transition metals do not follow it.
+
+Mistake: Classifying an element as a metal because it is solid, or as a non-metal because it is a gas.
+Correct version: Position in the table and whether the element loses or gains electrons decide metal or non-metal. Bromine is a liquid non-metal; carbon is a solid non-metal.
+
+Mistake: Placing hydrogen with the alkali metals because it has one outer electron and sits at the top left.
+Correct version: Hydrogen is a non-metal; it has one outer electron but it does not form $+1$ ions like group 1 metals.
+
+Mistake: Saying group 0 elements are reactive because they have a full outer shell.
+Correct version: A full outer shell makes group 0 elements unreactive.
 
 ## Self-check quiz
 
 1. State the order in which the elements are arranged in the modern periodic table.
-2. What name is given to the vertical columns and the horizontal rows of the periodic table?
-3. State how the group number and period number are related to electronic structure for main-group elements.
+2. What name is given to the vertical columns and to the horizontal rows of the periodic table?
+3. State how the group number and the period number are related to electronic structure for main-group elements.
 4. An atom has the electronic structure 2,8,7. State its group and period.
 5. An element has atomic number 12. Name the element and write its electronic structure.
 6. An atom has the electronic structure 2,8,2. Name the element and state whether it is a metal or a non-metal.
@@ -125,22 +151,16 @@ Questions on the periodic table are short-answer questions, usually worth 1 to 3
 8. Explain why chlorine and bromine react in similar ways.
 
 ```youtube
-id: sZIpHC6CHLI
-title: AQA GCSE Chemistry: The periodic table | Groups, periods, and trends
-channel: The Science Break
-```
-
-```youtube
-id: 7mLPC74GHMo
-title: What Are Periods & Groups In The Periodic Table? | Properties of Matter | Chemistry | FuseSchool
-channel: FuseSchool - Global Education
+id: K3dsr-xgNz8
+title: KS3 Chemistry - The periodic Table
+channel: Cognito
 ```
 
 ## Self-check answers
 
-1. In order of increasing atomic number (1 mark).
-2. Vertical columns are groups; horizontal rows are periods (2 marks).
-3. Group number = number of electrons in the outer shell; period number = number of occupied electron shells (2 marks).
+1. In order of increasing atomic number. (1 mark)
+2. Vertical columns are groups; horizontal rows are periods. (2 marks)
+3. Group number = number of electrons in the outer shell; period number = number of occupied electron shells. (2 marks)
 4. Group 7, period 3 (2 marks). The element is chlorine.
 5. Magnesium (1 mark); electronic structure 2,8,2 (1 mark).
 6. Magnesium (1 mark). It is a metal (1 mark), found on the left of the periodic table; it has 2 outer electrons and forms $\text{Mg}^{2+}$ ions.

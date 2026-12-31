@@ -2,56 +2,64 @@
 
 ## What you need to know
 
-The model of the atom has changed over time as scientists carried out new experiments and collected new evidence. Each new model had to explain the new evidence better than the model before it.
+### Why the model of the atom changed
 
-### Dalton's solid spheres (early 1800s)
+An atom is too small to see, so scientists build a **model**: a picture or idea of what an atom might be like inside. A model is not a fact. It is the best explanation that fits the evidence at the time.
+
+Think of guessing what is inside a closed box by tapping it and listening. Each test gives a clue. When a new clue does not fit your idea, you change the idea. The model of the atom changed in the same way: **new evidence from experiments** forced scientists to replace the old model.
+
+### Dalton: solid spheres (early 1800s)
 
 - John Dalton described atoms as **solid spheres**.
 - He suggested that atoms of different elements were different spheres, with different sizes and masses.
 - In Dalton's model, atoms could not be divided or broken down.
 
-### Thomson's plum pudding model (1897)
+### Thomson: the plum pudding model (1897)
 
-- J. J. Thomson discovered the **electron** using cathode rays. This showed that atoms contain smaller, negatively charged particles.
+- J. J. Thomson discovered the **electron** using cathode rays. This showed that atoms contain smaller, negatively charged particles. So atoms are not solid and indivisible after all.
 - Thomson suggested the **plum pudding model**: an atom is a ball of positive charge with negative electrons spread through it, like currants in a plum pudding.
 - The model explained why atoms are neutral: the positive charge of the "pudding" balances the negative charge of the electrons.
 
-### Rutherford and the alpha particle scattering experiment (1911)
+### Rutherford: the alpha particle scattering experiment (1911)
 
-- Rutherford's team (Geiger and Marsden) fired **alpha particles** at a very thin sheet of gold foil. A detector ring around the foil showed where the alpha particles went.
-- **Observations:**
-  - Most alpha particles passed straight through the foil.
-  - Some alpha particles were deflected through small angles.
-  - A few were deflected through large angles, some straight back towards the source.
-- **Conclusions:**
-  - Most of the atom is **empty space**, which is why most alpha particles passed straight through.
-  - The positive charge is concentrated in a very small, dense **nucleus** at the centre. The nucleus repels the positively charged alpha particles. The closer an alpha particle gets to the nucleus, the more it is deflected.
-  - The nucleus contains most of the mass of the atom. Electrons orbit the nucleus in the empty space around it.
-- This is called the **nuclear model**. It replaced the plum pudding model because it explained the scattering observations.
+Rutherford's team, including Geiger and Marsden, fired **alpha particles** at a very thin sheet of gold foil. Alpha particles are tiny, fast, **positively charged** particles. A detector ring around the foil showed where the particles went.
 
-### Bohr's shells (1913)
+The results:
+
+| Observation | What it shows |
+| --- | --- |
+| Most alpha particles passed straight through the foil. | Most of the atom is **empty space**. |
+| Some alpha particles were deflected through small angles. | There is a positive charge somewhere in the atom that repels the positive alpha particles. |
+| A few were deflected through large angles, some straight back towards the source. | The positive charge is concentrated in a very small, dense **nucleus** at the centre. |
+
+The particles that came close to the nucleus were repelled strongly, so they changed direction a lot. The closer an alpha particle gets to the nucleus, the more it is deflected.
+
+This is called the **nuclear model**: a tiny, positively charged nucleus at the centre, with electrons in the empty space around it. It replaced the plum pudding model because it explained the scattering results and the plum pudding model could not.
+
+### Bohr: electron shells (1913)
 
 - Niels Bohr proposed that electrons orbit the nucleus in **fixed shells** (energy levels), at set distances from the nucleus.
 - Bohr's model explained why atoms absorb and emit light at particular frequencies (line spectra).
-- This is the model we still use as a simple picture of the atom: a nucleus surrounded by electrons in shells.
+- This is the simple picture we still use: a nucleus surrounded by electrons in shells.
 
-### Chadwick's neutron (1932)
+### Chadwick: the neutron (1932)
 
 - James Chadwick discovered the **neutron**, an uncharged particle in the nucleus.
-- This explained why the mass of the nucleus is more than the mass of the protons alone, and helped explain **isotopes** (atoms of the same element with different numbers of neutrons).
+- This explained why the mass of the nucleus is more than the mass of the protons alone, and helped explain **isotopes**: atoms of the same element with different numbers of neutrons.
 
 ### The modern model
 
-- The atom has a tiny central nucleus containing **protons** (positive) and **neutrons** (neutral).
-- **Electrons** (negative) occupy the space around the nucleus in shells.
-- The radius of an atom is about $1 \times 10^{-10}\ \text{m}$ and the radius of the nucleus is about $1 \times 10^{-14}\ \text{m}$, about 10,000 times smaller. You can think of the nucleus as a pea in the middle of a football pitch.
+1. A tiny central **nucleus** contains **protons** (positive) and **neutrons** (neutral).
+2. **Electrons** (negative) occupy the space around the nucleus in shells.
+3. The radius of an atom is about $1 \times 10^{-10}\ \text{m}$. The radius of the nucleus is about $1 \times 10^{-14}\ \text{m}$, about 10,000 times smaller.
+4. You can think of the nucleus as a pea in the middle of a football pitch: tiny and heavy, with lots of empty space around it.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
 | Solid sphere model | Dalton's model in which atoms are indivisible solid spheres |
-| Plum pudding model | Thomson's model of a ball of positive charge with negative electrons embedded in it |
+| Plum pudding model | Thomson's model: a ball of positive charge with negative electrons embedded in it |
 | Alpha particle | A positively charged particle (two protons and two neutrons) emitted by some radioactive nuclei |
 | Alpha scattering experiment | Rutherford's experiment firing alpha particles at thin gold foil to probe the structure of the atom |
 | Nuclear model | The model in which positive charge and most mass are concentrated in a tiny central nucleus with electrons around it |
@@ -63,47 +71,54 @@ The model of the atom has changed over time as scientists carried out new experi
 
 ## Worked examples
 
-**Worked example 1. Explaining the alpha scattering results (exam style, 4 marks).** Describe the results of the alpha particle scattering experiment and explain what they show about the structure of the atom.
+**Worked example 1 (4 marks).** Describe the results of the alpha particle scattering experiment and explain what they show about the structure of the atom.
 
 - Most alpha particles passed straight through the gold foil (1 mark). This shows that most of the atom is empty space (1 mark).
 - A few alpha particles were deflected through large angles or bounced back (1 mark). This shows that the positive charge and most of the mass are concentrated in a tiny central nucleus, which repels the positive alpha particles (1 mark).
 
-**Worked example 2. Comparing models (exam style, 3 marks).** How did Thomson's plum pudding model differ from Rutherford's nuclear model?
+**Worked example 2 (3 marks).** How did Thomson's plum pudding model differ from Rutherford's nuclear model?
 
 - In Thomson's model, the positive charge was spread throughout the atom and electrons were embedded in it (1 mark).
 - In Rutherford's model, the positive charge is concentrated in a tiny central nucleus (1 mark).
 - In Rutherford's model most of the atom is empty space, with electrons around the nucleus (1 mark).
 
-**Worked example 3. Size comparison.** The radius of an atom is about $1 \times 10^{-10}\ \text{m}$ and the radius of its nucleus is about $1 \times 10^{-14}\ \text{m}$. How many times larger is the radius of the atom than the radius of the nucleus?
+**Worked example 3 (2 marks).** The radius of an atom is about $1 \times 10^{-10}\ \text{m}$ and the radius of its nucleus is about $1 \times 10^{-14}\ \text{m}$. How many times larger is the radius of the atom than the radius of the nucleus?
 
 1. Ratio = $\dfrac{1 \times 10^{-10}}{1 \times 10^{-14}}$
 2. Ratio = $1 \times 10^{-10 - (-14)} = 1 \times 10^{4}$
-3. The radius of the atom is about 10,000 times larger than the radius of the nucleus.
+3. The radius of the atom is about 10,000 times larger than the radius of the nucleus. (2 marks)
 
-**Worked example 4. Ordering the models (1 mark).** Put these models in the order in which they were proposed: nuclear model, plum pudding model, solid spheres.
+**Worked example 4 (1 mark).** Put these models in the order in which they were proposed: nuclear model, plum pudding model, solid spheres.
 
 - Solid spheres (Dalton) → plum pudding model (Thomson) → nuclear model (Rutherford). (1 mark)
 
 ## Exam technique and mark-scheme wording
 
-- **"Describe the results" questions (2 marks).** Give the observations, not the conclusions. "Most alpha particles passed straight through" is an observation; "most of the atom is empty space" is a conclusion.
+- **"Describe the results" questions (2 marks).** Give the **observations**, not the conclusions. "Most alpha particles passed straight through" is an observation. "Most of the atom is empty space" is a conclusion.
 - **"Explain what the results show" questions (2 marks).** Link each result to a feature of the atom: passed through → empty space; deflected or bounced back → tiny, dense, positively charged nucleus.
-- **"How did the model change?" questions (2 to 3 marks).** Compare the old and new models directly. Use words such as "positive charge", "concentrated", "nucleus", "empty space" and "electrons".
+- **"How did the model change?" questions (2 to 3 marks).** Compare the old and new models directly. Use the words "positive charge", "concentrated", "nucleus", "empty space" and "electrons".
 - **"Why did the model change?" questions.** The answer is new **evidence** from experiments that the old model could not explain. Do not say scientists "proved each other wrong" without referring to evidence.
-- **Spelling of scientists' names.** Dalton, Thomson, Rutherford, Bohr and Chadwick should be spelled correctly, but a clear misspelling is not usually penalised.
-- **Do not muddle the scientists.** Thomson = electron and plum pudding; Rutherford = alpha scattering and nucleus; Bohr = shells/energy levels; Chadwick = neutron; Dalton = solid spheres.
+- **Do not muddle the scientists.** Dalton = solid spheres. Thomson = electron and plum pudding. Rutherford = alpha scattering and nucleus. Bohr = shells (energy levels). Chadwick = neutron.
 - **Dates.** Dates are rarely needed for marks, but the order of the models is. Learn the sequence: Dalton, Thomson, Rutherford, Bohr, Chadwick.
+- **Spelling of names.** Dalton, Thomson, Rutherford, Bohr and Chadwick should be spelled correctly, but a clear misspelling is not usually penalised.
 
 ## Common examiner mistakes
 
-- Giving the conclusion when the question asks for the observation (or the other way round).
-- Saying that alpha particles "went through the nucleus". They passed through the empty space; the few that hit the nucleus were deflected.
-- Saying the nucleus is "big and positive". The nucleus is tiny compared with the atom, dense, and positively charged.
-- Attributing the plum pudding model to Rutherford or the nuclear model to Thomson.
-- Forgetting that the alpha particles are positively charged, so they are repelled by the positive nucleus.
-- Writing that electrons are inside the nucleus. In the nuclear model, electrons are in the space around the nucleus.
-- Saying the model changed because "scientists changed their minds". Models change because new experimental evidence does not fit the old model.
-- Forgetting Bohr's contribution: fixed shells or energy levels for electrons.
+Mistake: Giving the conclusion when the question asks for the observation (or the other way round). Correct version: "Passed straight through" is the observation; "most of the atom is empty space" is the conclusion.
+
+Mistake: Saying alpha particles "went through the nucleus". Correct version: Most passed through the empty space; the few that came near the nucleus were deflected.
+
+Mistake: Saying the nucleus is "big and positive". Correct version: The nucleus is tiny compared with the atom, dense, and positively charged.
+
+Mistake: Attributing the plum pudding model to Rutherford, or the nuclear model to Thomson. Correct version: Thomson = plum pudding; Rutherford = nuclear model.
+
+Mistake: Forgetting that alpha particles are positively charged. Correct version: The positive alpha particles are repelled by the positive nucleus, which is why they are deflected.
+
+Mistake: Writing that electrons are inside the nucleus. Correct version: In the nuclear model, electrons are in the space around the nucleus.
+
+Mistake: Saying the model changed because "scientists changed their minds". Correct version: Models change when new experimental evidence does not fit the old model.
+
+Mistake: Forgetting Bohr's contribution. Correct version: Bohr proposed that electrons orbit the nucleus in fixed shells (energy levels).
 
 ## Self-check quiz
 

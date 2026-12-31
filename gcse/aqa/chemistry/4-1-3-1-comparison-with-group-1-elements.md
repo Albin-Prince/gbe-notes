@@ -4,21 +4,30 @@
 
 This sub-point is **Separate Chemistry only**. It is not assessed in Combined Science: Trilogy.
 
-The **transition elements** (transition metals) are the block of metals in the centre of the periodic table, between Group 2 and Group 3. Common examples are iron, copper, titanium, silver and gold.
+### Starting from zero: metals and the periodic table
 
-AQA expects you to know the **typical properties** of transition metals and to **compare** them with the properties of Group 1 metals.
+The **periodic table** is a chart of all the elements, arranged in rows and columns. A column is called a **group**. Elements in the same group have the same number of electrons in their outer shell, so they behave in similar ways.
+
+Most elements are **metals**. Metals are usually shiny, good conductors of heat and electricity, and can be bent or hammered into shape. A few groups of metals have their own names:
+
+- **Group 1 metals** are called the **alkali metals** (lithium, sodium, potassium and so on). They are on the far left of the periodic table.
+- The **transition elements** (also called **transition metals**) are the large block of metals in the **centre** of the table, between Group 2 and Group 3. Common examples are iron, copper, titanium, silver and gold.
+
+AQA expects you to know the **typical properties** of transition metals and to **compare** them with Group 1 metals.
 
 ### Typical properties of transition metals
 
-Transition metals:
+Transition metals have these typical properties:
 
-- have **high melting points** (most are solids with very high melting points, such as iron at about 1538 °C);
-- have **high densities** (they are heavy for their size);
-- are **strong and hard**;
-- are **much less reactive** than Group 1 metals — they do not react vigorously with water or oxygen;
-- form **coloured compounds** (for example copper sulfate crystals are blue);
-- can form **ions with different positive charges**, for example iron(II) ions Fe$^{2+}$ and iron(III) ions Fe$^{3+}$;
-- are useful **catalysts** (for example iron is the catalyst in the Haber process).
+- **High melting points.** Most are solids that only melt at very high temperatures; iron melts at about 1538 °C.
+- **High densities.** They are heavy for their size.
+- **Strong and hard.** They resist being bent, scratched or cut, and they are **malleable** (they can be hammered into shape without breaking).
+- **Much less reactive than Group 1 metals.** They do not react vigorously with water or oxygen.
+- **They form coloured compounds.** For example, copper sulfate crystals are blue and iron(II) compounds are pale green.
+- **They can form ions with different positive charges.** For example, iron forms iron(II) ions Fe$^{2+}$ and iron(III) ions Fe$^{3+}$.
+- **They are useful catalysts.** A **catalyst** speeds up a chemical reaction and is not used up. Iron is the catalyst in the Haber process.
+
+A simple picture: a transition metal is like a tough, well-behaved toolkit metal. It is strong, hard to melt and does not react much, so it is useful for tools, wires and machines. A Group 1 metal is like a soft, eager metal that gives away its single outer electron very easily.
 
 ### Comparing transition metals with Group 1 metals
 
@@ -34,8 +43,10 @@ Transition metals:
 
 ### Why do Group 1 and transition metals behave differently?
 
-- A **Group 1 atom** has **one outer electron**. It loses this single electron easily and always forms a **+1 ion**. The attraction between the nucleus and the single outer electron is relatively weak, so Group 1 metals are very reactive.
-- **Transition metal atoms** have more outer electrons and can lose different numbers of electrons to form ions with different charges. Their atoms are held together by strong **metallic bonds** (strong electrostatic attraction between positive metal ions and delocalised electrons), which gives high melting points, high density and high strength.
+Metals are held together by **metallic bonding**. In a metal, the atoms release their outer electrons into a shared pool. The **delocalised electrons** (electrons that are free to move through the whole metal) sit between the **positive metal ions** and attract them strongly. This holding-together force gives metals their high melting points and strength.
+
+- A **Group 1 atom** has **one outer electron**. It loses this single electron easily and always forms a **+1 ion**. The attraction between the nucleus and that single outer electron is relatively weak, so Group 1 metals are very reactive.
+- **Transition metal atoms** have more outer electrons and can lose different numbers of electrons to form ions with different charges. Their atoms are held together by strong **metallic bonds** (the strong electrostatic attraction between positive metal ions and delocalised electrons). This gives high melting points, high density and high strength.
 - Transition metals are **less reactive** because it is harder to remove their outer electrons than the single outer electron of a Group 1 atom.
 
 ### Uses that follow from these properties
@@ -53,6 +64,8 @@ Transition metals:
 | Alkali metal | A Group 1 metal such as lithium, sodium or potassium |
 | Malleable | Able to be hammered into shape without breaking |
 | Metallic bond | The strong electrostatic attraction between positive metal ions and delocalised electrons in a metal |
+| Delocalised electrons | Outer electrons that are free to move through the whole metal |
+| Catalyst | A substance that speeds up a reaction and is not used up in it |
 | Catalytic activity | The ability of a substance to act as a catalyst and speed up a chemical reaction |
 | Coloured compound | A compound containing ions that absorb some colours of light, such as blue copper sulfate |
 | Ion charge | The charge on an ion, for example +1 for Na$^+$ or +2 and +3 for iron ions |
@@ -101,14 +114,14 @@ Useful mark-scheme wording:
 
 ## Common examiner mistakes
 
-- **Saying transition metals are more reactive than Group 1 metals.** They are much **less** reactive.
-- **Saying Group 1 metals have high melting points.** Group 1 metals have low melting points (for example, sodium 98 °C and potassium 63 °C).
-- **Saying all transition metals form coloured compounds.** Many do, but some compounds are white or colourless (for example zinc compounds); the general property is "often form coloured compounds".
-- **Saying transition metals only form +1 ions.** They can form ions with different charges, such as Fe$^{2+}$ and Fe$^{3+}$.
-- **Confusing the two groups' hardness.** Group 1 metals are soft and can be cut; transition metals are hard and strong.
-- **Saying transition metals do not react with anything.** They are less reactive than Group 1 metals but can still react (for example iron rusts).
-- **Forgetting the reason for the difference.** Always link Group 1 reactivity to the single outer electron that is easily lost.
-- **Writing only one side of a comparison.** "Transition metals have high melting points" without saying Group 1 metals have lower melting points may not earn a comparison mark.
+- **Mistake:** Saying transition metals are more reactive than Group 1 metals. **Correct version:** Transition metals are much **less** reactive than Group 1 metals.
+- **Mistake:** Saying Group 1 metals have high melting points. **Correct version:** Group 1 metals have low melting points (for example, sodium 98 °C and potassium 63 °C).
+- **Mistake:** Saying all transition metal compounds are coloured. **Correct version:** Many are coloured, but some are white or colourless (for example zinc compounds). Say "often form coloured compounds".
+- **Mistake:** Saying transition metals only form +1 ions. **Correct version:** Transition metals can form ions with different charges, such as Fe$^{2+}$ and Fe$^{3+}$.
+- **Mistake:** Confusing the hardness of the two groups. **Correct version:** Group 1 metals are soft and can be cut; transition metals are hard and strong.
+- **Mistake:** Saying transition metals do not react with anything. **Correct version:** They are less reactive than Group 1 metals but can still react (for example iron rusts).
+- **Mistake:** Giving the difference without the reason. **Correct version:** Always link Group 1 reactivity to the single outer electron that is easily lost.
+- **Mistake:** Writing only one side of a comparison, such as "transition metals have high melting points". **Correct version:** Say what Group 1 metals are like too: "Transition metals have higher melting points than Group 1 metals."
 
 ## Self-check quiz
 
@@ -127,12 +140,6 @@ title: GCSE Chemistry Revision "Transition Elements" (Triple)
 channel: Freesciencelessons
 ```
 
-```youtube
-id: m0Uj7mSC6HU
-title: Transition metals and their properties | Matter | Chemistry | FuseSchool
-channel: FuseSchool - Global Education
-```
-
 ## Self-check answers
 
 1. In the central block of the periodic table, between Group 2 and Group 3. (1 mark)
@@ -140,6 +147,6 @@ channel: FuseSchool - Global Education
 3. Any three of: low melting point; low density; soft; very reactive; usually white or colourless compounds; always form +1 ions. (3 marks, one each)
 4. Group 1 atoms have one outer electron that is lost easily to form a +1 ion (1 mark). Transition metals have stronger metallic bonding and it is harder to remove their outer electrons (1 mark), so they are less reactive (1 mark).
 5. Iron: Fe$^{2+}$ and Fe$^{3+}$ (1 mark); copper: Cu$^+$ and Cu$^{2+}$ (1 mark). (Accept other correct examples.)
-6. Copper is a good conductor of electricity (1 mark) and is unreactive/does not corrode easily with water (1 mark), so it carries current safely and lasts a long time.
+6. Copper is a good conductor of electricity (1 mark) and is unreactive / does not corrode easily with water (1 mark), so it carries current safely and lasts a long time.
 7. Iron has a much higher melting point than potassium (1 mark). Iron atoms are held together by strong metallic bonds between positive ions and delocalised electrons, while potassium has weaker metallic bonding (1 mark), so much more energy is needed to melt iron (1 mark).
 8. Titanium is used in aircraft (or medical implants) because it is strong and has a low density (1 mark) and is corrosion-resistant (1 mark).
