@@ -2,7 +2,13 @@
 
 ## What you need to know
 
-Living things make many **natural polymers**. You need to know three main examples and the monomer each one is built from:
+**Separate Chemistry only.** This sub-point is for GCSE Chemistry (Triple Science) students only. It is not assessed in Combined Science: Trilogy.
+
+### Start from the beginning: what a polymer is
+
+A **monomer** is a small molecule that can join with many other monomers. A **polymer** is a very long molecule made of many monomers joined in a chain. **Polymerisation** is the reaction that joins them.
+
+Some polymers are made in factories. These are called **synthetic polymers**. Examples are poly(ethene), PET polyester and nylon. Other polymers are made by living things. These are called **natural polymers**. This note is about the four natural polymers you need to know.
 
 | Natural polymer | Monomer | Where it is found | Job |
 | --- | --- | --- | --- |
@@ -10,8 +16,6 @@ Living things make many **natural polymers**. You need to know three main exampl
 | Starch | Glucose | Plant cells (energy store) | Stores energy in plants |
 | Cellulose | Glucose | Plant cell walls | Gives plant cells strength and support |
 | DNA (deoxyribonucleic acid) | Nucleotides | The nucleus of almost every cell | Stores genetic information and controls protein synthesis |
-
-This sub-point is **Separate Chemistry only**. It is not assessed in Combined Science: Trilogy.
 
 All of these are **condensation polymers**: their monomers join together with the elimination of a small molecule, usually water. (In digestion, they are broken back down into monomers by hydrolysis, the reverse reaction.)
 
@@ -24,11 +28,13 @@ All of these are **condensation polymers**: their monomers join together with th
 - The two chains are held together by bonds between the bases: **A pairs with T** and **C pairs with G**.
 - The order of the bases along the chain is the **genetic code**. It carries the instructions for making proteins.
 
+**Analogy: a twisted ladder and a recipe book.** Picture a ladder, then twist it. The two side rails are the two sugar–phosphate chains. Each rung is a pair of bases (A with T, or C with G). Now read the rungs down the ladder like letters in a recipe book: the order of the letters spells out the instructions for making a protein. A **gene** is a section of DNA that codes for a particular protein.
+
 ### Why the base pairing matters
 
 The bases pair up in a specific way: A always pairs with T, and C always pairs with G. This means one strand can act as a template to build the other. When a cell divides, the two strands unzip and each one builds a new partner, so the genetic information is copied accurately into the new cells. This is why DNA can pass information from one generation of cells to the next, and from parents to offspring.
 
-DNA is found in the **nucleus** of eukaryotic cells (and in the cytoplasm of prokaryotes, as a loop of DNA). A **gene** is a section of DNA that codes for a particular protein.
+DNA is found in the **nucleus** of eukaryotic cells (and in the cytoplasm of prokaryotes, as a loop of DNA).
 
 ### Proteins, starch and cellulose
 
@@ -52,6 +58,9 @@ Some synthetic polymers are now designed to be **biodegradable** by including li
 
 | Term | Meaning |
 | --- | --- |
+| Natural polymer | A polymer made by a living organism, such as protein, starch, cellulose or DNA |
+| Synthetic polymer | A polymer made by humans in a chemical reaction, such as poly(ethene) |
+| Monomer | A small molecule that joins with others to make a polymer |
 | DNA | Deoxyribonucleic acid; a natural polymer of nucleotides, formed from two strands coiled into a double helix |
 | Nucleotide | The monomer of DNA, made of a sugar, a phosphate group and a base |
 | Base pairing | The rule that adenine pairs with thymine and cytosine pairs with guanine |
@@ -60,7 +69,6 @@ Some synthetic polymers are now designed to be **biodegradable** by including li
 | Protein | A natural condensation polymer of amino acids |
 | Starch | A natural condensation polymer of glucose, used by plants to store energy |
 | Cellulose | A natural condensation polymer of glucose that builds plant cell walls |
-| Natural polymer | A polymer made by a living organism, such as protein, starch, cellulose or DNA |
 | Biodegradable | Able to be broken down by microorganisms |
 
 ## Worked examples
@@ -80,14 +88,14 @@ Some synthetic polymers are now designed to be **biodegradable** by including li
 - The bases pair in a specific way: A with T and C with G (1 mark).
 - The sequence of bases stores genetic information (as genes), and each strand can act as a template to make a new strand, so the information is copied accurately (1 mark).
 
-**Worked example 3. Data question (2 marks).**
+**Worked example 3. Data question (3 marks).**
 
 "A sample of double-stranded DNA contains 30% adenine. Calculate the percentage of guanine."
 
-1. Adenine pairs with thymine, so thymine is also 30%.
+1. Adenine pairs with thymine, so thymine is also 30% (1 mark).
 2. Adenine + thymine $= 30 + 30 = 60\%$.
-3. The remaining bases are cytosine + guanine $= 100 - 60 = 40\%$.
-4. Cytosine and guanine pair, so they are equal: guanine $= 40 / 2 = 20\%$.
+3. The remaining bases are cytosine + guanine $= 100 - 60 = 40\%$ (1 mark).
+4. Cytosine and guanine pair, so they are equal: guanine $= 40 / 2 = 20\%$ (1 mark).
 
 Answer: **20% guanine**.
 
@@ -108,14 +116,14 @@ AQA 8462 tests this sub-point on **Separate Chemistry** papers, typically as 1�
 
 ## Common examiner mistakes
 
-- Naming the wrong monomer: writing "amino acids" for DNA, or "glucose" for proteins.
-- Saying DNA is a single strand. DNA in cells is **two** strands in a double helix.
-- Swapping the base pairs: A pairs with T (not C), and C pairs with G. A common mistake is "A with C" or "T with G".
-- Saying DNA is made of "bases" only. Each nucleotide has a sugar, a phosphate group and a base.
-- Writing that DNA is a synthetic polymer, or that it was made in a factory.
-- Saying proteins are formed by addition polymerisation. They form by condensation polymerisation, releasing water.
-- Forgetting that the monomer of both starch and cellulose is glucose.
-- Giving the name of a polymer when the question asks for the monomer, or vice versa.
+- **Mistake:** naming the wrong monomer, e.g. writing "amino acids" for DNA. **Correct version:** DNA is made of nucleotides; proteins are made of amino acids; starch and cellulose are made of glucose.
+- **Mistake:** saying DNA is a single strand. **Correct version:** DNA in cells is two strands wound into a double helix.
+- **Mistake:** swapping the base pairs, e.g. "A pairs with C". **Correct version:** A pairs with T, and C pairs with G.
+- **Mistake:** saying DNA is made of "bases" only. **Correct version:** each nucleotide has a sugar, a phosphate group and a base.
+- **Mistake:** writing that DNA is a synthetic polymer, or that it was made in a factory. **Correct version:** DNA is a natural polymer made by living cells.
+- **Mistake:** saying proteins are formed by addition polymerisation. **Correct version:** proteins form by condensation polymerisation, releasing water.
+- **Mistake:** giving only one monomer of starch and cellulose. **Correct version:** both starch and cellulose are polymers of glucose.
+- **Mistake:** giving the name of a polymer when the question asks for the monomer, or vice versa. **Correct version:** read the question; monomer → the small unit, polymer → the long chain.
 
 ## Self-check quiz
 

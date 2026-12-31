@@ -2,13 +2,22 @@
 
 ## What you need to know
 
-**Amino acids** are small molecules that contain **two different functional groups** in the same molecule: an **amine** group, $-\text{NH}_2$, and a **carboxylic acid** group, $-\text{COOH}$. Because each amino acid has one of each group, amino acids can join together in a chain to make **polypeptides** and **proteins**.
+**Separate Chemistry only, Higher tier.** It is not assessed in Combined Science: Trilogy and not on Foundation tier Separate Chemistry papers.
 
-This sub-point is **Separate Chemistry only** and is **Higher tier** content. It is not assessed in Combined Science: Trilogy and not on Foundation tier Separate Chemistry papers.
+### Start from the beginning: functional groups
+
+A **functional group** is a small group of atoms in a molecule that gives the molecule its reactions. Two important functional groups are:
+
+- the **amine group**, $-\text{NH}_2$;
+- the **carboxylic acid group**, $-\text{COOH}$.
+
+A molecule with a carboxylic acid group is an acid. For example, ethanoic acid (the acid in vinegar) is $\text{CH}_3\text{COOH}$. A molecule with an amine group behaves as a base: it reacts with acids.
+
+**Amino acids** are small molecules that contain **both** of these functional groups in the same molecule: an amine group and a carboxylic acid group. Because each amino acid has one of each group, amino acids can join together in a chain to make **polypeptides** and **proteins**.
 
 ### The structure of an amino acid
 
-Every amino acid has the same basic skeleton. A central carbon atom is bonded to:
+Every amino acid has the same basic skeleton. A central carbon atom is bonded to four things:
 
 - an amine group, $-\text{NH}_2$;
 - a carboxylic acid group, $-\text{COOH}$;
@@ -25,30 +34,33 @@ There are about 20 different amino acids commonly found in proteins. They all ha
 
 | Group | Name | Reacts with | Typical reaction |
 | --- | --- | --- | --- |
-| $-\text{NH}_2$ | Amine group | Acids | Forms a salt (amide/ammonium salt) |
-| $-\text{COOH}$ | Carboxylic acid group | Bases and alkalis | Neutralisation to form a salt and water |
+| $-\text{NH}_2$ | Amine group | Acids | Forms an ammonium salt |
+| $-\text{COOH}$ | Carboxylic acid group | Bases and alkalis | Neutralisation: forms a salt and water |
 
 Because amino acids have both an acidic group and a basic group, they can react with **acids** and with **alkalis**. You may be asked to name the two functional groups or to state that amino acids can behave as both an acid and a base.
 
 ### Joining amino acids: condensation polymerisation
+
+**Analogy: beads on a string.** Think of each amino acid as a bead with a hook on one side (the $-\text{COOH}$ group) and a loop on the other side (the $-\text{NH}_2$ group). The hook of one bead clips into the loop of the next. Each time a hook clips into a loop, a tiny drop of water is squeezed out. A short string of beads is a polypeptide; a long string that folds into a shape is a protein.
 
 When two amino acids react:
 
 1. The $-\text{COOH}$ group of one amino acid reacts with the $-\text{NH}_2$ group of the next amino acid.
 2. An **amide linkage** (called a **peptide bond** in biology), $-\text{CONH}-$, forms between the two molecules.
 3. A molecule of **water** is eliminated: an $-\text{OH}$ from the carboxylic acid and an $-\text{H}$ from the amine group leave as $\text{H}_2\text{O}$.
+4. The two amino acids are now joined. This is **condensation polymerisation**, because a small molecule (water) is lost at every join.
 
 Two amino acids joined this way make a **dipeptide**.
 
-$$ \text{H}_2\text{N}-\text{CH}(\text{R}_1)-\text{COOH} + \text{H}_2\text{N}-\text{CH}(\text{R}_2)-\text{COOH} \rightarrow \text{H}_2\text{N}-\text{CH}(\text{R}_1)-\text{CONH}-\text{CH}(\text{R}_2)-\text{COOH} + \text{H}_2\text{O} $$
+$$\text{H}_2\text{N}-\text{CH}(\text{R}_1)-\text{COOH} + \text{H}_2\text{N}-\text{CH}(\text{R}_2)-\text{COOH} \rightarrow \text{H}_2\text{N}-\text{CH}(\text{R}_1)-\text{CONH}-\text{CH}(\text{R}_2)-\text{COOH} + \text{H}_2\text{O}$$
 
 Many amino acids joined in a chain make a **polypeptide**. Polypeptides fold into **proteins**.
 
 The general equation for polymerising amino acids is:
 
-$$n\ \text{H}_2\text{N}-\text{CH}(\text{R})-\text{COOH} \rightarrow (-\text{NH}-\text{CH}(\text{R})-\text{CO}-)_n + n\ \text{H}_2\text{O}$$
+$$n\ \text{H}_2\text{N}-\text{CH}(\text{R})-\text{COOH} \rightarrow (-\text{NH}-\text{CH}(\text{R})-\text{CO}-)_n + (n-1)\ \text{H}_2\text{O}$$
 
-(A small correction: for a chain of $n$ amino acids, $n-1$ molecules of water are lost, because the two end groups do not condense. Mark schemes accept this detail.)
+Why $n-1$? Each new peptide bond releases one water molecule. A chain of $n$ amino acids has $n-1$ peptide bonds, because the two end groups do not join to anything. So $n$ amino acids release $n-1$ water molecules.
 
 ### How the R group changes the protein
 
@@ -64,12 +76,13 @@ Proteins are **natural polymers**. They have several jobs:
 - **defence** – antibodies help destroy pathogens;
 - **hormones** – some hormones, such as insulin, are proteins.
 
-Protein-rich foods include meat, fish, eggs, beans and nuts. In digestion, enzymes break dietary proteins back into amino acids by **hydrolysis** (the reverse of condensation), which are then absorbed and used to build the body's own proteins.
+Protein-rich foods include meat, fish, eggs, beans and nuts. In digestion, enzymes break dietary proteins back into amino acids by **hydrolysis** (the reverse of condensation; water is added to break each peptide bond). The amino acids are then absorbed and used to build the body's own proteins.
 
 ## Key terms
 
 | Term | Meaning |
 | --- | --- |
+| Functional group | A small group of atoms in a molecule that gives the molecule its reactions |
 | Amino acid | A monomer that contains an amine group ($-\text{NH}_2$) and a carboxylic acid group ($-\text{COOH}$) |
 | Amine group | The functional group $-\text{NH}_2$ |
 | Carboxylic acid group | The functional group $-\text{COOH}$ |
@@ -79,7 +92,7 @@ Protein-rich foods include meat, fish, eggs, beans and nuts. In digestion, enzym
 | Polypeptide | A chain of many amino acids joined by peptide bonds |
 | Protein | A natural polymer made from amino acids; one or more folded polypeptides |
 | Condensation polymerisation | Joining monomers with two functional groups, releasing a small molecule such as water |
-| Hydrolysis | Breaking a polymer chain by adding water, the reverse of condensation |
+| Hydrolysis | Breaking a polymer chain by adding water; the reverse of condensation |
 
 ## Worked examples
 
@@ -110,8 +123,8 @@ $$\text{H}_2\text{N}-\text{CH}_2-\text{CONH}-\text{CH}_2-\text{COOH}$$
 "A polypeptide chain is made from 250 amino acid molecules. Calculate the number of water molecules eliminated."
 
 1. Each new peptide bond releases one water molecule.
-2. A chain of $n$ amino acids has $n-1$ peptide bonds: $250 - 1 = 249$.
-3. Answer: **249 water molecules** (about 250 is accepted if the explanation shows $n-1$).
+2. A chain of $n$ amino acids has $n-1$ peptide bonds: $250 - 1 = 249$ (1 mark).
+3. Answer: **249 water molecules** (1 mark). About 250 is accepted if the working shows $n-1$.
 
 **Worked example 4. Exam style (2 marks).**
 
@@ -131,14 +144,14 @@ AQA 8462 tests amino acids on **Higher tier Separate Chemistry** papers, usually
 
 ## Common examiner mistakes
 
-- Writing the amine group as $-\text{NH}_3$ or $-\text{NH}$ instead of $-\text{NH}_2$, or the carboxylic acid as $-\text{CO}_2\text{H}$ without saying what it is when asked to name it.
-- Drawing an ester linkage $-\text{COO}-$ instead of an amide/peptide linkage $-\text{CONH}-$ between amino acids.
-- Forgetting to remove water when drawing a dipeptide: writing both $-\text{COOH}$ and $-\text{NH}_2$ unchanged at the join.
-- Saying amino acids join by addition polymerisation. They join by **condensation** polymerisation, releasing water.
-- Saying "no small molecule is formed" – wrong; water is eliminated.
-- Forgetting that $n$ amino acids release $n-1$ water molecules, not $n$.
-- Confusing the R group with the amine or carboxylic acid group. The R group is the side chain that varies.
-- Naming proteins only as "food" and not giving a function in the body (structure, enzymes, antibodies, haemoglobin, hormones).
+- **Mistake:** writing the amine group as $-\text{NH}_3$ or $-\text{NH}$. **Correct version:** the amine group is $-\text{NH}_2$.
+- **Mistake:** drawing an ester linkage $-\text{COO}-$ between two amino acids. **Correct version:** amino acids join by an amide linkage (peptide bond), $-\text{CONH}-$.
+- **Mistake:** forgetting to remove water when drawing a dipeptide, so both $-\text{COOH}$ and $-\text{NH}_2$ are left unchanged at the join. **Correct version:** remove $-\text{OH}$ and $-\text{H}$ as water before joining the two molecules.
+- **Mistake:** saying amino acids join by addition polymerisation. **Correct version:** they join by condensation polymerisation, and water is released.
+- **Mistake:** saying amino acids release $n$ water molecules when they form a chain of $n$ amino acids. **Correct version:** a chain of $n$ amino acids releases $n-1$ water molecules, because there are $n-1$ peptide bonds.
+- **Mistake:** confusing the R group with the amine or carboxylic acid group. **Correct version:** the R group is the side chain that varies from one amino acid to another.
+- **Mistake:** naming proteins only as "food" and not giving a function in the body. **Correct version:** give a function: structure, enzymes, antibodies, haemoglobin as a carrier, or hormones.
+- **Mistake:** saying amino acids only react with alkalis. **Correct version:** amino acids have an acidic group and a basic group, so they react with both acids and alkalis.
 
 ## Self-check quiz
 
@@ -155,12 +168,6 @@ AQA 8462 tests amino acids on **Higher tier Separate Chemistry** papers, usually
 id: JU1-HApRymY
 title: GCSE Chemistry Revision "Amino Acids" (Triple)
 channel: Freesciencelessons
-```
-
-```youtube
-id: cjQZkdYqXWE
-title: Amino Acids and Proteins: how are polypeptides made? | AQA GCSE Chemistry (Separate, Higher)
-channel: Study Slices
 ```
 
 ## Self-check answers

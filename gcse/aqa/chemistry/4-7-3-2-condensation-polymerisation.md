@@ -2,9 +2,19 @@
 
 ## What you need to know
 
-**Condensation polymerisation** is a way of joining monomers that each have **two functional groups**. When two monomers join, a new bond forms between them and a **small molecule** is released, usually **water**. This is the key difference from addition polymerisation, where no other product is made.
+**Separate Chemistry only, Higher tier.** It is not assessed in Combined Science: Trilogy and not on Foundation tier Separate Chemistry papers.
 
-This sub-point is **Separate Chemistry only** and is **Higher tier** content. It is not assessed in Combined Science: Trilogy and not on Foundation tier Separate Chemistry papers.
+### Start from the beginning: monomers and functional groups
+
+A **monomer** is a small molecule that can join with other monomers. A **polymer** is a long chain made of many monomers joined together. **Polymerisation** is the reaction that joins them.
+
+A **functional group** is a small group of atoms inside a molecule that gives the molecule its reactions. For example, the $-\text{OH}$ group makes a molecule behave like an alcohol, and the $-\text{COOH}$ group makes it behave like a carboxylic acid.
+
+Some monomers have **two** functional groups, one at each end. A molecule with two reactive ends can join up end to end into a long chain. That is the key idea in this topic.
+
+**Analogy: two-handed connectors.** Imagine each monomer is a person with one hand at each side. A dicarboxylic acid has a $-\text{COOH}$ hand at each end. A diol has an $-\text{OH}$ hand at each end. When two hands shake, they join, but a drop of water is squeezed out at every handshake. Because everyone has a second hand free, the line keeps growing in both directions. This is **condensation polymerisation**.
+
+**Condensation polymerisation** is a way of joining monomers that each have **two functional groups**. When two monomers join, a new bond forms between them and a **small molecule** is released, usually **water**. This is the key difference from addition polymerisation, where no other product is made.
 
 ### The two main types
 
@@ -26,13 +36,13 @@ Take ethane-1,2-diol, $\text{HO}-\text{CH}_2-\text{CH}_2-\text{OH}$, and benzene
 1. The $-\text{OH}$ group of the diol reacts with the $-\text{COOH}$ group of the dicarboxylic acid.
 2. An **ester linkage**, $-\text{COO}-$, forms between the two molecules.
 3. A molecule of **water** is eliminated: the $-\text{OH}$ from the acid and the $-\text{H}$ from the alcohol join to make $\text{H}_2\text{O}$.
-4. Each monomer still has a functional group at the other end, so the reaction keeps repeating in both directions to form a long chain.
+4. Each monomer still has a functional group at its other end, so the reaction keeps repeating in both directions to form a long chain.
 
 The general pattern is:
 
-$$n\ \text{HOOC}-\text{R}-\text{COOH} + n\ \text{HO}-\text{R}'-\text{OH} \rightarrow (-\text{CO}-\text{R}-\text{COO}-\text{R}'-\text{O}-)_n + 2n\ \text{H}_2\text{O}$$
+$$n\ \text{HOOC}-\text{R}-\text{COOH} + n\ \text{HO}-\text{R}'-\text{OH} \rightarrow (-\text{CO}-\text{R}-\text{COO}-\text{R}'-\text{O}-)_n + (2n-1)\ \text{H}_2\text{O}$$
 
-(In a chain, most molecules of water are lost between each pair of monomers; $2n$ is only approximate for the end groups, so exam mark schemes accept the idea that water is eliminated at each linkage.)
+Why $2n-1$? Each pair of monomer molecules is joined by one ester linkage, and each linkage releases one water molecule. A chain of $2n$ monomer molecules has $2n-1$ linkages, so it releases $2n-1$ water molecules.
 
 Polyesters are used for **clothing fibres** (such as polyester and PET fibres) and **plastic bottles** (PET bottles).
 
@@ -47,7 +57,7 @@ A dicarboxylic acid reacts with a **diamine**, such as $\text{H}_2\text{N}-\text
 
 The general pattern is:
 
-$$n\ \text{HOOC}-\text{R}-\text{COOH} + n\ \text{H}_2\text{N}-\text{R}'-\text{NH}_2 \rightarrow (-\text{CO}-\text{R}-\text{CONH}-\text{R}'-\text{NH}-)_n + \text{water}$$
+$$n\ \text{HOOC}-\text{R}-\text{COOH} + n\ \text{H}_2\text{N}-\text{R}'-\text{NH}_2 \rightarrow (-\text{CO}-\text{R}-\text{CONH}-\text{R}'-\text{NH}-)_n + (2n-1)\ \text{H}_2\text{O}$$
 
 **Nylon** is a common polyamide. Polyamides are strong and flexible, so they are used for **ropes, clothing and carpets**.
 
@@ -78,6 +88,7 @@ To work **backwards** from a polymer structure to the monomers:
 
 | Term | Meaning |
 | --- | --- |
+| Functional group | A small group of atoms in a molecule that gives the molecule its reactions |
 | Condensation polymerisation | Joining monomers with two functional groups, releasing a small molecule such as water at each linkage |
 | Dicarboxylic acid | A molecule with two $-\text{COOH}$ groups, used to make polyesters and polyamides |
 | Diol | A molecule with two $-\text{OH}$ groups, used to make polyesters |
@@ -101,7 +112,7 @@ To work **backwards** from a polymer structure to the monomers:
 
 Equation:
 
-$$n\ \text{HOOC}-\text{C}_6\text{H}_4-\text{COOH} + n\ \text{HO}-\text{CH}_2-\text{CH}_2-\text{OH} \rightarrow (-\text{CO}-\text{C}_6\text{H}_4-\text{COO}-\text{CH}_2-\text{CH}_2-\text{O}-)_n + \text{water}$$
+$$n\ \text{HOOC}-\text{C}_6\text{H}_4-\text{COOH} + n\ \text{HO}-\text{CH}_2-\text{CH}_2-\text{OH} \rightarrow (-\text{CO}-\text{C}_6\text{H}_4-\text{COO}-\text{CH}_2-\text{CH}_2-\text{O}-)_n + (2n-1)\ \text{H}_2\text{O}$$
 
 Small molecule eliminated: **water**, $\text{H}_2\text{O}$ (1 mark).
 
@@ -115,13 +126,17 @@ A polymer contains the repeating unit $(-\text{NH}-\text{CH}_2-\text{CH}_2-\text
 
 **Worked example 3. Mass of water lost (2 marks).**
 
-"1000 molecules of ethane-1,2-diol react with 1000 molecules of a dicarboxylic acid to form one long polyester chain. Calculate the mass of water released. $M_r(\text{H}_2\text{O}) = 18$."
+"1000 mol of ethane-1,2-diol react with 1000 mol of a dicarboxylic acid to form long polyester chains. Calculate the mass of water released. $M_r(\text{H}_2\text{O}) = 18$."
 
-1. A chain built from 2000 monomer molecules (1000 diol + 1000 diacid) has one fewer ester linkage than monomer molecules, so about $2000 - 1 = 1999$ ester linkages form.
-2. Each ester linkage releases one water molecule, so about 1999 molecules of water are eliminated.
-3. Mass of water $= 1999 \times 18 \approx 36\,000$ in relative mass units (about $3.6 \times 10^4$).
+1. 2000 mol of monomer molecules join into chains. A chain has one fewer linkage than monomer units, so about $2000 - 1 = 1999$ mol of ester linkages form (1 mark).
+2. Each linkage releases one water molecule, so 1999 mol of water is eliminated. Mass $= 1999 \times 18 = 35\,982$ g (1 mark).
 
-Answer: about $36\,000$ relative mass units (or $36\,000$ g per mole of chains). In an exam, $2000 \times 18 = 36\,000$ is accepted as a good approximation.
+Answer: about $35\,982$ g, or about $36\,000$ g ($36$ kg). In an exam, $2000 \times 18 = 36\,000$ g is accepted as a good approximation.
+
+**Worked example 4. Why is it condensation? (2 marks).** "Explain why the reaction is called condensation polymerisation."
+
+- Two monomer molecules join together to form a larger molecule (1 mark).
+- At each new linkage a small molecule (water) is eliminated (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -131,19 +146,19 @@ AQA 8462 tests condensation polymerisation on **Higher tier Separate Chemistry**
 - **Drawing the polymer:** marks are for the correct linkage ($-\text{COO}-$ or $-\text{CONH}-$), the rest of the structure correct with bonds through brackets, and $n$. Do not leave out the water.
 - **Naming the monomers:** "name" means write the chemical name, not just the formula. For polyesters: a dicarboxylic acid and a diol; for polyamides: a dicarboxylic acid and a diamine.
 - **Command words:** *describe* the reaction, *explain* why it is condensation (because a small molecule is released), *suggest* a use (link the property to the use: strong fibres → ropes or carpets; transparent, strong plastic → bottles).
-- **"State the difference between addition and condensation polymerisation":** "addition forms only one product / no small molecule is lost; condensation loses a small molecule such as water" (1 mark). Adding "addition uses monomers with a C=C double bond" earns a second mark where asked.
+- **"State the difference between addition and condensation polymerisation":** "addition forms only one product / no small molecule is lost; condensation loses a small molecule such as water" (1 mark). Adding "addition uses monomers with a $C=C$ double bond" earns a second mark where asked.
 - **Show the water explicitly** in the equation if the question says "write the balanced equation" or "include the small molecule".
 
 ## Common examiner mistakes
 
-- Writing that condensation polymerisation releases carbon dioxide or hydrogen. The small molecule is **water** (in the AQA GCSE examples).
-- Saying only one monomer is needed. Condensation polymerisation in this course uses **two different monomers**, each with two functional groups.
-- Forgetting that each monomer must have **two** functional groups. A molecule with one $-\text{OH}$ group cannot form a chain.
-- Drawing an amide linkage as $-\text{COONH}-$ instead of $-\text{CONH}-$, or an ester linkage as $-\text{COOH}-$ instead of $-\text{COO}-$.
-- Leaving a double bond in the polymer chain. Condensation polymers have single bonds in the backbone at the linkages.
-- Forgetting the $n$ outside the brackets, or missing the bonds that pass through the brackets.
-- Confusing the monomers when reading backwards: the acid part is $-\text{COOH}$ and the alcohol part is $-\text{OH}$; the amine part is $-\text{NH}_2$.
-- Writing "polyester" when the linkage shown is an amide ($-\text{NH}-\text{CO}-$), or vice versa.
+- **Mistake:** writing that condensation polymerisation releases carbon dioxide or hydrogen. **Correct version:** in the AQA GCSE examples, the small molecule is water.
+- **Mistake:** saying only one monomer is needed. **Correct version:** condensation polymerisation in this course uses two different monomers, each with two functional groups.
+- **Mistake:** using a molecule with only one functional group, such as ethanol. **Correct version:** each monomer must have two functional groups; a molecule with one $-\text{OH}$ group cannot form a chain.
+- **Mistake:** drawing an amide linkage as $-\text{COONH}-$ or an ester linkage as $-\text{COOH}-$. **Correct version:** the ester linkage is $-\text{COO}-$ and the amide linkage is $-\text{CONH}-$.
+- **Mistake:** leaving a double bond in the polymer chain. **Correct version:** condensation polymers have single bonds at the linkages in the chain.
+- **Mistake:** forgetting the $n$ outside the brackets, or missing the bonds that pass through the brackets. **Correct version:** show the repeating unit in brackets with bonds through the brackets and $n$ outside.
+- **Mistake:** mixing up the monomers when reading a structure backwards. **Correct version:** the acid part ends in $-\text{COOH}$, the alcohol part in $-\text{OH}$, and the amine part in $-\text{NH}_2$.
+- **Mistake:** writing "polyester" when the linkage shown is an amide ($-\text{NH}-\text{CO}-$). **Correct version:** an ester linkage $-\text{COO}-$ means a polyester; an amide linkage $-\text{CONH}-$ means a polyamide.
 
 ## Self-check quiz
 
