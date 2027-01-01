@@ -89,7 +89,7 @@ $X$ and $Y$ are independent with $E(X)=12$, $\operatorname{Var}(X)=0.5$, $E(Y)=1
 2. Independence gives $\operatorname{Var}(X+Y)=0.5+0.8=1.3$ (M1 A1).
 3. Standard deviation $=\sqrt{1.3}\approx1.14$.
 
-### Example 2: a difference of two independent weights (4 marks)
+### Example 2: a difference of two independent weights (2 marks)
 
 Bags of a product have weights $X$ and $Y$ that are independent, each with mean $100$ g and standard deviation $2$ g. A retailer compares two bags. Find the mean and variance of $D=X-Y$ and the standard deviation of $D$.
 
@@ -114,7 +114,7 @@ Ten independent items are produced. Each has mass (in grams) with mean $20$ and 
 2. Each variance is $3^2=9$ g$^2$, so $\operatorname{Var}(T)=10\times9=90$ g$^2$ (M1 A1).
 3. Standard deviation $=\sqrt{90}\approx9.49$ g. Note $\sigma_T=\sqrt{10}\times3\approx9.49$, not $10\times3=30$.
 
-### Example 5: normal combination (4 marks)
+### Example 5: normal combination (2 marks)
 
 $X\sim N(50,16)$ and $Y\sim N(30,9)$ are independent. Find the distribution of $T=X+Y$ and the probability that $T$ exceeds 85.
 

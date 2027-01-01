@@ -83,7 +83,7 @@ Real waiting times, rounded errors and random positions are only approximately u
 
 ## Worked examples
 
-### Example 1: mean, variance and probabilities (5 marks)
+### Example 1: mean, variance and probabilities (2 marks)
 
 $X\sim U(2,10)$. Find $E(X)$, $\operatorname{Var}(X)$ and $P(3<X<7)$.
 
@@ -94,7 +94,7 @@ $X\sim U(2,10)$. Find $E(X)$, $\operatorname{Var}(X)$ and $P(3<X<7)$.
 
 Standard deviation: $\sqrt{16/3}\approx2.31$.
 
-### Example 2: waiting time model (5 marks)
+### Example 2: waiting time model (3 marks)
 
 A bus arrives every 12 minutes. A passenger arrives at a random time, independent of the timetable. The waiting time $W$ minutes is modelled as $W\sim U(0,12)$. Find the probability of waiting more than 8 minutes, and the probability of waiting between 4 and 9 minutes. Find the mean and variance of $W$.
 
@@ -105,7 +105,7 @@ A bus arrives every 12 minutes. A passenger arrives at a random time, independen
 
 The model assumes the bus is never early or late and arrivals are independent of the timetable; in practice buses bunch, so real waiting times are often not uniform.
 
-### Example 3: finding $a$ and $b$ from the mean and variance (5 marks)
+### Example 3: finding $a$ and $b$ from the mean and variance (1 marks)
 
 $X\sim U(a,b)$ has mean 7 and variance 3. Find $a$ and $b$.
 
@@ -177,4 +177,4 @@ channel: ExamSolutions
 5. $a+b=2(3)=6$ and $(b-a)^2=12\cdot\dfrac43=16$, so $b-a=4$. Hence $b=5$, $a=1$. (M1 A1 A1)
 6. $X\sim U(1,5)$: $P(X<2)=\dfrac{2-1}{5-1}=\dfrac14$. (M1 A1)
 7. Rectangular (continuous uniform) $U(0,10)$. Standard deviation $=\dfrac{10-0}{\sqrt{12}}=\dfrac{10}{2\sqrt3}=\dfrac{5}{\sqrt3}\approx2.89$. (B1 A1)
-8. Buses can bunch so arrivals are not equally likely at every minimising-congestion moment; for example if one bus is late, the next gap is longer, so waiting times tend to be longer than the uniform model predicts. Any sensible reason that breaks "equally likely in every sub-interval of the same length". (B1)
+8. Buses can bunch so arrivals are not equally likely in every sub-interval of the same length; for example if one bus is late, the next gap is longer, so waiting times tend to be longer than the uniform model predicts. Any sensible reason that breaks "equally likely in every sub-interval of the same length". (B1)
