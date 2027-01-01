@@ -2,13 +2,13 @@
 
 ## What you need to know
 
+**Analogy:** a closed system is like a bank account. Money can move from one account to another, but the total amount of money does not change. In the same way, atoms can move from the air into a solid, or from a solid into the air, but the total mass stays the same.
+
 ### Start here: atoms are never lost, only moved
 
 In a chemical reaction, atoms are only **rearranged**. No atoms are created and no atoms are destroyed. This is the **law of conservation of mass**:
 
 > The total mass of the reactants equals the total mass of the products.
-
-Picture a bank account: money can move from one account to another, but the total amount of money does not change. In the same way, atoms can move from the air into a solid, or from a solid into the air. The total mass of everything involved stays the same.
 
 We can only see this easily if nothing can enter or leave. A system where nothing can enter or leave is a **closed system** (for example, a flask with a tight bung). A system open to the air is an **open system**.
 

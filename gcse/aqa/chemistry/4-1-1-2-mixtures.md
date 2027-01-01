@@ -2,9 +2,11 @@
 
 ## What you need to know
 
+**Analogy:** a mixture is like a fruit salad. The apple, banana and grapes are in one bowl, but each piece is still its own fruit, and you can pick the pieces out again with a fork.
+
 ### What a mixture is
 
-When you make a fruit salad, you put apple, banana and grapes in a bowl. The pieces are mixed together, but each piece is still fruit. You can pick the pieces out again with a fork. That is a **mixture**: two or more substances that are together but **not chemically combined**.
+A **mixture** is two or more substances that are together but **not chemically combined**.
 
 Contrast this with a baked cake. The flour, eggs and sugar have reacted together. You cannot pull the flour back out. That is closer to a **compound**, where the substances are chemically joined.
 

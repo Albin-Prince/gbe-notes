@@ -2,6 +2,8 @@
 
 ## What you need to know
 
+**Analogy:** Le Chatelier's principle is like a stubborn see-saw. If you press down on one end, the see-saw tries to push back up. If you add extra reactant, the system shifts towards the products to use some of it up. If you heat the mixture, the system shifts in the direction that absorbs heat, to cool itself down again.
+
 ### Higher tier only
 
 This sub-point is **Higher tier only**. It is examined on Higher tier papers in GCSE Chemistry (8462) and in Combined Science: Trilogy (8464). Foundation tier students do not need it.
@@ -17,8 +19,6 @@ When a reversible reaction is at equilibrium, changing the conditions can **move
 This rule is called **Le Chatelier's principle**:
 
 > If a change is made to a system at equilibrium, the position of equilibrium shifts to oppose the change (to reduce the effect of the change).
-
-A simple picture is a **stubborn see-saw**. If you press down on one end, the see-saw tries to push back up. In the same way, if you add extra reactant, the system shifts towards the products to use some of it up. If you heat the mixture, the system shifts in the direction that absorbs heat, to cool itself down again.
 
 ### A three-step method for every question
 

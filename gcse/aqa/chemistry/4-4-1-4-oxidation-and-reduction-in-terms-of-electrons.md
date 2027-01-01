@@ -2,8 +2,6 @@
 
 ## What you need to know
 
-### Higher tier only
-
 This sub-point is **Higher tier only**. It is examined on Higher tier papers in GCSE Chemistry (8462) and in Combined Science: Trilogy (8464). Foundation tier students do not need it.
 
 ### Starting from zero: ions and electrons
@@ -29,23 +27,13 @@ A reaction in which one species is oxidised and another is reduced is a **redox 
 
 A **half equation** shows the electrons lost or gained by one species. It must be balanced for atoms and for charge.
 
-**Oxidation half equation – loss of electrons (electrons on the right):**
+**Oxidation half equations – loss of electrons (electrons on the right):**
 
-$$\text{Mg} \rightarrow \text{Mg}^{2+} + 2e^-$$
+$$\text{Mg} \rightarrow \text{Mg}^{2+} + 2e^- \qquad \text{Zn} \rightarrow \text{Zn}^{2+} + 2e^- \qquad \text{Fe}^{2+} \rightarrow \text{Fe}^{3+} + e^- \qquad 2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$$
 
-$$\text{Zn} \rightarrow \text{Zn}^{2+} + 2e^-$$
+**Reduction half equations – gain of electrons (electrons on the left):**
 
-$$\text{Fe}^{2+} \rightarrow \text{Fe}^{3+} + e^-$$
-
-$$2\text{Cl}^- \rightarrow \text{Cl}_2 + 2e^-$$
-
-**Reduction half equation – gain of electrons (electrons on the left):**
-
-$$\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu}$$
-
-$$\text{Fe}^{3+} + e^- \rightarrow \text{Fe}^{2+}$$
-
-$$\text{O}_2 + 4e^- \rightarrow 2\text{O}^{2-}$$
+$$\text{Cu}^{2+} + 2e^- \rightarrow \text{Cu} \qquad \text{Fe}^{3+} + e^- \rightarrow \text{Fe}^{2+} \qquad \text{O}_2 + 4e^- \rightarrow 2\text{O}^{2-}$$
 
 **Steps to write a half equation correctly:**
 

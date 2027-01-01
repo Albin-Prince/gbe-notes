@@ -4,6 +4,8 @@
 
 This sub-point is **Higher tier only**. It applies to GCSE Chemistry 8462 and Combined Science: Trilogy 8464 (chemistry 5.6.2), but only students sitting the Higher tier papers are tested on predicting equilibrium shifts.
 
+**Analogy:** changing the pressure on an equilibrium is like squeezing a crowded lift. The system pushes back against the squeeze by moving towards the side with fewer gas molecules, because fewer particles take up less room.
+
 ### Starting from zero: pressure and gas molecules
 
 A **gas** is made of tiny particles called **molecules** (or single atoms, for noble gases), which are far apart and move around quickly. They constantly hit the walls of their container. Every hit pushes on the wall. The total push on a given area of wall is the **pressure**.

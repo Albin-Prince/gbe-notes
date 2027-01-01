@@ -4,6 +4,8 @@
 
 This sub-point is **Higher tier only**. Only students sitting Higher tier papers in GCSE Chemistry (8462) or Combined Science: Trilogy (8464) are tested on predicting how the position of equilibrium changes.
 
+**Analogy:** Le Chatelier's principle is like a tug-of-war between two teams. The forward reaction is one team and the reverse reaction is the other. At equilibrium both teams pull with the same force, so the rope stays still. If you help one team, the rope moves that way — but only until the pull is balanced again.
+
 ### Starting from zero: reversible reactions and equilibrium
 
 Some reactions can go in both directions. Look at the arrow: the symbol $\rightleftharpoons$ has two half-arrows, one pointing each way. It means the reaction goes forwards (reactants to products) and backwards (products to reactants) at the same time. This is a **reversible reaction**.
@@ -19,8 +21,6 @@ If the reaction happens in a **closed system** (nothing can get in or out), it r
 ### Le Chatelier's principle
 
 **Le Chatelier's principle** says: if you change something about a system at equilibrium, the system responds by moving its equilibrium in the direction that **opposes** (does the opposite of) the change.
-
-A useful picture is a **tug-of-war** between two teams. The forward reaction is one team and the reverse reaction is the other. At equilibrium both teams pull with the same force, so the rope stays still. If you help one team, the rope moves that way — but only until the pull is balanced again.
 
 ### What happens when the concentration changes
 

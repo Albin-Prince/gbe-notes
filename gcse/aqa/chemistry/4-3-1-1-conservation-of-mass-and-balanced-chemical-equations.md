@@ -2,11 +2,13 @@
 
 ## What you need to know
 
+**Analogy:** a chemical reaction is like rebuilding a LEGO model. You take the same bricks apart and build something new; no bricks are added or thrown away.
+
 ### Start here: what is a chemical reaction?
 
 Everything around you is made of **atoms** — tiny particles far too small to see. An atom is the smallest part of an **element** (a pure substance made of only one kind of atom, such as oxygen or iron).
 
-In a **chemical reaction**, atoms do not vanish and new atoms do not appear. The atoms that were there at the start are simply joined together in a different way. It is like rebuilding a LEGO model: you take the same bricks apart and build something new. No bricks are added or thrown away.
+In a **chemical reaction**, atoms do not vanish and new atoms do not appear. The atoms that were there at the start are simply joined together in a different way.
 
 The starting substances are called the **reactants**. The new substances made are called the **products**. We write them as a **word equation** or a **symbol equation**:
 

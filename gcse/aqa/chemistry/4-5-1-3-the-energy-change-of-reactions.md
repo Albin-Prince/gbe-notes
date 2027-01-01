@@ -4,6 +4,8 @@
 
 This sub-point is **Higher tier only**. It is in GCSE Chemistry 8462 and Combined Science: Trilogy 8464 (chemistry 5.5.1.3), for Higher tier students only. Foundation tier students do not need to carry out bond energy calculations.
 
+**Analogy:** breaking a bond is like pulling two magnets apart — you must put energy in to do it. Making a bond is like the magnets snapping back together — energy is given out.
+
 ### Bonds and energy, from zero
 
 A **bond** is the force that holds two atoms together in a molecule. When a reaction happens, atoms are rearranged: the bonds in the reactants are **broken**, and new bonds are **made** to form the products.
@@ -14,8 +16,6 @@ Breaking a bond and making a bond both involve energy, but in opposite direction
 | --- | --- | --- |
 | Breaking bonds | **Endothermic**: takes in energy | You must supply energy to pull the atoms apart |
 | Making bonds | **Exothermic**: releases energy | Energy is transferred out when atoms join together |
-
-A good picture is a set of magnets. To pull two magnets apart you must do work and put energy in (breaking a bond takes energy in). When the magnets snap back together, energy is given out (making a bond releases energy).
 
 The overall energy change of a reaction depends on which of these two amounts is bigger:
 

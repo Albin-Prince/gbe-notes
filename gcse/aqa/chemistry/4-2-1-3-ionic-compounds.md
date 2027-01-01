@@ -2,13 +2,13 @@
 
 ## What you need to know
 
+**Analogy:** an ionic lattice is like a wall built from two kinds of brick, one marked "+" and one marked "−", stacked so that no two of the same kind touch. The pattern repeats in every direction, and the wall keeps going.
+
 ### Start here: what a compound is
 
 A **compound** is a substance made of two or more elements joined together chemically. An **ionic compound** is a compound made of oppositely charged ions.
 
 The ions are not loose. They are held in a **giant ionic lattice**: a regular, repeating three-dimensional arrangement of ions. Every positive ion is surrounded by negative ions, and every negative ion is surrounded by positive ions.
-
-Picture a wall built from two kinds of brick, one marked "+" and one marked "−", stacked so that no two of the same kind touch. The pattern repeats in every direction, and the wall keeps going. That is the ionic lattice.
 
 The ions are held together by **strong electrostatic forces of attraction** acting in all directions. These forces are the ionic bonds. There are no separate molecules in an ionic compound, so the formula (for example $\text{NaCl}$) only shows the simplest whole-number ratio of ions.
 
