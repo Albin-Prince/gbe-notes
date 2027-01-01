@@ -118,7 +118,7 @@ Express $\frac{4x^2+4x-2}{(x-1)(x+1)(x+2)}$ in partial fractions.
 1. Skipping the division when the fraction is improper. Correct: divide first, then split the remainder.
 2. Writing only $\frac{B}{x-b}$ for a repeated factor $(x-b)^2$. Correct: include $\frac{B}{x-b}+\frac{C}{(x-b)^2}$.
 3. Putting a linear numerator $Bx+C$ over a squared linear factor. Correct: $C$ is a constant when the factor is $(x-b)^2$.
-4. Sign errors when substituting a negative root, for example $(-2)^2-1=-3$ mis-evaluated.
+4. Sign errors when substituting a negative root, for example writing $(-2)^2-1=-3$ when the value is $3$.
 5. Balancing the identity wrongly, for example leaving out a bracket when multiplying.
 6. Not checking the answer; combining the fractions back catches constant errors.
 7. Writing the split as an equation instead of an identity: use $\equiv$ or "for all $x$" to show it is true for every value.
