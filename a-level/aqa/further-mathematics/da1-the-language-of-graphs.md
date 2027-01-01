@@ -127,7 +127,7 @@ A spanning tree on 12 vertices has 11 edges, so $13 - 11 = 2$ edges must be remo
 4. **Forgetting that the number of odd-degree vertices is even.** A list with one or three odd degrees cannot occur.
 5. **Using "connected" when only some pairs are joined.** Connected means every pair of vertices has a path between them.
 6. **Saying a tree can have $n$ edges.** A tree on $n$ vertices has exactly $n-1$ edges.
-7. **Treating isomorphic drawings as different reaches of a graph.** Renaming vertices gives the same structure; count degrees and cycles, not positions on the page.
+7. **Treating isomorphic drawings as different graphs.** Renaming vertices gives the same structure; count degrees and cycles, not positions on the page.
 8. **Ignoring the simple-graph condition.** A degree list can pass the handshaking test and still fail because a simple graph cannot have a vertex of degree above $n-1$.
 
 ## Self-check quiz
