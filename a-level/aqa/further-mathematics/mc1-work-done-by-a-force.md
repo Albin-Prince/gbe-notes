@@ -102,7 +102,7 @@ Solution: $W = Fd\cos\theta$ with $\theta = 30^\circ$ (M1). $W = 50\times20\time
 
 A variable force $F = (2x+3)\,\text{N}$ acts along the $x$-axis, where $x$ is in metres. Find the work done as its point of application moves from $x = 1\,\text{m}$ to $x = 4\,\text{m}$.
 
-Solution: $W = \int_1^4 (2x+3)\,dx$ (M1) $= \left[x^2+3x\right]_1^4$ (M1) $= (16+12)-(1+3) = 25\,\text{J}$ (A1). The work done is $25\,\text{J}$ (A1 units).
+Solution: $W = \int_1^4 (2x+3)\,dx$ (M1) $= \left[x^2+3x\right]_1^4$ (M1) $= (16+12)-(1+3) = 28-4 = 24\,\text{J}$ (A1). The work done is $24\,\text{J}$ (A1 units).
 
 ### Example 4: driving force using work and energy (6 marks)
 
