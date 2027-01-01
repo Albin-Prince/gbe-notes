@@ -133,6 +133,12 @@ In a class of 40 students, 25 study history, 20 study geography and 10 study bot
 6. In a group of 60 students, 36 are girls. 15 girls and 12 boys play a sport. Find the probability that a student is a girl given that they play a sport.
 7. A fair coin is tossed three times. Use a tree diagram to find the probability of exactly two heads.
 
+```youtube
+id: Z5BX-LbG7mI
+title: Probability Tree Diagrams - GCSE Maths
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $P(\text{total }9)=\frac{4}{36}=\frac{1}{9}$ (outcomes $(3,6),(4,5),(5,4),(6,3)$) (A1).

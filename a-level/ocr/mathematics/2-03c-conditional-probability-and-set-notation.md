@@ -154,6 +154,12 @@ Given $P(A)=0.6$, $P(B\mid A)=0.5$ and $P(B\mid A')=0.25$, find $P(B)$ and $P(A\
 6. $P(A)=0.4$, $P(B\mid A)=0.7$ and $P(B\mid A')=0.2$. Find $P(B)$ and $P(A\mid B)$.
 7. $P(A)=0.3$ and $P(B)=0.6$. (a) Given that $A$ and $B$ are mutually exclusive, find $P(A\mid B)$. (b) Given instead that they are independent, find $P(A\cup B)$.
 
+```youtube
+id: nIeMiayWVvw
+title: Conditional Probability - GCSE Higher Maths
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $P(A\mid B)=\dfrac{0.18}{0.6}=0.3$ (M1, A1).

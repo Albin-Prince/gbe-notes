@@ -136,6 +136,12 @@ A factory has two machines. Machine $A$ makes 60% of the items and machine $B$ m
 6. A bag contains 6 green and 4 yellow counters. Two are taken without replacement. Find $P(\text{second is green}\mid\text{first is yellow})$.
 7. Machine $X$ makes 70% of bulbs and 3% are faulty; machine $Y$ makes 30% and 8% are faulty. Find $P(\text{faulty}\mid X)$ and $P(\text{faulty}\mid Y)$, then find $P(X\mid\text{faulty})$.
 
+```youtube
+id: -Q3NCPW5mlA
+title: Calculating Conditional Probability in tree diagrams : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $P(\text{French}\mid\text{walk})=\dfrac{10}{16}=\dfrac{5}{8}$ (M1, A1). $P(\text{walk}\mid\text{French})=\dfrac{10}{20}=\dfrac{1}{2}$ (M1, A1).

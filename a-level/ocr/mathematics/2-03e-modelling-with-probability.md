@@ -150,6 +150,12 @@ A four-sector spinner is claimed to be fair. Over 500 spins, the sectors come up
 6. In a small town, it rains on 30% of days. A model assumes rainy days are independent. A weather forecast says rain is likely on two days in a row. Explain why independence may fail.
 7. State the five steps of the modelling cycle for a probability model.
 
+```youtube
+id: zE5XO41JeWY
+title: Probability - Year 1 Statistics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. Assumption: the coin is fair, so each side has probability $0.5$, and tosses are independent (B1). Reason it may fail: the coin may be biased by an unequal mould or a bent shape, so $P(\text{head})\ne 0.5$ (B1).

@@ -145,6 +145,12 @@ $P(A)=0.5$ and $P(A\cup B)=0.8$. Find $P(B)$ if (i) $A$ and $B$ are mutually exc
 6. Three mutually exclusive events $A$, $B$, $C$ have $P(A)=0.2$, $P(B)=3k$, $P(C)=k$ and $P(A\cup B\cup C)=0.6$. Find $k$ and $P(B)$.
 7. $P(A)=0.4$, $P(B)=0.5$, and $A$ and $B$ are independent. Find $P(A'\cap B')$.
 
+```youtube
+id: sMh8tsW_b_I
+title: Mutually Exclusive and Independent Events
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $P(A\cup B)=0.5+0.4-0.2=0.7$ (M1, A1). $P(A)P(B)=0.5\times 0.4=0.2=P(A\cap B)$, so independent (M1, A1).
