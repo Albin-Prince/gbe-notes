@@ -12,7 +12,7 @@ A **simple graph** has no **loops** (edges that start and end at the same vertex
 
 - In a simple graph on $n$ vertices, every vertex has degree at most $n-1$.
 - The maximum number of edges is $\dfrac{n(n-1)}{2}$, reached only by $K_n$.
-- A simple graph with $n\ge 2$ has at least one vertex of degree at most $\frac{n-1}{2}$; this follows from the handshaking lemma.
+- In a simple graph on $n$ vertices every degree is at most $n-1$, with equality only for the complete graph $K_n$.
 
 The **handshaking lemma** says: the sum of the degrees of all vertices equals twice the number of edges,
 
@@ -120,7 +120,7 @@ Solution: Each tree with $n_i$ vertices has $n_i-1$ edges, so the forest has $n-
 5. A connected graph has $11$ vertices and $14$ edges. Find its cycle rank.
 6. How many leaves has a path on $6$ vertices?
 7. A tree has $10$ vertices. Six have degree $1$, two have degree $2$, and the rest have degree $k$. Find $k$.
-8. Is a graph with degree sequence $3,2,2,1$ possible? Justify your answer.
+8. Is a graph with degree sequence $3,3,2,1$ possible? Justify your answer.
 
 ```youtube
 id: aWgHJ3aU7x0
@@ -143,4 +143,4 @@ channel: TLMaths
 5. $e-n+1=14-11+1=4$. (1 mark)
 6. The two end vertices, so $2$ leaves. (1 mark)
 7. Edges $=10-1=9$, degree sum $=18$ (M1). Known degrees: $6\times1+2\times2=10$ (M1), so the two remaining vertices share $18-10=8$, giving $k=4$ (A1).
-8. Degree sum $=8$, even, so it is not ruled out. Check by drawing: a trail of $4$ vertices (path $P_4$) has degrees $1,2,2,1$, not $3,2,2,1$. Try the vertex of degree $3$ joined to the other three: the remaining vertices have degree $1$ each from that vertex, so the sequence would be $3,1,1,1$. To raise one to degree $2$ while keeping others at $2$ and $1$ is impossible because any extra edge adds $1$ to two vertices. So no simple graph has degree sequence $3,2,2,1$ (2 marks).
+8. Degree sum $=3+3+2+1=9$, which is odd. By the handshaking lemma the degree sum of any graph is even, so no graph (simple or not) has this degree sequence.

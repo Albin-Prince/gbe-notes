@@ -73,7 +73,7 @@ For a simple graph, $a_{ij}=1$ if $v_i$ and $v_j$ are adjacent and $0$ otherwise
 
 ## Worked examples
 
-### Example 1: edges and degrees in complete and complete bipartite graphs (4 marks)
+### Example 1: edges and degrees in complete and complete bipartite graphs (6 marks)
 
 A complete graph $K_7$ and a complete bipartite graph $K_{3,5}$ are given. Find the number of edges and the degree of each vertex in both graphs.
 
@@ -118,7 +118,7 @@ Solution: In $C_5$, colour one vertex red (B1). Its two neighbours must be blue 
 4. Using $n-d$ instead of $n-1-d$ for the degree in the complement; the vertex itself is excluded from its own neighbours.
 5. Treating $A^2_{ij}$ as the number of edges between $i$ and $j$; entries of $A^2$ count walks of length $2$.
 6. Forgetting that the adjacency matrix of a simple graph has $0$ on the diagonal, or writing only the upper triangle of a symmetric matrix.
-7. Claiming the complement of a bipartite graph is bipartite; this is false in general (the complement of $K_2$ with a disjoint vertex, for example, is a triangle for $n=3$ path).
+7. Claiming the complement of a bipartite graph is bipartite; this is false in general (for example, the complement of the star $K_{1,3}$ is $K_3$ plus an isolated vertex, and $K_3$ is not bipartite).
 
 ## Self-check quiz
 
