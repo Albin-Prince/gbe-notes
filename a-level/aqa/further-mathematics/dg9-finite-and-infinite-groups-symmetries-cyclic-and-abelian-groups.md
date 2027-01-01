@@ -28,7 +28,7 @@ A **symmetry** of a shape is a movement of the shape in the plane that leaves it
 - every symmetry can be undone by its inverse symmetry;
 - "do nothing" then "do $A$" is the same as $A$ (associativity is automatic for movements).
 
-**Symmetries of a non-square rectangle:** identity $e$, half-turn $r$ about the centre, reflection $h$ in the horizontal line, reflection $v$ in the vertical line. Every element is its own inverse except $r^2=e$. This group has order $4$ and is abelian.
+**Symmetries of a non-square rectangle:** identity $e$, half-turn $r$ about the centre, reflection $h$ in the horizontal line, reflection $v$ in the vertical line. Every element is its own inverse: $r^2=h^2=v^2=e$. This group has order $4$ and is abelian.
 
 **Symmetries of an equilateral triangle:** three rotations ($0^\circ,120^\circ,240^\circ$) and three reflections. It has order $6$. Label the corners $1,2,3$. The rotation $r=(1\ 2\ 3)$ sends $1\to2$, $2\to3$, $3\to1$. The reflection $s=(2\ 3)$ fixes $1$ and swaps $2,3$. This group is **not abelian**: $r\circ s=(1\ 2)$ and $s\circ r=(1\ 3)$, which are different.
 

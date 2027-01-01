@@ -115,7 +115,7 @@ In $\mathbb{Z}_8$ under addition modulo $8$, let $H=\{0,2,4,6\}$. Show that $H$ 
 1. Claiming that every divisor of $|G|$ gives a subgroup. $A_4$ has order $12$ but no subgroup of order $6$.
 2. Forgetting to check the identity and inverses when proving a subset is a subgroup, stating closure only.
 3. Using the order of an element as $a^m=e$ with the identity found for some $m$ that is not the least positive one. For example $g^6=e$ in a group where $g$ has order $3$.
-4. Dividing by zero cosets or mis-stating the partition argument; each element lies in exactly one coset and distinct cosets do not overlap.
+4. Mis-stating the partition argument: each element lies in exactly one coset, and two cosets are either equal or disjoint.
 5. Saying "the order of an element divides $|G|$" without saying why: it is the order of the subgroup $\langle x\rangle$.
 6. Writing the index as $|H|/|G|$ instead of $|G|/|H|$.
 7. Thinking a group of prime order can be non-cyclic; every group of prime order is cyclic.
