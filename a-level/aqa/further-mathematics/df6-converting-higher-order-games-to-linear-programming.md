@@ -151,7 +151,7 @@ The simplex algorithm gives $x_1=\frac{4}{13}$, $x_2=\frac{3}{13}$, $x_3=\frac{5
 
 Then $S=\frac{12}{13}$, so $v=\frac{1}{S}=\frac{13}{12}$, and the row probabilities are $p_1=\frac{4}{12}=\frac13$, $p_2=\frac{3}{12}=\frac14$, $p_3=\frac{5}{12}$ (A1).
 
-The dual is: maximise $T=y_1+y_2+y_3$ subject to $y_2+2y_3\le 1$, $2y_1+y_3\le 1$, $y_1+3y_2\le 1$. Its optimum is $y_1=\frac{4}{13}$, $y_2=\frac{5}{13}$, $y_3=\frac{3}{13}$, with $T=\frac{12}{13}$ (A1). So the column probabilities are $q_1=\frac{4}{12}=\frac13$, $q_2=\frac{5}{12}$, $q_3=\frac{3}{12}=\frac14$, and the value is $\frac{13}{12}$.
+The dual is: maximise $T=y_1+y_2+y_3$ subject to $2y_2+y_3\le 1$, $y_1+3y_3\le 1$, $2y_1+y_2\le 1$ (one constraint for each row of $A$). Its optimum is $y_1=\frac{4}{13}$, $y_2=\frac{5}{13}$, $y_3=\frac{3}{13}$, with $T=\frac{12}{13}$ (A1). So the column probabilities are $q_1=\frac{4}{12}=\frac13$, $q_2=\frac{5}{12}$, $q_3=\frac{3}{12}=\frac14$, and the value is $\frac{13}{12}$.
 
 Check: against R's mix, column pay-offs are $0(\frac13)+1(\frac14)+2(\frac{5}{12})=\frac{13}{12}$; $2(\frac13)+0+\frac{5}{12}=\frac{13}{12}$; $\frac13+3(\frac14)+0=\frac{13}{12}$. Against C's mix, row pay-offs are $2(\frac{5}{12})+\frac14=\frac{13}{12}$; $\frac13+3(\frac14)=\frac{13}{12}$; $2(\frac13)+\frac{5}{12}=\frac{13}{12}$. Note that R and C use different mixes here: $p\ne q$ in general for games larger than $2\times2$.
 

@@ -123,11 +123,11 @@ $$A = \begin{pmatrix} 1 & 4 & 2 \\ 3 & 1 & 3 \end{pmatrix}.$$
 
 **Solution:** Row minima are $1$ and $1$, so maximin $=1$. Column maxima are $3$, $4$ and $3$, so minimax $=3$. No saddle point (M1).
 
-Let $p$ be the probability R plays row 1. The expected pay-offs against the three columns are $L_1(p)=1+2p$, $L_2(p)=4-3p$ and $L_3(p)=2+p$ (M1). Plotting these three lines on $0\le p\le 1$, R receives the lower envelope. Line 3 is never below line 1, because $L_3-L_1=(2+p)-(1+2p)=1-p\ge0$, so line 3 does not form the lower envelope. The lower envelope is line 1 up to the point where it meets line 2, and line 2 after that. Lines 1 and 2 cross where $1+2p=4-3p$, giving $p=\tfrac35$, where both equal $1+\tfrac65=\tfrac{11}{5}=2.2$. Line 1 rises and line 2 falls, so the highest point of the lower envelope is this crossing (A1)(A1).
+Let $p$ be the probability R plays row 2 (so row 1 is played with probability $1-p$). The expected pay-offs against the three columns are $L_1(p)=1(1-p)+3p=1+2p$, $L_2(p)=4(1-p)+1p=4-3p$ and $L_3(p)=2(1-p)+3p=2+p$ (M1). Plotting these three lines on $0\le p\le 1$, R receives the lower envelope. Line 3 is never below line 1, because $L_3-L_1=(2+p)-(1+2p)=1-p\ge0$, so line 3 does not form the lower envelope. The lower envelope is line 1 up to the point where it meets line 2, and line 2 after that. Lines 1 and 2 cross where $1+2p=4-3p$, giving $p=\tfrac35$, where both equal $1+\tfrac65=\tfrac{11}{5}=2.2$. Line 1 rises and line 2 falls, so the highest point of the lower envelope is this crossing (A1)(A1).
 
-So R plays row 1 with probability $\tfrac35$ and row 2 with probability $\tfrac25$, and the value is $v=\tfrac{11}{5}$ (A1).
+So R plays row 2 with probability $\tfrac35$ and row 1 with probability $\tfrac25$, and the value is $v=\tfrac{11}{5}$ (A1).
 
-The active columns are columns 1 and 2. C mixes between them. Let $q$ be the probability of column 1. To make R indifferent: $q(1)+(1-q)(4)$ for row 1 equals $q(3)+(1-q)(1)$ for row 2, so $4-3q=1+2q$, giving $q=\tfrac35$. So C plays column 1 with probability $\tfrac35$, column 2 with probability $\tfrac25$, and never column 3 (A1). Check: against row 1, $\tfrac35(1)+\tfrac25(4)=\tfrac{11}{5}$; against row 2, $\tfrac35(3)+\tfrac25(1)=\tfrac{11}{5}$; column 3 against row 1 gives $2<\tfrac{11}{5}$, so column 3 is not worth using.
+The active columns are columns 1 and 2. C mixes between them. Let $q$ be the probability of column 1. To make R indifferent: $q(1)+(1-q)(4)$ for row 1 equals $q(3)+(1-q)(1)$ for row 2, so $4-3q=1+2q$, giving $q=\tfrac35$. So C plays column 1 with probability $\tfrac35$, column 2 with probability $\tfrac25$, and never column 3 (A1). Check: against row 1, $\tfrac35(1)+\tfrac25(4)=\tfrac{11}{5}$; against row 2, $\tfrac35(3)+\tfrac25(1)=\tfrac{11}{5}$; column 3 against R's mix gives $\tfrac25(2)+\tfrac35(3)=\tfrac{13}{5}>\tfrac{11}{5}$, so column 3 is not worth using by C.
 
 ### Example 3: a three-by-two game by graph (5 marks)
 
