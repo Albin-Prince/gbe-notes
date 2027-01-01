@@ -36,7 +36,7 @@ If the denominator is just $\sqrt b$, multiply top and bottom by $\sqrt b$: the 
 
 If the denominator is $a\sqrt b$, multiply top and bottom by $\sqrt b$: the denominator becomes $ab$. For example $\frac{4}{3\sqrt2}=\frac{4\sqrt2}{3\times2}=\frac{2\sqrt2}{3}$.
 
-This is the same conjugate method with $a=0$: the conjugate of $\sqrt b$ is $\sqrt b$ itself.
+To rationalise a single surd, write $\sqrt b=0+\sqrt b$ and multiply top and bottom by $\sqrt b$.
 
 ### A method for every fraction
 

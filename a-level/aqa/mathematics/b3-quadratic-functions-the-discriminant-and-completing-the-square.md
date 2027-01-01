@@ -152,7 +152,7 @@ Show that $x^2-4x+10>0$ for all real $x$.
 5. Find the value of $k$ for which $x^2+kx+16=0$ has a repeated root.
 6. Show that $2x^2+4x+5>0$ for all real $x$.
 7. Find the coordinates of the turning point of $y=x^2-5x+2$.
-8. Show that the line $y=2x+5$ does not meet the curve $y=x^2+1$.
+8. Determine whether the line $y=2x+5$ meets the curve $y=x^2+1$. Justify your answer.
 
 ```youtube
 id: bURDMR3JiFI
