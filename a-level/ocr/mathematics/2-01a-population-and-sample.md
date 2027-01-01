@@ -117,6 +117,12 @@ Two samples of 50 students gave $\hat p = 0.62$ and $\hat p = 0.54$. Explain why
 7. A quality inspector tests the lifetime of 20 batteries chosen at random from a batch of 4000. Explain why testing a sample is preferable to a census here.
 8. State what is meant by a sampling fraction and give its value when 25 items are sampled from 250.
 
+```youtube
+id: xQCV5SGMDKs
+title: Sampling Methods - Year 1 Statistics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. Population: all 1200 students at the college. Sample: the group of students chosen for the survey. Sampling frame: the list from which the sample is drawn, such as the college register. (3 marks)

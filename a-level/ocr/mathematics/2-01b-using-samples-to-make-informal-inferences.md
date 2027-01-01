@@ -134,6 +134,12 @@ In a sample of 20 bulbs, 16 lasted more than 1000 hours. In a sample of 500 bulb
 7. A sample of 45 penguins had a mean weight of 12.4 kg. Estimate the total mass of the colony if it has 220 penguins.
 8. A school says "in a sample of 12, 10 pupils liked the new timetable, so 83% of the school likes it". Explain two weaknesses of this claim.
 
+```youtube
+id: n4lyeQAacOU
+title: Using Samples - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $\hat p = \frac{9}{150} = 0.06$. Estimated faulty $= 12\,000 \times 0.06 = 720$ chargers. (M1, A1)

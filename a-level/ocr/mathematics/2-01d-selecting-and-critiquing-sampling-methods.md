@@ -126,6 +126,12 @@ A school of 900 students asks about longer lunch breaks. Sample A: 30 students i
 7. Two random samples of size 100 give means 12.4 and 12.9. Explain whether this means the sampling method is faulty.
 8. A school wants to check whether each year group's students are happy with the timetable. Suggest a suitable sampling method and justify it in one sentence.
 
+```youtube
+id: MuGiWDQMKNQ
+title: Non Random Sampling methods (A level) | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Bias is a systematic error caused by the selection method, which pushes results in a direction. Sampling variability is the natural random difference between samples from the same population. (2 marks)

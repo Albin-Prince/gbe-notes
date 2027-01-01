@@ -136,6 +136,12 @@ To find the mean waiting time for a theme park ride, a researcher times the firs
 7. State whether each is random: (a) the first 10 students in the dining hall; (b) names drawn from a hat; (c) every 20th can from a production line with a random start.
 8. Describe one weakness of a cluster sample for estimating the mean income of a whole city.
 
+```youtube
+id: yGREJSLx0pc
+title: Random Sampling methods (A level) | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. A simple random sample is a sample in which every member of the population has an equal chance of selection and every possible sample of that size has the same chance. (1 mark)
