@@ -100,7 +100,7 @@ A spring of stiffness 500 N m$^{-1}$ is stretched from an extension of 0.2 m to 
 2. $= 250(0.25 - 0.04) = 250 \times 0.21$ (M1).
 3. $W = 52.5$ J (A1).
 
-### Example 3: mass dropped onto a vertical spring (4 marks)
+### Example 3: mass dropped onto a vertical spring (5 marks)
 
 A mass of 0.5 kg is dropped from rest when the top of a vertical spring is at its natural length. The spring has stiffness 200 N m$^{-1}$ (take $g = 9.8$ m s$^{-2}$). Find the maximum extension and the speed of the mass when the extension is 0.02 m.
 

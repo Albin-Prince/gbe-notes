@@ -112,7 +112,7 @@ A pump raises 600 kg of water per minute through a vertical height of 15 m. Find
 2. Time $= 60$ s, so $P = \frac{88\,200}{60}$ (M1).
 3. $P = 1470$ W $= 1.47$ kW (A1).
 
-### Example 4: power, resistance and acceleration (4 marks)
+### Example 4: power, resistance and acceleration (5 marks)
 
 A car of mass 1200 kg has an engine delivering a constant useful power of 40 kW on a level road. The total resistance is 800 N. Find the maximum speed, and find the acceleration when the car is travelling at 20 m s$^{-1}$.
 
