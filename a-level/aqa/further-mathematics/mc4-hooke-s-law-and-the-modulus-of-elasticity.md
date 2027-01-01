@@ -92,7 +92,7 @@ An elastic string has modulus of elasticity 60 N and natural length 2 m. It is s
 2. Hooke's law: $T = \frac{\lambda x}{l} = \frac{60 \times 0.5}{2}$ (M1).
 3. $T = 15$ N (A1).
 
-### Example 2: using stiffness $k$ (3 marks)
+### Example 2: using stiffness $k$ (4 marks)
 
 A spring of stiffness 200 N m$^{-1}$ is stretched by 8 cm. Find the tension, and find the modulus of elasticity if the natural length is 25 cm.
 
