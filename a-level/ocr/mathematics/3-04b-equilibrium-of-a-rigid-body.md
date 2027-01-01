@@ -143,6 +143,12 @@ A uniform beam $AB$ of length $5\,\text{m}$ and weight $120\,\text{N}$ rests on 
 7. A uniform plank of weight $60\,\text{N}$ and length $3\,\text{m}$ is pivoted at its centre. A $50\,\text{N}$ force acts vertically downward at the left end. Find the moment of this force about the pivot and state how the plank will turn.
 8. A beam of length $6\,\text{m}$ rests on supports at $A$ (left end) and $B$, where $B$ is $4\,\text{m}$ from $A$ at the right end. A uniform weight of $120\,\text{N}$ acts at the beam's midpoint. Find the reactions.
 
+```youtube
+id: JpVG04I4SSI
+title: Moments of a force | Equilibrium of a Rigid Body - Example
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. The resultant force is zero, and the resultant moment about any point is zero. (2 marks)

@@ -147,6 +147,12 @@ Two forces act on a beam that can turn about $O$. A force of $8\,\text{N}$ acts 
 7. Explain why a force whose line of action passes through the pivot has zero moment.
 8. A $10\,\text{N}$ force at $0.6\,\text{m}$ clockwise and a $15\,\text{N}$ force at $0.3\,\text{m}$ anticlockwise act about $O$. Find the resultant moment about $O$.
 
+```youtube
+id: izbxpjNg7Q8
+title: Moment of a Force
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $M = Fd$, where $d$ is the perpendicular distance from the pivot to the line of action; unit N m. (2 marks)

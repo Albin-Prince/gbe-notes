@@ -140,6 +140,12 @@ A uniform plank $AB$ of length $6\,\text{m}$ and weight $150\,\text{N}$ rests on
 7. State how the centre of mass of a uniform rectangular lamina is located.
 8. Give one modelling assumption for a beam resting on two supports and say how it could be criticised.
 
+```youtube
+id: 5yDLFvr3DZs
+title: Moments - Uniform Rods Example 1
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. At its midpoint. (1 mark)
