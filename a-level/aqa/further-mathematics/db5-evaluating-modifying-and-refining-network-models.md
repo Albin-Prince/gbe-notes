@@ -97,8 +97,8 @@ Four depots have symmetric travel times $AB=10$, $AC=15$, $AD=20$, $BC=12$, $BD=
 
 1. Symmetric tours: $A-B-C-D-A$: $10+12+8+20 = 50$; $A-B-D-C-A$: $10+18+8+15 = 51$; $A-C-B-D-A$: $15+12+18+20 = 65$. Best is 50. (M1)
 2. The model assumes travel times are symmetric, which is false on the hill. (B1)
-3. With $D\to C = 14$: $A-B-C-D-A$ becomes $10+12+14+20 = 56$; $A-D-C-B-A$ (the reverse direction) is $20+8+12+10 = 50$; $A-B-D-C-A$ is $10+18+8+15 = 51$. (M1)(A1)
-4. Refined answer: travel $A-D-C-B-A$, 50 minutes. The refinement changed which direction the tour uses, so the original tour is no longer the best. (A1)
+3. With $D\to C = 14$ and $C\to D = 8$: $A-B-C-D-A$ travels $C\to D$, so it is $10+12+8+20 = 50$; $A-D-C-B-A$ travels $D\to C$, so it is $20+14+12+10 = 56$; $A-B-D-C-A$ also travels $D\to C$, so it is $10+18+14+15 = 57$. (M1)(A1)
+4. Refined answer: travel $A-B-C-D-A$, 50 minutes. The refinement leaves the original (clockwise) tour best, because it uses the cheaper $C\to D$ direction; the reverse tour rises to 56 minutes. (A1)
 
 ### Example 4: sensitivity of a minimum spanning tree (4 marks)
 
