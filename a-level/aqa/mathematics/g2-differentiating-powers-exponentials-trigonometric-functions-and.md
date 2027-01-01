@@ -105,7 +105,7 @@ The curve $y=3x^2-2\sqrt x+5e^{-x}$ passes through the point where $x=1$. Find t
 $y=3x^2-2x^{1/2}+5e^{-x}$ (B1).
 $\frac{dy}{dx}=6x-\frac{1}{\sqrt x}-5e^{-x}$ (M1 for derivative, A1).
 At $x=1$: $y=3-2+5e^{-1}=1+\frac5e\approx2.839$ (A1 for value), and gradient $m=6-1-5e^{-1}=5-\frac5e\approx3.161$ (A1).
-Tangent: $y-\left(1+\frac5e\right)=\left(5-\frac5e\right)(x-1)$, or approximately $y=3.16x-0.32$ (B1). **(5 marks)**
+Tangent: $y-\left(1+\frac5e\right)=\left(5-\frac5e\right)(x-1)$, or approximately $y=3.16x-0.32$ (B1). 
 
 ## Exam technique and mark-scheme wording
 
