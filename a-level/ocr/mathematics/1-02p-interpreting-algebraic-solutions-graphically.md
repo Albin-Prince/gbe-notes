@@ -118,6 +118,12 @@ Part (a) shows the sketch of $y=x^2$ and $y=5-x$. Use it to find the number of r
 7. State whether the equation $e^x=x$ has any real solutions, and why.
 8. For $f(x)=x^2$ and $g(x)=2-x$, how many solutions does the equation $2-x=x^2$ have?
 
+```youtube
+id: 7C3f-sYMNCU
+title: Solving Quadratic Equations Graphically - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. Three (the number of intersections equals the number of roots).

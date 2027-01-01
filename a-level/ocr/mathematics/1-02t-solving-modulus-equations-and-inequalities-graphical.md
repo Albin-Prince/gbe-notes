@@ -142,6 +142,12 @@ A bolt is acceptable if its diameter $d$ mm lies within $0.2$ mm of $12$ mm. Wri
 7. Write "the temperature $T$ is within $2^\circ\text{C}$ of $20^\circ\text{C}$" as a modulus inequality and solve it.
 8. Explain how a sketch of $y=|x-1|$ and $y=x$ shows the solution of $|x-1|=x$.
 
+```youtube
+id: kajCu-FeNvQ
+title: A-Level Maths: B7-10 Graphs: Solving Modulus Inequalities
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $x-2=3$ or $x-2=-3$, giving $x=5$ or $x=-1$ (M1, A1 each).

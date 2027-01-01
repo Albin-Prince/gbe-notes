@@ -121,6 +121,12 @@ $f(x)=e^{2x}$. Solve $f^{-1}(x)=3$.
 6. Show that $f(x)=\dfrac{3}{x}$ with domain $x \ne 0$ is self-inverse.
 7. Solve $f^{-1}(x)=2$ where $f(x)=x^2+1$, $x \ge 0$.
 
+```youtube
+id: PFyN9_DI95U
+title: A-Level Maths: B8-11 Functions: Introducing Inverse Functions and Restricting the Domain
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $fg(x)=3(x^2+1)-2=3x^2+1$ (A1); $gf(x)=(3x-2)^2+1=9x^2-12x+5$ (A1).

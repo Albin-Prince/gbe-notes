@@ -126,6 +126,12 @@ The graph of $y=|ax+b|$ passes through $(0,4)$ and has its vertex at $(2,0)$. Fi
 7. The graph of $y=|ax+b|$ has vertex at $(-1,0)$ and passes through $(0,3)$. Find $a$ and $b$ for $a>0$.
 8. Explain why $|3x+1|=-4$ has no solutions.
 
+```youtube
+id: OWWtZ1vT0Ik
+title: A-Level Maths B7-06 Graphs: Sketching the Modulus of a Linear Function
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $|x|=x$ if $x\geq 0$ and $|x|=-x$ if $x<0$.

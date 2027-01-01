@@ -137,6 +137,12 @@ Solve $7-2x\ge1$.
 7. Solve $9-x^2\ge0$.
 8. Explain why you cannot multiply both sides of $\frac{1}{x}>2$ by $x$ without considering the sign of $x$.
 
+```youtube
+id: f9L7ID5fyLM
+title: A-Level Maths: B5-08 [Inequalities: Solving General Inequalities (the BIG IDEA)]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $-3x<-3$, so $x>1$ (M1, A1).

@@ -127,6 +127,12 @@ Solve $x^6-9x^3+8=0$.
 7. Solve $4^{x}-3\cdot2^x+2=0$ by using $u=2^x$.
 8. Write the substitution you would use for $3x^2+2x-5=0$? (Careful: is this one of the disguised quadratics?)
 
+```youtube
+id: 84c100TyemU
+title: A-Level Maths: B3-23 [Quadratics: Solving More Complicated Equations Using Quadratic Methods]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $u=x^2$: $(u-3)(u-4)=0$, so $x=\pm\sqrt3$ or $x=\pm2$ (M1, M1, A1).

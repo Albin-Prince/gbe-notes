@@ -144,6 +144,12 @@ A dashed line $y = 3 - x$ has its shaded region above and to the right of the li
 7. The boundary $y = x^2 + 1$ is dashed and the shaded region contains $(0, 0)$. Write the inequality.
 8. Explain how you decide whether to use $\le$ or $\ge$ when the boundary is a solid line and the region is below it.
 
+```youtube
+id: 3lDUKqp9RFI
+title: A-Level Maths B5-27 [Inequalities: Draw and Shade a Region]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Solid, because the inequality includes equality ($\ge$): points on the line $y = 3x - 2$ are in the region.

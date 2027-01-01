@@ -184,6 +184,12 @@ Find $\{x : x > 2\} \cap \{x : x \le 5\}$ in interval notation and state which w
 7. Solve $\frac{x + 3}{x - 1} \le 0$.
 8. Explain why $x = 2$ is excluded from the solution of $\frac{1}{x - 2} > 0$, and write the solution set.
 
+```youtube
+id: _ODyxUiPUW0
+title: A-Level Maths B5-01 [Inequalities: Introducing Inequalities, Set Notation and Interval Notation]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $(-1, 4]$. Round bracket at $-1$ (strict), square bracket at $4$ (inclusive).

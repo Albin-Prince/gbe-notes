@@ -127,6 +127,12 @@ The graph of $y=f(x)$ passes through $(4, 2)$. Find the corresponding point on $
 6. Describe fully the transformation that maps $y=\sin x$ to $y=\sin(3x)$.
 7. The point $(-3, 6)$ lies on $y=f(x)$. Find the corresponding point on $y=2f(x-1)$.
 
+```youtube
+id: 6vDVgsRSUFo
+title: A-Level Maths: B9-20 [Graph Transformations: Transforming Graphs via ‘Replacing’]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Vertical translation up by 4: $\binom{0}{4}$ (1 mark).

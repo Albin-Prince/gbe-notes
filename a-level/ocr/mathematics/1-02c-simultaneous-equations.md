@@ -135,6 +135,12 @@ Let $a$ = adult tickets and $c$ = child tickets.
 7. The sum of two numbers is 20 and their product is 96. Use simultaneous equations to find them.
 8. Solve $x+2y=7$ and $x^2+y^2=10$.
 
+```youtube
+id: aSId_Kgjzfg
+title: A-Level Maths: B4-03 [Simultaneous Equations: Examples of One Linear and One Quadratic Equation]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Add the equations: $4x=8$, $x=2$; $y=-1$. Solution $(2,-1)$ (M1, A1).

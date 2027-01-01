@@ -144,6 +144,12 @@ By sketching $y=\dfrac{6}{x}$ and $y=x+1$ on the same axes, find how many soluti
 7. A curve has graph $y=\dfrac{k}{x^2}$ and passes through $(2,3)$. Find $k$ and state the equation of the curve.
 8. How many times does the line $y=2$ meet $y=\dfrac{3}{x}$? Explain.
 
+```youtube
+id: 0rNOJNW2qGI
+title: A-Level Maths: B7-18 [Graphs: Introducing Reciprocal Graphs of the form y = a/x]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $x=0$ and $y=0$ (the axes).

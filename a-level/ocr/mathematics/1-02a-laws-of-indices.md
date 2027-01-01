@@ -139,6 +139,12 @@ Simplify $\left(\dfrac{16}{81}\right)^{-3/4}$.
 7. Evaluate $\left(\dfrac{4}{25}\right)^{-1/2}$.
 8. Explain why $a^0=1$ for $a\neq0$.
 
+```youtube
+id: HlPnLOPmapE
+title: A-Level Maths: B1-01 [Indices: The Laws of Indices]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $16^{3/4}=(2^4)^{3/4}=2^3=8$ (M1 for $2^4$, A1).

@@ -142,6 +142,12 @@ Express $\dfrac{x^2+3}{(x-1)(x+2)}$ in partial fractions.
 6. Express $\dfrac{3}{(x-2)(x+1)(x+3)}$ in partial fractions.
 7. Explain how partial fractions help to expand $\dfrac{5x+1}{(x-1)(x+2)}$.
 
+```youtube
+id: 0Qdf8lYpWng
+title: A-Level Maths: B10-03 Algebraic Fractions: Introducing Partial Fractions via Substitution
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $\dfrac{A}{x-1}+\dfrac{B}{x+2}$; $5x+1=A(x+2)+B(x-1)$; $A=2$, $B=3$ (M1, A1 each). Answer: $\dfrac{2}{x-1}+\dfrac{3}{x+2}$ (A1).

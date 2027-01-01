@@ -132,6 +132,12 @@ Write $x^2+6x-7$ in the form $(x+p)^2+q$ and state the minimum value of the func
 7. For $x^2-6x+5=0$, find the roots and use them to write the equation in the form $(x-p)(x-q)=0$.
 8. Explain what a positive discriminant that is not a square tells you about the roots.
 
+```youtube
+id: PUo0zoEdHl8
+title: A-Level Maths: B3-17 [Quadratics: Using the Discriminant to Find How Many Roots a Quadratic Has]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $\Delta=(-7)^2-4(1)(12)=49-48=1$ (M1, A1).

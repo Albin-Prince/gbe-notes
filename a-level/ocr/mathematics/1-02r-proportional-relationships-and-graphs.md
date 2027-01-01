@@ -116,6 +116,12 @@ A taxi charges a fixed £3 plus £2 per mile, so the cost is $C=2m+3$. Explain w
 7. If $y\propto x^2$ and $y$ is multiplied by $9$, by what factor has $x$ changed?
 8. Explain the difference between "linear" and "proportional".
 
+```youtube
+id: G9AxMH2Mrcg
+title: A-Level Maths: B7-26 [Proportion: Introducing Direct Proportion and Inverse Proportion]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $y=kx$ (or $y\propto x$).

@@ -133,6 +133,12 @@ Show that $2x^2-8x+11>0$ for all real $x$.
 7. The maximum value of $y=4-2(x+3)^2$ is $k$. State $k$ and the range of $y$.
 8. A quadratic has completed-square form $2(x-1)^2-8$. Solve $2(x-1)^2-8=0$.
 
+```youtube
+id: bURDMR3JiFI
+title: A-Level Maths: B3-08 [Quadratics: Introducing Completing the Square with the form x^2 + bx + c]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $(x+5)^2-25+3=(x+5)^2-22$ (M1, A1).

@@ -129,6 +129,12 @@ State the period, amplitude and maximum value of $y=3-2\cos(4x)$.
 6. The point $(2, 5)$ lies on $y=f(x)$. Find the point on $y=f(4x-12)$.
 7. The curve $y=f(x)$ has a minimum at $(2,-3)$. Find the minimum of $y=2f(x-1)+4$.
 
+```youtube
+id: lokEdLotXT4
+title: A-Level Maths: B9-21 Graph Transformations: Combining Transformations - Does the Order Matter?
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Translation left 2: $\binom{-2}{0}$, then translation down 5: $\binom{0}{-5}$ (order of the two translations is free) (2 marks).

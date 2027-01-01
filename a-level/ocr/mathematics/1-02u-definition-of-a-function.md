@@ -122,6 +122,12 @@ Explain why $h(x)=x^2+1$ with domain $x \in \mathbb{R}$ has no inverse function.
 6. Give the largest possible domain of $h(x)=\ln(x-2)$.
 7. The curve $x^2+y^2=16$ is not a function $y=f(x)$. Give two input values for $x$ that show the problem, and write the rule for the top half.
 
+```youtube
+id: MrOCHA8qnDo
+title: A-Level Maths: B8-01 Functions: What is a Function?
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $x \ne \frac{7}{2}$, i.e. $\{x \in \mathbb{R} : x \ne 3.5\}$ (the denominator $2x-7$ must not be zero).

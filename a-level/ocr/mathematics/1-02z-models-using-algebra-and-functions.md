@@ -136,6 +136,12 @@ The depth of water in a harbour is modelled by $d(t)=3+2\sin(30t)^\circ$ for $t$
 6. Give one assumption and one limitation of a quadratic model for the braking distance of a car.
 7. The depth of a river is modelled by $d=1.5e^{-0.05t}$ metres $t$ years after 2020. Predict the depth in 2025 and say why the model cannot hold forever.
 
+```youtube
+id: BLbR0SWFqdw
+title: A-Level Maths: B11-00 Introduction to Modelling
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Gradient 8: each item adds £8 to the cost (1 mark); constant 150: fixed cost when $n=0$ is £150 (1 mark).

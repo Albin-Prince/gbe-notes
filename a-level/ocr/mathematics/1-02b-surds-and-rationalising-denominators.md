@@ -128,6 +128,12 @@ Solve $x^2=8$, leaving your answer in simplified surd form, and explain why a ne
 7. Solve $x^2=12$, giving exact answers.
 8. Show that $\sqrt{18}+\sqrt2=4\sqrt2$.
 
+```youtube
+id: x25DsjbilsM
+title: A-Level Maths: B2-08 [Surds: Introducing Rationalising the Denominator Part 1]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $\sqrt{63}=\sqrt{9\times7}=3\sqrt7$ (1 mark).

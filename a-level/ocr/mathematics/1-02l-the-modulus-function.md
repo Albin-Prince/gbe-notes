@@ -164,6 +164,12 @@ Find the set of $x$ for which the distance from $x$ to $5$ is at least $3$.
 7. Solve $|x - 2| < |x + 3|$.
 8. Explain what $|x - a|$ measures and use it to solve $|x - 4| \ge 2$.
 
+```youtube
+id: sWlo7qZPFsw
+title: A-Level Maths: B7-05 Graphs: Introducing the Modulus Function
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $|-7| = 7$; $|3 - 8| = |-5| = 5$.

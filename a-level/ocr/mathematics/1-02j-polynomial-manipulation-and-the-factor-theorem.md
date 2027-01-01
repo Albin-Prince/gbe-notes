@@ -154,6 +154,12 @@ Solve $x^3 - 2x^2 - 5x + 6 = 0$.
 7. Divide $2x^3 + x^2 - 8x + 5$ by $(x - 1)$ and state the quotient and remainder.
 8. Explain why the factor theorem is a special case of the remainder theorem.
 
+```youtube
+id: lyMwX8_QZIc
+title: A-Level Maths: B6-11 [Polynomials: Introducing the Factor Theorem]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Degree $3$; leading coefficient $4$; constant term $7$.

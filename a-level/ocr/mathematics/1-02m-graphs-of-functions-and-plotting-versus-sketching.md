@@ -155,6 +155,12 @@ Sketch $y = \frac{1}{x}$.
 7. The graph of $y = f(x)$ passes through $(0, 0)$, $(2, 0)$ and has a maximum at $(1, 3)$. Describe what this tells you about the solutions of $f(x) = 2$.
 8. Explain why the $y$-intercept of $y = (x - 2)^2 + 5$ is $(0, 9)$.
 
+```youtube
+id: vd714NIXZd4
+title: CURRENT SPEC A-Level Maths Graphs YOU MUST KNOW HOW TO SKETCH!
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Plotting uses a table of values and accurate points on a scale; sketching shows the essential shape and key features without an exact scale.

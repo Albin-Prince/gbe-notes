@@ -164,6 +164,12 @@ Solve $\dfrac{2}{x} + \dfrac{3}{x + 1} = 2$.
 7. Solve $\dfrac{1}{x} + \dfrac{1}{x - 2} = 1$, rejecting any invalid root.
 8. Explain the difference between cancelling a factor and cancelling a term, with an example.
 
+```youtube
+id: JLueXZuWYP0
+title: A-Level Maths: B6-16 Rational Expressions: Introducing Simplifying Algebraic Fractions
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $x = 2$ and $x = -5$ (denominator zero).

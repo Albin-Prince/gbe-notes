@@ -113,6 +113,12 @@ Find the coordinates of the points where $y=x^2+1$ meets $y=3x-1$.
 7. Solve $x^2+2=3x-2$ and interpret your answer as intersections of two graphs.
 8. How many times do $y=\dfrac{2}{x}$ and $y=x$ meet?
 
+```youtube
+id: yGyaEpz6hU8
+title: A-Level Maths: B7-23 [Graphs: Introducing finding Points of Intersection]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $x=2$ and $x=4$ (the $x$-coordinates of the intersections).

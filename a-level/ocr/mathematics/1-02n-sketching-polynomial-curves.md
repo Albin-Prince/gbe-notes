@@ -134,6 +134,12 @@ Sketch $y=(x-1)(x+2)(x+3)$.
 7. Sketch $y=-(x+2)(x-1)^2$: state the root behaviour and the end directions.
 8. For $y=x(x-1)^2(x+2)$, state the behaviour at each root and the end direction for $x\to+\infty$.
 
+```youtube
+id: pRu31H6qG4k
+title: A-Level Maths: B7-02 [Graphs: Sketching Quadratics, Cubics, Quartics and Quintics]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Root $x=2$ (double: touch), root $x=-5$ (simple: cross) (A1, A1).
