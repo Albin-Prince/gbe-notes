@@ -81,7 +81,7 @@ That completes both proofs. The same argument shows the result is valid for ever
 
 ## Worked examples
 
-### Example 1: check both formulae for a fair die (4 marks)
+### Example 1: check both formulae for a fair die (2 marks)
 
 Use the definition to verify $E(X)=\frac72$ and $\operatorname{Var}(X)=\frac{35}{12}$ for $n=6$.
 
@@ -90,7 +90,7 @@ Use the definition to verify $E(X)=\frac72$ and $\operatorname{Var}(X)=\frac{35}
 3. $\operatorname{Var}(X)=\frac{91}{6}-\frac{49}{4}=\frac{182-147}{12}=\frac{35}{12}$. (A1)
 4. Formula check: $\frac{n^2-1}{12}=\frac{36-1}{12}=\frac{35}{12}$.
 
-### Example 2: prove $\sum_{r=1}^{n} r^2$ by induction (6 marks)
+### Example 2: prove $\sum_{r=1}^{n} r^2$ by induction (4 marks)
 
 Prove by induction that $\sum_{r=1}^{n} r^2=\frac{n(n+1)(2n+1)}{6}$ for $n\ge1$.
 
@@ -106,7 +106,7 @@ $=\frac{k+1}{6}\left[2k^2+k+6k+6\right]=\frac{(k+1)(2k^2+7k+6)}{6}=\frac{(k+1)(k
 2. $\operatorname{Var}(X)=\frac{15}{2}-\frac{25}{4}=\frac{30-25}{4}=\frac54$. (M1)
 3. Formula: $\frac{n^2-1}{12}=\frac{15}{12}=\frac54$. Agrees. (A1)
 
-### Example 4: derive the variance from $(x-\bar x)^2$ (5 marks)
+### Example 4: derive the variance from $(x-\bar x)^2$ (3 marks)
 
 For uniform $X$ on $1,\ldots,n$, show that $\frac1n\sum (r-\mu)^2=\frac{n^2-1}{12}$, where $\mu=\frac{n+1}{2}$.
 

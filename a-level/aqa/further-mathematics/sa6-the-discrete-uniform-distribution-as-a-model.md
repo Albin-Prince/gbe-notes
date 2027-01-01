@@ -71,7 +71,7 @@ Real dice and spinners can be biased; people choosing "at random" are often not 
 
 ## Worked examples
 
-### Example 1: a fair die (5 marks)
+### Example 1: a fair die (3 marks)
 
 $X$ is the score on a fair die. Find $E(X)$, $\operatorname{Var}(X)$, $\sigma$ and $P(X\ge 5)$.
 
@@ -80,7 +80,7 @@ $X$ is the score on a fair die. Find $E(X)$, $\operatorname{Var}(X)$, $\sigma$ a
 3. $\sigma=\sqrt{\frac{35}{12}}=1.708$ (3 d.p.). (A1)
 4. $P(X\ge 5)=P(5)+P(6)=\frac26=\frac13$. (A1)
 
-### Example 2: a 20-sided spinner (5 marks)
+### Example 2: a 20-sided spinner (1 marks)
 
 A fair spinner is numbered 1 to 20. Find $E(X)$, $\operatorname{Var}(X)$ and $E(3X-2)$, $\operatorname{Var}(3X-2)$.
 
@@ -96,7 +96,7 @@ $X$ is equally likely to take the values $1,\ldots,n$. Given $E(X)=12.5$, find $
 1. $\frac{n+1}{2}=12.5$, so $n+1=25$ and $n=24$. (M1 A1)
 2. $\operatorname{Var}(X)=\frac{24^2-1}{12}=\frac{575}{12}=47.917$ (3 d.p.). (M1 A1)
 
-### Example 4: a random digit as a model (5 marks)
+### Example 4: a random digit as a model (1 marks)
 
 A computer gives a random digit from 0 to 9, each equally likely. Find the mean and variance and explain one limitation of using this as a model for real PIN digits.
 

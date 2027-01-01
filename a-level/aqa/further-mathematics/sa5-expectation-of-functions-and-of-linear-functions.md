@@ -77,7 +77,7 @@ If the probabilities contain an unknown constant $k$, use $\sum p_i=1$ to find $
 
 ## Worked examples
 
-### Example 1: $E(X)$, $E(X^2)$ and a linear function (6 marks)
+### Example 1: $E(X)$, $E(X^2)$ and a linear function (4 marks)
 
 $X$ has the distribution below. Find $E(X)$, $E(X^2)$, $\operatorname{Var}(X)$ and $\operatorname{Var}(2X+1)$.
 
@@ -107,7 +107,7 @@ Using the same table, find $E((X-1)^2)$ and $E(2^X)$.
 2. $E((X-1)^2)=0.1+0+0.4+0.8=1.3$. (M1 A1)
 3. $E(2^X)=0.1+0.6+1.6+1.6=3.9$. (M1 A1)
 
-### Example 3: linear function with given $E(X)$ and $\operatorname{Var}(X)$ (3 marks)
+### Example 3: linear function with given $E(X)$ and $\operatorname{Var}(X)$ (1 marks)
 
 $Y$ has $E(Y)=4$ and $\operatorname{Var}(Y)=3$. Find $E(2Y-5)$ and $\operatorname{Var}(2Y-5)$.
 
@@ -115,7 +115,7 @@ $Y$ has $E(Y)=4$ and $\operatorname{Var}(Y)=3$. Find $E(2Y-5)$ and $\operatornam
 2. $\operatorname{Var}(2Y-5)=2^2\operatorname{Var}(Y)=4(3)=12$. (A1)
 The $-5$ shifts the values but does not change the spread.
 
-### Example 4: unknown constant, then a profit function (6 marks)
+### Example 4: unknown constant, then a profit function (2 marks)
 
 $X$ is the number of items a shop sells per day, with $P(X=x)=kx$ for $x=1,2,3,4$. Each day costs £25 to run and each item gives £18 profit. Find the expected daily profit.
 
