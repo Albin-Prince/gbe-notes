@@ -108,7 +108,7 @@ A factory wants to estimate the mean length of a component to within $\pm1.5$ mm
 2. Rearranging: $\sqrt n\ge\frac{1.96\times5}{1.5}=6.533$, so $n\ge\left(\frac{1.96\times5}{1.5}\right)^2=42.68$ (M1).
 3. $n$ must be a whole number and must be large enough, so $n=43$ (A1).
 
-### Example 4: 90 % interval and interpretation (4 marks)
+### Example 4: 90 % interval and interpretation (5 marks)
 
 A random sample of 50 students from a normal population with $\sigma=8$ minutes has mean journey time $\bar x=20.4$ minutes. Find a 90 % confidence interval and interpret it.
 
@@ -136,7 +136,7 @@ A random sample of 50 students from a normal population with $\sigma=8$ minutes 
 4. Rounding the sample size down: $n=42$ from $42.68$. Correct: always round up to 43.
 5. Saying "there is a 95 % probability that $\mu$ is in this interval". Correct: "about 95 % of such intervals contain $\mu$".
 6. Forgetting that a higher confidence level makes the interval wider, and choosing the narrower interval as "better" in a comparison.
-7. Thinking that quadrupling the sample size halves the margin: correct, because the width has $\frac{1}{\sqrt n}$; doubling $n$ only divides the width by $\sqrt2$.
+7. Thinking that doubling the sample size halves the margin: the width has $\frac{1}{\sqrt n}$, so doubling $n$ only divides the width by $\sqrt2$; quadrupling $n$ is needed to halve it.
 8. Writing the answer without units or without stating the parameter it refers to.
 
 ## Self-check quiz
