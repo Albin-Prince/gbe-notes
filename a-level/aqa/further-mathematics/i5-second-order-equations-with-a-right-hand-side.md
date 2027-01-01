@@ -80,7 +80,7 @@ Write $y=y_c+y_p$. Use initial conditions (values of $y$ and $y'$ at $x=0$) or b
 
 ## Worked examples
 
-### Example 1: exponential right-hand side (5 marks)
+### Example 1: exponential right-hand side (3 marks)
 
 Solve $y''-3y'+2y=e^{3x}$.
 
@@ -89,7 +89,7 @@ Solve $y''-3y'+2y=e^{3x}$.
 3. Substitute: $9ke^{3x}-9ke^{3x}+2ke^{3x}=e^{3x}$, so $2ke^{3x}=e^{3x}$ and $k=\frac12$. (A1)
 4. General solution: $y=Ae^{x}+Be^{2x}+\frac12 e^{3x}$. (A1)
 
-### Example 2: polynomial right-hand side with initial conditions (8 marks)
+### Example 2: polynomial right-hand side with initial conditions (7 marks)
 
 Solve $y''+y'-2y=4x+1$ with $y(0)=0$ and $y'(0)=0$.
 
@@ -101,7 +101,7 @@ Solve $y''+y'-2y=4x+1$ with $y(0)=0$ and $y'(0)=0$.
 6. Subtract: $3A=-\frac12$, so $A=-\frac16$, and $B=\frac32+\frac16=\frac53$. Check: $-2(-\frac16)+\frac53-2=\frac13+\frac53-2=0$. (M1, A1)
 7. Answer: $y=-\frac16 e^{-2x}+\frac53 e^{x}-2x-\frac32$. (A1)
 
-### Example 3: trigonometric right-hand side (6 marks)
+### Example 3: trigonometric right-hand side (4 marks)
 
 Solve $y''-y'-2y=\cos x$.
 

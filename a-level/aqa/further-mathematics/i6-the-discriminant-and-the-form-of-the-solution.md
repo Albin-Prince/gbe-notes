@@ -73,7 +73,7 @@ In a damped spring–mass model $m\ddot x+c\dot x+kx=0$ the auxiliary equation i
 
 ## Worked examples
 
-### Example 1: classify three equations and write each CF (5 marks)
+### Example 1: classify three equations and write each CF (4 marks)
 
 Write down the form of the complementary function for (a) $y''-5y'+6y=0$, (b) $y''+6y'+9y=0$, (c) $y''+2y'+5y=0$.
 
@@ -81,7 +81,7 @@ Write down the form of the complementary function for (a) $y''-5y'+6y=0$, (b) $y
 2. (b) $a=6$, $b=9$: $\Delta=36-36=0$. Repeated root $m=-\frac{6}{2}=-3$. (M1) CF: $y_c=(A+Bx)e^{-3x}$. (A1)
 3. (c) $a=2$, $b=5$: $\Delta=4-20=-16<0$. Then $\alpha=-\frac{2}{2}=-1$ and $\beta=\frac{\sqrt{16}}{2}=2$. (M1) CF: $y_c=e^{-x}(A\cos 2x+B\sin 2x)$. (A1)
 
-### Example 2: find the constants from the required form (5 marks)
+### Example 2: find the constants from the required form (4 marks)
 
 The equation $y''+ky'+4y=0$ has constant $k$. Find the values of $k$ for which the general solution (a) has a repeated root, (b) oscillates, (c) is the sum of two distinct exponentials.
 
