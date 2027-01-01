@@ -158,6 +158,12 @@ Find the range of $y=\arctan(x^2)$ for real $x$.
 7. Find the range of $y=\sec x$ for $-\dfrac{\pi}{2}<x<\dfrac{\pi}{2}$.
 8. Explain why the domain of $\arcsin x$ is restricted to $[-1,1]$.
 
+```youtube
+id: c-Av9XSzQo8
+title: Trigonometry : Graphs of sec, cosec and cot : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Domain $x\neq n\pi$; range $|y|\ge1$ (1 mark each).

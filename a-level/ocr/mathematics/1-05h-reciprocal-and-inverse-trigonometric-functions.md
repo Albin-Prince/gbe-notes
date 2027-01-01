@@ -149,6 +149,18 @@ Find the exact value of $\arcsin\left(-\dfrac{\sqrt3}{2}\right)$ and $\arccos\le
 7. State the domain and principal range of $\arcsin x$.
 8. Show that $\tan\theta\cdot\cot\theta=1$ for $\theta$ where both are defined.
 
+```youtube
+id: zXRy32ahN94
+title: A-Level Maths: E4-01 Trigonometry: Introducing cosec(x), sec(x) & cot(x)
+channel: TLMaths
+```
+
+```youtube
+id: YPgh0UVydR8
+title: A-Level Maths: E4-08 Trigonometry: Introducing arcsin(x)
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $\sec\theta=\dfrac{1}{\cos\theta}$, $\operatorname{cosec}\theta=\dfrac{1}{\sin\theta}$, $\cot\theta=\dfrac{\cos\theta}{\sin\theta}$ (1 mark each, 3 total).

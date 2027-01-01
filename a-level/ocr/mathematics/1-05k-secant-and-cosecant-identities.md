@@ -143,6 +143,12 @@ Solve $2\tan^2\theta + \sec^2\theta = 5$ for $0^\circ \le \theta \le 360^\circ$,
 7. Solve $\cot^2\theta = 3$ for $0 \le \theta < \pi$, giving exact answers.
 8. Explain why $\operatorname{cosec}\theta = \frac{1}{3}$ has no solutions.
 
+```youtube
+id: YXTAotqt2iI
+title: A-Level Maths: E5-05 Trigonometric Identities: Proving 1 + cot^2 θ = cosec^2 θ
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $\sec\theta = \frac{1}{\cos\theta}$ (undefined where $\cos\theta = 0$); $\operatorname{cosec}\theta = \frac{1}{\sin\theta}$ (undefined where $\sin\theta = 0$); $\cot\theta = \frac{\cos\theta}{\sin\theta}$ (undefined where $\sin\theta = 0$) (3 marks).

@@ -146,6 +146,12 @@ Solve $\tan 2\theta = 1$ for $0 \le \theta < \pi$. Give exact answers.
 7. Prove that $\cos(A + B) + \cos(A - B) \equiv 2\cos A\cos B$.
 8. Given $\tan\theta = \frac{3}{4}$ and $\theta$ is acute, find the exact value of $\sin 2\theta$.
 
+```youtube
+id: 9GmeJEPTXJo
+title: A-Level Maths: E6-11 Compound Angles: Introducing the Double Angle Formulae
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $\sin(A+B) = \sin A\cos B + \cos A\sin B$; $\sin(A-B) = \sin A\cos B - \cos A\sin B$; $\cos(A+B) = \cos A\cos B - \sin A\sin B$; $\cos(A-B) = \cos A\cos B + \sin A\sin B$ (1 mark each).

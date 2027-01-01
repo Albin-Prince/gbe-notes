@@ -150,6 +150,12 @@ Find the exact value of $\tan225^\circ$.
 7. Find the exact value of $\sec60^\circ$.
 8. Explain how to use the reference angle and CAST to find $\cos210^\circ$.
 
+```youtube
+id: UjgOR07zOzY
+title: Exact trigonometric values - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $\sin45^\circ=\dfrac{\sqrt2}{2}$ (1 mark).

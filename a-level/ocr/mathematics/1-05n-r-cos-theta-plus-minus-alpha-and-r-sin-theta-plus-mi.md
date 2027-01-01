@@ -132,6 +132,12 @@ Express $5\cos\theta + 2\sin\theta$ in the form $R\cos(\theta - \alpha)$ with $R
 7. Explain why $3\cos\theta + 4\sin\theta = 6$ has no solutions.
 8. Write $4\cos\theta - 3\sin\theta$ in the form $R\cos(\theta + \alpha)$ with $0^\circ < \alpha < 90^\circ$.
 
+```youtube
+id: Nfyfp0dP9io
+title: A-Level Maths: E6-16 Equivalent Forms: Writing acosθ + bsinθ in the form rcos(θ±α) or rsin(θ±α)
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $R = \sqrt{a^2 + b^2}$ and $\tan\alpha = \frac{b}{a}$, with $\alpha$ in the quadrant where $\cos\alpha$ has the sign of $a$ and $\sin\alpha$ the sign of $b$ (2 marks).

@@ -150,6 +150,12 @@ A chord of a circle of radius $5$ cm subtends an angle of $\frac{2\pi}{3}$ radia
 7. A chord of a circle of radius $6$ cm subtends $\frac{\pi}{2}$ radians at the centre. Find the area of the smaller segment, in exact form.
 8. Why must angles be in radians when using $s=r\theta$?
 
+```youtube
+id: zjla0LCuiCE
+title: Arc Length and Area of Sectors (radians) : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $150\times\dfrac{\pi}{180}=\dfrac{5\pi}{6}$ (1 mark).

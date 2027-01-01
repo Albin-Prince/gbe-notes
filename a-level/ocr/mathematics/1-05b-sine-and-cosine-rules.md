@@ -168,6 +168,12 @@ A boat leaves harbour $H$ and sails $12$ km on a bearing of $060^\circ$ to point
 7. Why does the cosine rule not have an ambiguous case?
 8. Explain how you would find the bearing of $P$ from $Q$ when you know the bearing of $Q$ from $P$ is $120^\circ$.
 
+```youtube
+id: U2sNPD7KOyw
+title: The Sine Rule and The Cosine Rule
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $\dfrac{b}{\sin70^\circ}=\dfrac{9.0}{\sin50^\circ}$ (M1), $b=\dfrac{9.0\sin70^\circ}{\sin50^\circ}=11.0$ cm (3 s.f.) (A1).

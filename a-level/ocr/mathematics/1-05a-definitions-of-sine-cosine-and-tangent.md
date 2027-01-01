@@ -135,6 +135,12 @@ In a right-angled triangle the hypotenuse is 10 cm and an acute angle is $35^\ci
 6. Explain why $\tan\theta$ has period $180^\circ$ but $\sin\theta$ has period $360^\circ$.
 7. Write $\tan\frac{\pi}{3}$ as an exact value.
 
+```youtube
+id: PHARBTwF89k
+title: A-Level Maths: E3-01 [Trig Graphs: Sketching sin(x), cos(x) & tan(x) from the Unit Circle]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Hypotenuse $= \sqrt{7^2 + 24^2} = \sqrt{625} = 25$ cm; $\sin\theta = \tfrac{7}{25}$. (2 marks)

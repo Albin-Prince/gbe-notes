@@ -137,6 +137,12 @@ Sketch $y=2\sin x$ for $0\le x\le360^\circ$, stating its amplitude and period.
 7. How many solutions does $\sin3x=\frac12$ have in $0^\circ\le x\le360^\circ$?
 8. Explain why the sine graph is symmetric about $x=90^\circ$.
 
+```youtube
+id: VvcQOIsr6iU
+title: Trigonometric Graphs
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. Range $-1\le y\le1$; period $2\pi$ radians (1 mark).

@@ -125,6 +125,12 @@ Prove that $\sec^2\theta - \operatorname{cosec}^2\theta \equiv \tan^2\theta - \c
 7. Prove that $\cot\theta + \tan\theta \equiv 2\operatorname{cosec} 2\theta$ for $\sin\theta\cos\theta \ne 0$.
 8. Explain what is wrong with "proof" by checking $\theta = 45^\circ$.
 
+```youtube
+id: -HAJ7VnzRrc
+title: A-Level Maths: E8-01 Proving Trigonometric Identities: The Methods
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Work on the more complicated side (usually the one with fractions or more terms) and transform it into the other; this avoids assuming the result you must prove (1 mark).

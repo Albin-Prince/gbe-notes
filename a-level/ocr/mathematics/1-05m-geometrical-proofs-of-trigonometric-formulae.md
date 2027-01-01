@@ -153,6 +153,12 @@ Prove that the area of triangle $ABC$ with sides $a = BC$, $b = CA$ and included
 7. Starting from $\sin(A - B) = \sin A\cos B - \cos A\sin B$, find $\sin(A + B)$.
 8. Explain why a diagram drawn with acute angles can still prove a result for all angles.
 
+```youtube
+id: KaxRZkO0aPY
+title: A-Level Maths: E6-01 Compound Angles: Proving the Compound Angle Formulae
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $(\cos\theta, \sin\theta)$; Pythagoras gives $\cos^2\theta + \sin^2\theta = 1$ (2 marks).

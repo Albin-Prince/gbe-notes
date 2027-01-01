@@ -144,6 +144,12 @@ Simplify $\frac{\sin^3\theta + \sin\theta\cos^2\theta}{\cos\theta}$ for $\cos\th
 7. Show that $(\sin\theta + \cos\theta)^2 \equiv 1 + 2\sin\theta\cos\theta$.
 8. Explain why $\tan 90^\circ$ is not defined.
 
+```youtube
+id: SifUQHn9f78
+title: Trigonometric Identities
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $\sin^2\theta + \cos^2\theta \equiv 1$; $\tan\theta \equiv \frac{\sin\theta}{\cos\theta}$ for $\cos\theta \ne 0$ (1 mark each).

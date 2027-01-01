@@ -137,6 +137,12 @@ Using the model in Example 3, find the times in the day when the temperature is 
 7. Give two limitations of a sinusoidal model for outdoor temperature.
 8. Explain why the domain of a model should be restricted in a real context.
 
+```youtube
+id: 2c4-PvymsHM
+title: A level Edexcel June 2022 Paper 2 Q9 - Trigonometric functions - Modelling | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Maximum $11$, minimum $3$, amplitude $4$, period $\frac{360^\circ}{20} = 18$ (units of $t$) (2 marks).

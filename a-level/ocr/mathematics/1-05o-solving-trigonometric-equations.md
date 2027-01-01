@@ -139,6 +139,12 @@ Solve $2\sin\theta = \tan\theta$ for $0^\circ \le \theta < 360^\circ$.
 7. Solve $\sin\theta + \sqrt{3}\cos\theta = 1$ for $0^\circ \le \theta < 360^\circ$, giving answers to 1 decimal place.
 8. Explain why dividing $\sin\theta\cos\theta = \sin\theta$ by $\sin\theta$ is wrong, and state the full solution for $0^\circ \le \theta < 360^\circ$.
 
+```youtube
+id: _McuKeG9DQI
+title: Solving Trigonometric Equations
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $\sin$: principal value in $[-90^\circ, 90^\circ]$, period $360^\circ$; $\cos$: $[0^\circ, 180^\circ]$, period $360^\circ$; $\tan$: $(-90^\circ, 90^\circ)$, period $180^\circ$ (3 marks).

@@ -122,6 +122,12 @@ A circle has radius $5$ cm. A chord subtends an angle of $1.2$ radians at the ce
 7. In $\frac12 ab\sin C$, if $a$ is doubled and $C$ is $30^\circ$, how does the area change?
 8. Explain why two different angles can give the same triangle area when $a$ and $b$ are fixed.
 
+```youtube
+id: eUJdseG2j40
+title: Area of a Triangle - 1/2 absin(C) - GCSE Higher Maths
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. Area $=\frac12(7)(9)\sin40^\circ=31.5\times0.6428=20.2$ cm$^2$ (3 s.f.) (M1, A1).

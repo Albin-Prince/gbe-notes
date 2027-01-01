@@ -132,6 +132,12 @@ Use the small-angle approximation to estimate $\cos0.1$ and state whether it is 
 7. Explain why $\tan\theta\approx\theta$ is not valid for $\theta=1$ rad.
 8. Find $\lim_{\theta\to0}\dfrac{\tan\theta-\sin\theta}{\theta^3}$ using the approximations.
 
+```youtube
+id: UpBNm-SsKPw
+title: Small Angle Approximations
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $\sin\theta\approx\theta$, $\cos\theta\approx1-\frac{\theta^2}{2}$, $\tan\theta\approx\theta$ for small $\theta$ in radians (1 mark).
