@@ -72,7 +72,7 @@ To solve $\dfrac{ax^2+bx+c}{dx^2+ex+f}\ge 0$, read where the curve is above the 
 
 ## Worked examples
 
-### Example 1 (5 marks)
+### Example 1 (4 marks)
 Sketch $y=\dfrac{x^2-9}{x^2-4}$, giving all asymptotes, intercepts and stationary points.
 
 1. Divide out: $y=1-\dfrac{5}{x^2-4}$; the denominator is $(x-2)(x+2)$ (M1).
@@ -152,6 +152,6 @@ channel: TLMaths
 3. $x^2+4=0$ has no real solutions, so there are no $x$-intercepts. At $x=0$, $y=\dfrac{4}{-1}=-4$: the $y$-intercept is $(0,-4)$. (B1 each)
 4. $2x^2+3x+1=2x^2+3x+1$, so divide term by term: $y=2x+3+\dfrac1x$. (M1 for dividing, A1)
 5. (a) Numerator $\to-5$, denominator $\to0^+$, so $y\to-\infty$. (b) $x^2-4\to+\infty$, so $-\dfrac{5}{x^2-4}\to0^-$ and $y\to1$ from below. (A1 each)
-6. Write $y=1+\dfrac{5}{x^2-4}$. Then $\dfrac{dy}{dx}=\dfrac{-10x}{(x^2-4)^2}$, zero only at $x=0$. At $x=0$, $y=\dfrac{1}{-4}=-\dfrac14$. Stationary point $\left(0,-\dfrac14\right)$, a minimum. (M1 for derivative, A1 for coordinates)
+6. Write $y=1+\dfrac{5}{x^2-4}$. Then $\dfrac{dy}{dx}=\dfrac{-10x}{(x^2-4)^2}$, zero only at $x=0$. At $x=0$, $y=\dfrac{1}{-4}=-\dfrac14$. Stationary point $\left(0,-\dfrac14\right)$, a local maximum of the middle branch (for example $y(1)=-\dfrac23<-\dfrac14$). (M1 for derivative, A1 for coordinates)
 7. Numerator zero at $x=\pm3$; denominator zero at $x=\pm2$. Signs: positive on $-2<x<2$ and on $\lvert x\rvert>3$; negative on $2<\lvert x\rvert<3$. So $x\le-3$, or $-2<x<2$, or $x\ge3$. (B1 for boundary values, B1 for correct intervals, B1 for excluding $\pm2$)
 8. $4x^2-1=2(2x^2+3)-7$, so $y=2-\dfrac{7}{2x^2+3}$. Horizontal asymptote $y=2$. (M1 for division, A1)
