@@ -141,6 +141,12 @@ A model says the moment of a force about a point is $M = k x$, where $x$ is a pe
 7. Find the unit of the spring constant $k$ in $F = kx$ and show it in base units.
 8. A moment of 12 N m is produced by a force acting 0.4 m from a pivot. Find the force.
 
+```youtube
+id: wamyHAcPPII
+title: Moments of forces | Ladder leaning against a smooth wall and rough floor (2/2)
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Moment $= Fd$ (force × perpendicular distance); unit N m (2 marks).

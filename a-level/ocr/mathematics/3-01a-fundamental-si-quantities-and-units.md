@@ -142,6 +142,12 @@ A force of $12$ N acts on a mass of $400$ g. Find the acceleration using $a = F/
 7. A string is described as "light and inextensible". State what each word means.
 8. A mass of 500 g is pushed with a force of 2 N. Calculate its acceleration and state its unit.
 
+```youtube
+id: unjIhYfShRk
+title: Conversions and Units
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. Length (metre, m), mass (kilogram, kg), time (second, s) (3 marks).

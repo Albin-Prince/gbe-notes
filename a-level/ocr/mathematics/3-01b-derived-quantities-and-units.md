@@ -131,6 +131,12 @@ A force on a moving object is modelled as $F = kv^2$, where $F$ is in N and $v$ 
 7. Show that the unit of the area under a speed–time graph is metres.
 8. Why is weight measured in newtons and not kilograms?
 
+```youtube
+id: YaedGrGazvw
+title: Compound Measures
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. A quantity defined from base quantities by a formula; examples: velocity (m/s), force (N), energy (J) (2 marks).
