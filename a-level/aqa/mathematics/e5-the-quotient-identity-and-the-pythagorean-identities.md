@@ -118,7 +118,7 @@ Solution: start with the left-hand side.
 
 - **Prove means prove.** Begin with "LHS =" (or "RHS =") and finish with a sentence such as "LHS = RHS, so the identity is proved". Never start by writing the identity and working down both sides.
 - **State the identity you use.** Write "using $\sin^2\theta+\cos^2\theta=1$" or "using $\sec^2\theta=1+\tan^2\theta$". Examiners award the method mark for the correct substitution.
-- **Show the factorisation and the cancellation.** In Example 3 the mark is for writing $1+\sin^2+\cos^2$ as $2+2\cos$ and factorising; jumping to $2\operatorname{cosec}x$ loses marks.
+- **Show the factorisation and the cancellation.** In Example 3 the mark is for expanding $\sin^2x+1+2\cos x+\cos^2x$ as $2+2\cos x$ and factorising; jumping to $2\operatorname{cosec}x$ loses marks.
 - **Exact values with a sign.** When finding $\cos\theta$ from $\sin\theta$, write "$\theta$ is in quadrant 4, so $\cos\theta>0$". That sentence earns the sign mark (B1).
 - **Do not divide by zero.** Add the condition such as $\sin\theta\ne0$ or $\cos\theta\ne0$ when you cancel.
 - **Which identity first?** If secant or tangent appears, try $\sec^2=1+\tan^2$. If everything is in $\sin$ and $\cos$, try $\sin^2+\cos^2=1$ and factorise as a difference of two squares.
