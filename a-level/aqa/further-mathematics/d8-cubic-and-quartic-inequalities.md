@@ -84,7 +84,7 @@ For $\dfrac{x+4}{x-3}\ge0$: critical values $-4$ and $3$. Test $x=-5$: $\frac{-1
 
 ## Worked examples
 
-### Example 1 (4 marks)
+### Example 1 (3 marks)
 
 Solve $x^3-2x^2-5x+6<0$.
 
@@ -120,7 +120,7 @@ Solve $(x-1)^2(x+3)>0$.
 
 Solution: $x>-3$ with $x\ne1$, that is $-3<x<1$ or $x>1$.
 
-### Example 4 (4 marks)
+### Example 4 (3 marks)
 
 Solve $\dfrac{x^2-4}{x-1}\le0$.
 

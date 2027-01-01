@@ -96,7 +96,7 @@ Use L'Hôpital's rule to find $\displaystyle\lim_{x\to0}\frac{1-\cos 3x}{x^2}$.
 
 Check by series: $1-\cos 3x=1-\left(1-\frac{(3x)^2}{2}+\cdots\right)=\frac{9x^2}{2}+\cdots$, so the limit is $\frac92$.
 
-### Example 3 (4 marks)
+### Example 3 (3 marks)
 
 Find $\displaystyle\lim_{x\to0}\frac{\sin x-x+\dfrac{x^3}{6}}{x^5}$.
 
