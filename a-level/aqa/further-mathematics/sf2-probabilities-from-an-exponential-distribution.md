@@ -74,19 +74,19 @@ The time $T$ minutes between calls at a call centre is modelled by $T \sim \oper
 
 Solution: $P(T > 5) = e^{-0.2 \times 5} = e^{-1} \approx 0.368$ (3 s.f.) (M1 A1). $P(5 < T < 10) = e^{-0.2 \times 5} - e^{-0.2 \times 10} = e^{-1} - e^{-2} \approx 0.367879 - 0.135335 = 0.233$ (3 s.f.) (M1 A1).
 
-### Example 2: three typical probabilities (5 marks)
+### Example 2: three typical probabilities (2 marks)
 
 A random variable $X \sim \operatorname{Exp}(\lambda)$ has mean 4. Find $P(X < 2)$, $P(X > 6)$ and $P(2 < X < 6)$.
 
 Solution: $\lambda = 1/4 = 0.25$ (M1). $P(X < 2) = 1 - e^{-0.25 \times 2} = 1 - e^{-0.5} \approx 0.393$ (M1 A1). $P(X > 6) = e^{-0.25 \times 6} = e^{-1.5} \approx 0.223$ (A1). $P(2 < X < 6) = e^{-0.5} - e^{-1.5} \approx 0.606531 - 0.223130 = 0.383$ (3 s.f.) (M1 A1).
 
-### Example 3: finding $\lambda$ (4 marks)
+### Example 3: finding $\lambda$ (2 marks)
 
 The time $X$ hours until a machine fails satisfies $X \sim \operatorname{Exp}(\lambda)$, and $P(X > 3) = 0.4$. Find $\lambda$ and the mean time until failure.
 
 Solution: $e^{-3\lambda} = 0.4$ (M1). Take logs: $-3\lambda = \ln 0.4 = -0.9163$, so $\lambda = \frac{0.9163}{3} = 0.305$ per hour (3 s.f.) (M1 A1). Mean $= 1/\lambda = 3.27$ hours (3 s.f.) (A1).
 
-### Example 4: finding a time from a probability (4 marks)
+### Example 4: finding a time from a probability (3 marks)
 
 For $X \sim \operatorname{Exp}(0.5)$ (time in minutes), find the time $a$ such that $P(X < a) = 0.9$.
 

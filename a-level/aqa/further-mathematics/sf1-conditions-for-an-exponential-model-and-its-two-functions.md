@@ -95,7 +95,7 @@ Calls arrive at a call centre at a constant average rate of $0.2$ per minute, in
 
 Solution: mean $= \frac{1}{\lambda} = \frac{1}{0.2} = 5$ minutes (M1 A1). Variance $= \frac{1}{\lambda^2} = \frac{1}{0.04} = 25$ minutes$^2$ (M1 A1). Standard deviation $= \frac{1}{\lambda} = 5$ minutes. Median $m$: $1 - e^{-0.2m} = 0.5$, so $e^{-0.2m} = 0.5$, $-0.2m = \ln 0.5$, $m = \frac{\ln 2}{0.2} \approx 3.47$ minutes (3 s.f.) (M1 A1). $P(T \le 5) = 1 - e^{-0.2 \times 5} = 1 - e^{-1} \approx 0.632$ (3 s.f.).
 
-### Example 3: finding $\lambda$ from the mean (4 marks)
+### Example 3: finding $\lambda$ from the mean (1 marks)
 
 A machine breaks down at a constant average rate, independently and one at a time. The mean time between breakdowns is 12 days. Find $\lambda$, write down the density and the distribution function of the waiting time $T$ days, and find $P(T \le 6)$.
 
