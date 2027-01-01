@@ -157,6 +157,12 @@ Sketch $y=e^{-x}$ and describe its shape.
 7. The curve $y=e^{x}$ is reflected in the $y$-axis. Write the equation of the new curve.
 8. Explain why $y=(-3)^x$ is not used as an exponential function for all real $x$.
 
+```youtube
+id: oUcjmGThMdc
+title: Exponential Graphs - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $(0,1)$ (1 mark): $7^0=1$.

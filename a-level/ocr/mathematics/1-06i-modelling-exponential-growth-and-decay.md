@@ -146,6 +146,12 @@ Give two reasons why this long-term prediction may be unreliable.
 7. Give one reason why an exponential growth model may fail in the long term for a population.
 8. The value of a machine is modelled by $V=24000e^{-0.1t}$. Find the time for its value to fall to £12 000.
 
+```youtube
+id: Vkf_7eEV6II
+title: Modelling exponential growth and decay | Introduction | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $N_0=50$ (1 mark).

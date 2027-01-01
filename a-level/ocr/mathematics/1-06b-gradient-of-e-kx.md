@@ -139,6 +139,12 @@ Find the gradient of $y=2^{x}$ at the point where $x=3$.
 7. The curve $y=e^{2x}-3e^{x}$ has a stationary point. Find its $x$-coordinate in exact form.
 8. Differentiate $y=3^{x}$.
 
+```youtube
+id: 5JNBFgIE4CA
+title: A-Level Maths: G2-06 Differentiation: Differentiating e^(kx)
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $\frac{dy}{dx}=5e^{5x}$ (1 mark).

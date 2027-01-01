@@ -157,6 +157,12 @@ Show that $\log_{27}9=\frac23$.
 7. Show that $\log_{8}4=\frac23$.
 8. Explain why $\ln(-3)$ is not defined.
 
+```youtube
+id: AZNOpZZZe_U
+title: A-Level Maths: F3-13 [Logarithms: Introducing The Natural Logarithm ln(x)]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $3$ (1 mark), since $4^3=64$.

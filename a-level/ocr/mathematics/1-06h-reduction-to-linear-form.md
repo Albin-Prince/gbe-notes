@@ -144,6 +144,12 @@ For a model $N=Ae^{-kt}$, a graph of $\ln N$ against $t$ has gradient $-0.15$ pe
 6. The gradient in Question 3 is positive. Does $y$ increase or decrease as $x$ increases? Explain.
 7. Why is a prediction made far beyond the data range less reliable?
 
+```youtube
+id: xH_IWUPUO-g
+title: Modelling Curves using logarithms : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\ln y=\ln a+n\ln x$ (1 mark); gradient $=n$, intercept $=\ln a$ (1 mark).

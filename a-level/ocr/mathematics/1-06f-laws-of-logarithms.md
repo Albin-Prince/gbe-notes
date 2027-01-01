@@ -145,6 +145,12 @@ Show that $\log_2 5\cdot\log_5 8=3$.
 7. Show that $\log_5 2\cdot\log_2 25=2$.
 8. Explain why $\log_2 x+\log_2(x-1)$ is undefined for $x=\frac12$.
 
+```youtube
+id: SKbjpf_PoZI
+title: Laws of Logarithms - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $\log_3 20$ (1 mark).

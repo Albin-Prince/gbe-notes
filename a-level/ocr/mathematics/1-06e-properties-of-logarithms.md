@@ -153,6 +153,12 @@ Given $\log_2 5\approx2.322$, write down $\log_5 2$ to 3 decimal places.
 7. Given $\log_3 2\approx0.631$, write down $\log_2 3$ to 3 decimal places.
 8. Solve $4^{x}=13$, giving $x$ to 3 significant figures.
 
+```youtube
+id: GJJUsvDOksQ
+title: Proofs of Logarithm rules : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $0$ (1 mark), since $3^0=1$.

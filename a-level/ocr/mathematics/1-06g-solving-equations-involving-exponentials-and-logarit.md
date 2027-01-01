@@ -147,6 +147,12 @@ Solve $\ln(e^{x}+1)=2$, giving $x$ in exact form.
 7. Solve $e^{x}-e^{-x}=0$ for the real value of $x$ (Hint: let $u=e^{x}$ and multiply by $u$).
 8. Solve $2^{2x}-9\cdot2^{x}+8=0$, giving exact answers in terms of $\ln$.
 
+```youtube
+id: Z4jtwG-Esko
+title: Logs - How to solve equations where x is in the power : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $x\ln5=\ln12$ (M1); $x=\frac{\ln12}{\ln5}=1.54396\ldots=1.54$ to 3 s.f. (A1).

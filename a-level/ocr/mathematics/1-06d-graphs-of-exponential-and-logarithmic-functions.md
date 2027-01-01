@@ -152,6 +152,12 @@ Explain how a sketch can show how many solutions $e^{x}=3-x$ has.
 7. Explain whether $y=\ln(2-x)$ is defined for $x=3$.
 8. Describe the two features of the graph of $y=\ln x$ that show it grows slowly.
 
+```youtube
+id: 0YTsxCObrqw
+title: AQA Core 3 1.02 Sketching with e^x and ln(x)
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $(1,0)$ (1 mark), since $\ln1=0$.
