@@ -113,7 +113,7 @@ Running activities and totals (M1):
 
 The histogram is 6, 6, 5, 3 over the intervals 0–1, 1–2, 2–3, 3–5 (A1). The peak is 6 workers, during the first two days (A1).
 
-### Example 3: a different project (6 marks)
+### Example 3: a different project (5 marks)
 
 A project has activities A (2 days, 3 workers, no predecessor), B (4 days, 2 workers, no predecessor), C (3 days, 2 workers, after A) and D (2 days, 1 worker, after both B and C). Find $T$, the critical path, and the resource histogram at earliest start. State the peak.
 
