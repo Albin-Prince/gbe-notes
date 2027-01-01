@@ -115,6 +115,12 @@ Find the value of $x$ where the gradient of $y=e^{2x}-8e^{x}$ is zero.
 6. For $y=\ln x^3$, show that $\frac{dy}{dx}=\frac{3}{x}$.
 7. Give the derivative of $e^{x^2}$ and name the rule used.
 
+```youtube
+id: b9ysGHf0otE
+title: Differentiation - e and ln
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $\frac{d}{dx}(e^{kx})=k e^{kx}$ and $\frac{d}{dx}(\ln x)=\frac{1}{x}$ (1 mark each).

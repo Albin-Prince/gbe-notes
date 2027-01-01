@@ -152,6 +152,12 @@ The curve $y=x^3+ax^2+b$ has a point of inflection at $x=1$. Find $a$.
 7. Explain the difference between a stationary point and a point of inflection.
 8. The curve $y=x^3+px$ has a point of inflection at $x=0$. Find $p$. (Hint: consider what $y''=0$ requires, and check the sign change.)
 
+```youtube
+id: x5YidHm2uEU
+title: A-Level Maths: G1-20 Differentiation: Convex & Concave / Concave Up & Concave Down
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $f''(x)>0$ (1 mark).

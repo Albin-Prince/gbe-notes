@@ -123,6 +123,12 @@ For $y = x^3$, find the point of inflection and state where the curve is convex.
 6. For $y = 2x^3 + 6x^2 + 5$, find the $x$-value of the point of inflection.
 7. A curve has $f'(2) = 0$ and $f''(2) = 0$. What else must you check to classify the point?
 
+```youtube
+id: eLtmyCOEzsU
+title: A-Level Maths: G3-19 Gradients: Finding Non-Stationary Points of Inflection Example 1
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. (a) $f''(x) > 0$; (b) $f''(x) < 0$ (2 marks).

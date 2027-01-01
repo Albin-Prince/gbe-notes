@@ -107,6 +107,12 @@ Find the equation of the tangent to $y=x^2$ that passes through $(3,0)$.
 6. What is the equation of the normal when the tangent gradient is zero at $(2,5)$?
 7. The point $(0,0)$ lies on the curve $y=x^2-x$. Find the tangent and normal there.
 
+```youtube
+id: 7D8f4ACZLmY
+title: Differentiation (Gradients, Tangents and Normals)
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. Their gradients multiply to $-1$: $m_{\text{tan}}\times m_{\text{normal}}=-1$, so $m_{\text{normal}}=-\frac{1}{m_{\text{tan}}}$ (1 mark).

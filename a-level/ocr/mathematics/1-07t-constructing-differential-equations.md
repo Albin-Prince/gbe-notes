@@ -121,6 +121,12 @@ A radioactive sample has mass $m$ grams at time $t$ years, with $\frac{dm}{dt} =
 6. A volume grows with $\frac{dV}{dt} = kV$. Given $\frac{dV}{dt} = 9$ cm³ s⁻¹ when $V = 150$ cm³, find $k$.
 7. Explain why $\frac{d\theta}{dt} = -k(\theta - 20)$ stops changing when $\theta = 20$.
 
+```youtube
+id: l8ij0oTW45E
+title: Forming Differential Equations (Direct Proportion) : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\frac{dQ}{dt} = kQ$ (1 mark).

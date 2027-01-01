@@ -124,6 +124,12 @@ Show that $\frac{d}{dx}(\tan x)=\sec^2 x$.
 6. For $y=\cos x$, find the values of $x$ in $[0,2\pi]$ where the gradient is positive.
 7. Find the gradient of $y=\cos x$ at $x=\pi$.
 
+```youtube
+id: fwlOZfl0Ezc
+title: Differentiation - Trig. functions sin(x), cos(x) and tan(x) : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\frac{d}{dx}(\sin kx)=k\cos kx$; $\frac{d}{dx}(\cos kx)=-k\sin kx$; $\frac{d}{dx}(\tan kx)=k\sec^2 kx$ (1 mark each).

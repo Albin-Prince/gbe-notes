@@ -135,6 +135,12 @@ The radius of a circle grows at $0.2$ cm/s. Find the rate of increase of the are
 6. The volume of a sphere is $V=\frac{4}{3}\pi r^3$. Given $\frac{dr}{dt}=0.1$ cm/s, find $\frac{dV}{dt}$ when $r=2$ cm.
 7. Explain the order of operations in the chain rule in words.
 
+```youtube
+id: Ri2RAkZb0qg
+title: Differentiation - The Chain Rule
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $y=f(g(x))\Rightarrow \frac{dy}{dx}=f'(g(x))g'(x)$; and $\frac{dy}{dx}=\frac{dy}{du}\cdot\frac{du}{dx}$ (1 mark each).

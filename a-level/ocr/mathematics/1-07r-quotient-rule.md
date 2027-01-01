@@ -126,6 +126,12 @@ Differentiate $y = \frac{\sin x}{x}$ for $x \ne 0$.
 6. Differentiate $y = \frac{3x-1}{x^2+2}$.
 7. Differentiate $y = \frac{\cos x}{x^2}$.
 
+```youtube
+id: ra30soZl5zU
+title: Differentiation - The Quotient Rule
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $\frac{dy}{dx} = \frac{v\frac{du}{dx} - u\frac{dv}{dx}}{v^2}$ (1 mark).

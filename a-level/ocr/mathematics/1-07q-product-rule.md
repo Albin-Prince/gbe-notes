@@ -138,6 +138,12 @@ Find the stationary point of $y = x \ln x$ for $x > 0$.
 6. Find the stationary point of $y = x \ln x$ for $x > 0$.
 7. Find the gradient of $y = x^3 \sin x$ at $x = \frac{\pi}{2}$.
 
+```youtube
+id: iOHYuBoWwTY
+title: Differentiation - The Product Rule : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\frac{dy}{dx} = u\frac{dv}{dx} + v\frac{du}{dx}$ (1 mark).

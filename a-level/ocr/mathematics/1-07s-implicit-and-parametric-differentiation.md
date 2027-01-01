@@ -134,6 +134,18 @@ Find $\frac{dy}{dx}$ for $\mathrm{e}^{y} = x^2 + 1$.
 6. For $x = 3t^2$, $y = t^4$, find $\frac{dy}{dx}$ in terms of $t$.
 7. Differentiate $x y = 4$ implicitly to find $\frac{dy}{dx}$.
 
+```youtube
+id: O1IGQY2pd7g
+title: Implicit Differentiation
+channel: Maths Genie
+```
+
+```youtube
+id: IRbddc3B-94
+title: Differentiation of Parametric Equations
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $3y^2\frac{dy}{dx}$ (1 mark).

@@ -124,6 +124,12 @@ Find the gradient of $y=\sin x$ at $x=\frac{\pi}{3}$, giving your answer in exac
 6. Explain why the first-principles results fail if angles are measured in degrees.
 7. Give the derivative of $\sin(4x)$ and explain which extra factor appears.
 
+```youtube
+id: cmBIyKQleWU
+title: Differentiating cos and sin from First Principles
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}{h}$ (1 mark).

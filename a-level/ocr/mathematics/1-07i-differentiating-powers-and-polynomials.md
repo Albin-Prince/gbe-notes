@@ -120,6 +120,12 @@ For $y=2x^3-6x^2+4x$, find the gradient at $x=3$ and the second derivative.
 6. Find $\frac{d^2y}{dx^2}$ for $y=3x^5-2x^2$.
 7. Explain why the derivative of a constant is zero using the idea of gradient.
 
+```youtube
+id: XWGlr-wtnf8
+title: Differentiation (Power Rule)
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $\frac{d}{dx}(x^n)=nx^{n-1}$ for any rational $n$ (1 mark).

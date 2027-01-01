@@ -117,6 +117,12 @@ Find the value of $x$ at the minimum of $y=e^{2x}-8e^{x}$.
 6. What must you do if $\frac{d^2y}{dx^2}=0$ at a stationary point?
 7. Find the minimum point of $y=e^{x}-e^{-x}$? (Hint: solve $e^{x}+e^{-x}=0$ and comment.)
 
+```youtube
+id: osOepf7K1gM
+title: How to find stationary points and determine the nature (Example 2) : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\frac{dy}{dx}=0$ (1 mark).

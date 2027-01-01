@@ -154,6 +154,12 @@ For $y=x^3-3x$ on the interval $-2\le x\le 3$, find the global maximum and minim
 7. Find the global maximum of $y=2x^3-6x$ on the interval $-2\le x\le 2$.
 8. A curve has $f'(2)=0$ and $f''(2)=0$, and $f'(x)$ is positive on both sides of $x=2$. What type of point is $x=2$?
 
+```youtube
+id: MIH6dB7e1Pw
+title: A-Level Maths: G3-11 [Gradients: The Second Derivative Test Part 1]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $f'(x)=0$ (1 mark).

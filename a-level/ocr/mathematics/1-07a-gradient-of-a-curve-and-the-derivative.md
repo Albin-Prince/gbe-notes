@@ -153,6 +153,12 @@ A curve models the height $h$ (m) of a ball above the ground after $t$ seconds. 
 7. Explain why $y=|x|$ is not differentiable at $x=0$.
 8. A curve has $\frac{dy}{dx}=2x-5$. Find the coordinates of the point where the tangent is horizontal.
 
+```youtube
+id: 8gMLbb9ALMI
+title: Differentiation - gradient function dy/dx | Calculus by ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. The gradient of the tangent to the curve at $x=3$, i.e. the value of $\frac{dy}{dx}$ at $x=3$ (1 mark).

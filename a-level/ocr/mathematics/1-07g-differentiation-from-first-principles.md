@@ -170,6 +170,12 @@ For $f(x)=2x^2$, use first principles to find the gradient at $x=3$.
 7. Differentiate $f(x)=x^4$ from first principles.
 8. Why must $h$ be non-zero before the limit is taken?
 
+```youtube
+id: d1_PQJcQog0
+title: Differentiation from First Principles
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $f'(x)=\lim_{h\to 0}\frac{f(x+h)-f(x)}{h}$ (1 mark).

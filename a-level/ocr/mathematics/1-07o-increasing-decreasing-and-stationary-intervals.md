@@ -112,6 +112,12 @@ Find the values of $x$ in $[0,2\pi]$ where $f(x)=\sin x$ is decreasing.
 6. Find the values of $x$ in $[0,2\pi]$ where $\cos x$ is increasing.
 7. Explain the link between a change in the sign of $f'(x)$ and a local maximum or minimum.
 
+```youtube
+id: cQZ8qLi_ZYo
+title: Increasing and Decreasing Functions - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $f'(x)>0$ on the interval (1 mark).

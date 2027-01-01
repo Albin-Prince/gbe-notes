@@ -150,6 +150,12 @@ For $f(x)=x+\frac{1}{x}$ with $x>0$, show that the curve is convex.
 7. For $y=\sin 2x$, find $\frac{d^2y}{dx^2}$.
 8. Is $\left(\frac{dy}{dx}\right)^2$ the same as $\frac{d^2y}{dx^2}$? Explain in one sentence.
 
+```youtube
+id: 9zYN1fUt2CM
+title: Second Order Derivatives
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. The rate of change of the gradient, i.e. how the gradient itself changes with $x$ (1 mark).

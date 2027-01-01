@@ -145,6 +145,12 @@ A function has derivative $f'(x)=(x-2)(x+5)$. State the intervals where $f$ is i
 7. The derivative of $f$ is $f'(x)=x^2+2x+5$. Show that $f$ is increasing for all $x$.
 8. Explain why $f(x)=x^3$ is strictly increasing even though $f'(0)=0$.
 
+```youtube
+id: RIz409Altzc
+title: Differentiation (Increasing and Decreasing Functions)
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $f'(x)>0$ on the interval (1 mark).

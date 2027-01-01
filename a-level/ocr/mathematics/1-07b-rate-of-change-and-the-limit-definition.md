@@ -152,6 +152,12 @@ A car travels so that its distance from a start point is $s=3t^2$ km after $t$ h
 7. The gradient of a graph of $y$ against $t$ is $-3$. What does this tell you about $y$?
 8. A student writes $\frac{f(a+h)-f(a)}{h}$ and then puts $h=0$. Explain the error.
 
+```youtube
+id: YfDhGn3NLQw
+title: Instantaneous Rate of Change - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $f'(a)=\lim_{h\to 0}\frac{f(a+h)-f(a)}{h}$ (1 mark).
