@@ -136,6 +136,12 @@ Chords $AB$ and $CD$ of a circle have perpendicular bisectors $y=x+1$ and $y=-2x
 7. The tangent to a circle at $T(0,3)$ is horizontal. State the y-coordinate of the centre and explain why.
 8. Two chords of a circle have perpendicular bisectors $x=1$ and $y=x-2$. Find the centre.
 
+```youtube
+id: YrNvvc0k4Ac
+title: A-Level Maths: C2-04 [Circles: Different Forms of the Equation of a Circle]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $-\dfrac{5}{2}$ (negative reciprocal) (1 mark).

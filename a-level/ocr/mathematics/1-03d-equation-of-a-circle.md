@@ -137,6 +137,12 @@ $A(-1,2)$ and $B(5,10)$ are the endpoints of a diameter of a circle. Find its eq
 7. The equation $x^2+y^2+2x-4y+8=0$ is given. Show that it does not represent a real circle.
 8. State the gradient of the tangent to the circle with centre $(1,2)$ at the point $(4,6)$.
 
+```youtube
+id: wevlcglqJDw
+title: Equation of a Circle
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $(x-2)^2+(y+5)^2=9$ (A1, A1).

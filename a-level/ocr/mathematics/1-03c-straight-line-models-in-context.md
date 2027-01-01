@@ -122,6 +122,12 @@ A machine has value $V=18000-1200t$ pounds after $t$ years. Find when the model 
 7. Explain the difference between interpolation and extrapolation.
 8. Give one reason why a linear cost model might stop working for very large $n$.
 
+```youtube
+id: x6BQs7wD3p8
+title: Real life Linear Graphs - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. Fixed cost £40; hourly rate £15 per hour (A1, A1).

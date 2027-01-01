@@ -150,6 +150,12 @@ A model for the height of a ball thrown from the origin has $x=5t$, $y=8t-5t^2$,
 7. A model has $x=4t$, $y=12t-5t^2$ (metres, seconds). When does it land on level ground?
 8. State one limitation of a projectile model that uses $x=(u\cos\theta)t$, $y=(u\sin\theta)t-\frac12gt^2$.
 
+```youtube
+id: hljazIjVnz8
+title: Parametric Equations : Differentiation : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $t^2=t+1+1$ gives $t^2-t-2=0$, $t=2$ or $t=-1$; points $(3,4)$ and $(0,1)$ (2 marks).

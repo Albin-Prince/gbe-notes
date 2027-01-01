@@ -140,6 +140,12 @@ Find the coordinates of the points where $x^2+y^2=25$ and $(x-8)^2+y^2=9$ meet.
 7. State the condition on the distance $d$ from a centre to a line for the line to miss the circle.
 8. The line $y=x+k$ is a tangent to $(x-2)^2+(y-1)^2=8$. Find $k$.
 
+```youtube
+id: q6SX-MHdc4M
+title: The Equation of a Circle and the Equation of a Tangent
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $\Delta=0$ (repeated root) (1 mark).

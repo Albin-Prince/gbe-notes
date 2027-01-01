@@ -126,6 +126,12 @@ Find the equation of the perpendicular bisector of $A(1,2)$ and $B(5,8)$.
 7. The line $L$ is perpendicular to $2x+3y=6$ and passes through $(4,-1)$. Find its equation in the form $ax+by+c=0$.
 8. Explain why the condition $m_1m_2=-1$ cannot be used when one line is vertical.
 
+```youtube
+id: WKFovATgmMg
+title: A-Level Maths: C1-11 [Coordinate Geometry: Parallel and Perpendicular Lines]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $-4$ (A1).

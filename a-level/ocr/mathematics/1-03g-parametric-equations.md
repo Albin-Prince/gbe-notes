@@ -146,6 +146,12 @@ A ball is projected at $12$ m/s at $30°$ above the horizontal. Using $g=10$ m/s
 7. State two limitations of the projectile model.
 8. Given $x=1+2t$, $y=t^2$ for $t\ge0$, find the restriction on $x$.
 
+```youtube
+id: mr7MNh3iegw
+title: Parametric Equations
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $t=x-3$, so $y=2(x-3)-1=2x-7$ (1 mark).

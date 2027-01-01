@@ -128,6 +128,12 @@ Find the point of intersection of $y=2x+1$ and $x+y=7$.
 7. Show that $(3,4)$ lies on the line $2x+y=10$.
 8. A vertical line passes through $(4,-2)$. Write its equation and explain why its gradient is undefined.
 
+```youtube
+id: DkHrJXCDB8o
+title: A-Level Maths: C1-10 [Coordinate Geometry: Finding the Equation of a Line in the form ax+by+c=0]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $m=\frac{-4-4}{3-(-1)}=\frac{-8}{4}=-2$ (M1, A1).
