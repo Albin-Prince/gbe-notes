@@ -2,7 +2,7 @@
 
 ## What you need to know
 
-Living things in a community affect each other. Anything that comes from a living thing (or is itself alive) and changes a community is called a **biotic factor**. The word "biotic" means "living". Think about a group of friends: what one friend does (eats the snacks, shares a game, is ill) changes what the others can do. That is how biotic factors work in a community.
+Living things in a community affect each other. Anything that comes from a living thing (or is itself alive) and changes a community is called a **biotic factor**. The word "biotic" means "living". **Analogy:** think about a group of friends: what one friend does (eats the snacks, shares a game, is ill) changes what the others can do. That is how biotic factors work in a community.
 
 AQA names **four** biotic factors that you must know. Learn each one and one way it affects a community.
 

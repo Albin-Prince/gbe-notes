@@ -4,6 +4,8 @@
 
 **Variation** means the differences between individuals of the same species. Look at the students in a class: they have different heights, eye colours, hair, hobbies and talents. No two individuals are exactly the same (except identical clones). Variation matters because it is the raw material for **evolution by natural selection**. If every individual were identical, a change in the environment could wipe out the whole species.
 
+**Analogy:** variation is like the cars on a road: the make and model come from the factory (genes), but each car's condition also depends on how it is driven and looked after (environment).
+
 Variation can be caused by:
 
 - **genes** (genetic variation);

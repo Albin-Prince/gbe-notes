@@ -4,7 +4,7 @@
 
 Every cell in your body started from one cell. As the body grew, cells changed to do different jobs. A cell that has changed to do one job really well is called a **specialised cell**.
 
-Think about a toolbox. A hammer and a screwdriver are both tools, but each is shaped for its own job. Cells work the same way: a sperm cell is shaped for swimming, a root hair cell is shaped for soaking up water, and a muscle cell is shaped for pulling.
+**Analogy:** a toolbox. A hammer and a screwdriver are both tools, but each is shaped for its own job. Cells work the same way: a sperm cell is shaped for swimming, a root hair cell for soaking up water, and a muscle cell for pulling.
 
 Cells become specialised by changing their **shape**, the **organelles** they contain, or the **substances** inside them. A cell that needs lots of energy grows many mitochondria. A cell that needs to absorb things quickly grows a large surface area.
 
