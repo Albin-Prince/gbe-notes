@@ -139,6 +139,6 @@ channel: TLMaths
 3. $\frac{1}{16}=4^{-2}$, so $\log_4\frac{1}{16}=-2$ (1 mark).
 4. $\ln1=0$; $\ln e^5=5$ (1 mark each, 2 marks).
 5. $x=3^2=9$ (1 mark).
-6. $3x+1=e^2$, so $x=\frac{e^2-1}{3}\approx2.10$ (M1, A1, A1: 3 marks).
+6. $3x+1=e^2$, so $x=\frac{e^2-1}{3}\approx2.13$ (M1, A1, A1: 3 marks).
 7. Domain $x>0$, range all real numbers, vertical asymptote $x=0$ (the $y$-axis) (3 marks).
 8. $f(g(x))=e^{2\ln x}=e^{\ln(x^2)}=x^2$ for $x>0$ (M1 A1); domain $x>0$ because of $g$ (A1).
