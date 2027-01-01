@@ -91,7 +91,7 @@ The DRV $X$ has the distribution below. Find $E(X)$, $\operatorname{Var}(X)$ and
 3. $\operatorname{Var}(X)=1.7-1.1^2=1.7-1.21=0.49$. (M1, A1)
 4. $\sigma=\sqrt{0.49}=0.7$.
 
-### Example 2: interpretation with units (5 marks)
+### Example 2: interpretation with units (6 marks)
 
 A holiday insurance claim $C$ (in £) has $P(C=0)=0.6$, $P(C=100)=0.25$, $P(C=500)=0.15$. Find the expected claim and the standard deviation, and interpret them.
 
