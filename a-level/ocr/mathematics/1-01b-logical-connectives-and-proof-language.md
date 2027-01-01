@@ -141,6 +141,12 @@ Prove that for an integer $n$, if $n^2 + 2n$ is odd then $n$ is odd.
 7. Prove that for an integer $n$, $n$ is even if and only if $n + 2$ is even.
 8. Explain the difference between the inverse and the contrapositive.
 
+```youtube
+id: RadgU8XlZ-4
+title: A-Level Maths: A1-02 [Introducing Consequence and Equivalence]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Converse: "$n$ is even $\Rightarrow$ $n$ is divisible by 4". Contrapositive: "$n$ is not even (odd) $\Rightarrow$ $n$ is not divisible by 4" (2 marks).

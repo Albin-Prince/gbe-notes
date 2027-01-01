@@ -141,6 +141,12 @@ Prove by exhaustion that every prime greater than 3 is of the form $6k \pm 1$ fo
 7. Explain why "let $n = 5$, then $(2n+1)^2 - (2n-1)^2 = 120$ is a multiple of 8" is not a proof.
 8. Write the even and odd representations for an integer and state why they cover all integers.
 
+```youtube
+id: aCjmHy943Zg
+title: A-Level Maths: A1-01 [Introduction to Proof]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Deduction proves a general result by logical steps using algebra or known facts. Exhaustion proves it by checking every case in a finite list (2 marks).

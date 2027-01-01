@@ -120,6 +120,12 @@ Disprove: "For all real numbers $a$ and $b$, if $a < b$ then $a^2 < b^2$."
 7. What is one counterexample that disproves "an integer is prime if and only if it is odd"?
 8. True or false: one counterexample proves the converse statement. Explain.
 
+```youtube
+id: Q9esB3ZSAPc
+title: A-Level Maths: A1-08 [Introducing Disproof by Counter Example]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. The value must lie in the stated domain, make $P(x)$ true and make $Q(x)$ false (2 marks).

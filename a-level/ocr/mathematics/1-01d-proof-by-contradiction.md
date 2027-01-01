@@ -125,6 +125,12 @@ Prove that if $r$ is rational and $s$ is irrational then $r + s$ is irrational.
 7. Is the sum of two irrational numbers always irrational? Give a counterexample.
 8. In the "no greatest prime" proof, what contradiction is reached?
 
+```youtube
+id: 67vevv_5PTM
+title: A-Level Maths: A1-10 Introducing Proof by Contradiction
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Suppose $\sqrt{5}$ is rational, so $\sqrt{5} = a/b$ in lowest terms (1 mark).
