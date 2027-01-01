@@ -85,7 +85,7 @@ So $e=\dfrac{\tan\theta'}{\tan\theta}$. The same method works for a smooth fixed
 
 ## Worked examples
 
-### Example 1: direct collision and energy lost (7 marks)
+### Example 1: direct collision and energy lost (8 marks)
 
 Particles $A$ ($2\,\text{kg}$) and $B$ ($3\,\text{kg}$) move towards each other with speeds $4\,\text{m s}^{-1}$ and $2\,\text{m s}^{-1}$. They collide directly with $e=\frac12$. Find their velocities after the collision and the kinetic energy lost.
 
