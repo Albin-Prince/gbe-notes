@@ -6,13 +6,11 @@
 
 A **force** is a push or a pull. Forces can speed things up, slow them down, change their direction or change their shape. Force is measured in **newtons (N)**.
 
+**Analogy:** pushing a shopping trolley is easy when it is empty and hard when it is full. The same push (force) gives a small mass a big acceleration and a large mass a small acceleration, and that is Newton's Second Law in one picture.
+
 An object often has several forces on it at once. You add them up (taking direction into account) to get one overall force, called the **resultant force**. If the forces are equal and opposite, they cancel, and the resultant force is **zero**.
 
-Picture a box on a table:
-
-- the weight pulls it down;
-- the table pushes it up with an equal force;
-- the two forces cancel, so the resultant force is zero, and the box stays still.
+Picture a box on a table: the weight pulls it down and the table pushes it up with an equal force, so the two forces cancel, the resultant force is zero, and the box stays still.
 
 ### Newton's First Law
 
@@ -46,20 +44,11 @@ $$\text{resultant force} = \text{mass} \times \text{acceleration}$$
 
 $$F = m a$$
 
-| Symbol | Means | Unit |
-| --- | --- | --- |
-| $F$ | resultant force | newton, N |
-| $m$ | mass | kilogram, kg |
-| $a$ | acceleration | metres per second squared, m/s² |
+- $F$ = resultant force (N), $m$ = mass (kg), $a$ = acceleration (m/s²).
 
 Rearranged forms: $a = F / m$ (find acceleration) and $m = F / a$ (find mass).
 
-This equation must be **recalled**: it is not on the equation sheet.
-
-What the law means in practice:
-
-- **Double the resultant force** on the same object, and the acceleration **doubles** ($a \propto F$).
-- **Double the mass** with the same resultant force, and the acceleration **halves** ($a \propto 1/m$).
+What the law means in practice: **double the resultant force** on the same object and the acceleration **doubles** ($a \propto F$); **double the mass** with the same resultant force and the acceleration **halves** ($a \propto 1/m$).
 
 **Important:** $F$ in $F = m a$ is the **resultant** force, not just one force. Find the resultant force first. For example, in a car: $F = \text{driving force} - \text{total resistive force}$.
 
@@ -146,8 +135,6 @@ A car of mass 1500 kg accelerates at 2.5 m/s². Calculate the resultant force on
 1. Write the equation: $F = m a$.
 2. Substitute with units: $F = 1500 \times 2.5 = 3750$ N. (1 mark for substitution, 1 mark for 3750 N.)
 
-The resultant force is 3750 N.
-
 ### Worked example 2: find the resultant force first, then rearrange
 
 A car of mass 1200 kg has a driving force of 4500 N. The total resistive force is 900 N. Calculate the acceleration. (3 marks)
@@ -191,8 +178,7 @@ Keep the hanging mass constant and add masses to the trolley. (1 mark)
 ## Exam technique and mark-scheme wording
 
 - **1 mark:** "State Newton's First Law." Answer: if the resultant force on an object is zero, a stationary object stays stationary and a moving object keeps moving at the same speed in the same direction. "Write the equation for Newton's Second Law." Answer: $F = m a$. "State Newton's Third Law." Answer: when two objects interact, the forces they exert on each other are equal and opposite.
-- **2 marks:** "Explain why a car travelling at a steady speed on a straight road has zero acceleration." Mark scheme: the driving force equals the total resistive force (1); so the resultant force is zero (1).
-- **2 marks:** "Explain the effect on the acceleration of doubling the mass with the same resultant force." Mark scheme: acceleration is inversely proportional to mass (1); so the acceleration halves (1).
+- **2 marks:** "Explain why a car travelling at a steady speed on a straight road has zero acceleration." Mark scheme: the driving force equals the total resistive force (1); so the resultant force is zero (1). **2 marks:** "Explain the effect on the acceleration of doubling the mass with the same resultant force." Mark scheme: acceleration is inversely proportional to mass (1); so the acceleration halves (1).
 - **3 marks:** "Calculate the acceleration of the car." Mark scheme: resultant force = driving force minus resistive force (1); $a = F/m$ (1); answer with m/s² (1).
 - **4 marks:** "Explain how the experiment shows that acceleration is directly proportional to force." Mark scheme: vary the force by changing the hanging masses while keeping the mass of the trolley constant (1); measure the acceleration, e.g. with light gates, and find the force from the weight of the hanging masses (1); plot a graph of acceleration against force (1); a straight line through the origin shows direct proportionality (1).
 - **6 marks:** "Using Newton's laws, explain why a heavier car or a faster car takes longer to stop." Structure: Newton's Second Law, $F = m a$, gives deceleration = braking force ÷ mass (1); a larger mass gives a smaller deceleration for the same braking force (1); Newton's First Law: a moving car keeps moving unless a resultant force acts (1); a faster car has more kinetic energy to transfer to the brakes (1); the braking force does work $F s$ equal to the kinetic energy, so a larger speed needs a longer distance (1); so the stopping distance is longer (1).
@@ -200,30 +186,14 @@ Keep the hanging mass constant and add masses to the trolley. (1 mark)
 **Equations:** $F = m a$ must be **recalled**. Whenever you use $a = F/m$, make sure $F$ is the **resultant** force.
 
 ## Common examiner mistakes
-
-**Mistake:** Using the driving force alone as $F$ in $F = m a$.
-**Correct version:** $F$ is the resultant force: subtract the resistive forces from the driving force first.
-
-**Mistake:** Saying "if a car is moving there must be a resultant force forwards".
-**Correct version:** At constant velocity the resultant force is zero. A resultant force is only needed to change the velocity.
-
-**Mistake:** Mixing up the proportionalities ("acceleration is proportional to mass").
-**Correct version:** Acceleration is directly proportional to the resultant force and inversely proportional to mass: $a \propto F$ and $a \propto 1/m$.
-
-**Mistake:** Writing "the book's weight is the reaction to the table's normal force".
-**Correct version:** The table's push on the book is paired with the book's push on the table. The weight is a gravitational pull from the Earth, and its pair is the book's gravitational pull on the Earth.
-
-**Mistake:** Saying inertia is a force that keeps things moving.
-**Correct version:** Inertia is a tendency (a property) of an object to keep its state of motion. It is not a force.
-
-**Mistake:** Writing the units as N, m/s and kg in the wrong places.
-**Correct version:** Force in newtons (N), mass in kilograms (kg), acceleration in m/s². Convert grams to kilograms first: 250 g = 0.25 kg.
-
-**Mistake:** Forgetting the unit in the final answer, or giving the acceleration in m/s.
-**Correct version:** Always write the unit: N for force, m/s² for acceleration, kg for mass.
-
-**Mistake:** In the practical, changing both the force and the mass of the trolley at the same time.
-**Correct version:** Change one variable at a time. For the force test, keep the total mass constant. For the mass test, keep the hanging force constant.
+- **Mistake:** Using the driving force alone as $F$ in $F = m a$. **Correct version:** $F$ is the resultant force: subtract the resistive forces from the driving force first.
+- **Mistake:** Saying "if a car is moving there must be a resultant force forwards". **Correct version:** At constant velocity the resultant force is zero. A resultant force is only needed to change the velocity.
+- **Mistake:** Mixing up the proportionalities ("acceleration is proportional to mass"). **Correct version:** Acceleration is directly proportional to the resultant force and inversely proportional to mass: $a \propto F$ and $a \propto 1/m$.
+- **Mistake:** Writing "the book's weight is the reaction to the table's normal force". **Correct version:** The table's push on the book is paired with the book's push on the table. The weight is a gravitational pull from the Earth, and its pair is the book's gravitational pull on the Earth.
+- **Mistake:** Saying inertia is a force that keeps things moving. **Correct version:** Inertia is a tendency (a property) of an object to keep its state of motion. It is not a force.
+- **Mistake:** Writing the units as N, m/s and kg in the wrong places. **Correct version:** Force in newtons (N), mass in kilograms (kg), acceleration in m/s². Convert grams to kilograms first: 250 g = 0.25 kg.
+- **Mistake:** Forgetting the unit in the final answer, or giving the acceleration in m/s. **Correct version:** Always write the unit: N for force, m/s² for acceleration, kg for mass.
+- **Mistake:** In the practical, changing both the force and the mass of the trolley at the same time. **Correct version:** Change one variable at a time. For the force test, keep the total mass constant. For the mass test, keep the hanging force constant.
 
 ## Self-check quiz
 

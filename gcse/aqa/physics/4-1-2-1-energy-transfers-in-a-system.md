@@ -23,42 +23,28 @@ The law of conservation of energy says:
 
 **Energy can be transferred usefully, stored or dissipated, but it cannot be created or destroyed.**
 
-A simple analogy: imagine a fixed amount of money that you move between your pockets. You can move a £10 note from your left pocket to your right pocket, but the total money in your pockets does not change. In the same way, energy can move from a kinetic store to a thermal store, but the total energy stays the same.
+**Analogy:** imagine a fixed amount of money that you move between your pockets. You can move a £10 note from your left pocket to your right pocket, but the total money in your pockets does not change. In the same way, energy can move from a kinetic store to a thermal store, but the total energy stays the same.
 
-Worked example in words: a torch battery has energy in its chemical store. When you switch the torch on, energy is transferred by electricity to the lamp. The lamp transfers most of that energy to the thermal store of the lamp and the air, and a smaller part to the light radiation store. The total energy after the transfer equals the total energy before it.
-
-Exam wording matters here. Never write that energy is "lost", "used up" or "destroyed". Energy is always still somewhere. Write instead that it is **"transferred to the thermal store of the surroundings"** or **"dissipated"**.
+Worked example in words: a torch battery has energy in its chemical store. When you switch the torch on, energy is transferred by electricity to the lamp. The lamp transfers most of that energy to the thermal store of the lamp and the air, and a smaller part to the light radiation store. The total energy after the transfer equals the total energy before it. Exam wording matters here: never write that energy is "lost", "used up" or "destroyed". Energy is always still somewhere. Write instead that it is **"transferred to the thermal store of the surroundings"** or **"dissipated"**.
 
 ### Closed systems
 
-A **closed system** is a system where no energy can enter or leave. This means:
-
-- the total energy stored in the system before a change **equals** the total energy stored after the change,
-- there is **no net change** to the total energy stored in the system,
-- energy only moves from one store to another inside the system.
-
-A useful picture is a sealed, insulated box. Energy can move around inside the box, but none can get in or out.
+A **closed system** is a system where no energy can enter or leave. A useful picture is a sealed, insulated box: energy can move around inside the box, but none can get in or out. This means: the total energy stored in the system before a change **equals** the total energy stored after the change; there is **no net change** to the total energy stored in the system; and energy only moves from one store to another inside the system.
 
 Examples of energy transfers in a closed system:
 
 1. **A pendulum swinging inside a sealed, insulated box.** Energy moves from the gravitational potential store to the kinetic store and back on every swing. Air resistance and friction at the pivot slowly transfer some energy to the thermal store of the pendulum and the air. The total energy in the box does not change, but the energy in the useful stores falls until the pendulum stops.
 2. **A compressed spring releasing a ball inside a sealed container.** The elastic potential store of the spring and the kinetic store of the ball decrease. The thermal stores of the ball, the wall and the air increase by the same total amount when the ball hits the wall.
-3. **Falling water turning a small turbine inside a closed tank.** The gravitational potential store of the water decreases. The kinetic store of the turbine and water increases, and friction transfers energy to the thermal store of the water and the tank.
-
-For each example, the rule is the same: the energy that leaves one store equals the energy that enters the other stores (useful plus dissipated), so the total does not change.
+3. **Falling water turning a small turbine inside a closed tank.** The gravitational potential store of the water decreases. The kinetic store of the turbine and water increases, and friction transfers energy to the thermal store of the water and the tank. In every case the rule is the same: the energy that leaves one store equals the energy that enters the other stores (useful plus dissipated), so the total does not change.
 
 ### Dissipation and "wasted" energy
 
-In every real change, some energy ends up in stores that are less useful for what you wanted. The spreading out of energy into less useful stores is called **dissipation**.
-
-Dissipated energy is often in the **thermal store of the surroundings**, spread out through a large volume of air or the ground, or it leaves as **sound radiation**. People call it **"wasted" energy**, because it is not stored in the store you wanted. It is still stored energy. It has not been destroyed.
+In every real change, some energy ends up in stores that are less useful for what you wanted. The spreading out of energy into less useful stores is called **dissipation**. Dissipated energy is often in the **thermal store of the surroundings**, spread out through a large volume of air or the ground, or it leaves as **sound radiation**. People call it **"wasted" energy**, because it is not stored in the store you wanted; it is still stored energy and has not been destroyed.
 
 Examples of dissipation:
 
-- **Friction between moving parts** transfers useful kinetic energy to the thermal store of the surfaces and the surrounding air. A dry bicycle chain rubs, gets warm and runs less smoothly.
-- **Air resistance (drag)** on a moving car or cyclist transfers kinetic energy to the thermal store of the air and a little to sound.
-- **A filament lamp** transfers most of its electrical input to the thermal store of the filament and the air, and only a small fraction to the useful light radiation store.
-- **An electric motor** transfers some energy to the thermal store of its coils because the current does work against resistance, and some leaves as sound from vibration.
+- **Friction between moving parts** transfers useful kinetic energy to the thermal store of the surfaces and the surrounding air; a dry bicycle chain rubs, gets warm and runs less smoothly. **Air resistance (drag)** on a moving car or cyclist transfers kinetic energy to the thermal store of the air and a little to sound.
+- **A filament lamp** transfers most of its electrical input to the thermal store of the filament and the air, and only a small fraction to the useful light radiation store. **An electric motor** transfers some energy to the thermal store of its coils because the current does work against resistance, and some leaves as sound from vibration.
 - **Sound from a loudspeaker** spreads out, is absorbed by surfaces and transfers energy to their thermal stores.
 
 ### Reducing unwanted energy transfers
@@ -69,28 +55,19 @@ If energy is going to a store you do not want, you can **slow down the rate** at
 
 **Lubrication** means putting oil or grease between surfaces that slide past each other (for example, in a car engine, a bike chain or a door hinge). Here is the chain of reasoning, in numbered steps:
 
-1. Oil or grease makes the two solid surfaces slide over each other more easily.
-2. This **reduces the force of friction** between them.
-3. Less **work is done against friction**.
-4. So less energy is transferred to the **thermal store** of the parts and the surroundings.
-5. More of the input energy stays in the **useful kinetic store** of the moving parts, so the machine runs more efficiently.
+1. Oil or grease makes the two solid surfaces slide over each other more easily, which **reduces the force of friction** between them.
+2. Less **work is done against friction**, so less energy is transferred to the **thermal store** of the parts and the surroundings.
+3. More of the input energy stays in the **useful kinetic store** of the moving parts, so the machine runs more efficiently.
 
 #### Thermal insulation
 
-**Thermal insulation** means surrounding something with a material that energy travels through slowly. Insulating materials (foam, wool, fibreglass) are **poor conductors** and contain **trapped air**. Trapped air stops **convection** currents from forming and reduces **conduction**, so less energy is transferred by heating from the warm side to the cold side.
+**Thermal insulation** means surrounding something with a material that energy travels through slowly. Insulating materials (foam, wool, fibreglass) are **poor conductors** and contain **trapped air**. Trapped air stops **convection** currents from forming and reduces **conduction**, so less energy is transferred by heating from the warm side to the cold side. Examples: loft insulation in a roof, cavity wall insulation, double-glazed windows (two panes with air or argon between them), a lid on a cooking pan, a lidded cup for a hot drink, lagging around hot water pipes, and a vacuum flask (two walls with a vacuum between them).
 
-Examples: loft insulation in a roof, cavity wall insulation, double-glazed windows (two panes with air or argon between them), a lid on a cooking pan, a lidded cup for a hot drink, lagging around hot water pipes, and a vacuum flask (two walls with a vacuum between them).
-
-Three things control how fast energy is transferred through insulation:
-
-- the **thermal conductivity** of the material: lower thermal conductivity means a lower rate of energy transfer,
-- the **thickness** of the insulation: a thicker layer gives a lower rate,
-- the **temperature difference** across the insulation: a bigger difference gives a higher rate.
+Three things control how fast energy is transferred through insulation: the **thermal conductivity** of the material (lower thermal conductivity means a lower rate of energy transfer); the **thickness** of the insulation (a thicker layer gives a lower rate); and the **temperature difference** across the insulation (a bigger difference gives a higher rate).
 
 Other ways to reduce unwanted transfers:
 
-- **Streamlining** the shape of a vehicle or cyclist reduces **air resistance (drag)**, so less work is done against drag and more energy goes to the useful kinetic store.
-- **Reducing the temperature difference** between a house and the air outside (for example, not heating it more than needed) lowers the rate of energy transfer by heating.
+- **Streamlining** the shape of a vehicle or cyclist reduces **air resistance (drag)**, so less work is done against drag and more energy goes to the useful kinetic store; **reducing the temperature difference** between a house and the air outside (for example, not heating it more than needed) lowers the rate of energy transfer by heating.
 
 ### Thermal conductivity
 
@@ -98,8 +75,7 @@ Other ways to reduce unwanted transfers:
 
 The specification states: **the higher the thermal conductivity of a material, the higher the rate of energy transfer by conduction across the material.**
 
-- **Metals** have high thermal conductivity, so they are good conductors and energy travels through them quickly.
-- **Insulators** such as foam, wood, plastic and still air have low thermal conductivity, so energy travels through them slowly.
+- **Metals** have high thermal conductivity, so they are good conductors and energy travels through them quickly; **insulators** such as foam, wood, plastic and still air have low thermal conductivity, so energy travels through them slowly.
 
 The rate also depends on the thickness of the material. For the same thickness and the same temperature difference, a material with higher thermal conductivity transfers more energy every second. To reduce the rate, use a material with **low thermal conductivity** and/or make the layer **thicker**.
 
@@ -107,24 +83,18 @@ The rate also depends on the thickness of the material. For the same thickness a
 
 **Separate Physics only:** this required practical is not assessed in Combined Science.
 
-Aim: find out which material is the best insulator by measuring how quickly hot water cools when wrapped in it.
-
-Method:
+**Aim:** find out which material is the best insulator by measuring how quickly hot water cools when wrapped in it. **Method:**
 
 1. Put a fixed volume (or mass) of hot water, at a set starting temperature, into an identical container.
 2. Wrap the container in the insulating material to be tested, using the same thickness every time.
 3. Put a thermometer (or temperature sensor) through the lid into the water.
 4. Record the starting temperature and start a timer at the same moment.
-5. Record the temperature at regular time intervals (for example, every minute for 20 minutes).
-6. Repeat with different insulating materials, and with no insulation as a control.
-7. Control the variables: same volume of water, same starting temperature, same container, same thickness of insulation, same room temperature, same time.
-8. Plot a graph of temperature on the y-axis against time on the x-axis. Compare how steep each line is.
+5. Record the temperature at regular time intervals (for example, every minute for 20 minutes), then repeat with different insulating materials, and with no insulation as a control.
+6. Control the variables: same volume of water, same starting temperature, same container, same thickness of insulation, same room temperature, same time. Plot a graph of temperature on the y-axis against time on the x-axis, and compare how steep each line is.
 
 Variables:
 
-- **Independent variable:** the insulating material (or the thickness of the insulation).
-- **Dependent variable:** the temperature drop, or the rate of temperature fall (how steep the graph is).
-- **Control variables:** volume of water, starting temperature, container, insulation thickness, room temperature, time.
+- **Independent variable:** the insulating material (or the thickness of the insulation). **Dependent variable:** the temperature drop, or the rate of temperature fall (how steep the graph is). **Control variables:** volume of water, starting temperature, container, insulation thickness, room temperature, time.
 
 Safety: hot water can scald, so use water below about 60 °C, wear safety glasses, handle the containers carefully and keep cables away from water.
 
@@ -165,26 +135,19 @@ where $E_k$ is the kinetic energy in joules (J), $m$ is the mass in kilograms (k
 
 **Worked example 1. Energy bookkeeping in a closed system (3 marks).** An electric drill transfers $800\ \text{J}$ of electrical energy. Its motor transfers $560\ \text{J}$ to the kinetic store of the drill bit and $240\ \text{J}$ to the thermal store of the drill, the bit and the air. Show that energy is conserved and calculate the percentage of the energy dissipated.
 
-1. Total energy transferred in: $E_{\text{in}} = 800\ \text{J}$.
-2. Total energy transferred out: $560 + 240 = 800\ \text{J}$ (1 mark).
-3. $E_{\text{in}} = E_{\text{out}}$, so energy is conserved (1 mark).
-4. Percentage dissipated: $\dfrac{240}{800} \times 100 = 30\%$ (1 mark).
+1. Total energy in $E_{\text{in}} = 800\ \text{J}$; total energy out $= 560 + 240 = 800\ \text{J}$ (1 mark).
+2. $E_{\text{in}} = E_{\text{out}}$, so energy is conserved (1 mark). Percentage dissipated: $\dfrac{240}{800} \times 100 = 30\%$ (1 mark).
 
 **Worked example 2. Energy transferred by friction, with a rearrangement (4 marks).** A $0.50\ \text{kg}$ ball rolls across a floor at $4.0\ \text{m/s}$ and then stops. (a) Calculate the kinetic energy of the ball at the start. (b) State where that energy goes. (c) A second ball has $36\ \text{J}$ of kinetic energy and a mass of $2.0\ \text{kg}$. Calculate its speed.
 
 (a)
-1. Write the equation: $E_k = \frac{1}{2} m v^2$.
-2. Substitute the numbers with units: $m = 0.50\ \text{kg}$, $v = 4.0\ \text{m/s}$.
-3. $E_k = \frac{1}{2} \times 0.50 \times 4.0^2 = 0.5 \times 0.50 \times 16 = 4.0\ \text{J}$ (1 mark for substitution, 1 mark for the answer with the unit).
+1. Write the equation $E_k = \frac{1}{2} m v^2$. 2. Substitute the numbers with units: $m = 0.50\ \text{kg}$, $v = 4.0\ \text{m/s}$. 3. $E_k = \frac{1}{2} \times 0.50 \times 4.0^2 = 0.5 \times 0.50 \times 16 = 4.0\ \text{J}$ (1 mark for substitution, 1 mark for the answer with the unit).
 
 (b) The final kinetic energy is $0\ \text{J}$, so by conservation of energy the $4.0\ \text{J}$ is transferred to the thermal store of the ball, the floor and the surroundings, plus a little as sound (1 mark).
 
 (c) Rearrange for $v$:
-1. Start with $E_k = \frac{1}{2} m v^2$.
-2. Multiply both sides by 2: $2 E_k = m v^2$.
-3. Divide by $m$: $v^2 = \dfrac{2 E_k}{m}$.
-4. Take the square root: $v = \sqrt{\dfrac{2 E_k}{m}}$.
-5. Substitute: $v = \sqrt{\dfrac{2 \times 36}{2.0}} = \sqrt{36} = 6.0\ \text{m/s}$ (1 mark).
+1. Start with $E_k = \frac{1}{2} m v^2$. Multiply both sides by 2: $2 E_k = m v^2$. Divide by $m$: $v^2 = \dfrac{2 E_k}{m}$. Take the square root: $v = \sqrt{\dfrac{2 E_k}{m}}$.
+2. Substitute: $v = \sqrt{\dfrac{2 \times 36}{2.0}} = \sqrt{36} = 6.0\ \text{m/s}$ (1 mark).
 
 **Worked example 3. Insulation data (Required practical 2, Separate Physics only) (4 marks).** Four identical flasks each hold $200\ \text{g}$ of water starting at $80.0\ °\text{C}$. Each flask is wrapped in a different material. After 20 minutes the temperatures are:
 
@@ -195,18 +158,13 @@ where $E_k$ is the kinetic energy in joules (J), $m$ is the mass in kilograms (k
 | Foam | 74.0 | 6.0 | 0.0050 |
 | Bubble wrap | 71.0 | 9.0 | 0.0075 |
 
-1. Temperature drop = starting temperature − final temperature. For no insulation: $80.0 - 66.0 = 14.0\ °\text{C}$.
-2. $20$ minutes $= 20 \times 60 = 1200\ \text{s}$.
-3. Rate for foam: $\dfrac{6.0}{1200} = 0.0050\ °\text{C/s}$ (1 mark).
-4. Foam gives the smallest temperature drop and the lowest rate, so foam is the best insulator of the four (1 mark).
-5. This is a fair test because the water volume, starting temperature, container, insulation thickness and time are all the same (1 mark). The only thing changed is the insulating material.
+1. Temperature drop = starting temperature − final temperature. For no insulation: $80.0 - 66.0 = 14.0\ °\text{C}$. 2. $20$ minutes $= 20 \times 60 = 1200\ \text{s}$.
+3. Rate for foam: $\dfrac{6.0}{1200} = 0.0050\ °\text{C/s}$ (1 mark). 4. Foam gives the smallest temperature drop and the lowest rate, so foam is the best insulator of the four (1 mark). 5. This is a fair test because the water volume, starting temperature, container, insulation thickness and time are all the same (1 mark); the only thing changed is the insulating material.
 
 **Worked example 4 (exam style, 4 marks).** Explain how lubricating the moving parts of a machine reduces unwanted energy transfers.
 
-- Oil reduces the force of friction between the moving surfaces (1 mark).
-- So less work is done against friction (1 mark).
-- So less energy is transferred to the thermal store of the parts and the surroundings (1 mark).
-- So more of the input energy is transferred to the useful kinetic store, and the machine runs more efficiently (1 mark).
+- Oil reduces the force of friction between the moving surfaces (1 mark), so less work is done against friction (1 mark).
+- So less energy is transferred to the thermal store of the parts and the surroundings (1 mark), and more of the input energy is transferred to the useful kinetic store, so the machine runs more efficiently (1 mark).
 
 ## Exam technique and mark-scheme wording
 

@@ -2,9 +2,9 @@
 
 ## What you need to know
 
-**Separate Physics only:** this sub-point is for GCSE Physics 8463 only. Combined Science: Trilogy students do not need it.
-
 ### Start from zero: what is nuclear radiation?
+
+This sub-point is for Separate Physics (8463) only.
 
 Atoms have a **nucleus** at the centre. Some nuclei are unstable and give out energy and particles to become more stable. This is **radioactive decay**, and what comes out is **nuclear radiation**.
 
@@ -20,35 +20,23 @@ There are three main types:
 
 **Analogy:** think of radiation as a very small, very fast "bullet". Alpha is a heavy pellet: it stops quickly but does a lot of damage where it stops. Gamma is a tiny fast pin: it passes through a lot of material but damages less along the way.
 
-Nuclear radiation is used in medicine in two very different ways:
-
-1. to **explore internal organs** (diagnosis, using **medical tracers**);
-2. to **control or destroy unwanted tissue** (treatment, using **radiotherapy**).
+Nuclear radiation is used in medicine in two very different ways: to **explore internal organs** (diagnosis, using **medical tracers**), and to **control or destroy unwanted tissue** (treatment, using **radiotherapy**).
 
 ### 1. Exploring internal organs with medical tracers
 
 A **medical tracer** is a small amount of a radioactive substance put into the body. It may be swallowed, inhaled or injected into a vein. The tracer travels around the body and collects in a particular organ. For example, a chemical containing technetium-99m collects in the kidneys, bones or heart, and iodine is taken up by the thyroid gland.
 
-**Analogy:** a tracer is like a labelled delivery van. The chemical part is the van and the radioactive part is the tracker on it. The van goes to the organ that "orders" that chemical, and the tracker lets doctors watch where it goes from outside the body.
-
 **Numbered steps for a tracer scan:**
 
-1. A gamma-emitting isotope is attached to a chemical the organ takes up.
-2. The tracer is swallowed, inhaled or injected into the patient.
-3. The tracer travels in the blood and collects in the organ being studied.
-4. Gamma rays pass out through the body.
-5. A **gamma camera** outside the body detects the gamma rays and records where they came from.
-6. A computer builds up an image of the organ, showing where the tracer collected and how much is there.
+1. A gamma-emitting isotope is attached to a chemical the organ takes up, and the tracer is swallowed, inhaled or injected into the patient.
+2. The tracer travels in the blood and collects in the organ being studied.
+3. Gamma rays pass out through the body; a **gamma camera** outside the body detects them and records where they came from, and a computer builds up an image of the organ, showing where the tracer collected and how much is there.
 
 Doctors use the image to see whether an organ is working normally (for example, whether the kidneys are filtering well), whether there is a blockage or leak, whether an organ has changed shape, or whether a tumour takes up the tracer.
 
-**Why gamma?** Gamma radiation penetrates the body and can be detected outside it. Alpha and beta radiation are absorbed inside the body, so they would not be detected outside and would damage tissue. Alpha is especially damaging because it is strongly ionising.
+**Why gamma and a short half-life?** Gamma radiation penetrates the body and can be detected outside it; alpha and beta radiation are absorbed inside the body, so they would not be detected outside and would damage tissue (alpha is especially damaging because it is strongly ionising). The tracer must stay radioactive long enough for the scan (usually minutes to hours), then decay quickly: a short half-life (technetium-99m has 6.0 hours) means the activity falls quickly after the scan, so the patient gets a smaller dose. The activity used is also as low as possible while still giving a clear image.
 
-**Why a short half-life?** The tracer must stay radioactive long enough for the scan (usually minutes to hours), then decay quickly. A short half-life (technetium-99m has 6.0 hours) means the activity falls quickly after the scan, so the patient gets a smaller dose. The activity used is also as low as possible while still giving a clear image.
-
-**Evaluating tracers:**
-
-| Benefits | Risks |
+| Benefits of tracers | Risks of tracers |
 | --- | --- |
 | Diagnoses illness without surgery (non-invasive) | Ionising radiation can damage cells and DNA, giving a small increase in the risk of cancer later in life |
 | Shows how organs are working, often before a physical problem is visible | Some people may react to the tracer chemical |
@@ -59,24 +47,17 @@ Doctors use the image to see whether an organ is working normally (for example, 
 
 **Radiotherapy** uses nuclear radiation to control or destroy unwanted tissue, such as cancer cells in a tumour. Cancer cells divide quickly, and their DNA is especially vulnerable to radiation. Gamma rays (or X-rays) are aimed at the tumour. The radiation damages the DNA in the cancer cells, so they can no longer divide and the cells die.
 
-**Analogy:** imagine several torches shining on one spot from different sides of a room. Each beam is dim on its own, but all the beams add up at the spot where they cross. In radiotherapy, several beams of gamma rays meet at the tumour, so the tumour gets a high dose while healthy tissue on each beam path gets a much lower dose.
-
 **Numbered steps for external radiotherapy:**
 
-1. The patient is carefully positioned so the tumour is at the centre of the machine.
-2. Several beams of gamma rays or X-rays are aimed at the tumour from different directions.
-3. All the beams meet at the tumour, giving it a high total dose.
-4. Healthy tissue along each single beam path gets a lower dose.
-5. Healthy cells are better at repairing radiation damage than cancer cells, so the treatment is split into small doses over several weeks to let healthy tissue recover.
-6. The cancer cells' DNA is damaged, so they cannot divide and they die.
+1. The patient is carefully positioned so the tumour is at the centre of the machine, and several beams of gamma rays or X-rays are aimed at the tumour from different directions.
+2. All the beams meet at the tumour, giving it a high total dose.
+3. Healthy tissue along each single beam path gets a lower dose.
+4. Healthy cells are better at repairing radiation damage than cancer cells, so the treatment is split into small doses over several weeks to let healthy tissue recover.
+5. The cancer cells' DNA is damaged, so they cannot divide and they die.
 
-**Other forms of the same idea:** in some treatments, small radioactive implants (seeds) are placed inside or next to the tumour, so the radiation reaches the tumour over a short range and spares distant tissue. For thyroid cancer, iodine-131 (a beta and gamma emitter) can be swallowed; it collects in the thyroid, so the radiation is concentrated in the tissue that needs treating.
+**Other forms of the same idea:** small radioactive implants (seeds) can be placed inside or next to the tumour, so the radiation reaches the tumour over a short range and spares distant tissue; for thyroid cancer, iodine-131 (a beta and gamma emitter) can be swallowed and collects in the thyroid. Gamma rays penetrate the body, so they can reach a deep tumour from outside, whereas beta particles travel only a few millimetres and are useful only when placed directly next to or inside the tumour.
 
-**Why gamma for deep tumours?** Gamma rays penetrate the body, so they can reach a deep tumour from outside. Beta particles travel only a few millimetres, so a beta emitter is useful only when placed directly next to or inside the tumour.
-
-**Evaluating radiotherapy:**
-
-| Benefits | Risks |
+| Benefits of radiotherapy | Risks of radiotherapy |
 | --- | --- |
 | Can destroy cancer cells that cannot be removed safely by surgery | High doses also damage some healthy cells near the tumour (side effects: tiredness, nausea, skin burns, hair loss) |
 | Focused beams give a high dose to the tumour while sparing surrounding tissue | May damage nearby healthy organs; small long-term risk of a second cancer |
@@ -143,14 +124,10 @@ A patient needs a gamma scan of the kidneys. Four isotopes are available.
 
 Choose the best isotope and explain why the other three are unsuitable.
 
-**Reasoning:**
-
 - **A (alpha, 12 s):** alpha cannot escape the body to be detected, and alpha is strongly ionising, so it damages nearby tissue (1 mark). Its 12 s half-life is far too short. Not suitable.
 - **B (beta, 3.0 days):** beta is mostly absorbed inside the body, so little reaches an external detector, and it damages tissue (1 mark). Not suitable.
 - **C (gamma, 6.0 h):** gamma penetrates out to the gamma camera; 6.0 hours is long enough for the scan and short enough that the activity decays quickly — after 24 hours, $\frac{1}{16}$ remains (1 mark). **Best choice.**
 - **D (gamma, 30 years):** the radiation is suitable, but a 30-year half-life would leave the tracer radioactive in the patient for decades, giving a large unnecessary dose (1 mark). Not suitable.
-
-**Answer:** isotope C.
 
 ### Worked example 2: activity of a tracer over time
 
@@ -160,13 +137,9 @@ A patient is given technetium-99m with an initial activity of 600 MBq. Its half-
 2. What percentage of the initial activity remains?
 3. Explain how this reduces the dose after the scan.
 
-**Working (numbered method):**
-
 1. Number of half-lives $n = \dfrac{24}{6.0} = 4$ (1 mark). Activity $= \dfrac{600}{2^{4}} = \dfrac{600}{16} = 37.5\ \text{MBq}$ (1 mark).
 2. Percentage $= \dfrac{37.5}{600} \times 100 = 6.25\%$ (1 mark).
 3. The activity falls to about 6% of the starting value within a day, so the radiation the patient gets after the scan is much smaller and soon becomes negligible. A short half-life keeps the dose low (1 mark).
-
-**Answer:** 37.5 MBq; 6.25% remains; the tracer decays quickly so the dose does not last.
 
 ### Worked example 3: evaluating a radiotherapy trial using data
 
@@ -179,25 +152,20 @@ In a trial, 800 patients were split into two equal groups. One group had surgery
 
 Evaluate the use of radiotherapy for these patients using the data.
 
-**Working (numbered method):**
-
 1. Benefit in percentage points $= 72 - 55 = 17$ (1 mark). So radiotherapy gives 17 more survivors per 100 patients. Out of 400, about $288 - 220 = 68$ more patients survived 5 years (1 mark).
 2. Serious side effects: 15% with radiotherapy versus 2% with surgery alone, an extra 13 percentage points. About $60 - 8 = 52$ more patients had serious side effects (1 mark).
 3. Compare: about 68 more patients survived 5 years, while 52 more had serious side effects. Surviving is a much bigger benefit than side effects that are usually manageable (1 mark).
 4. Number needed to treat for one extra survivor $= 100 \div 17 \approx 6$ patients (1 mark).
 
-**Answer:** radiotherapy increases 5-year survival from 55% to 72% (17 percentage points), while serious side effects rise from 2% to 15%. Because the increased chance of survival is large and the side effects are serious but treatable, the benefit outweighs the risk for most of these patients. The decision should be based on data like these, not on perceived risk alone.
+**Answer:** survival rises from 55% to 72% (17 percentage points) while serious side effects rise from 2% to 15%. The chance of survival is large and the side effects are serious but treatable, so the benefit outweighs the risk for most of these patients; decide from data like these, not from perceived risk alone.
 
 ### Worked example 4: comparing doses
 
 A tracer scan gives a whole-body dose of about 1.0 mSv. A course of radiotherapy gives a total dose of about 60 Sv to the tumour. Calculate how many times larger the tumour dose is than the scan dose.
 
-**Working:**
+- Convert to the same unit: $60\ \text{Sv} = 60 \times 1\,000 = 60\,000\ \text{mSv}$ (1 mark). Divide: $\dfrac{60\,000}{1.0} = 60\,000$ (1 mark).
 
-- Convert to the same unit: $60\ \text{Sv} = 60 \times 1\,000 = 60\,000\ \text{mSv}$ (1 mark).
-- Divide: $\dfrac{60\,000}{1.0} = 60\,000$ (1 mark).
-
-**Answer:** the tumour dose is about 60 000 times larger than the scan dose. This is why radiotherapy damages cancer cells strongly and can cause side effects, while a tracer scan is a low-dose diagnostic test.
+**Answer:** the tumour dose is about 60 000 times larger than the scan dose — which is why radiotherapy damages cancer cells strongly and can cause side effects, while a tracer scan is a low-dose diagnostic test.
 
 ## Exam technique and mark-scheme wording
 
@@ -212,30 +180,19 @@ A tracer scan gives a whole-body dose of about 1.0 mSv. A course of radiotherapy
 
 **Command words:**
 
-- **Describe:** say what happens, step by step, without explaining why.
-- **Explain:** give a reason for each point (for example, "gamma, *because* it passes out of the body").
-- **Evaluate:** use the numbers, give both sides, then a conclusion.
-- **Do not accept** "radiation is bad" or "it cures cancer" on their own. Marks need the mechanism (gamma detected outside; DNA damaged so cells cannot divide) or data from the question.
+- **Describe:** say what happens, step by step, without explaining why. **Explain:** give a reason for each point (for example, "gamma, *because* it passes out of the body").
+- **Evaluate:** use the numbers, give both sides, then a conclusion. - **Do not accept** "radiation is bad" or "it cures cancer" on their own. Marks need the mechanism (gamma detected outside; DNA damaged so cells cannot divide) or data from the question.
 
 Model sentences:
 
-- "A medical tracer is a gamma-emitting isotope that is swallowed or injected and collects in the organ being investigated."
-- "Gamma radiation is used because it can pass out through the body and be detected by a gamma camera outside the body."
-- "A short half-life means the tracer decays away quickly after the scan, reducing the radiation dose to the patient."
-- "In radiotherapy, gamma rays are directed at the tumour from several directions so the beams meet at the tumour and give it a high dose while healthy tissue receives a lower dose."
-- "Radiotherapy damages the DNA of cancer cells so that they cannot divide and are destroyed."
-- "From the data, survival increases from 55% to 72%, while serious side effects rise from 2% to 15%; the benefit of increased survival outweighs the risk."
+- "A medical tracer is a gamma-emitting isotope that is swallowed or injected and collects in the organ being investigated." "Gamma radiation is used because it can pass out through the body and be detected by a gamma camera outside the body." "A short half-life means the tracer decays away quickly after the scan, reducing the radiation dose to the patient."
+- "In radiotherapy, gamma rays are directed at the tumour from several directions so the beams meet at the tumour and give it a high dose while healthy tissue receives a lower dose." "Radiotherapy damages the DNA of cancer cells so that they cannot divide and are destroyed." "From the data, survival increases from 55% to 72%, while serious side effects rise from 2% to 15%; the benefit of increased survival outweighs the risk."
 
 ## Common examiner mistakes
-
-- **Mistake:** An alpha or beta emitter is used as a tracer. **Correct version:** Tracers must be gamma emitters so the radiation can be detected outside the body without damaging internal tissue.
-- **Mistake:** The tracer makes the organ permanently radioactive. **Correct version:** The isotope has a short half-life, so the activity soon falls to a negligible level.
-- **Mistake:** Forgetting why the half-life should be short. **Correct version:** A long half-life would keep giving the patient a dose for months or years; a short half-life means the tracer decays quickly after the scan, keeping the dose small.
-- **Mistake:** Radiotherapy uses alpha particles aimed at the tumour from outside. **Correct version:** Alpha cannot penetrate the body to reach an internal tumour. Gamma rays (or X-rays) are used from outside, or a beta/gamma source is placed inside or next to the tumour.
-- **Mistake:** Radiotherapy "only kills cancer cells". **Correct version:** It also damages healthy cells around the tumour, causing side effects.
-- **Mistake:** The beams are aimed at the tumour from one direction only. **Correct version:** Several beams cross at the tumour, giving a high dose there and a lower dose to healthy tissue.
-- **Mistake:** "Radiation is bad, so it should not be used", with no data. **Correct version:** Compare the benefit and the risk using the data, then conclude.
-- **Mistake:** Confusing perceived risk with measured risk. **Correct version:** Perceived risk is how dangerous something feels; the actual risk comes from data.
+- **Mistake:** An alpha or beta emitter is used as a tracer. **Correct version:** Tracers must be gamma emitters so the radiation can be detected outside the body without damaging internal tissue. **Mistake:** The tracer makes the organ permanently radioactive. **Correct version:** The isotope has a short half-life, so the activity soon falls to a negligible level.
+- **Mistake:** Forgetting why the half-life should be short. **Correct version:** A long half-life would keep giving the patient a dose for months or years; a short half-life means the tracer decays quickly after the scan, keeping the dose small. **Mistake:** Radiotherapy uses alpha particles aimed at the tumour from outside. **Correct version:** Alpha cannot penetrate the body to reach an internal tumour. Gamma rays (or X-rays) are used from outside, or a beta/gamma source is placed inside or next to the tumour.
+- **Mistake:** Radiotherapy "only kills cancer cells". **Correct version:** It also damages healthy cells around the tumour, causing side effects. **Mistake:** The beams are aimed at the tumour from one direction only. **Correct version:** Several beams cross at the tumour, giving a high dose there and a lower dose to healthy tissue.
+- **Mistake:** "Radiation is bad, so it should not be used", with no data. **Correct version:** Compare the benefit and the risk using the data, then conclude. **Mistake:** Confusing perceived risk with measured risk. **Correct version:** Perceived risk is how dangerous something feels; the actual risk comes from data.
 - **Mistake:** Giving a risk without comparing it with the benefit. **Correct version:** An evaluation needs both sides and a judgement.
 
 ## Self-check quiz

@@ -8,9 +8,7 @@ Imagine a wobbly tower of bricks. It is not quite balanced, so one day a brick f
 
 ### Unstable nuclei and radioactive decay
 
-Some atomic nuclei are **unstable**. The balance of protons and neutrons inside them is not quite right, so the nucleus is likely to change. An unstable nucleus gives out radiation as it changes to become more stable. This process is called **radioactive decay**.
-
-Radioactive decay is a **random** process. You cannot predict which nucleus in a sample will decay next, or exactly when it will happen. Each unstable nucleus has a fixed probability of decaying in a given time, but the exact moment is random; the decay does not depend on temperature, pressure or what the atom is chemically joined to. Because decay is random, the activity measured over a short time jumps up and down slightly. With a very large number of nuclei, the overall pattern is smooth and predictable.
+The balance of protons and neutrons inside an **unstable** nucleus is not quite right, so the nucleus is likely to change and give out radiation as it becomes more stable. Radioactive decay is a **random** process. You cannot predict which nucleus in a sample will decay next, or exactly when it will happen. Each unstable nucleus has a fixed probability of decaying in a given time, but the exact moment is random; the decay does not depend on temperature, pressure or what the atom is chemically joined to. Because decay is random, the activity measured over a short time jumps up and down slightly. With a very large number of nuclei, the overall pattern is smooth and predictable.
 
 ### Activity and count-rate
 
@@ -46,10 +44,7 @@ For AQA 8463 you need to know three properties of each type: how far it penetrat
 | Range in air | A few centimetres (about 2–5 cm). | About 1 metre. | Very long range / unlimited in air (spreads out and gets weaker with distance). |
 | Ionising power | Strongly ionising (the most ionising of the three). | Moderately ionising (weaker than alpha, stronger than gamma). | Weakly ionising (the least ionising of the three). |
 
-Two patterns are worth remembering:
-
-- **Ionising power** goes in the order: alpha $>$ beta $>$ gamma.
-- **Penetrating power** goes in the opposite order: gamma $>$ beta $>$ alpha.
+Two patterns are worth remembering: **ionising power** goes in the order alpha $>$ beta $>$ gamma, and **penetrating power** goes in the opposite order: gamma $>$ beta $>$ alpha.
 
 **Why is alpha the most ionising?** Alpha particles have a large charge ($+2$) and a large mass compared with electrons and gamma rays. They move relatively slowly and interact strongly with the atoms they pass. They knock electrons out of many atoms over a short distance, losing their energy quickly. That is why alpha radiation travels only a few centimetres in air and is stopped by paper.
 
@@ -190,22 +185,14 @@ Model sentences:
 
 ## Common examiner mistakes
 
-- **Mistake:** Alpha radiation is a helium atom.
-  **Correct version:** Alpha radiation is a helium **nucleus** (2 protons and 2 neutrons).
-- **Mistake:** A beta particle is a proton.
-  **Correct version:** A beta particle is an electron, created when a neutron turns into a proton.
-- **Mistake:** Gamma rays are particles.
-  **Correct version:** Gamma rays are electromagnetic radiation (waves), with no charge and no mass.
-- **Mistake:** You can use the raw readings to identify the radiation.
-  **Correct version:** Subtract the background count-rate first, then compare the corrected count-rates.
-- **Mistake:** Activity and count-rate are the same thing.
-  **Correct version:** Activity is the true number of decays per second (Bq); count-rate is what the detector records (counts/s).
-- **Mistake:** Alpha is the least ionising, or gamma is stopped by paper.
-  **Correct version:** Alpha is the most ionising and is stopped by paper; gamma is the least ionising and needs thick lead or concrete.
-- **Mistake:** "The count-rate is 500 Bq."
-  **Correct version:** Bq is the unit of activity; count-rate is measured in counts per second.
-- **Mistake:** Decay is predictable, or every nucleus decays at the same time.
-  **Correct version:** Decay is random: you cannot predict which nucleus decays next or exactly when. Also divide the number of counts by the time in seconds to get counts per second, not counts.
+- **Mistake:** Alpha radiation is a helium atom. **Correct version:** Alpha radiation is a helium **nucleus** (2 protons and 2 neutrons).
+- **Mistake:** A beta particle is a proton. **Correct version:** A beta particle is an electron, created when a neutron turns into a proton.
+- **Mistake:** Gamma rays are particles. **Correct version:** Gamma rays are electromagnetic radiation (waves), with no charge and no mass.
+- **Mistake:** You can use the raw readings to identify the radiation. **Correct version:** Subtract the background count-rate first, then compare the corrected count-rates.
+- **Mistake:** Activity and count-rate are the same thing. **Correct version:** Activity is the true number of decays per second (Bq); count-rate is what the detector records (counts/s).
+- **Mistake:** Alpha is the least ionising, or gamma is stopped by paper. **Correct version:** Alpha is the most ionising and is stopped by paper; gamma is the least ionising and needs thick lead or concrete.
+- **Mistake:** "The count-rate is 500 Bq." **Correct version:** Bq is the unit of activity; count-rate is measured in counts per second.
+- **Mistake:** Decay is predictable, or every nucleus decays at the same time. **Correct version:** Decay is random: you cannot predict which nucleus decays next or exactly when. Also divide the number of counts by the time in seconds to get counts per second, not counts.
 
 ## Self-check quiz
 

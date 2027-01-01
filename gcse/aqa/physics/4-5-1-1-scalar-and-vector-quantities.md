@@ -8,7 +8,7 @@ In physics, a **quantity** is something you can measure. You write a measurement
 
 Some measurements are complete once you know the size. Others are only complete when you also know the **direction**.
 
-**Everyday analogy.** Imagine you walk to a friend's house. "I walked 600 m" tells you how far you walked, but not where your friend lives. "My friend lives 600 m north of me" tells you the distance in a straight line and the direction. The first statement is a **distance**; the second is a **displacement**.
+**Analogy:** Imagine you walk to a friend's house. "I walked 600 m" tells you how far you walked, but not where your friend lives. "My friend lives 600 m north of me" tells you the distance in a straight line and the direction. The first statement is a **distance**; the second is a **displacement**.
 
 ### Scalars: size only
 
@@ -52,8 +52,6 @@ Some scalars and vectors look alike but are different:
 - **Speed** is a scalar: how fast you move. **Velocity** is a vector: your speed in a given direction.
 
 **Example.** If you walk 500 m around a bend and finish 100 m from where you started, your distance is 500 m, but your displacement is 100 m in the direction of the finish.
-
-**Roundabout example.** A car goes round a roundabout at a steady speed of 20 m/s. Its speed is constant, but its direction is changing all the time. Velocity is speed in a given direction, so the car's velocity is changing even though its speed is not.
 
 ### Drawing a vector as an arrow
 
@@ -165,8 +163,6 @@ Resultant = **10 N on a bearing of about 053°** (about 53° east of north).
 - Resultant drawn from the tail of the first to the head of the second, measured and converted with the scale: 10 N. (1 mark)
 - Direction measured with a protractor from a stated direction: about 53° east of north (bearing 053°). (1 mark)
 
-(Check: $\sqrt{6^2 + 8^2} = 10$ N and $\tan^{-1}(8/6) \approx 53^\circ$.)
-
 ## Exam technique and mark-scheme wording
 
 This sub-point is examined through short explanations, short calculations and scale-drawing questions.
@@ -182,29 +178,21 @@ This sub-point is examined through short explanations, short calculations and sc
 
 ## Common examiner mistakes
 
-- **Mistake:** Writing "displacement = 700 m" after adding up the legs of a journey.
-  **Correct version:** Displacement is the straight-line gap from start to finish, with its direction (500 m on a bearing of 053°).
+- **Mistake:** Writing "displacement = 700 m" after adding up the legs of a journey. **Correct version:** Displacement is the straight-line gap from start to finish, with its direction (500 m on a bearing of 053°).
 
-- **Mistake:** Saying a car going round a circle at steady speed has "constant velocity".
-  **Correct version:** The speed is constant, but the direction changes, so the velocity changes.
+- **Mistake:** Saying a car going round a circle at steady speed has "constant velocity". **Correct version:** The speed is constant, but the direction changes, so the velocity changes.
 
-- **Mistake:** Giving "force" or "velocity" as an example of a scalar.
-  **Correct version:** Force and velocity are vectors; give a scalar example such as speed, mass or distance.
+- **Mistake:** Giving "force" or "velocity" as an example of a scalar. **Correct version:** Force and velocity are vectors; give a scalar example such as speed, mass or distance.
 
-- **Mistake:** Saying the length of an arrow is "the size in newtons" without using the scale.
-  **Correct version:** Measure the arrow's length in cm, then multiply by the scale to get the magnitude in N.
+- **Mistake:** Saying the length of an arrow is "the size in newtons" without using the scale. **Correct version:** Measure the arrow's length in cm, then multiply by the scale to get the magnitude in N.
 
-- **Mistake:** Drawing a vector triangle without writing down the scale.
-  **Correct version:** Always state the scale (for example, 1 cm = 5 N) so the scale mark can be awarded.
+- **Mistake:** Drawing a vector triangle without writing down the scale. **Correct version:** Always state the scale (for example, 1 cm = 5 N) so the scale mark can be awarded.
 
-- **Mistake:** Giving the size of a resultant or a displacement but not its direction.
-  **Correct version:** A vector needs both parts. Write the magnitude and the direction (for example, 23 N to the right).
+- **Mistake:** Giving the size of a resultant or a displacement but not its direction. **Correct version:** A vector needs both parts. Write the magnitude and the direction (for example, 23 N to the right).
 
-- **Mistake:** Saying displacement is just "distance in a straight line" and stopping there.
-  **Correct version:** Displacement is the straight-line distance from start to finish **and** the direction of that line.
+- **Mistake:** Saying displacement is just "distance in a straight line" and stopping there. **Correct version:** Displacement is the straight-line distance from start to finish **and** the direction of that line.
 
-- **Mistake:** Subtracting vectors that act in the same direction.
-  **Correct version:** Vectors in the same direction are added; vectors in opposite directions are subtracted.
+- **Mistake:** Subtracting vectors that act in the same direction. **Correct version:** Vectors in the same direction are added; vectors in opposite directions are subtracted.
 
 ## Self-check quiz
 

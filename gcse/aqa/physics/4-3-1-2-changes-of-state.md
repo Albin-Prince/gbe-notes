@@ -2,6 +2,8 @@
 
 ## What you need to know
 
+**Analogy:** a change of state is like a room full of people changing from sitting in neat rows to standing and mingling: the people (the particles) are exactly the same, only how they are arranged and how much they move changes.
+
 ### Starting from zero: states and changes of state
 
 Everything is made of tiny particles. In a **solid** the particles are packed in a fixed pattern and only vibrate. In a **liquid** they are close together but can slide past each other. In a **gas** they are far apart and move quickly in all directions.

@@ -2,6 +2,8 @@
 
 ## What you need to know
 
+**Analogy:** stretching a spring is like twanging a rubber band: a small pull stretches it and it springs back to shape, but pull too far and it stays stretched, like a paper clip that stays bent.
+
 ### Changing shape
 
 A **force** is a push or a pull. Forces can change the **shape** of an object by **stretching** it (making it longer), **compressing** it (squashing it shorter) or **bending** it. An object that returns to its original shape when the forces are removed is called **elastic**.

@@ -176,29 +176,14 @@ Model sentences:
 
 ## Common examiner mistakes
 
-**Mistake:** Forgetting the minus sign on the beta particle's bottom number, writing $^{0}_{1}\beta$.
-**Correct version:** A beta particle is $^{0}_{-1}\beta$; its bottom number is $-1$.
-
-**Mistake:** Subtracting 2 from the mass number in beta decay.
-**Correct version:** In beta decay the mass number does not change; only the atomic number goes up by 1.
-
-**Mistake:** Subtracting 1 from the mass number in beta decay because "a neutron turned into a proton".
-**Correct version:** The nucleon stays in the nucleus; only the electron leaves. Mass number is unchanged.
-
-**Mistake:** Balancing only the top row and forgetting the bottom row (or the other way round).
-**Correct version:** Always check both rows: top numbers match and bottom numbers match.
-
-**Mistake:** Writing the daughter's atomic number as $Z - (-1) = Z - 1$.
-**Correct version:** $Z - (-1) = Z + 1$, so the atomic number increases by 1.
-
-**Mistake:** Saying alpha decay makes the atomic number decrease by 4.
-**Correct version:** Alpha decay makes the mass number decrease by 4 and the atomic number decrease by 2.
-
-**Mistake:** Calling $^{4}_{2}\alpha$ a helium atom.
-**Correct version:** It is a helium nucleus: 2 protons and 2 neutrons, with no electrons.
-
-**Mistake:** Thinking gamma emission changes the element.
-**Correct version:** Gamma emission carries away energy only; the proton and neutron numbers do not change.
+- **Mistake:** Forgetting the minus sign on the beta particle's bottom number, writing $^{0}_{1}\beta$. **Correct version:** A beta particle is $^{0}_{-1}\beta$; its bottom number is $-1$.
+- **Mistake:** Subtracting 2 from the mass number in beta decay. **Correct version:** In beta decay the mass number does not change; only the atomic number goes up by 1.
+- **Mistake:** Subtracting 1 from the mass number in beta decay because "a neutron turned into a proton". **Correct version:** The nucleon stays in the nucleus; only the electron leaves. Mass number is unchanged.
+- **Mistake:** Balancing only the top row and forgetting the bottom row (or the other way round). **Correct version:** Always check both rows: top numbers match and bottom numbers match.
+- **Mistake:** Writing the daughter's atomic number as $Z - (-1) = Z - 1$. **Correct version:** $Z - (-1) = Z + 1$, so the atomic number increases by 1.
+- **Mistake:** Saying alpha decay makes the atomic number decrease by 4. **Correct version:** Alpha decay makes the mass number decrease by 4 and the atomic number decrease by 2.
+- **Mistake:** Calling $^{4}_{2}\alpha$ a helium atom. **Correct version:** It is a helium nucleus: 2 protons and 2 neutrons, with no electrons.
+- **Mistake:** Thinking gamma emission changes the element. **Correct version:** Gamma emission carries away energy only; the proton and neutron numbers do not change.
 
 ## Self-check quiz
 

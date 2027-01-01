@@ -48,8 +48,7 @@ You do **not** need to describe how each resource generates electricity. In an e
 - **Fossil fuels, nuclear fuel and bio-fuel are reliable.** The fuel can be stored and used at any time, and a power station can be turned up or down to match demand.
 - **Wind and the Sun are less reliable** (they are **intermittent**). Wind turbines make less (or no) output on calm days, and solar panels produce nothing at night or on cloudy days.
 - **Tides and water waves** are predictable but intermittent. Tides rise and fall about twice a day, so a tidal scheme supplies energy in bursts.
-- **Hydro-electricity** is reliable and can respond quickly to demand, but it needs a suitable valley and a dam.
-- **Geothermal** supplies energy all the time where hot rocks are near the surface, but it is only practical in certain places (for example Iceland or parts of Italy).
+- **Hydro-electricity** is reliable and can respond quickly to demand, but it needs a suitable valley and a dam. **Geothermal** supplies energy all the time where hot rocks are near the surface, but it is only practical in certain places (for example Iceland or parts of Italy).
 
 Grid managers use a **mix** of resources: reliable ones for the base load and to fill gaps, and renewable ones when they are available.
 
@@ -61,15 +60,13 @@ Every resource has advantages and disadvantages for the environment.
 
 - Burning coal, oil and gas releases **carbon dioxide**, a greenhouse gas that contributes to **global warming** and climate change.
 - Burning coal and oil also releases **sulfur dioxide**, which dissolves in rainwater to form **acid rain**, and solid particles (**particulates**) that can cause health problems.
-- Mining coal scars the landscape and destroys habitats. Extracting and transporting oil and gas can cause oil spills and methane leaks.
-- They are non-renewable, so they will run out.
+- Mining coal scars the landscape and destroys habitats; extracting and transporting oil and gas can cause oil spills and methane leaks. They are non-renewable, so they will run out.
 
 **Nuclear fuel**
 
 - Produces **no carbon dioxide** while generating electricity, and is very reliable.
 - Produces **radioactive waste** that stays dangerous for thousands of years and must be stored safely.
-- There is a risk of serious accidents, and mining uranium and building power stations have an environmental cost.
-- Nuclear fuel is non-renewable.
+- There is a risk of serious accidents, and mining uranium and building power stations have an environmental cost. Nuclear fuel is non-renewable.
 
 **Bio-fuel**
 
@@ -78,8 +75,7 @@ Every resource has advantages and disadvantages for the environment.
 
 **Wind**
 
-- Renewable, produces no carbon dioxide during operation and is cheap once built.
-- Makes **noise and visual pollution** (some people think wind farms spoil views), can harm birds, and its output varies with the wind. Large areas or offshore sites are needed.
+- Renewable, produces no carbon dioxide during operation and is cheap once built. Makes **noise and visual pollution** (some people think wind farms spoil views), can harm birds, and its output varies with the wind; large areas or offshore sites are needed.
 
 **Hydro-electricity**
 
@@ -88,26 +84,22 @@ Every resource has advantages and disadvantages for the environment.
 
 **Solar (the Sun)**
 
-- Renewable, no carbon dioxide during operation, and useful in remote places.
-- Output depends on sunlight (lower at night or in winter), large areas of land or roof are needed, and making the panels uses energy.
+- Renewable, no carbon dioxide during operation, and useful in remote places. Output depends on sunlight (lower at night or in winter), large areas of land or roof are needed, and making the panels uses energy.
 
 **Geothermal**
 
-- Renewable, reliable, and has little effect on the surface.
-- Only possible where hot rocks are near the surface, and drilling is expensive.
+- Renewable, reliable, and has little effect on the surface. Only possible where hot rocks are near the surface, and drilling is expensive.
 
 **Tides and waves**
 
-- Renewable, no carbon dioxide during operation, and tides are predictable.
-- Barrages and wave farms are expensive, can damage coastal habitats and are not widely proven at large scale.
+- Renewable, no carbon dioxide during operation, and tides are predictable. Barrages and wave farms are expensive, can damage coastal habitats and are not widely proven at large scale.
 
 ### Science, society and the environment
 
 Science can **identify** environmental problems caused by energy use: measurements of carbon dioxide and global temperature, evidence of acid rain and habitat damage. Science cannot always **deal with** them on its own, because decisions also depend on:
 
 - **economic** factors: changing to cleaner resources costs money;
-- **social** factors: jobs in mining and power stations may change, and people may object to wind farms near their homes;
-- **political** factors: governments must agree with other countries about cutting emissions and who pays;
+- **social** factors: jobs in mining and power stations may change, and people may object to wind farms near their homes; **political** factors: governments must agree with other countries about cutting emissions and who pays;
 - **ethical** factors: leaving pollution and waste for future generations, and how quickly poorer countries should be asked to change.
 
 In an evaluation answer, link the science to the decision. For example: "Burning coal releases carbon dioxide, a greenhouse gas (science), but closing coal power stations costs jobs and money, which is a social and economic issue (society)."
@@ -119,8 +111,7 @@ The use of energy resources changes over time. You should be able to read graphs
 - **Global energy demand has risen** because the population is growing, more countries are industrialised, there is more transport, and more homes and industries use electricity.
 - **Fossil fuels still supply most of the world's energy**, but renewable resources are growing their share as countries respond to climate change, as government policies support them, and as the cost of wind and solar falls.
 - **Electricity is used more for heating and transport** (electric cars, heat pumps), which moves demand from fuels to electricity.
-- **The mix differs between countries**: a country with high mountains uses more hydro-electricity, a sunny country uses more solar, and a country with oil reserves uses more oil.
-- **Use varies with the season**: more energy is used for heating in winter.
+- **The mix differs between countries**: a country with high mountains uses more hydro-electricity, a sunny country uses more solar, and a country with oil reserves uses more oil. **Use varies with the season**: more energy is used for heating in winter.
 
 You do not need to memorise figures. You do need to quote numbers from the data. For example: "Fossil fuels fell from 80% to 65% of the total between 2000 and 2025, while renewables rose from 5% to 20%."
 
@@ -154,11 +145,9 @@ Questions often ask you to calculate a share or a change from a graph or table.
 
 **Worked example 1. Reading a trend (4 marks).** A country's electricity generation was $180\ \text{TWh}$ in 2000, when 74% came from fossil fuels. In 2025 it was $240\ \text{TWh}$, when 55% came from fossil fuels. Describe what happened to fossil fuel generation and explain the trend and the effect on reliability.
 
-1. Fossil fuel generation in 2000: $0.74 \times 180 = 133\ \text{TWh}$.
-2. Fossil fuel generation in 2025: $0.55 \times 240 = 132\ \text{TWh}$.
-3. Total generation rose by $240 - 180 = 60\ \text{TWh}$ (a percentage increase of $\frac{60}{180} \times 100 = 33\%$), but fossil fuel generation stayed almost the same (1 mark). So all the extra demand was met by other resources, and the share of fossil fuels fell (1 mark).
-4. This reflects a growing population and economy (more demand) and efforts to cut carbon dioxide emissions, such as climate policy and falling renewable costs (1 mark).
-5. Reliability: total demand went up while the fossil share went down. If the new capacity is wind or solar, it is intermittent, so backup generation or storage is needed to keep the lights on (1 mark).
+1. Fossil fuel generation in 2000: $0.74 \times 180 = 133\ \text{TWh}$; in 2025: $0.55 \times 240 = 132\ \text{TWh}$. 2. Total generation rose by $240 - 180 = 60\ \text{TWh}$ (a percentage increase of $\frac{60}{180} \times 100 = 33\%$), but fossil fuel generation stayed almost the same (1 mark). So all the extra demand was met by other resources, and the share of fossil fuels fell (1 mark).
+3. This reflects a growing population and economy (more demand) and efforts to cut carbon dioxide emissions, such as climate policy and falling renewable costs (1 mark).
+4. Reliability: total demand went up while the fossil share went down. If the new capacity is wind or solar, it is intermittent, so backup generation or storage is needed to keep the lights on (1 mark).
 
 **Worked example 2. Shares and percentage changes (3 marks).** A country supplies $500\ \text{TWh}$ of energy. Wind supplies 30% of it. The wind share then rises to 40% of the same total. Calculate the wind energy before and after the change, and the percentage increase in the wind share.
 

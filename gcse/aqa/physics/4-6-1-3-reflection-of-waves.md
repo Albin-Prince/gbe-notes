@@ -31,8 +31,7 @@ A ray diagram for reflection must show:
 - the **incident ray** — a straight line with an arrow showing the wave travelling towards the surface;
 - the **reflected ray** — a straight line with an arrow showing the wave travelling away from the surface;
 - the **normal** — a dashed line drawn at **90° (perpendicular) to the surface** at the point where the ray hits it;
-- the **angle of incidence** ($i$) — the angle between the incident ray and the normal;
-- the **angle of reflection** ($r$) — the angle between the reflected ray and the normal.
+- the **angle of incidence** ($i$) — the angle between the incident ray and the normal; the **angle of reflection** ($r$) — the angle between the reflected ray and the normal.
 
 The **law of reflection** says:
 
@@ -180,29 +179,21 @@ This is **Separate Physics only** content, in **Paper 1** (4.6 Waves). Questions
 
 ## Common examiner mistakes
 
-**Mistake:** Measuring the angle of incidence from the surface of the mirror.
-**Correct version:** Measure both angles from the normal, which is drawn at 90° to the surface.
+**Mistake:** Measuring the angle of incidence from the surface of the mirror. **Correct version:** Measure both angles from the normal, which is drawn at 90° to the surface.
 
-**Mistake:** Drawing the normal along the surface, or drawing it as a solid line.
-**Correct version:** Draw the normal as a dashed line at 90° to the surface at the point of incidence.
+**Mistake:** Drawing the normal along the surface, or drawing it as a solid line. **Correct version:** Draw the normal as a dashed line at 90° to the surface at the point of incidence.
 
-**Mistake:** Leaving the arrows off the incident and reflected rays.
-**Correct version:** Put an arrow on the incident ray towards the mirror and an arrow on the reflected ray away from it.
+**Mistake:** Leaving the arrows off the incident and reflected rays. **Correct version:** Put an arrow on the incident ray towards the mirror and an arrow on the reflected ray away from it.
 
-**Mistake:** Saying "the reflected ray is at the same angle" without saying what the angle is measured from.
-**Correct version:** Say "the angle of reflection to the normal equals the angle of incidence to the normal".
+**Mistake:** Saying "the reflected ray is at the same angle" without saying what the angle is measured from. **Correct version:** Say "the angle of reflection to the normal equals the angle of incidence to the normal".
 
-**Mistake:** Forgetting that some wave energy can be transmitted or absorbed, not only reflected.
-**Correct version:** Say that at an interface a wave can be reflected, transmitted and absorbed, in different amounts.
+**Mistake:** Forgetting that some wave energy can be transmitted or absorbed, not only reflected. **Correct version:** Say that at an interface a wave can be reflected, transmitted and absorbed, in different amounts.
 
-**Mistake:** Claiming that a rough surface does not reflect light.
-**Correct version:** A rough surface does reflect light, but in many directions (diffuse reflection).
+**Mistake:** Claiming that a rough surface does not reflect light. **Correct version:** A rough surface does reflect light, but in many directions (diffuse reflection).
 
-**Mistake:** In an echo calculation, giving the total distance as the distance to the wall.
-**Correct version:** Divide the total distance by 2, because the sound travels to the wall and back.
+**Mistake:** In an echo calculation, giving the total distance as the distance to the wall. **Correct version:** Divide the total distance by 2, because the sound travels to the wall and back.
 
-**Mistake:** Saying that reflection changes the speed of the wave.
-**Correct version:** Reflection changes the direction of the wave; its speed stays the same.
+**Mistake:** Saying that reflection changes the speed of the wave. **Correct version:** Reflection changes the direction of the wave; its speed stays the same.
 
 ## Self-check quiz
 

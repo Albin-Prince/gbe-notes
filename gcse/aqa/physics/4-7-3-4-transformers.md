@@ -16,11 +16,7 @@ So a transformer is two coils of wire that are **not connected to each other**, 
 
 ### The parts of a transformer
 
-- a **primary coil** of wire, connected to the input supply;
-- a **secondary coil** of wire, connected to the output circuit;
-- an **iron core**, which the two coils are wound around.
-
-The two coils are not connected by wires. They are linked only by the **iron core**. Iron is used for the core because it is **easily magnetised**: it carries the changing magnetic field from the primary coil to the secondary coil.
+A transformer has a **primary coil** of wire connected to the input supply, a **secondary coil** of wire connected to the output circuit, and an **iron core** around which both coils are wound. The two coils are not connected by wires. They are linked only by the **iron core**. Iron is used for the core because it is **easily magnetised**: it carries the changing magnetic field from the primary coil to the secondary coil.
 
 ### How a transformer works
 
@@ -54,13 +50,7 @@ Keep primary values on the top and secondary values on the bottom. You can rearr
 - $n_s = n_p \times \dfrac{V_s}{V_p}$
 - $n_p = n_s \times \dfrac{V_p}{V_s}$
 
-**Five-step method for any transformer calculation**
-
-1. Write the equation: $\dfrac{V_p}{V_s} = \dfrac{n_p}{n_s}$.
-2. Rearrange it to make the quantity you need the subject.
-3. Put the numbers in, with their units.
-4. Work out the answer.
-5. Write the answer with its unit (V for a p.d., turns for a number of turns — this is a count, so no unit).
+**Five-step method for any transformer calculation:** (1) write the equation $\dfrac{V_p}{V_s} = \dfrac{n_p}{n_s}$; (2) rearrange it to make the quantity you need the subject; (3) put the numbers in, with their units; (4) work out the answer; (5) write the answer with its unit (V for a p.d., turns for a number of turns — this is a count, so no unit).
 
 ### Step-up and step-down transformers
 
@@ -71,9 +61,7 @@ Keep primary values on the top and secondary values on the bottom. You can rearr
 
 A transformer does **not** increase the energy or the power. If the transformer is 100% efficient (no energy is wasted), the power output equals the power input:
 
-$$\text{power output} = \text{power input}$$
-
-$$V_s \times I_s = V_p \times I_p$$
+$$V_s \times I_s = V_p \times I_p \qquad (\text{power output} = \text{power input})$$
 
 This equation is given on the Physics equation sheet. $V_s \times I_s$ is the power output from the secondary coil and $V_p \times I_p$ is the power input to the primary coil. Power is measured in watts, W, because $\text{power} = \text{p.d.} \times \text{current}$.
 

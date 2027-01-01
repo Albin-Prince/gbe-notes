@@ -3,7 +3,6 @@
 ## What you need to know
 
 **This page is for Separate Physics only.** Combined Science students do not study lenses.
-
 ### Start here: what a lens does
 
 A **lens** is a piece of clear glass or plastic with curved surfaces. When light passes through a lens it **refracts** (bends), because the light changes speed when it goes from air into glass and back into air. The curved shape makes the rays bend in a carefully arranged way, so they meet at a point or spread apart. That is how a lens forms an **image**.

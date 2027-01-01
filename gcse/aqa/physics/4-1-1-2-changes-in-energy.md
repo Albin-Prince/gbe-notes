@@ -2,6 +2,8 @@
 
 ## What you need to know
 
+**Analogy:** the three energy stores are like three bank accounts for energy: a moving object's account (kinetic), a raised object's account (gravitational potential) and a stretched spring's account (elastic potential), and each equation tells you the balance in one account.
+
 This sub-point is about three energy stores and the equations that measure how much energy is in each one:
 
 - a **moving object**: the kinetic store
@@ -10,12 +12,7 @@ This sub-point is about three energy stores and the equations that measure how m
 
 For each one you must know the equation, what every symbol means, its unit, and how to rearrange the equation. In exams you can be asked for the energy, the mass, the speed or the height, so you must be able to change the subject of each equation.
 
-The method is always the same:
-1. Write the equation.
-2. Rearrange it so the quantity you want is alone on one side.
-3. Put in the numbers with their units.
-4. Work out the answer.
-5. Write the unit, and round to 2 or 3 significant figures.
+The method is always the same: (1) write the equation; (2) rearrange it so the quantity you want is alone on one side; (3) put in the numbers with their units; (4) work out the answer; (5) write the unit, and round to 2 or 3 significant figures.
 
 ### Kinetic energy
 
@@ -33,9 +30,7 @@ You must **recall** this equation (it is not on the equation sheet).
 
 The speed is **squared**, the mass is not. Two results follow:
 
-- If the speed doubles, the kinetic energy becomes $2^2 = 4$ times larger.
-- If the speed triples, the kinetic energy becomes $3^2 = 9$ times larger.
-- If the mass doubles at the same speed, the kinetic energy only doubles.
+- If the speed doubles, the kinetic energy becomes $2^2 = 4$ times larger; if the speed triples, it becomes $3^2 = 9$ times larger; if the mass doubles at the same speed, the kinetic energy only doubles.
 
 Rearrange it for speed:
 
@@ -143,16 +138,12 @@ This idea is used in a practical that investigates the transfer from the gravita
 
 **Worked example 2 (3 marks).** A cyclist and bicycle have a total mass of $80\ \text{kg}$ and $720\ \text{J}$ of energy in their kinetic store. Calculate their speed.
 
-1. Write the equation: $E_k = \frac{1}{2} m v^2$.
-2. Rearrange for speed: $v^2 = \dfrac{2 E_k}{m}$, so $v = \sqrt{\dfrac{2 E_k}{m}}$.
-3. Substitute: $v = \sqrt{\dfrac{2 \times 720\ \text{J}}{80\ \text{kg}}} = \sqrt{18}$.
-4. Answer: $v = 4.2\ \text{m/s}$ (1 mark for the rearrangement, 1 mark for the substitution, 1 mark for 4.2 m/s).
+1. Write the equation $E_k = \frac{1}{2} m v^2$ and rearrange for speed: $v^2 = \dfrac{2 E_k}{m}$, so $v = \sqrt{\dfrac{2 E_k}{m}}$ (1 mark). 2. Substitute: $v = \sqrt{\dfrac{2 \times 720\ \text{J}}{80\ \text{kg}}} = \sqrt{18}$ (1 mark).
+3. Answer: $v = 4.2\ \text{m/s}$ (1 mark).
 
 **Worked example 3 (2 marks).** A hiker of mass $75\ \text{kg}$ climbs $12\ \text{m}$ up a hill. Take $g = 9.8\ \text{N/kg}$. Calculate the gain in gravitational potential energy.
 
-1. Write the equation: $E_p = m g h$.
-2. Substitute: $E_p = 75\ \text{kg} \times 9.8\ \text{N/kg} \times 12\ \text{m}$.
-3. Answer: $E_p = 8820\ \text{J} = 8.8 \times 10^3\ \text{J}$ (1 mark for the substitution, 1 mark for the answer with the unit).
+1. Write the equation: $E_p = m g h$. 2. Substitute: $E_p = 75\ \text{kg} \times 9.8\ \text{N/kg} \times 12\ \text{m}$. 3. Answer: $E_p = 8820\ \text{J} = 8.8 \times 10^3\ \text{J}$ (1 mark for the substitution, 1 mark for the answer with the unit).
 
 **Worked example 4 (3 marks).** A spring with spring constant $200\ \text{N/m}$ is stretched by $5.0\ \text{cm}$. Calculate the energy stored in its elastic potential store.
 

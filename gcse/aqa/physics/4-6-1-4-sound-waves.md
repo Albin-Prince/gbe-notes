@@ -2,8 +2,6 @@
 
 ## What you need to know
 
-### Separate Physics only, Higher tier only
-
 This sub-point is for **Separate Physics only** and is **Higher tier only**. Combined Science students do not study it, and Foundation tier students do not need it. It is examined in **Paper 1**.
 
 ### Start from zero: what is sound?

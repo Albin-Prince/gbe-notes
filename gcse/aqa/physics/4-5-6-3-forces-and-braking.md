@@ -2,6 +2,8 @@
 
 ## What you need to know
 
+**Analogy:** stopping at a hazard is like a two-leg relay race: the first leg is the thinking distance, where the car still travels at full speed while the driver reacts, and the second leg is the braking distance, where the brakes slow the car. The stopping distance is the total of both legs.
+
 ### Start from zero: how a car stops
 
 When a driver sees a hazard (a child stepping out, a car braking ahead), the car cannot stop instantly. It needs time for the driver to react, and then time and distance for the brakes to slow the car.

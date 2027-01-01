@@ -6,12 +6,9 @@
 
 A car, a runner and a falling stone all move. To describe that motion we need exact words for **how far** something goes, **how fast** it goes and **how its speed changes**. This page builds those words one at a time.
 
-Two ideas run through the whole page:
+Two ideas run through the whole page: a **scalar** quantity has size only (it tells you "how much"); a **vector** quantity has size **and** direction (it tells you "how much" and "which way").
 
-- A **scalar** quantity has size only. It tells you "how much".
-- A **vector** quantity has size **and** direction. It tells you "how much" and "which way".
-
-Everyday picture: "I walked 2 km" is a distance (scalar). "I walked 2 km north" is a displacement (vector).
+**Analogy:** "I walked 2 km" is a distance (scalar). "I walked 2 km north" is a displacement (vector).
 
 ### Distance and displacement
 
@@ -27,12 +24,7 @@ Example: you run one full lap of a 400 m track. Your distance is 400 m. Your dis
 
 Typical speeds you should **recall**:
 
-| Motion | Typical speed |
-| --- | --- |
-| Walking | about 1.5 m/s |
-| Running | about 3 m/s |
-| Cycling | about 6 m/s |
-| Sound in air | about 330 m/s |
+- **Recall these typical speeds:** walking about 1.5 m/s; running about 3 m/s; cycling about 6 m/s; sound in air about 330 m/s.
 
 Other useful estimates: a car on a motorway travels at about 30 m/s, a train at about 50 m/s, and a cruising aeroplane at about 250 m/s.
 
@@ -44,15 +36,9 @@ $$\text{distance} = \text{speed} \times \text{time}$$
 
 $$s = v t$$
 
-| Symbol | Means | Unit |
-| --- | --- | --- |
-| $s$ | distance travelled | metre, m |
-| $v$ | speed | metre per second, m/s |
-| $t$ | time taken | second, s |
+- $s$ = distance travelled (m), $v$ = speed (m/s), $t$ = time taken (s).
 
 Rearranged forms: $v = s / t$ (find speed) and $t = s / v$ (find time).
-
-This equation must be **recalled**: it is not given on the equation sheet.
 
 **Average speed** is used when the speed changes during the journey:
 
@@ -70,19 +56,10 @@ $$\text{acceleration} = \frac{\text{change in velocity}}{\text{time taken}}$$
 
 $$a = \frac{\Delta v}{t}$$
 
-| Symbol | Means | Unit |
-| --- | --- | --- |
-| $a$ | acceleration | metres per second squared, m/s² |
-| $\Delta v$ | change in velocity, $\Delta v = v - u$ | metre per second, m/s |
-| $u$ | initial (starting) velocity | metre per second, m/s |
-| $v$ | final velocity | metre per second, m/s |
-| $t$ | time taken | second, s |
+- $a$ = acceleration (m/s²); $t$ = time taken (s).
+- $\Delta v$ = change in velocity (m/s), where $\Delta v = v - u$; $u$ = initial (starting) velocity (m/s); $v$ = final velocity (m/s).
 
 For example, a car speeding up from rest to 20 m/s in 10 s has $a = (20 - 0) / 10 = 2.0$ m/s². A bus braking from 15 m/s to rest in 5 s has $a = (0 - 15) / 5 = -3.0$ m/s²: a **deceleration** of 3.0 m/s². Slowing down is negative acceleration.
-
-This equation must be **recalled**.
-
-**Everyday accelerations to estimate:** a sprinter reaching 10 m/s in 2 s has $a \approx 5$ m/s²; a car accelerating from rest to 20 m/s in 10 s has $a \approx 2$ m/s²; a bus braking from 15 m/s to rest in 5 s decelerates at about 3 m/s².
 
 ### Reading distance–time graphs
 
@@ -98,8 +75,7 @@ A **velocity–time graph** plots velocity (vertical axis) against time (horizon
 
 - The **gradient** gives the **acceleration**: change in velocity ÷ change in time.
 - A **horizontal** line means constant velocity, so acceleration is 0.
-- A line sloping **up** means acceleration (speeding up).
-- A line sloping **down** means deceleration (slowing down).
+- A line sloping **up** means acceleration (speeding up); a line sloping **down** means deceleration (slowing down).
 - **(Higher tier only)** The **area under** the graph gives the **distance travelled** (more strictly, the displacement). Find the area by counting squares, or by splitting it into rectangles and triangles. Area of a triangle = $\frac{1}{2} \times \text{base} \times \text{height}$.
 
 ### Uniform acceleration equation (Higher tier only)
@@ -108,12 +84,7 @@ When acceleration is constant, you can use the equation given on the Physics equ
 
 $$v^2 - u^2 = 2 a s$$
 
-| Symbol | Means | Unit |
-| --- | --- | --- |
-| $u$ | initial velocity | metre per second, m/s |
-| $v$ | final velocity | metre per second, m/s |
-| $a$ | acceleration (negative when slowing down) | metres per second squared, m/s² |
-| $s$ | distance travelled | metre, m |
+- $u$ = initial velocity (m/s), $v$ = final velocity (m/s), $a$ = acceleration (m/s², negative when slowing down), $s$ = distance travelled (m).
 
 Use this equation when you do **not** know the time. It is **given on the equation sheet**, so you do not have to recall it. **(Higher tier only)** For motion in a circle at constant speed, the direction of velocity keeps changing, so the velocity changes continuously and the object is accelerating towards the centre of the circle.
 
@@ -124,8 +95,6 @@ Near the Earth's surface, any object falling freely under gravity accelerates at
 1. **At the start:** the weight is much larger than the drag, so the resultant force is downwards. The object speeds up quickly, so the velocity–time graph is steep.
 2. **As speed increases:** the drag increases. The resultant force gets smaller, so the acceleration gets smaller. The velocity–time graph curves and becomes less steep.
 3. **At terminal velocity:** the drag grows until it equals the weight. The resultant force is zero, so the acceleration is zero and the object falls at a **constant velocity** called the **terminal velocity**. The velocity–time graph is now horizontal.
-
-**(Physics only)** You should be able to draw and interpret velocity–time graphs for objects that reach terminal velocity, and explain the changing motion in terms of the forces acting.
 
 ## Key terms
 
@@ -209,40 +178,22 @@ $$\text{gradient} = \frac{\text{change in velocity}}{\text{change in time}} = \f
 
 ## Exam technique and mark-scheme wording
 
-- **1 mark:** "State whether velocity is a scalar or a vector." Answer: vector. "State a typical walking speed." Answer: about 1.5 m/s. "What does the gradient of a distance–time graph represent?" Answer: speed.
-- **2 marks:** "Explain the difference between speed and velocity." Speed is a scalar (size only) (1); velocity is a vector (speed in a given direction) (1). "Calculate the acceleration." Mark scheme: $a = \Delta v / t$ (1); answer with m/s² (1).
-- **3 marks:** "Describe how to find the speed of an accelerating object from a distance–time graph at a given time." Mark scheme: draw a tangent to the curve at that time (1); choose two points on the tangent and calculate its gradient, change in distance ÷ change in time (1); the gradient is the speed, with the unit m/s (1). Allow "draw a tangent" only if the gradient is then used.
-- **4 marks (Higher):** "Calculate the distance travelled from the velocity–time graph." Mark scheme: distance is the area under the graph (1); split the area into triangles and rectangles (or count squares) (1); correct areas, e.g. $\frac{1}{2} \times \text{base} \times \text{height}$ and $\text{base} \times \text{height}$ (1); total with unit, e.g. 384 m (1).
+- **1 mark:** "State whether velocity is a scalar or a vector." Answer: vector. "State a typical walking speed." Answer: about 1.5 m/s. "What does the gradient of a distance–time graph represent?" Answer: speed. **2 marks:** "Explain the difference between speed and velocity." Speed is a scalar (size only) (1); velocity is a vector (speed in a given direction) (1). "Calculate the acceleration." Mark scheme: $a = \Delta v / t$ (1); answer with m/s² (1).
+- **3 marks:** "Describe how to find the speed of an accelerating object from a distance–time graph at a given time." Mark scheme: draw a tangent to the curve at that time (1); choose two points on the tangent and calculate its gradient, change in distance ÷ change in time (1); the gradient is the speed, with the unit m/s (1). Allow "draw a tangent" only if the gradient is then used. **4 marks (Higher):** "Calculate the distance travelled from the velocity–time graph." Mark scheme: distance is the area under the graph (1); split the area into triangles and rectangles (or count squares) (1); correct areas, e.g. $\frac{1}{2} \times \text{base} \times \text{height}$ and $\text{base} \times \text{height}$ (1); total with unit, e.g. 384 m (1).
 - **4 marks:** "Explain how a skydiver reaches terminal velocity." Mark scheme: at first weight is greater than air resistance, so the skydiver accelerates (1); as speed increases, air resistance increases, so the resultant force and acceleration decrease (1); eventually air resistance equals weight and the resultant force is zero (1); the skydiver then falls at a constant (terminal) velocity (1).
 - **6 marks:** "Describe how the motion of a car is shown on a velocity–time graph, and how acceleration and distance are found." Structure: plot velocity on the y-axis and time on the x-axis; a horizontal line means constant velocity (zero acceleration); the gradient gives acceleration, $a = \Delta v / t$; a downward slope means deceleration; the area under the graph gives the distance travelled; find the area by counting squares or splitting it into triangles and rectangles.
 
 **Equations:** $s = v t$ and $a = \Delta v / t$ must be **recalled**. $v^2 - u^2 = 2 a s$ is **given on the equation sheet**. Always convert km/h to m/s (divide by 3.6) and minutes to seconds before you substitute.
 
 ## Common examiner mistakes
-
-**Mistake:** Treating distance and displacement as the same thing.
-**Correct version:** Distance is how far you move in total (scalar). Displacement is the straight-line distance from start to finish with its direction (vector).
-
-**Mistake:** Saying speed and velocity are the same.
-**Correct version:** Velocity is speed in a stated direction. A car going round a bend at constant speed has changing velocity, because its direction changes.
-
-**Mistake:** Finding the speed from a distance–time graph by using the total time instead of the gradient at the point.
-**Correct version:** For a curve, draw a tangent at that point and find the gradient of the tangent.
-
-**Mistake:** Writing acceleration in m/s.
-**Correct version:** Acceleration is in m/s², because it is a change in velocity (m/s) divided by a time (s).
-
-**Mistake:** Calculating acceleration as change in speed ÷ distance.
-**Correct version:** $a = \Delta v / t$: change in velocity divided by the time taken.
-
-**Mistake:** Confusing the gradient and the area of a velocity–time graph.
-**Correct version:** The gradient gives the acceleration. The area under the graph gives the distance travelled.
-
-**Mistake:** Saying "at terminal velocity there is no force on the skydiver" or "terminal velocity is zero".
-**Correct version:** At terminal velocity the drag equals the weight, so the forces balance and the resultant force is zero. The skydiver still falls at a steady, non-zero speed.
-
-**Mistake:** Getting the sign wrong in $v^2 - u^2 = 2 a s$ when a car is slowing down.
-**Correct version:** Slowing down means negative acceleration. Take the direction of motion as positive, so the acceleration $a$ is negative, and $v = 0$ if the car stops.
+- **Mistake:** Treating distance and displacement as the same thing. **Correct version:** Distance is how far you move in total (scalar). Displacement is the straight-line distance from start to finish with its direction (vector).
+- **Mistake:** Saying speed and velocity are the same. **Correct version:** Velocity is speed in a stated direction. A car going round a bend at constant speed has changing velocity, because its direction changes.
+- **Mistake:** Finding the speed from a distance–time graph by using the total time instead of the gradient at the point. **Correct version:** For a curve, draw a tangent at that point and find the gradient of the tangent.
+- **Mistake:** Writing acceleration in m/s. **Correct version:** Acceleration is in m/s², because it is a change in velocity (m/s) divided by a time (s).
+- **Mistake:** Calculating acceleration as change in speed ÷ distance. **Correct version:** $a = \Delta v / t$: change in velocity divided by the time taken.
+- **Mistake:** Confusing the gradient and the area of a velocity–time graph. **Correct version:** The gradient gives the acceleration. The area under the graph gives the distance travelled.
+- **Mistake:** Saying "at terminal velocity there is no force on the skydiver" or "terminal velocity is zero". **Correct version:** At terminal velocity the drag equals the weight, so the forces balance and the resultant force is zero. The skydiver still falls at a steady, non-zero speed.
+- **Mistake:** Getting the sign wrong in $v^2 - u^2 = 2 a s$ when a car is slowing down. **Correct version:** Slowing down means negative acceleration. Take the direction of motion as positive, so the acceleration $a$ is negative, and $v = 0$ if the car stops.
 
 ## Self-check quiz
 

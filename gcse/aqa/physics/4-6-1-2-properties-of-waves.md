@@ -8,8 +8,6 @@ A wave is a transfer of energy from one place to another (see 4.6.1.1). To descr
 
 **Analogy: waves on a rope.** Shake the end of a rope steadily. The height of each bump is the amplitude. The length of one bump from top to top is the wavelength. The number of bumps you make each second is the frequency. The time between two bumps arriving is the period.
 
-You must be able to define each measurement, read amplitude and wavelength from a diagram, and use the equations for period and wave speed.
-
 ### Amplitude
 
 The **amplitude** of a wave is the **maximum displacement of a point on a wave away from its undisturbed position**.
@@ -43,8 +41,6 @@ $$T = \frac{1}{f} \qquad \text{and rearranged:} \qquad f = \frac{1}{T}$$
 where $T$ is the period in seconds (s) and $f$ is the frequency in hertz (Hz). **This equation is given on the Physics equation sheet**, so you do not have to learn it, but you must be able to use it and rearrange it.
 
 A large frequency means a short period; a small frequency means a long period.
-
-**Example:** mains electricity in the UK has a frequency of $50\ \text{Hz}$, so one wave takes $T = 1/50 = 0.02\ \text{s}$.
 
 ### Wave speed and the wave equation
 
@@ -140,16 +136,12 @@ If the wave enters the new medium at an angle, the change in speed also changes 
 
 **Question.** A graph of displacement against distance along a wave shows crests at $0.20\ \text{m}$ and $0.60\ \text{m}$. The crests are $0.06\ \text{m}$ above the centre line. State the wavelength and the amplitude of the wave.
 
-**Answer.**
-
 - Wavelength = distance from one crest to the next = $0.60 - 0.20 = 0.40\ \text{m}$ (1 mark).
 - Amplitude = height from the centre line to a crest = $0.06\ \text{m}$ (1 mark).
 
 ### Worked example 2 (period and frequency, 3 marks)
 
 **Question.** A wave has a frequency of $25\ \text{Hz}$. (a) Calculate its period. (b) Another wave has a period of $0.25\ \text{s}$. Calculate its frequency.
-
-**Answer.**
 
 (a) 1. Write the equation: $T = 1/f$ (given on the equation sheet).
 2. Substitute: $T = 1/25$ (1 mark).
@@ -161,8 +153,6 @@ If the wave enters the new medium at an angle, the change in speed also changes 
 
 **Question.** A water ripple in a ripple tank has a frequency of $8.0\ \text{Hz}$ and a wavelength of $15\ \text{cm}$. Calculate the wave speed of the ripple. Give the unit.
 
-**Answer.**
-
 1. Write the equation: $v = f\lambda$ (must be recalled).
 2. Convert the units: $\lambda = 15\ \text{cm} = 0.15\ \text{m}$ (1 mark).
 3. Substitute: $v = 8.0 \times 0.15$ (1 mark).
@@ -172,8 +162,6 @@ If the wave enters the new medium at an angle, the change in speed also changes 
 
 **Question.** (a) A sound wave in air travels at $340\ \text{m/s}$ and has a frequency of $1700\ \text{Hz}$. Calculate its wavelength. (3 marks)
 (b) Describe how two students could measure the speed of sound in air using a stopwatch and a long tape measure. (3 marks)
-
-**Answer.**
 
 (a) 1. Write the equation: $v = f\lambda$.
 2. Rearrange for wavelength: $\lambda = v/f$ (1 mark).
@@ -196,24 +184,15 @@ This topic is assessed in **Paper 1** (Section 4.6 Waves). For GCSE Physics, Pap
 
 ## Common examiner mistakes
 
-1. **Mistake:** Reading amplitude as the distance from the bottom of a trough to the top of a crest.
-   **Correct version:** Amplitude is the height from the **centre (rest) line** to a crest (or to a trough).
-2. **Mistake:** Measuring wavelength from crest to trough.
-   **Correct version:** Crest to trough is **half** a wavelength. Measure from one crest to the next crest (or equivalent point to equivalent point).
-3. **Mistake:** Using centimetres or kilohertz in $v = f\lambda$ without converting.
-   **Correct version:** Convert first: cm to m (divide by 100), kHz to Hz (multiply by 1000). Frequency in Hz, wavelength in m, speed in m/s.
-4. **Mistake:** Rearranging wrongly to $\lambda = f/v$.
-   **Correct version:** $\lambda = v/f$. Cover $\lambda$ in the formula triangle, or divide both sides by $f$.
-5. **Mistake:** "Increasing the frequency always increases the wave speed."
-   **Correct version:** For a given medium the speed is fixed. If frequency increases, wavelength decreases because $v = f\lambda$.
-6. **Mistake:** "The frequency changes when a wave passes from air into water."
-   **Correct version:** Frequency stays the same (it is set by the source). Speed and wavelength change together.
-7. **Mistake:** In the speed-of-sound method, not saying the distance must be large, or not repeating.
-   **Correct version:** Say the distance must be large to make the reaction-time error small, and that the measurement is repeated and a mean taken.
-8. **Mistake:** In the echo method, using $v = d/t$ with the echo time.
-   **Correct version:** Use $v = 2d/t$, because the sound travels to the wall and back.
-9. **Mistake:** Writing "amplitude is measured in hertz".
-   **Correct version:** Amplitude is measured in **metres**; frequency is measured in hertz (Hz).
+1. **Mistake:** Reading amplitude as the distance from the bottom of a trough to the top of a crest. **Correct version:** Amplitude is the height from the **centre (rest) line** to a crest (or to a trough).
+2. **Mistake:** Measuring wavelength from crest to trough. **Correct version:** Crest to trough is **half** a wavelength. Measure from one crest to the next crest (or equivalent point to equivalent point).
+3. **Mistake:** Using centimetres or kilohertz in $v = f\lambda$ without converting. **Correct version:** Convert first: cm to m (divide by 100), kHz to Hz (multiply by 1000). Frequency in Hz, wavelength in m, speed in m/s.
+4. **Mistake:** Rearranging wrongly to $\lambda = f/v$. **Correct version:** $\lambda = v/f$. Cover $\lambda$ in the formula triangle, or divide both sides by $f$.
+5. **Mistake:** "Increasing the frequency always increases the wave speed." **Correct version:** For a given medium the speed is fixed. If frequency increases, wavelength decreases because $v = f\lambda$.
+6. **Mistake:** "The frequency changes when a wave passes from air into water." **Correct version:** Frequency stays the same (it is set by the source). Speed and wavelength change together.
+7. **Mistake:** In the speed-of-sound method, not saying the distance must be large, or not repeating. **Correct version:** Say the distance must be large to make the reaction-time error small, and that the measurement is repeated and a mean taken.
+8. **Mistake:** In the echo method, using $v = d/t$ with the echo time. **Correct version:** Use $v = 2d/t$, because the sound travels to the wall and back.
+9. **Mistake:** Writing "amplitude is measured in hertz". **Correct version:** Amplitude is measured in **metres**; frequency is measured in hertz (Hz).
 
 ## Self-check quiz
 

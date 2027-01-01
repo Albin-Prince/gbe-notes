@@ -105,8 +105,7 @@ The **power rating** of an appliance is the power it transfers when connected to
 | Electric shower | 8500 W |
 
 - A 2500 W kettle heats water much faster than an 800 W microwave transfers energy, because 2500 J is transferred every second compared with 800 J. The kettle transfers about three times as much energy per second.
-- An LED lamp rated 9 W gives about the same brightness as a 60 W filament lamp. It transfers much less energy every second, so it transfers much less electrical energy for the same light output. Less energy is wasted as thermal energy.
-- When an appliance is in use, the energy stored in its surroundings changes: a kettle increases the **thermal energy store** of the water, a fan increases the **kinetic energy store** of the air (and the thermal energy store of the air and motor), and a phone charger increases the **chemical energy store** of the battery (while also heating its surroundings).
+- An LED lamp rated 9 W gives about the same brightness as a 60 W filament lamp. It transfers much less energy every second, so it transfers much less electrical energy for the same light output; less energy is wasted as thermal energy. When an appliance is in use, the energy stored in its surroundings changes: a kettle increases the **thermal energy store** of the water, a fan increases the **kinetic energy store** of the air (and the thermal energy store of the air and motor), and a phone charger increases the **chemical energy store** of the battery (while also heating its surroundings).
 
 ## Key terms
 
@@ -129,11 +128,7 @@ The **power rating** of an appliance is the power it transfers when connected to
 
 An electric kettle has a power of 2500 W and is switched on for 1.5 minutes. Calculate the energy transferred.
 
-1. Write the equation: $E = P t$.
-2. Convert the time to seconds: $t = 1.5 \times 60 = 90\ \text{s}$. (1 mark)
-3. Substitute with units: $E = 2500\ \text{W} \times 90\ \text{s}$. (1 mark)
-4. Work out: $E = 225\,000\ \text{J}$. (1 mark)
-5. Answer with unit: **225 000 J = 225 kJ**.
+1. Write the equation $E = P t$ and convert the time to seconds: $t = 1.5 \times 60 = 90\ \text{s}$ (1 mark). 2. Substitute with units: $E = 2500\ \text{W} \times 90\ \text{s}$ (1 mark). 3. Work out: $E = 225\,000\ \text{J}$ (1 mark), so the answer is **225 000 J = 225 kJ**.
 
 **Worked example 2 (exam-style) – comparing two lamps.**
 
@@ -147,10 +142,7 @@ An LED lamp of power 9.0 W and a filament lamp of power 60 W are each switched o
 
 A charge of 600 C flows through an electric motor connected to a 12 V supply. Calculate the energy transferred to the motor.
 
-1. Write the equation: $E = Q V$.
-2. Substitute with units: $E = 600\ \text{C} \times 12\ \text{V}$. (1 mark)
-3. Work out: $E = 7200\ \text{J}$. (1 mark)
-4. Answer with unit: **7200 J = 7.2 kJ**. (1 mark)
+1. Write the equation: $E = Q V$. 2. Substitute with units: $E = 600\ \text{C} \times 12\ \text{V}$ (1 mark). 3. Work out: $E = 7200\ \text{J}$ (1 mark), so the answer is **7200 J = 7.2 kJ** (1 mark).
 
 **Worked example 4 – using current and time.**
 
@@ -162,9 +154,7 @@ A heater draws a current of 4.0 A from a 230 V supply for 2.0 minutes. Calculate
 
 An appliance of power 500 W transfers 60 000 J of energy. For how long was it switched on?
 
-1. Write the equation and rearrange: $E = P t$, so $t = E / P$. (1 mark)
-2. Substitute: $t = 60\,000\ \text{J} / 500\ \text{W}$. (1 mark)
-3. Work out: $t = 120\ \text{s} = 2.0\ \text{minutes}$. (1 mark)
+1. Write the equation and rearrange: $E = P t$, so $t = E / P$ (1 mark). 2. Substitute: $t = 60\,000\ \text{J} / 500\ \text{W}$ (1 mark). 3. Work out: $t = 120\ \text{s} = 2.0\ \text{minutes}$ (1 mark).
 
 ## Exam technique and mark-scheme wording
 
@@ -191,22 +181,14 @@ An appliance of power 500 W transfers 60 000 J of energy. For how long was it sw
 
 ## Common examiner mistakes
 
-- **Mistake:** Using minutes or hours in $E = P t$ without changing them to seconds.
-  **Correct version:** Convert to seconds first: 1.5 minutes = 90 s, 5 hours = 18 000 s.
-- **Mistake:** Putting kilowatts into $E = P t$ as if they were watts.
-  **Correct version:** Convert to watts: 2.5 kW = 2500 W.
-- **Mistake:** Rearranging $E = P t$ wrongly as $P = E t$ or $t = E P$.
-  **Correct version:** To find power, divide: $P = E / t$. To find time, divide: $t = E / P$.
-- **Mistake:** Using $E = Q V$ with charge in the wrong unit.
-  **Correct version:** Charge must be in coulombs (C).
-- **Mistake:** Treating energy and power as the same thing.
-  **Correct version:** Energy (joules) is the total amount transferred; power (watts) is the energy transferred each second.
-- **Mistake:** Saying a higher power rating always means more energy transferred.
-  **Correct version:** A higher power rating means more energy transferred **per second**. If it is on for less time, the total energy could be less.
-- **Mistake:** Saying an appliance "uses up" electricity or "uses up" energy.
-  **Correct version:** Energy is transferred to other stores, not destroyed.
-- **Mistake:** Writing that a heater transfers "heat energy" into nothing.
-  **Correct version:** Name the store, for example "the thermal energy store of the water or the room".
+- **Mistake:** Using minutes or hours in $E = P t$ without changing them to seconds. **Correct version:** Convert to seconds first: 1.5 minutes = 90 s, 5 hours = 18 000 s.
+- **Mistake:** Putting kilowatts into $E = P t$ as if they were watts. **Correct version:** Convert to watts: 2.5 kW = 2500 W.
+- **Mistake:** Rearranging $E = P t$ wrongly as $P = E t$ or $t = E P$. **Correct version:** To find power, divide: $P = E / t$. To find time, divide: $t = E / P$.
+- **Mistake:** Using $E = Q V$ with charge in the wrong unit. **Correct version:** Charge must be in coulombs (C).
+- **Mistake:** Treating energy and power as the same thing. **Correct version:** Energy (joules) is the total amount transferred; power (watts) is the energy transferred each second.
+- **Mistake:** Saying a higher power rating always means more energy transferred. **Correct version:** A higher power rating means more energy transferred **per second**. If it is on for less time, the total energy could be less.
+- **Mistake:** Saying an appliance "uses up" electricity or "uses up" energy. **Correct version:** Energy is transferred to other stores, not destroyed.
+- **Mistake:** Writing that a heater transfers "heat energy" into nothing. **Correct version:** Name the store, for example "the thermal energy store of the water or the room".
 
 ## Self-check quiz
 

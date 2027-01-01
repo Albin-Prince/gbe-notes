@@ -2,6 +2,8 @@
 
 ## What you need to know
 
+**Analogy:** Fleming's left-hand rule is like a signpost built from your own hand: hold your thumb, first finger and second finger at right angles to each other, and each finger points along one of the three directions — force (thumb), magnetic field (first finger) and current (second finger).
+
 ### Start from zero: the motor effect
 
 A wire carrying a current has a magnetic field around it. A magnet also has a magnetic field. Put the wire in the magnetic field of a magnet, and the two fields push on each other. The result is a **force** on the wire, and an equal and opposite force on the magnet. This is called the **motor effect**.

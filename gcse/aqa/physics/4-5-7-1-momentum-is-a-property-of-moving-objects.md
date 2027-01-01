@@ -4,6 +4,8 @@
 
 **Higher tier only.** This sub-point is for Higher tier students in GCSE Physics and Combined Science: Trilogy. Foundation tier students do not need it.
 
+**Analogy:** momentum is like a shopping trolley rolling towards you: a light, slow one is easy to stop with one hand, but a heavy or fast one pushes you back hard. A lorry at the same speed as a bicycle is far harder to stop.
+
 ### Start from zero: what momentum is
 
 Any object that moves has a property called **momentum**. Momentum tells you **how hard the object is to stop**. A moving object carries momentum in the direction it moves.

@@ -172,32 +172,15 @@ Model sentences:
 
 ## Common examiner mistakes
 
-**Mistake:** Forgetting to subtract the background count-rate before halving.
-**Correct version:** Subtract the background first; it does not decay with the source, so leaving it in gives a half-life that is too long.
-
-**Mistake:** Dividing the count-rate by the number of half-lives (for example $800 - 4 \times 100$).
-**Correct version:** Halve repeatedly: divide by 2 for each half-life, which is the same as dividing by $2^n$.
-
-**Mistake:** Counting the number of rows in a table instead of the number of halvings.
-**Correct version:** Count how many times you divide the count-rate by 2.
-
-**Mistake:** Saying half-life is the time for all the radioactive atoms to decay.
-**Correct version:** Half-life is the time for the number of nuclei to halve; the remaining nuclei keep halving after that.
-
-**Mistake:** Writing that after two half-lives the remaining count-rate is half the original.
-**Correct version:** After two half-lives it is a quarter ($\frac{1}{4}$) of the original.
-
-**Mistake:** In Higher tier ratio questions, giving remaining : original instead of decline : original.
-**Correct version:** Read the question: net decline is the amount lost, so after 3 half-lives it is $7:8$, not $1:8$.
-
-**Mistake:** Saying the half-life changes with temperature, pressure or sample size.
-**Correct version:** The half-life of an isotope is fixed; it is not affected by outside conditions or by how much sample there is.
-
-**Mistake:** Saying "decay is random, so the half-life is random".
-**Correct version:** Individual decays are random, but the half-life of an isotope is fixed and predictable.
-
-**Mistake:** Forgetting to add the background back on when the question asks for the total count-rate measured by the tube.
-**Correct version:** After halving the source count-rate, add the background back on to get the measured total.
+- **Mistake:** Forgetting to subtract the background count-rate before halving. **Correct version:** Subtract the background first; it does not decay with the source, so leaving it in gives a half-life that is too long.
+- **Mistake:** Dividing the count-rate by the number of half-lives (for example $800 - 4 \times 100$). **Correct version:** Halve repeatedly: divide by 2 for each half-life, which is the same as dividing by $2^n$.
+- **Mistake:** Counting the number of rows in a table instead of the number of halvings. **Correct version:** Count how many times you divide the count-rate by 2.
+- **Mistake:** Saying half-life is the time for all the radioactive atoms to decay. **Correct version:** Half-life is the time for the number of nuclei to halve; the remaining nuclei keep halving after that.
+- **Mistake:** Writing that after two half-lives the remaining count-rate is half the original. **Correct version:** After two half-lives it is a quarter ($\frac{1}{4}$) of the original.
+- **Mistake:** In Higher tier ratio questions, giving remaining : original instead of decline : original. **Correct version:** Read the question: net decline is the amount lost, so after 3 half-lives it is $7:8$, not $1:8$.
+- **Mistake:** Saying the half-life changes with temperature, pressure or sample size. **Correct version:** The half-life of an isotope is fixed; it is not affected by outside conditions or by how much sample there is.
+- **Mistake:** Saying "decay is random, so the half-life is random". **Correct version:** Individual decays are random, but the half-life of an isotope is fixed and predictable.
+- **Mistake:** Forgetting to add the background back on when the question asks for the total count-rate measured by the tube. **Correct version:** After halving the source count-rate, add the background back on to get the measured total.
 
 ## Self-check quiz
 

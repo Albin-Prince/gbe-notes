@@ -2,9 +2,9 @@
 
 ## What you need to know
 
-**Separate Physics only:** this sub-point is for GCSE Physics 8463 only. Combined Science: Trilogy students do not need it.
-
 ### Start from zero: what is a half-life?
+
+This sub-point is for Separate Physics (8463) only.
 
 Everything is made of tiny particles called **atoms**. The centre of an atom is the **nucleus**. Some nuclei are **unstable**: they are too big or do not have the right mix of particles, so they break apart and give out radiation. This is **radioactive decay**.
 
@@ -35,8 +35,6 @@ Use this table to see what happens to a sample as each half-life passes:
 2. Divide the total time by the half-life. This gives the **number of half-lives**, $n$. (It can be a whole number or a fraction, such as 0.5 for half a half-life.)
 3. Write the fraction left as $\frac{1}{2^n}$.
 4. Multiply the starting amount (mass, count rate or activity) by that fraction to get the amount left. Subtract it from the starting amount if the question asks how much has decayed.
-
-**Analogy for the units:** think of the half-life as the "time for a tin of paint to lose half its contents". A tin that leaks very fast is empty in minutes (short half-life). A tin that leaks one drop an hour lasts for years (long half-life).
 
 ### A very wide range of half-lives
 
@@ -115,13 +113,9 @@ Plutonium-239 in nuclear waste has a half-life of $2.4 \times 10^{4}$ years.
 2. What fraction of the plutonium-239 remains after this time?
 3. Explain why this isotope is a long-term storage problem.
 
-**Working (numbered method):**
-
 1. Number of half-lives $n = \dfrac{\text{total time}}{\text{half-life}} = \dfrac{1.2 \times 10^{5}}{2.4 \times 10^{4}} = 0.5 \times 10^{1} = 5$ (1 mark).
 2. Fraction left $= \dfrac{1}{2^{5}} = \dfrac{1}{32} = 0.03125$, which is 3.1% (1 mark).
 3. After 120 000 years about 3% is still radioactive, so the waste must be stored safely for far longer than a human lifetime. The hazard lasts for many thousands of years (1 mark).
-
-**Answer:** 5 half-lives; $\frac{1}{32}$ (about 3.1%) remains. The half-life is so long that the material stays radioactive for thousands of years, so long-term storage is needed.
 
 ### Worked example 2: converting a half-life to seconds in standard form
 
@@ -132,8 +126,6 @@ Iodine-131 has a half-life of 8.0 days. Express this half-life in seconds, in st
 **Step 2: work it out.** $8.0 \times 24 = 192$ hours; $192 \times 3\,600 = 691\,200$ s (1 mark).
 
 **Step 3: put it in standard form.** $691\,200 = 6.912 \times 10^{5}\ \text{s}$ (1 mark).
-
-**Answer:** $6.9 \times 10^{5}\ \text{s}$ (to two significant figures).
 
 ### Worked example 3: comparing short and long half-lives
 
@@ -148,8 +140,6 @@ Two waste samples contain the same mass of a radioactive isotope, and both emit 
 1. For the same mass, the isotope with the shorter half-life decays faster, so isotope A has the higher activity at the start (1 mark).
 2. Number of half-lives $n = \dfrac{80}{8.0} = 10$ (1 mark). Fraction remaining $= \dfrac{1}{2^{10}} = \dfrac{1}{1024} = 9.8 \times 10^{-4}$ (about 0.1%) (1 mark).
 3. After 80 days isotope A is almost gone, so its hazard has largely disappeared. Isotope B has a half-life of 1 600 years, so after 80 years almost all of it is still present. Isotope B is the greater long-term hazard, even though its activity is lower now (1 mark).
-
-**Answer:** A has the higher initial activity; about $9.8 \times 10^{-4}$ of A remains after 80 days; B is the greater long-term hazard because its half-life is thousands of times longer.
 
 ### Worked example 4: choosing an isotope for a medical tracer
 
@@ -171,8 +161,6 @@ Choose the best isotope and justify your answer.
 - **Y (8.0 days):** after 2 hours almost all is still present, but it stays radioactive for weeks, giving a larger dose for no benefit (1 mark).
 - **Z (30 years):** the patient would be irradiated for decades. Not suitable (1 mark).
 
-**Answer:** isotope X. Its half-life is long enough for the scan and short enough that it decays away quickly afterwards.
-
 ## Exam technique and mark-scheme wording
 
 | Marks | Typical question | What the mark scheme wants |
@@ -187,16 +175,12 @@ Choose the best isotope and justify your answer.
 
 **Command words:**
 
-- **Calculated:** show your working, give the unit and the power of 10 if standard form is asked for.
-- **Explain:** give a reason linked to the half-life, not just "it is dangerous".
-- **Compare:** say something about both isotopes, for example "A has the shorter half-life, so its activity is higher...".
-- **Evaluate:** use the data, give benefits and risks, then a judgement.
+- **Calculated:** show your working, give the unit and the power of 10 if standard form is asked for. **Explain:** give a reason linked to the half-life, not just "it is dangerous".
+- **Compare:** say something about both isotopes, for example "A has the shorter half-life, so its activity is higher...". **Evaluate:** use the data, give benefits and risks, then a judgement.
 
 Model sentences:
 
-- "An isotope with a short half-life decays quickly, so it has a high activity and is hazardous while it is present, but the hazard does not last long."
-- "An isotope with a long half-life decays slowly, so its activity is lower, but it remains radioactive for thousands of years."
-- "For nuclear waste, a long half-life is a problem because the waste must be stored safely for a very long time."
+- "An isotope with a short half-life decays quickly, so it has a high activity and is hazardous while it is present, but the hazard does not last long." "An isotope with a long half-life decays slowly, so its activity is lower, but it remains radioactive for thousands of years." "For nuclear waste, a long half-life is a problem because the waste must be stored safely for a very long time."
 
 ## Common examiner mistakes
 
