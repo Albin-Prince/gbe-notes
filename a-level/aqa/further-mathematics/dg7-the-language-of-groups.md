@@ -68,7 +68,7 @@ Show that $S=\{1,2,3,4\}$ under multiplication modulo $5$ is a group, and find t
 1. Build the table: $1*a=a$; $2^2=4$, $2\times3=6\equiv1$, $2\times4=8\equiv3$; $3^2=9\equiv4$; $3\times4=12\equiv2$; $4^2=16\equiv1$. Every entry is in $S$, so $S$ is closed. (M1 A1)
 2. Associativity: the operation is multiplication of integers followed by taking remainders, so brackets do not change the final remainder. (A1)
 3. Identity is $1$; inverses: $1^{-1}=1$, $2^{-1}=3$, $3^{-1}=2$, $4^{-1}=4$. So $S$ is a group of order $4$. (M1 A1)
-4. Elements are not powers of $4$ (only $4,1$), so $S$ is not the Klein four-group. Order of $1$ is $1$; order of $4$ is $2$; $2^1=2,2^2=4,2^3=3,2^4=1$ gives order $4$; $3$ has order $4$ likewise. (bonus accuracy)
+4. The powers of $2$ are $2,4,3,1$, so $2$ generates $S$. Order of $1$ is $1$; order of $4$ is $2$; $2$ and $3$ each have order $4$, so $S$ is not the Klein four-group (which has no element of order $4$).
 
 ### Example 2: multiplication modulo 7 (4 marks)
 
