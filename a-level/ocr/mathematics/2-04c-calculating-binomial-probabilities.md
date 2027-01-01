@@ -137,6 +137,12 @@ A shop advertises that 10% of scratch cards win a prize. A customer buys 20 card
 7. In 100 groups of 12 trials with $X\sim B(12,0.35)$, how many groups do you expect to have more than 5 successes?
 8. Explain the difference in meaning between "at most 3" and "fewer than 3".
 
+```youtube
+id: uyZk4J-MOz0
+title: The Binomial Distribution - Year 1 Statistics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $P(X=x)=\binom nx p^x(1-p)^{n-x}$, for $x=0,1,\dots,n$.

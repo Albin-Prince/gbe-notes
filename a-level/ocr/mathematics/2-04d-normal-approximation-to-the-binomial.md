@@ -122,6 +122,12 @@ $X\sim B(200,0.4)$ is modelled by $Y\sim N(80,48)$. Estimate $P(X\ge 90)$ using 
 7. The normal approximation to a binomial improves as $p$ moves closer to which value, and why?
 8. Put the distributions $B(10,0.3)$, $B(100,0.5)$ and $B(50,0.48)$ in order of how well a normal model fits, with a reason.
 
+```youtube
+id: nKqYdpAlGS4
+title: Using the Normal Distribution to approximate the Binomial Distribution
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. Mean $np$, variance $np(1-p)$; the approximating normal is $N(np,np(1-p))$.

@@ -149,6 +149,12 @@ A binomial model is suggested for the number of people out of 100 who catch an i
 7. Give two reasons why a binomial model may fail for "the number of passengers out of 100 who catch an illness on a flight".
 8. A fair die is rolled once. Name a suitable distribution and give its mean.
 
+```youtube
+id: SmjepW2Mb28
+title: Normal Approximation to Binomial distribution (Continuity Corrections): ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Fixed number of trials $n$; two outcomes per trial (success or failure); independent trials; constant probability $p$.

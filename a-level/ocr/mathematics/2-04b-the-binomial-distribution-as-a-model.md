@@ -146,6 +146,12 @@ Show that for $X\sim B(n,p)$, $E(X)=np$ and $\operatorname{Var}(X)=np(1-p)$ usin
 7. Explain why "number of goals scored in a match" is unlikely to be modelled exactly by a binomial.
 8. Show that the binomial probabilities for $n=2$ sum to 1.
 
+```youtube
+id: xU3ppOEWY3c
+title: Discrete Random Variables
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. Binary outcomes (define success), independent trials, fixed number of trials $n$, constant probability of success $p$.

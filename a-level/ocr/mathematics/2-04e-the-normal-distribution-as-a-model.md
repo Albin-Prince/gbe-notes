@@ -145,6 +145,12 @@ The masses of apples from an orchard have mean 160 g and standard deviation 12 g
 7. Give one reason why a normal model may be unsuitable for the time taken by students to travel to school.
 8. Explain why $P(X=70)=0$ for a continuous random variable $X$.
 
+```youtube
+id: ed-vkd46_m4
+title: Normal Distribution | Calculating Probability using Tables (1 of 4)
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Symmetric about $x=\mu$; bell-shaped; total area 1; extends for ever; points of inflection at $\mu\pm\sigma$. (Any two.)

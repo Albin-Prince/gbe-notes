@@ -142,6 +142,12 @@ The masses of a large batch of components are normally distributed with mean 60 
 7. Explain how you can find the upper quartile of a normal distribution.
 8. The heights of a large group are modelled by $N(170,100)$. Find the probability that a height is between 170 cm and 180 cm.
 
+```youtube
+id: uxwkx4s7U18
+title: Standard Normal Distribution Z~N(0,1) | Calculating Probabilities | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $z=\frac{106-100}{4}=1.5$; $P=0.9332$.

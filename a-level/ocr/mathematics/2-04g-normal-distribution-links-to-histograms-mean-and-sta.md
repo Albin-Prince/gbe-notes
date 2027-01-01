@@ -141,6 +141,12 @@ The waiting times at a clinic (200 values) have mean 12.4 minutes and standard d
 7. What percentage of a normal data set lies outside $\mu\pm3\sigma$, and what does this tell you about an outlier?
 8. For $X\sim N(50,25)$ with 500 values, how many are expected between 40 and 60?
 
+```youtube
+id: UpfdAe1Q78Y
+title: Normal Distribution Finding the Mean and Standard Deviation
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Frequency $=$ frequency density $\times$ class width, so frequency density $=$ frequency $\div$ class width.

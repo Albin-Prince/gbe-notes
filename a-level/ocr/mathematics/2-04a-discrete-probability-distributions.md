@@ -157,6 +157,12 @@ The number $X$ of people arriving at a small shop in a minute has the distributi
 7. Explain why the mean of a discrete random variable need not be a value the variable can take.
 8. The number of goals $G$ in a match has mean 1.6 and variance 1.2. Find the mean and variance of $2G+1$.
 
+```youtube
+id: w4NP8zAVR_0
+title: Discrete Random Variables - Year 1 Statistics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. Every probability is between 0 and 1 inclusive, and the probabilities of all values sum to 1.
