@@ -167,6 +167,12 @@ A test using $X \sim B(20, 0.5)$ has critical region $X \ge 15$ at the 5% level.
 6. For $X \sim N(\mu, 9)$ with a sample of 16, testing $H_0: \mu = 20$ against $H_1: \mu < 20$ at the 5% level, find the critical region in terms of $\bar X$.
 7. A student says "the critical region has probability 0.05, so it is exactly the significance level". Explain why this is only sometimes true.
 
+```youtube
+id: 3Nyr4PIsqEU
+title: Critical Values (hypothesis test) : S2 Edexcel January 2012 Q7(b) : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. The probability of rejecting $H_0$ when $H_0$ is true (the false-alarm rate). (1 mark)

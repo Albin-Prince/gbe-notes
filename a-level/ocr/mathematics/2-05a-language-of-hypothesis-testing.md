@@ -167,6 +167,12 @@ A new drug is supposed to change the recovery rate, which is currently 60%. Stat
 7. A quality control manager says "there is a 5% chance the null hypothesis is true". Explain why this is wrong and what the 5% significance level actually means.
 8. In a one-tailed test the critical region is $X \ge 15$ for $X \sim B(20, 0.5)$. A sample gives $X = 14$. State the decision and explain why the p-value must be greater than 0.05.
 
+```youtube
+id: 4FlUlpSKY_s
+title: Hypothesis Testing
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. A parameter is a number describing the whole population (for example the population mean $\mu$); a statistic is a number calculated from a sample (for example the sample mean $\bar x$). (2 marks)

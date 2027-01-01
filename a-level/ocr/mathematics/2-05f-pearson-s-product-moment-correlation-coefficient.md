@@ -148,6 +148,12 @@ Interpret $r = 0.92$ and $r = -0.35$ in words.
 6. For a data set $r = 0.6$, $s_x = 4$ and $s_y = 2$. Find the gradient of the regression line of $y$ on $x$.
 7. A student says "$r = 0.95$ shows that the number of hours of study causes higher exam marks". Explain the mistake and give another explanation.
 
+```youtube
+id: BXXtkYOqAfM
+title: Pearson's Product Moment Correlation Coefficient - The formula | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $r = \frac{S_{xy}}{\sqrt{S_{xx}S_{yy}}}$, where $S_{xx} = \sum x^2 - \frac{(\sum x)^2}{n}$, $S_{yy} = \sum y^2 - \frac{(\sum y)^2}{n}$ and $S_{xy} = \sum xy - \frac{(\sum x)(\sum y)}{n}$. (2 marks)

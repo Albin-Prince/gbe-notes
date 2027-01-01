@@ -154,6 +154,12 @@ A sample of 10 pairs gives $r = 0.75$. Compare the decisions at the 1% level for
 6. Explain why a sample of 10 pairs with $r = 0.6$ may suggest a correlation even though it is not significant at the 5% level for a two-tailed test (critical value 0.632).
 7. A significant correlation ($r = 0.88$, $n = 30$) is found between the number of books in a home and children's reading scores. State one reason why this does not show that buying books causes better reading.
 
+```youtube
+id: ZzgrbveHpGA
+title: Correlation Hypothesis Testing
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $H_0: \rho = 0$, where $\rho$ is the population linear correlation coefficient between the two variables. Zero is the value of "no linear correlation", which is the claim assumed until the data give evidence against it. (2 marks)

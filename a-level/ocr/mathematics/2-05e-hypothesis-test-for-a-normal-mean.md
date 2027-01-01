@@ -168,6 +168,12 @@ For tests of $H_0: \mu = 20$ against $H_1: \mu < 20$ with $\sigma = 3$ and $n = 
 6. For testing $H_0: \mu = 100$ against $H_1: \mu > 100$ at the 1% level with $\sigma = 12$ and $n = 36$, find the critical value of $\bar X$.
 7. Explain why a two-tailed test might be used instead of a one-tailed test when a new teaching method is claimed to "affect" scores.
 
+```youtube
+id: ARnE7ND88K0
+title: Introduction to Hypothesis testing for Normal distribution | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $z = \frac{\bar x - \mu_0}{\sigma/\sqrt n}$, where $\bar x$ is the sample mean, $\mu_0$ the value in $H_0$, $\sigma$ the population standard deviation and $n$ the sample size. Under $H_0$, $Z \sim N(0,1)$. (2 marks)

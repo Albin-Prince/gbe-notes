@@ -154,6 +154,12 @@ A population is normal with $\sigma = 12$. Find the smallest sample size so that
 6. True or false: "If $n$ is increased from 25 to 100, the standard deviation of $\bar X$ is halved." Explain.
 7. A quality inspector computes $P(X > 52)$ for one item instead of $P(\bar X > 52)$ for the mean of 25 items, where $X \sim N(50, 100)$. Explain how the two probabilities differ.
 
+```youtube
+id: TuBAhUK9fWc
+title: Sampling distribution of the sample means (Normal distribution) | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $E(\bar X) = \mu$ and $\operatorname{Var}(\bar X) = \frac{\sigma^2}{n}$, so the standard deviation is $\frac{\sigma}{\sqrt n}$. (1 mark)

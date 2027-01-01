@@ -161,6 +161,12 @@ Comment: the evidence rests on only 12 patients, so the result is weak in practi
 6. A student writes: "Under $H_0$, $X \sim B(20, 0.35)$" after observing 7 successes in 20 trials when testing $H_0: p = 0.3$. State the mistake.
 7. For $X \sim B(12, 0.25)$, test $H_0: p = 0.25$ against $H_1: p \ne 0.25$ at the 5% level using the p-value method, given $X = 1$. Use $P(X \le 1) = 0.1584$.
 
+```youtube
+id: B6i-NjhNbNY
+title: Hypothesis Testing (Binomial) - Year 1 Statistics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. A fixed number $n$ of trials; each trial has two outcomes (success or failure); trials are independent; the probability $p$ of success is constant for each trial. (2 marks)
