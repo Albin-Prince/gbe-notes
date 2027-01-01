@@ -136,6 +136,12 @@ Given $f'(x) = \mathrm{e}^{2x} + 1$ and $f(0) = 3$, find $f(x)$.
 6. Given $f'(x) = 2\mathrm{e}^{2x}$ and $f(0) = 5$, find $f(x)$.
 7. Find $\int \left(4\mathrm{e}^{3x} - \frac{2}{x}\right) dx$.
 
+```youtube
+id: NDH4Ho4R1LE
+title: What is Integration? Basic Types | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\frac{1}{k}\mathrm{e}^{kx} + c$ (1 mark).

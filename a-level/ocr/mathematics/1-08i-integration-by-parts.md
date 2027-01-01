@@ -149,6 +149,12 @@ Find $\displaystyle I=\int e^x\cos x\,dx$.
 6. Find $\displaystyle \int x\ln x\,dx$ (use $u=\ln x$, $\frac{dv}{dx}=x$).
 7. Evaluate $\displaystyle \int_0^1 x e^{-x}\,dx$.
 
+```youtube
+id: ueWWMLrR4Ow
+title: Integration by Parts
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $u=x$, $\frac{dv}{dx}=e^{3x}$: $\frac{1}{3}xe^{3x}-\int\frac13e^{3x}dx=\frac{1}{3}xe^{3x}-\frac{1}{9}e^{3x}+c=\frac{e^{3x}}{9}(3x-1)+c$.

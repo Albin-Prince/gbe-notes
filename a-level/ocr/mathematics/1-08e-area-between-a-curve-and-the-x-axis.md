@@ -126,6 +126,12 @@ A curve cuts the $x$-axis at $x=0$ and is symmetric about that point, with one h
 6. Find the area between $y=2-x$ and the $x$-axis from $x=0$ to $x=4$.
 7. A region is bounded by $x=y^2$ and the $y$-axis between $y=0$ and $y=3$. Find its area.
 
+```youtube
+id: umiUmq5e05o
+title: Area bounded by a curve above and below the x-axis (tutorial 3) : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\left[\frac{x^3}{3}\right]_0^2=\frac{8}{3}$.

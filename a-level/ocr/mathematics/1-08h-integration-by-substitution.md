@@ -136,6 +136,12 @@ Find $\displaystyle \int \frac{\cos x}{\sin x}\,dx$.
 7. Find $\displaystyle \int x(x^2-3)^4\,dx$.
 8. Explain why the substitution $u=x^2$ does not help with $\displaystyle \int x^2 e^{x^2}\,dx$.
 
+```youtube
+id: dfEkXkEPYkQ
+title: Integration by u Substitution
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $u=x^2$, $du=2x\,dx$: $\int e^u\,du=e^u+c=e^{x^2}+c$.

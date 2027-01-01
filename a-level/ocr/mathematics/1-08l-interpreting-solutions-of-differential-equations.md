@@ -144,6 +144,12 @@ The number of fish in a pond is modelled by $P=\dfrac{500}{1+4e^{-0.2t}}$, where
 6. A model gives $y=200e^{0.2t}$ for a population. Give one reason why the model is not valid for large $t$.
 7. In $\theta=20+60e^{-0.05t}$, find the time when $\theta=30$ °C, to 3 significant figures.
 
+```youtube
+id: H7RUfjoBmj0
+title: A-Level Maths: H7-03 Differential Equations: Examples of Finding General Solutions
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $A$ is the starting value ($y(0)$) (B1). $k$ is the continuous decay rate constant: when $k<0$ the quantity decays, the rate of decrease being proportional to the current value (B1).

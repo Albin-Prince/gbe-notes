@@ -134,6 +134,12 @@ The gradient of a curve is $6\sqrt{x}$ and the curve passes through $(1, 10)$. F
 6. Find $\int \frac{x^2 + 4}{x^2}\,dx$.
 7. The gradient of a curve is $2x + 1$ and the curve passes through $(2, 7)$. Find $y$.
 
+```youtube
+id: g-Aym5nJheM
+title: An Introduction to Integration
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $\frac{x^{n+1}}{n+1} + c$ (1 mark).

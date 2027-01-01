@@ -137,6 +137,12 @@ Explain why the limit of the sums for $f(x)=x$ on $[-1,0]$ is negative.
 6. For $n=3$ strips on $[0,3]$, find the right-endpoint sum for $f(x)=x$ and compare it with the exact integral.
 7. In one line, explain why the notation $dx$ represents the strip width in the limit.
 
+```youtube
+id: 5r6lBRh92tE
+title: A-Level Maths: H4-01 Integration: Integration as the Limit of a Sum
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $h=\frac{2}{n}$ and $x_i=\frac{2i}{n}$.

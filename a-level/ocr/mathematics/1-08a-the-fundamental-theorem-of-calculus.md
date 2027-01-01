@@ -129,6 +129,12 @@ Evaluate $\int_0^2 (x^2 - 2x)\,dx$ and explain the result.
 6. Evaluate $\int_{-1}^1 x\,dx$ and explain your answer.
 7. Evaluate $\int_1^2 \frac{1}{x}\,dx$, giving the exact value.
 
+```youtube
+id: h5kWi4IiYiE
+title: A-Level Maths: H1-01 [Integration: Introducing the Fundamental Theorem of Calculus]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $f(b) - f(a)$ (1 mark).

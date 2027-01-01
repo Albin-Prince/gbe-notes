@@ -135,6 +135,12 @@ Find the area between the curve $x=y^2$ and the line $x=y+2$ for $0\le y\le 2$.
 6. Find the area between $x=y^2$ and $x=4$ for $0\le y\le 2$.
 7. The curves $y=x^2-2x$ and $y=-x^2$ meet where? Set up, but do not evaluate, the integral for the area they enclose.
 
+```youtube
+id: T3McJeGuAiw
+title: Area under and between Curves by Integration | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Intersections: $x=\pm2$; $\int_{-2}^{2}(4-x^2)\,dx=\left[4x-\frac{x^3}{3}\right]_{-2}^{2}=\frac{32}{3}$.

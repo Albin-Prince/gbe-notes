@@ -129,6 +129,12 @@ Evaluate $\displaystyle \int_0^1 \frac{2}{(x+1)(x+3)}\,dx$ in the form $k\ln\fra
 6. Evaluate $\displaystyle \int_1^2 \frac{1}{(x+1)(x+2)}\,dx$ in exact form.
 7. Find $\displaystyle \int \frac{1}{4-x^2}\,dx$.
 
+```youtube
+id: jxhyQ6ytVLk
+title: Integration Using Partial Fractions
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $\dfrac{7}{(x+2)(x-5)}=\dfrac{1}{x-5}-\dfrac{1}{x+2}$ (since $7=A(x-5)+B(x+2)$ gives $A=1$, $B=-1$), so the integral is $\ln|x-5|-\ln|x+2|+c\ (=\ln\left|\frac{x-5}{x+2}\right|+c)$.

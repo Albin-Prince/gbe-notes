@@ -133,6 +133,12 @@ A body cools according to $\dfrac{d\theta}{dt}=-k\theta$, where $\theta$ is the 
 6. A liquid cools so that $\frac{dT}{dt}=-0.1(T-20)$, where $T$ is its temperature in °C and $t$ is in minutes, with $T=80$ when $t=0$. Find $T$ in terms of $t$.
 7. Explain why the constant solution $y=0$ is lost when you divide by $y$ in $\frac{dy}{dx}=ky$.
 
+```youtube
+id: nlvr3UyMiQ4
+title: Solving a Differential Equation by separating the variables (1) : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\frac1y dy=3dx$, $\ln|y|=3x+c$, $y=Ae^{3x}$; $y(0)=2$ gives $A=2$: $y=2e^{3x}$.

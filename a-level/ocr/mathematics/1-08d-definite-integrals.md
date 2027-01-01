@@ -143,6 +143,12 @@ Evaluate $\displaystyle \int_1^2 \left(3x^2+\frac{1}{x}\right)dx$.
 6. Evaluate $\displaystyle \int_0^1 \left(e^{2x}+\frac{1}{x+1}\right)dx$ in exact form.
 7. A student writes $\displaystyle \int_1^3 2x\,dx = \left[x^2+c\right]_1^3 = 9+c-(1+c)$. Explain why the $c$ does not matter, and finish the calculation.
 
+```youtube
+id: TiaeowRIw68
+title: Definite Integration | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\left[x^3+2x\right]_0^1 = (1+2)-0 = 3$.
