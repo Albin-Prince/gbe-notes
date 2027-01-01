@@ -101,7 +101,7 @@ A road network has source $S$ and sink $T$. The flows are $S\to A$: 40 vehicles 
 2. Value $= 40+30 = 70$ vehicles per hour. (M1)
 3. In the steady state, 70 vehicles per hour leave $S$ and 70 vehicles per hour arrive at $T$. (A1)
 
-The arc $A\to T$ has spare capacity of 20, but $S\to A$, $S\to B$ and $B\to T$ are saturated or nearly so, so this flow cannot be increased without changing more than one arc.
+The arc $A\to T$ has spare capacity of 20, but no single arc change raises the value: each other arc has less than 10 units of spare capacity, so raising the flow needs a change to more than one arc on a path (for example $S\to A$ and $A\to T$).
 
 ### Example 4: why the value is the same at source and sink (2 marks)
 

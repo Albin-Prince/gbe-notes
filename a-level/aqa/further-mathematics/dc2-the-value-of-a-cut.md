@@ -168,4 +168,4 @@ channel: TLMaths
 5. False. Only arcs from $X$ to $Y$ count; arcs from $Y$ to $X$ are not included. (1 mark)
 6. The flow is maximum and the cut is a minimum cut, because the flow value equals the cut capacity (max-flow min-cut theorem). (1 mark)
 7. $2^{5-2} = 2^{3} = 8$. (1 mark)
-8. $X=\{S,A,B\}$, $Y=\{T\}$: arcs $A\to T$ (4) and $B\to T$ (5), capacity $= 9$. The three cut capacities are 8, 11 and 9, so the best upper bound on the maximum flow is 8 (the minimum cut). (2 marks)
+8. $X=\{S,A,B\}$, $Y=\{T\}$: arcs $A\to T$ (4) and $B\to T$ (5), capacity $= 9$. The four cut capacities (questions 4, 5, 7 and 8) are 8, 11, 9 and 9, so the best upper bound on the maximum flow is 8 (the minimum cut). (2 marks)
