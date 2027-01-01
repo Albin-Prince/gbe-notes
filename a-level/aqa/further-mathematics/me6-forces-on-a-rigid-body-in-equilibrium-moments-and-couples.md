@@ -79,7 +79,7 @@ A uniform ladder of weight $200$ N and length $5$ m rests with its foot on rough
 
 ### Example 2: beam on two supports (3 marks)
 
-A uniform beam $AB$ of length $4$ m and weight $120$ N rests horizontally on supports at $A$ and $B$. A load of $100$ N hangs $1$ m beyond $A$. Find the reactions.
+A uniform beam $AB$ of length $4$ m and weight $120$ N rests horizontally on supports at $A$ and $B$. A load of $100$ N hangs $1$ m beyond $B$. Find the reactions.
 
 1. The beam's weight $120$ N acts at its midpoint, $2$ m from $A$. The load of $100$ N hangs $1$ m beyond $B$, so it is $5$ m from $A$. Set $A$ at $x=0$ and $B$ at $x=4$. (M1)
 2. Moments about $A$: $R_B\times4=120\times2+100\times5=240+500=740$. (M1 A1)
