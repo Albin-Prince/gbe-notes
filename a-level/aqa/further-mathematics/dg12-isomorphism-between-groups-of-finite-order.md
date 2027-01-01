@@ -97,7 +97,7 @@ Show that every group of order $4$ is isomorphic to $\mathbb{Z}_4$ or to the Kle
 2. If some element $a$ has order $4$, then $e,a,a^2,a^3$ are four distinct elements, so $G=\langle a\rangle$. The map $\phi:\mathbb{Z}_4\to G$, $\phi(k)=a^k$, is a bijection and $\phi(j+k)=a^{j+k}=\phi(j)\phi(k)$, so $G\cong\mathbb{Z}_4$. (M1 A1 A1)
 3. Otherwise every non-identity element has order $2$, so $a^2=b^2=e$ for all $a,b$. The group is abelian since $(ab)^2=e$ gives $abab=e$ and $ab=(ab)^{-1}=b^{-1}a^{-1}=ba$. (M1)
 4. Pick two distinct non-identity elements $a,b$. Then $ab$ is a third distinct non-identity element, so $G=\{e,a,b,ab\}$, with $a^2=b^2=(ab)^2=e$. (A1)
-5. Map $e\mapsto e$, $a\mapsto a$, $b\mapsto b$, $ab\mapsto ab$: this is the identity map onto the Klein four-group structure, preserving products, so $G\cong V$. (A1)
+5. Map $e\mapsto e$, $a\mapsto a$, $b\mapsto b$, $ab\mapsto ab$: this map is a bijection that preserves products, so $G\cong V$. (A1)
 
 ### Example 4: $\mathbb{Z}_6$ and $(\mathbb{Z}_7^\times,\times)$ (5 marks)
 
