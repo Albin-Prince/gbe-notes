@@ -73,13 +73,13 @@ In words: given that no event has happened for $s$ time units, the extra wait ha
 
 ## Worked examples
 
-### Example 1: emails (4 marks)
+### Example 1: emails (1 marks)
 
 Emails arrive at a server as a Poisson process at a rate of 3 per hour. The time $T$ hours until the next email arrives is therefore exponential with $\lambda = 3$. Find the mean time until the next email and $P(T > 15 \text{ minutes})$.
 
 Solution: mean $= 1/\lambda = 1/3$ hour $= 20$ minutes (M1 A1). 15 minutes $= 0.25$ hours (B1). $P(T > 0.25) = e^{-3 \times 0.25} = e^{-0.75} \approx 0.472$ (M1 A1).
 
-### Example 2: the memoryless property (4 marks)
+### Example 2: the memoryless property (2 marks)
 
 Customers arrive at a shop as a Poisson process with rate $\lambda = 0.1$ per minute. Given that no customer has arrived in the first 10 minutes, find the probability that no customer arrives in the next 20 minutes. Compare this with the probability of no customer in the first 30 minutes.
 
@@ -91,7 +91,7 @@ Calls arrive at a helpline as a Poisson process with rate $0.5$ per minute. Find
 
 Solution: number of calls $N \sim \operatorname{Po}(0.5 \times 4) = \operatorname{Po}(2)$, so $P(N = 0) = e^{-2} \approx 0.135$ (M1 A1). Wait $T \sim \operatorname{Exp}(0.5)$ minutes, so $P(T > 4) = e^{-0.5 \times 4} = e^{-2} \approx 0.135$ (M1 A1): the same value, as the theory says. $P(\text{at least one call}) = 1 - P(N = 0) = 1 - e^{-2} \approx 0.865$ (M1 A1).
 
-### Example 4: independent intervals (4 marks)
+### Example 4: independent intervals (2 marks)
 
 A machine breaks down as a Poisson process at a rate of 12 times per hour. Find the probability that the next interval between breakdowns is longer than 10 minutes, and the probability that both of the next two intervals are each longer than 10 minutes.
 

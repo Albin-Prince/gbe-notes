@@ -59,7 +59,7 @@ Check: $n = 1$ gives $1/\lambda$, $n = 2$ gives $2/\lambda^2$, $n = 3$ gives $6/
 
 ### 5. Skewness and the median
 
-From $E(X)$, $E(X^2)$ and $E(X^3) = 6/\lambda^3$ the distribution is right-skewed: the skewness coefficient is 2, a fixed positive number for every $\lambda$ (the score $z = (x - 1/\lambda)/(1/\lambda)$ removes the scale). A sign check: $P(X > E(X)) = e^{-1} \approx 0.368 > 0.5$, so the mean lies to the right of the median $m = \ln 2 / \lambda \approx 0.693/\lambda$.
+From $E(X)$, $E(X^2)$ and $E(X^3) = 6/\lambda^3$ the distribution is right-skewed: the skewness coefficient is 2, a fixed positive number for every $\lambda$ (the score $z = (x - 1/\lambda)/(1/\lambda)$ removes the scale). A sign check: $P(X > E(X)) = e^{-1} \approx 0.368 < 0.5$, so the mean lies to the right of the median $m = \ln 2 / \lambda \approx 0.693/\lambda$.
 
 ### 6. Method for a proof question
 
@@ -88,7 +88,7 @@ From $E(X)$, $E(X^2)$ and $E(X^3) = 6/\lambda^3$ the distribution is right-skewe
 
 ## Worked examples
 
-### Example 1: prove $E(X) = 1/\lambda$ (5 marks)
+### Example 1: prove $E(X) = 1/\lambda$ (2 marks)
 
 The random variable $X$ has density $f(x) = \lambda e^{-\lambda x}$ for $x \ge 0$. Prove that $E(X) = \frac{1}{\lambda}$.
 
@@ -98,23 +98,23 @@ $$E(X) = \left[-xe^{-\lambda x}\right]_0^\infty + \int_0^\infty e^{-\lambda x}\,
 
 The first term is 0 at both limits, since $xe^{-\lambda x} \to 0$ as $x \to \infty$ (A1). $\int_0^\infty e^{-\lambda x}\,dx = \left[-\frac{1}{\lambda}e^{-\lambda x}\right]_0^\infty = \frac{1}{\lambda}$ (M1 A1).
 
-### Example 2: prove $\operatorname{Var}(X) = 1/\lambda^2$ (6 marks)
+### Example 2: prove $\operatorname{Var}(X) = 1/\lambda^2$ (2 marks)
 
 For the same $X$, prove that $\operatorname{Var}(X) = \frac{1}{\lambda^2}$.
 
 Solution: $E(X^2) = \int_0^\infty x^2\lambda e^{-\lambda x}\,dx$ (M1). With $u = x^2$, $dv = \lambda e^{-\lambda x}\,dx$: $E(X^2) = \left[-x^2e^{-\lambda x}\right]_0^\infty + \int_0^\infty 2xe^{-\lambda x}\,dx$ (M1). The boundary term vanishes, and $\int_0^\infty 2xe^{-\lambda x}\,dx = \frac{2}{\lambda}\int_0^\infty x\lambda e^{-\lambda x}\,dx = \frac{2}{\lambda} \cdot \frac{1}{\lambda} = \frac{2}{\lambda^2}$ (M1 A1). So $\operatorname{Var}(X) = E(X^2) - (E(X))^2 = \frac{2}{\lambda^2} - \frac{1}{\lambda^2} = \frac{1}{\lambda^2}$ (M1 A1).
 
-### Example 3: reduction formula and $E(X^2)$ (5 marks)
+### Example 3: reduction formula and $E(X^2)$ (2 marks)
 
 Using $I_n = \int_0^\infty x^n e^{-x}\,dx$, show that $I_n = n!$ and hence show that $E(X^2) = 2/\lambda^2$ for $X \sim \operatorname{Exp}(\lambda)$.
 
 Solution: $I_n = \left[-x^ne^{-x}\right]_0^\infty + n\int_0^\infty x^{n-1}e^{-x}\,dx = nI_{n-1}$ (M1 A1), with $I_0 = 1$ (B1), so $I_n = n \times (n-1) \times \dots \times 1 = n!$ (A1). Substituting $u = \lambda x$: $E(X^2) = \int_0^\infty x^2\lambda e^{-\lambda x}\,dx = \frac{1}{\lambda^2}\int_0^\infty u^2e^{-u}\,du = \frac{2}{\lambda^2}$ (M1 A1).
 
-### Example 4: using the results in context (4 marks)
+### Example 4: using the results in context (2 marks)
 
 The waiting time $T$ minutes until the next call at a centre satisfies $T \sim \operatorname{Exp}(0.2)$. Write down $E(T)$ and $\operatorname{Var}(T)$, and use a probability to show that $T$ is right-skewed with mean greater than the median.
 
-Solution: $E(T) = 1/0.2 = 5$ minutes (A1); $\operatorname{Var}(T) = 1/0.2^2 = 25$ minutes$^2$ (A1). Median $= \ln 2/0.2 \approx 3.47$ minutes, less than 5. Also $P(T > 5) = e^{-1} \approx 0.368 > 0.5$, so the median is below 5 and the long right tail pulls the mean above the median (M1 A1): the distribution is right-skewed.
+Solution: $E(T) = 1/0.2 = 5$ minutes (A1); $\operatorname{Var}(T) = 1/0.2^2 = 25$ minutes$^2$ (A1). Median $= \ln 2/0.2 \approx 3.47$ minutes, less than 5. Also $P(T > 5) = e^{-1} \approx 0.368 < 0.5$, so the median is below 5 and the long right tail pulls the mean above the median (M1 A1): the distribution is right-skewed.
 
 ## Exam technique and mark-scheme wording
 
