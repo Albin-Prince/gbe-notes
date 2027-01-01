@@ -64,7 +64,7 @@ The same rule works when a hole is removed from one end of a solid.
 
 ## Worked examples
 
-### Example 1: a cone from $y=x$ on $0\le x\le h$ (4 marks)
+### Example 1: a cone from $y=x$ on $0\le x\le h$ (2 marks)
 
 The region under $y=x$ for $0\le x\le h$ is rotated about the $x$-axis.
 
@@ -73,7 +73,7 @@ The region under $y=x$ for $0\le x\le h$ is rotated about the $x$-axis.
 3. $\bar x=\frac{h^4/4}{h^3/3}=\frac{3h}{4}$. (A1)
 4. The volume is $\pi\cdot\frac{h^3}{3}$, so the centre of mass is $\frac34$ of the way from the apex to the base, that is $\frac h4$ from the base.
 
-### Example 2: a hemisphere of radius $a$ (5 marks)
+### Example 2: a hemisphere of radius $a$ (1 marks)
 
 Rotate $y=\sqrt{a^2-x^2}$ for $0\le x\le a$ about the $x$-axis.
 
@@ -82,14 +82,14 @@ Rotate $y=\sqrt{a^2-x^2}$ for $0\le x\le a$ about the $x$-axis.
 3. $\bar x=\frac{a^4/4}{2a^3/3}=\frac{a^4}{4}\cdot\frac{3}{2a^3}=\frac{3a}{8}$. (A1 A1)
 4. Check: the volume is $\pi\cdot\frac{2a^3}{3}=\frac{2}{3}\pi a^3$, half a sphere; $0<\frac{3a}{8}<a$.
 
-### Example 3: volume and centre of mass of $y=\sqrt{x}$ on $0\le x\le4$ (5 marks)
+### Example 3: volume and centre of mass of $y=\sqrt{x}$ on $0\le x\le4$ (3 marks)
 
 1. $y^2=x$. Volume $=\pi\int_0^4 x\,dx=\pi\left[\frac{x^2}{2}\right]_0^4=8\pi$. (M1 A1)
 2. Denominator for $\bar x$: $\int_0^4 x\,dx=8$. (B1)
 3. Numerator: $\int_0^4 x\cdot x\,dx=\int_0^4 x^2\,dx=\frac{64}{3}$. (M1)
 4. $\bar x=\frac{64/3}{8}=\frac83$. Answer: $\bar x=\frac83$, on the axis of revolution. (A1)
 
-### Example 4: a solid with a hole (6 marks)
+### Example 4: a solid with a hole (2 marks)
 
 The region between $y=2$ and $y=x^2$ for $0\le x\le\sqrt2$ is rotated about the $x$-axis. Find $\bar x$.
 

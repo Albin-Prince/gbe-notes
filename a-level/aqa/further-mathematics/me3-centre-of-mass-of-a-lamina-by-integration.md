@@ -88,7 +88,7 @@ The curves meet where $x^2=2x$, so $x=0$ or $x=2$; between them $2x\ge x^2$.
 4. $\bar y=\frac{32/15}{4/3}=\frac{32}{15}\cdot\frac34=\frac85$. Answer: $\left(1,\frac85\right)$. (M1 A1)
 5. Check: at $x=1$ the region runs from $y=1$ to $y=2$, and $\frac85=1.6$ lies between them.
 
-### Example 4: semicircular lamina of radius $a$ (5 marks)
+### Example 4: semicircular lamina of radius $a$ (3 marks)
 
 1. Take the semicircle $y=\sqrt{a^2-x^2}$ on $-a\le x\le a$. By symmetry $\bar x=0$. (B1)
 2. Area: $A=\frac{\pi a^2}{2}$. (M1)
