@@ -67,7 +67,7 @@ $$E(X)=\lambda,\qquad \operatorname{Var}(X)=\lambda,\qquad \sigma=\sqrt{\lambda}
 
 ## Worked examples
 
-### Example 1: mean, variance and a probability for $X\sim\mathrm{Po}(2.5)$ (4 marks)
+### Example 1: mean, variance and a probability for $X\sim\mathrm{Po}(2.5)$ (5 marks)
 
 $X$ is the number of faults on a 10 m cable, with $X\sim\mathrm{Po}(2.5)$. Find the mean, the variance and the standard deviation of $X$, and find $P(X\le 2)$.
 

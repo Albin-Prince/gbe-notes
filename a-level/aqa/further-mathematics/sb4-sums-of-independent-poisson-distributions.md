@@ -66,7 +66,7 @@ In particular, $n$ independent variables each $\mathrm{Po}(\lambda)$ have sum $\
 
 ## Worked examples
 
-### Example 1: sum of two Poissons (4 marks)
+### Example 1: sum of two Poissons (5 marks)
 
 $X\sim\mathrm{Po}(2)$ and $Y\sim\mathrm{Po}(3)$ are independent. Find $P(X+Y=0)$ and $P(X+Y=2)$.
 
@@ -83,7 +83,7 @@ Calls to a helpline arrive at a Poisson rate of 1.5 per hour, independently from
 3. $P(X\ge11)=1-P(X\le10)$ with $X\sim\mathrm{Po}(6)$ (M1).
 4. Using $P(X\le10)=0.95738\ldots$, $P(X\ge11)=0.0426$ to 3 s.f. (A1).
 
-### Example 3: two independent machines over two hours (5 marks)
+### Example 3: two independent machines over two hours (4 marks)
 
 Machine $A$ breaks down at a Poisson rate of 0.5 per hour and machine $B$ at an independent Poisson rate of 0.8 per hour. Find the probability that there are no breakdowns on either machine in a 2-hour period.
 
