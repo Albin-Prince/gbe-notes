@@ -67,7 +67,7 @@ No arbitrary constant is needed in the exponent: any constant just multiplies $I
 
 ## Worked examples
 
-### Example 1: solve $\frac{dy}{dx}+\frac{y}{x}=x$ for $x>0$ with $y(1)=2$ (5 marks)
+### Example 1: solve $\frac{dy}{dx}+\frac{y}{x}=x$ for $x>0$ with $y(1)=2$ (6 marks)
 
 1. This is already in standard form with $P=\frac{1}{x}$ and $Q=x$. (B1)
 2. $\int P\,dx=\ln x$, so $I=e^{\ln x}=x$ because $x>0$. (M1)
