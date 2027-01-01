@@ -110,7 +110,7 @@ In the example, $C$ has float $9-3-4=2$ and $A$ has float $4-0-3=1$ (also $\text
 
 ## Worked examples
 
-### Example 1: forward pass (5 marks)
+### Example 1: forward pass (7 marks)
 
 Activities: $A$ (4, none), $B$ (2, none), $C$ (3, $A$), $D$ (5, $A$, $B$), $E$ (2, $C$, $D$). Find the EST and EFT of every activity and the minimum completion time.
 
@@ -122,7 +122,7 @@ Solution:
 4. $E$: $\text{EST}=\max(7,9)=9$, $\text{EFT}=9+2=11$. (A1)
 5. Largest EFT is 11, so the minimum completion time is 11 time units. (A1)
 
-### Example 2: backward pass (5 marks)
+### Example 2: backward pass (7 marks)
 
 For the network in Example 1, find the LFT and LST of every activity.
 
@@ -134,7 +134,7 @@ Solution:
 4. $A$: successors $C$ and $D$, so $\text{LFT}=\min(6,4)=4$, $\text{LST}=4-4=0$. (M1 A1)
 5. $B$: successor $D$, so $\text{LFT}=4$, $\text{LST}=4-2=2$. (A1)
 
-### Example 3: identifying critical activities from the times (4 marks)
+### Example 3: identifying critical activities from the times (5 marks)
 
 Use the times from Examples 1 and 2. Which activities are critical, and what is the float of $C$?
 
@@ -145,7 +145,7 @@ Solution:
 3. Float of $C$: $\text{LFT}-\text{EST}-\text{duration}=9-4-3=2$. (M1 A1)
 4. Check with LST $-$ EST: $6-4=2$. The critical path is $A \to D \to E$, length $4+5+2=11$. (A1)
 
-### Example 4: finding the minimum completion time with two paths (6 marks)
+### Example 4: finding the minimum completion time with two paths (7 marks)
 
 Activities: $P$ (2, none), $Q$ (6, none), $R$ (3, $P$), $S$ (1, $R$), $T$ (4, $Q$, $S$). Compute all four times and state the minimum completion time.
 
