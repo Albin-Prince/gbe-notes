@@ -67,7 +67,7 @@ At angle $\theta$ from the top: $T=mg\cos\theta+\dfrac{mv^2}{r}$, and at the bot
 
 ## Worked examples
 
-### Example 1 (4 marks)
+### Example 1 (3 marks)
 A particle of mass $0.5\,\text{kg}$ on a light string of length $0.8\,\text{m}$ is swung in a vertical circle. Find the least speed at the lowest point needed to complete the circle, and the tension in the string at the lowest point at that speed. Take $g=9.8\,\text{m s}^{-2}$.
 
 1. At the top, for the string to stay taut: $T+mg=\dfrac{mv_t^2}{r}$ with $T\ge0$, so $v_t^2\ge gr=9.8\times0.8=7.84$. (M1 for $T+mg=mv_t^2/r$, A1 for $v_t^2=gr$)
@@ -75,7 +75,7 @@ A particle of mass $0.5\,\text{kg}$ on a light string of length $0.8\,\text{m}$ 
 3. $v_b=\sqrt{39.2}=6.26\,\text{m s}^{-1}$ (3 s.f.). (A1)
 4. At the bottom: $T-mg=\dfrac{mv_b^2}{r}$, so $T=0.5\times\dfrac{39.2}{0.8}+0.5\times9.8=24.5+4.9=29.4\,\text{N}$. (A1)
 
-### Example 2 (5 marks)
+### Example 2 (6 marks)
 A particle of mass $0.2\,\text{kg}$ on a string of length $0.5\,\text{m}$ is given a horizontal speed of $6\,\text{m s}^{-1}$ at the lowest point. Show that it completes the circle. Find its speed and the tension at the highest point, and the tension at the lowest point.
 
 1. Minimum speed at the lowest point: $v_b^2\ge 5gr=5\times9.8\times0.5=24.5$, i.e. $v_b\ge4.95\,\text{m s}^{-1}$. Since $6>4.95$ it completes the circle. (M1, A1)
