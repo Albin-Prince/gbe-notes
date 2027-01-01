@@ -163,6 +163,12 @@ For $\mathbf{a}=3\mathbf{i}+4\mathbf{j}+12\mathbf{k}$, find the angle the vector
 7. For $\mathbf{a}=2\mathbf{i}+2\mathbf{j}+\mathbf{k}$, find the angle the vector makes with the positive $x$-axis to 1 d.p.
 8. Explain the difference between a direction given as a bearing and a direction given as the angle from the positive $x$-axis.
 
+```youtube
+id: X9yb1Sj4HSs
+title: Magnitude and Direction of a Vector - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $\sqrt{25+144}=13$ (1 mark).

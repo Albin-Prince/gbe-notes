@@ -142,6 +142,12 @@ $O$ is the origin; $A$ has position vector $\mathbf{a}$ and $B$ has position vec
 7. $A$, $B$ and $C$ have position vectors $\mathbf{a}$, $\mathbf{b}$ and $\mathbf{c}$. The point $M$ is the midpoint of $AB$. Write $\overrightarrow{MC}$ in terms of $\mathbf{a}$, $\mathbf{b}$ and $\mathbf{c}$.
 8. Explain why $\overrightarrow{AB}$ and $\overrightarrow{BA}$ are position vectors only if $O$ is at $A$ or $B$.
 
+```youtube
+id: mJ9FKBbAeto
+title: Vectors : Position Vectors : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\binom{-2-3}{5-(-1)}=\binom{-5}{6}$ (M1, A1).

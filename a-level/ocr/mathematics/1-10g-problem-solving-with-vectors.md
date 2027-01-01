@@ -142,6 +142,12 @@ A particle has position vector $\mathbf{r}=(t-3)\mathbf{i}+(t^2-4)\mathbf{j}$ me
 7. On a model of a river the current is taken as constant. State one limitation of this model.
 8. Points $A$, $B$, $C$ have position vectors $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$ with $\mathbf{c}=2\mathbf{b}-\mathbf{a}$. Show that $A$, $B$ and $C$ are collinear.
 
+```youtube
+id: TvK4DtOKTiQ
+title: Simple Hack to solving the HARD vector geometry problems | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\sqrt{3^2+4^2}=5$ m/s (M1, A1).

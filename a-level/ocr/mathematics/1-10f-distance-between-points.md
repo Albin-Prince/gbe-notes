@@ -139,6 +139,12 @@ $A=(2,1)$ and $B=(k,7)$ with $AB=10$. Find the possible values of $k$.
 7. The vector $\overrightarrow{AB}=5\mathbf{i}-12\mathbf{j}$ km. Find the distance $AB$ in km.
 8. A circle has centre $C(2,1)$ and passes through $D(5,5)$. Find the radius of the circle and the length of the diameter.
 
+```youtube
+id: x8TuICYvQWU
+title: Distance Between Two Points - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $\sqrt{25+144}=13$ (M1, A1).

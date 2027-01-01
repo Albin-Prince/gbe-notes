@@ -140,6 +140,12 @@ $A$ is $(2,0,-4)$ and $B$ is $(6,2,4)$. Find the midpoint $M$ of $AB$.
 7. A vector has magnitude $7$ and components $2\mathbf{i}+y\mathbf{j}+6\mathbf{k}$. Find the possible values of $y$.
 8. Explain why a vector's position on a diagram does not change the vector.
 
+```youtube
+id: n-8x9wbCJj4
+title: A-Level Maths: J1-05 Vectors: Introducing 3D Vectors
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $(4-1)\mathbf{i}+(2-0)\mathbf{j}+(7-3)\mathbf{k}=3\mathbf{i}+2\mathbf{j}+4\mathbf{k}$ (M1, A1).

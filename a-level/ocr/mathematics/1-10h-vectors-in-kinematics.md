@@ -147,6 +147,12 @@ A ball is projected with velocity $\mathbf{u}=12\mathbf{i}+20\mathbf{j}$ m/s fro
 7. For that stone, find its speed at the highest point.
 8. Explain why the horizontal and vertical motions of a projectile can be treated separately.
 
+```youtube
+id: yGfwQ-oORIY
+title: Vectors - Constant Acceleration Formulae - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $\mathbf{v}=(2+6)\mathbf{i}+(1-4)\mathbf{j}=8\mathbf{i}-3\mathbf{j}$ m/s (M1, A1).

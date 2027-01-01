@@ -153,6 +153,12 @@ Simplify $3(2\mathbf{i}-\mathbf{j})-2(\mathbf{i}+4\mathbf{j})$.
 7. Forces $\mathbf{F}_1=3\mathbf{i}+4\mathbf{j}$ N and $\mathbf{F}_2=-5\mathbf{i}+\mathbf{j}$ N act on a particle. Find the resultant and its magnitude.
 8. Explain the geometric meaning of $\mathbf{a}-\mathbf{b}$ when $\mathbf{a}$ and $\mathbf{b}$ start at the same point.
 
+```youtube
+id: 0i9Cp-6QuUk
+title: Vectors : scalar multiplication, addition and subtraction : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\binom{4}{5}$ (1 mark).

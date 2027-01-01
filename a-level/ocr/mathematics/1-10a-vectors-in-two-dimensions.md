@@ -133,6 +133,12 @@ A drone has velocity $\mathbf{v}=6\mathbf{i}-8\mathbf{j}$ m/s. State its velocit
 7. A free vector is drawn from $(2,2)$ to $(5,6)$. Write the vector in component form.
 8. Write $-\left(2\mathbf{i}-5\mathbf{j}\right)$ as a column vector and describe its direction in words.
 
+```youtube
+id: iobbAP7-zvE
+title: A-Level Maths: J1-01 [Vectors: What is a Vector?]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $\binom{1-4}{-3-1}=\binom{-3}{-4}=-3\mathbf{i}-4\mathbf{j}$ (M1 for differences, A1).
