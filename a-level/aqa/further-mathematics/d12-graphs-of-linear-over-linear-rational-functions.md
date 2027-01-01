@@ -74,7 +74,7 @@ The same ideas work when the polynomials have degree 2 or more (see D13):
 
 ## Worked examples
 
-### Example 1: sketching a basic hyperbola (4 marks)
+### Example 1: sketching a basic hyperbola (7 marks)
 
 Sketch $y=\dfrac{2x+1}{x-1}$, stating the asymptotes, intercepts and range.
 
@@ -95,7 +95,7 @@ $$3x-2=x(x+2)=x^2+2x.$$
 4. Discriminant: $(-1)^2-4(1)(2)=1-8=-7<0$. There are no real roots, so the curve never meets $y=x$ (A1).
 5. Check by graph: the curve leaves $(0,-1)$, crosses the axis at $\left(\frac23,0\right)$, and stays below the asymptote $y=3$; the line $y=x$ lies above it for every $x$ except possibly near $x=-2$, where the curve is on the lower branch.
 
-### Example 3: inequality solved from the graph (4 marks)
+### Example 3: inequality solved from the graph (5 marks)
 
 Solve $\dfrac{2x+5}{x-3}\ge0$.
 

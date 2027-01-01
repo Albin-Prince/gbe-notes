@@ -66,7 +66,7 @@ When $f$ is given by a formula, always compute a few points to confirm the sketc
 
 ## Worked examples
 
-### Example 1: sketching $\lvert f(x)\rvert$ (3 marks)
+### Example 1: sketching $\lvert f(x)\rvert$ (4 marks)
 
 The curve $y=f(x)=x^2-2x-3$ is a valley with roots at $x=-1$ and $x=3$ and minimum at $(1,-4)$. Sketch $y=\lvert f(x)\rvert$ and state the coordinates of the minimum of the new graph.
 
@@ -76,7 +76,7 @@ The curve $y=f(x)=x^2-2x-3$ is a valley with roots at $x=-1$ and $x=3$ and minim
 
 Check: $\lvert f(1)\rvert=\lvert 1-2-3\rvert=4$.
 
-### Example 2: sketching $y=\dfrac{1}{f(x)}$ (4 marks)
+### Example 2: sketching $y=\dfrac{1}{f(x)}$ (6 marks)
 
 For $f(x)=x^2-4$, sketch $y=\dfrac{1}{f(x)}$ showing asymptotes, the turning point and the intersections with the graph of $y=f(x)$.
 
@@ -97,7 +97,7 @@ The graph of $y=f(x)$ has a maximum at $(1,4)$, crosses the $x$-axis at $x=0$ an
 4. For $x<0$ and $x>2$, $f<0$ so $1/f<0$: those branches are negative and go to $-\infty$ beside the asymptotes. As $x\to\pm\infty$, $f\to0$ through negative values, so $\frac{1}{f}\to-\infty$: the outer branches fall without bound and do not approach $y=0$.
 5. Label asymptotes $x=0$, $x=2$ and the minimum $\left(1,\frac14\right)$.
 
-### Example 4: $\lvert f(x)\rvert$ and $f(\lvert x\rvert)$ compared (4 marks)
+### Example 4: $\lvert f(x)\rvert$ and $f(\lvert x\rvert)$ compared (5 marks)
 
 The line $y=f(x)=2x-1$ passes through $(0,-1)$ and $(\frac12,0)$. Sketch $y=\lvert f(x)\rvert$ and $y=f(\lvert x\rvert)$ on separate axes.
 
