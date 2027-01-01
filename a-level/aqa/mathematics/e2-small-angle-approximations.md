@@ -87,7 +87,6 @@ For small $\theta$, show that $\frac{\sin\theta\tan\theta}{1-\cos\theta}\approx2
 3. Divide: $\frac{\theta^2}{\theta^2/2}=2$. (A1)
 4. The result is $2$, which does not depend on $\theta$; check with $\theta=0.1$: $\frac{\sin0.1\tan0.1}{1-\cos0.1}=2.0050$, close to 2. (A1)
 
-Check: sin0.1=0.0998334, tan0.1=0.1003347, product=0.0100167; 1-cos0.1=0.0049958; ratio=2.0050. Hmm let me compute precisely later. I'll verify: tan0.1 = 0.10033467; sin0.1 = 0.09983342; product = 0.01001668; 1-cos0.1 = 0.004995835; ratio = 2.00500. So state 2.0050. I'll verify via python before finalize.
 
 ### Example 3: showing a difference is cubic (5 marks)
 
@@ -98,7 +97,6 @@ For small $\theta$, show that $\tan\theta-\sin\theta\approx\frac{\theta^3}{2}$.
 3. With $\sin\theta\approx\theta$: $\tan\theta-\sin\theta\approx\theta\times\frac{\theta^2}{2}=\frac{\theta^3}{2}$. (A1)
 4. This explains why the two functions look almost identical for small $\theta$: they differ only by a term of order $\theta^3$. At $\theta=0.1$: exact value $0.100335-0.099833=0.000501$, and $\frac{0.1^3}{2}=0.0005$. (A1)(A1)
 
-Wait mark count 5: M1, M1, A1, A1, A1? Step 4 has (A1)(A1) = 2 marks: one for the demonstration and check? Let me restructure tags: M1, M1, A1, A1 (comparison) + ... need total equals heading. I'll count with the pattern: tags are any [MAEB]\d inside parentheses. Step1 M1, step2 M1, step3 A1, step4 A1 = 4 marks. Set heading (4 marks). Good.
 
 ### Example 4: percentage error (4 marks)
 
@@ -109,7 +107,6 @@ A student uses $\cos\theta\approx1-\frac{\theta^2}{2}$ for $\theta=0.4$ radians.
 
 ### Example 5: when is the approximation valid?
 
-Hmm keep 4 examples. Maybe include a fifth? Aim 2–4 examples, so use exactly 4 (Ex1–Ex4).
 
 ## Exam technique and mark-scheme wording
 
@@ -159,3 +156,4 @@ channel: TLMaths
 6. Denominator $1+\cos\theta\approx1+1-\frac{\theta^2}{2}=2-\frac{\theta^2}{2}\approx2$ for small $\theta$; so $\frac{\sin\theta}{1+\cos\theta}\approx\frac{\theta}{2}$. (2 marks)
 7. $\sin0.1=0.0998334$; error $=0.0001666$; percentage error $=\frac{0.0001666}{0.0998334}\times100\%=0.167\%$ to 3 s.f. (2 marks)
 8. $x\approx L\theta$, because $\sin\theta\approx\theta$; the approximation is a straight-line (simple harmonic) relation between displacement and angle, valid for small swings. (2 marks)
+
