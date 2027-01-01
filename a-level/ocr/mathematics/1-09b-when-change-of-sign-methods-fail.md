@@ -127,6 +127,12 @@ $f(x)=x^2-3x+2.5$. A student tests $x=1$ and $x=2$, gets $f(1)=0.5$ and $f(2)=0.
 6. Give two different reasons a change-of-sign search can miss a root.
 7. $f(x)=(x-1)^2-0.0001$. Explain why testing $x=0.9$ and $x=1.1$ fails.
 
+```youtube
+id: QGN9z7cX-1s
+title: Roots - Change of sign method : Edexcel Core Maths C3 January 2012 Q6a : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $f(x)=(x-3)^2\ge 0$ for all $x$, and $f(3)=0$: the curve touches the $x$-axis at $x=3$ with the same sign (positive) on both sides, so there is no sign change (B1 B1).

@@ -140,6 +140,12 @@ A numerical method gives the root of $P(t)=0$ as $t=12.36$ hours, where $P$ is t
 6. Give one limitation of Newton–Raphson in context.
 7. The trapezium rule gives 0.948 for $\int_0^{\pi/2}\sin x\,dx$. State whether this is an overestimate or underestimate and give a reason.
 
+```youtube
+id: _xFRKA9BbcE
+title: Numerical methods video
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. The trapezium rule (numerical integration) (B1).

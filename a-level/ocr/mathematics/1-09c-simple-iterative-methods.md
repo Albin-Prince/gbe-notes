@@ -153,6 +153,12 @@ The iteration $x_{n+1}=g(x_n)$ is illustrated by a cobweb diagram that spirals i
 6. An iteration has $x_{n+1}=\frac{2x_n+3}{x_n+2}$. If the sequence converges to $L$, show that $L$ satisfies $L^2=3$.
 7. $x_0=2$ and $x_{n+1}=\frac12\left(x_n+\frac{3}{x_n}\right)$. Why does the value 1.7320508 appear after a few steps?
 
+```youtube
+id: KYzK6da04Oo
+title: A-Level Maths: I2-01 Locating Roots: Introducing the x=g(x) Method
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $x=\dfrac{3}{x}$ and $x=\dfrac12\left(x+\dfrac{3}{x}\right)$ (also $x=\sqrt{x^2-3}$? no; use $x^2=3\Rightarrow x=3/x$) (B1 each).

@@ -145,6 +145,12 @@ A student uses the trapezium rule with 2 strips to estimate $\int_0^{\pi/2}\sin 
 6. For an increasing function $f$ on $[a,b]$, which rectangle sum gives an upper bound on $\int_a^b f\,dx$?
 7. State two ways to make a trapezium rule estimate more accurate.
 
+```youtube
+id: 3zueEN_CSOQ
+title: A-Level Maths: I3-03 Numerical Integration: Introducing the Trapezium Rule
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $\int_a^b y\,dx\approx\dfrac h2[y_0+y_n+2(y_1+\cdots+y_{n-1})]$ with $h=\dfrac{b-a}{n}$ (B1 B1).

@@ -144,6 +144,12 @@ Explain why Newton–Raphson fails for $f(x)=x^2$ with $x_0=0$.
 6. For $x^2-x-1=0$, explain why the rearrangement $x=\sqrt{x+1}$ gives convergence while $x=x^2-1$ does not (use $g'$).
 7. An iteration is proposed for $f(x)=x^2-3=0$: $x_{n+1}=\frac{3}{x_n}$. Evaluate $|g'(\sqrt3)|$ and say whether it converges.
 
+```youtube
+id: hSZfys9_LoU
+title: A-Level Maths: I2-05 Locating Roots: Failure of the x=g(x) Method
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $|g'(a)|<1$, with the starting value close enough to $a$ (B1 B1).

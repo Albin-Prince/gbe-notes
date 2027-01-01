@@ -139,6 +139,12 @@ A sequence is defined by $x_{n+1}=\dfrac{x_n+6}{x_n+2}$ with $x_0=1$. The sequen
 6. Why must a calculator be in radians when solving $\cos x=x$ by Newton–Raphson?
 7. The Newton–Raphson recurrence for $f(x)=x^3-x-1$ can be written $\frac{2x_n^3+1}{3x_n^2-1}$. Show this agrees with $x-\frac{f(x)}{f'(x)}$.
 
+```youtube
+id: GNj985OdKZM
+title: The Newton Raphson Method
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $x_{n+1}=x_n-\dfrac{f(x_n)}{f'(x_n)}$ (B1); need $f'(x_n)\neq 0$ at every iterate (B1).

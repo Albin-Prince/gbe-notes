@@ -146,6 +146,12 @@ $f$ is continuous and $f(0.8)<0<f(0.9)$ (B1), so there is at least one root of $
 6. In a decimal search for a root to 2 d.p., the sign change is between $1.32$ and $1.33$ and $f(1.325)>0$ with $f(1.32)<0$. What is the root to 2 d.p.? Explain your answer.
 7. A continuous function has $f(0.7)=-0.04$ and $f(0.8)=0.03$. A student concludes "the root is 0.75". Comment on the answer.
 
+```youtube
+id: TPYMMgv4ePE
+title: Change of Sign Method to Locate a Root in an interval : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. If $f$ is continuous on $[a,b]$ and $f(a)$ and $f(b)$ have opposite signs, then $f(x)=0$ has at least one root in $(a,b)$ (B1 for continuity, B1 for opposite signs and conclusion).
