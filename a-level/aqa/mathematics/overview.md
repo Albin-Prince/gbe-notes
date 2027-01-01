@@ -93,7 +93,7 @@ A student revises the binomial distribution, the trapezium rule and Newton's sec
 
 ### Example 2: marks and weight (2 marks)
 
-Paper 1 has 100 marks and the whole qualification has 300 marks. What percentage of the final grade does Paper 1 carry, and how many marks in total must a candidate earn across the three papers?
+Paper 1 has 100 marks and the whole qualification has 300 marks. What percentage of the final grade does Paper 1 carry, and how many marks are available in total across the three papers?
 
 **Solution:** Each paper carries $\frac{100}{300}=\frac13=33\frac13\%$ of the grade (1 mark). The total available is $3\times100=300$ marks (1 mark).
 
