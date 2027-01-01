@@ -132,6 +132,12 @@ Class A has median 62, $Q_1=50$, $Q_3=74$. Class B has median 68, $Q_1=60$, $Q_3
 7. A box plot has $Q_1=12$, median $=18$, $Q_3=30$. Find the IQR.
 8. Explain why a grouped-table mean is called an estimate.
 
+```youtube
+id: iQMSpU0bxTc
+title: A-Level Maths: L1-01 [Data: An Introduction to Data Presentation]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. (a) discrete; (b) qualitative (nominal); (c) continuous. (3 marks)

@@ -115,6 +115,12 @@ In Example 3 the values are journey times in minutes to a school. A student want
 6. A school records journey times of 8, 9, 10, 11, 12 and 70 minutes. A teacher removes 70. Give one effect on the mean and one on the SD.
 7. A recorded height is 17.5 m for a student. Is this an outlier question or an error question? Explain.
 
+```youtube
+id: rvrJenFJhbs
+title: Outliers, Box Plots and Cumulative Frequency - Year 1 Statistics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. IQR rule: $x < Q_1 - 1.5\times IQR$ or $x > Q_3 + 1.5\times IQR$ (B1). SD rule: $|x-\bar x| > 2\sigma$ (B1).

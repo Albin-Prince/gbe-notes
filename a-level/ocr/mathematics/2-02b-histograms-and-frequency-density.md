@@ -129,6 +129,12 @@ A histogram's vertical axis is labelled "frequency per cm" and 1 cm on the verti
 7. The total area of all the bars of a histogram is 25 and the total frequency is 100. What does this tell you about the vertical scale?
 8. Describe the shape of a distribution whose histogram has a single tall peak on the left and a long tail to the right.
 
+```youtube
+id: fWRtn6ptqOI
+title: Histograms - Year 1 Statistics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. frequency density $=$ frequency ÷ class width, so frequency $=$ frequency density × class width $=$ area of bar. (1 mark)

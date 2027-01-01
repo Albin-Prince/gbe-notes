@@ -112,6 +112,12 @@ School A has 90 passes from 100 candidates; school B has 150 passes from 300 can
 6. A bar chart uses 3-D pictures of cars, each twice as wide and twice as tall as the last. Explain the distortion.
 7. A critic writes "the histogram is confusing". Write a better criticism and a suitable improvement.
 
+```youtube
+id: -rYUi_dfhY0
+title: Misleading Graphs - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. Heights above the axis are 10 and 15, so the second bar looks $\frac{15}{10} = 1.5$ times as tall (M1, A1). True ratio: $\frac{95}{90} = 1.06$, only 6 % greater (A1); the chart exaggerates by about $\frac{1.5}{1.06} = 1.42$ times (A1).

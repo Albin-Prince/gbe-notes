@@ -128,6 +128,12 @@ A company designs a trial to test whether a new training programme raises produc
 7. A correlation between GDP and the number of mobile phones in a country is strong. Give one reason why this may be a spurious correlation.
 8. Explain the difference between an observational study and an experiment, in one sentence each.
 
+```youtube
+id: BlXol3k6vow
+title: A-Level Maths: L2-03 [Scatter Graphs: Correlation does not imply Causation]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. A correlation shows that two variables tend to vary together, but not that a change in one variable makes the other change. (1 mark)

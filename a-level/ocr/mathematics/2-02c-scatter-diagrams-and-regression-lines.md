@@ -133,6 +133,12 @@ A regression line is fitted to data for $x$ from 10 to 60. Explain the differenc
 7. Give one reason why a strong correlation between two variables might not mean that one causes the other.
 8. A regression line predicts $y=42$ at $x=12$, but the data were collected for $x$ between 20 and 80. Comment on the prediction.
 
+```youtube
+id: bbiVbYGOsPo
+title: A-Level Maths: L2-06 [Scatter Graphs: Introducing Regression Lines]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. The explanatory (independent) variable, because we use it to predict the response variable on the $y$-axis. (1 mark)

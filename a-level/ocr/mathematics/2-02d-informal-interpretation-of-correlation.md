@@ -140,6 +140,12 @@ A data set of 10 points has $r=0.35$. One point is removed as an outlier and the
 7. A scatter diagram shows two separate clusters, each with no pattern inside, but the overall cloud of points slopes upwards. Explain why the overall $r$ may be large.
 8. State one limitation of using only $r$ to describe a bivariate data set.
 
+```youtube
+id: diBQrQj5sqw
+title: A-Level Maths: L2-05 [Scatter Graphs: ‘Guessing’ the PMCC]
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $-1\le r\le 1$; $r=1$ is perfect positive linear correlation (all points on a line of positive gradient); $r=-1$ is perfect negative linear correlation; $r=0$ is no linear correlation. (3 marks)

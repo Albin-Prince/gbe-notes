@@ -109,6 +109,12 @@ A data set of journey times to work (minutes) is $12, 14, 15, 16, 17, 18, 19, 45
 6. A data set has one impossible value of 360 s. Before cleaning the mean is 81.5 s; four valid values are 11.2, 12.4, 11.8 and 12.1 s. Give the cleaned mean.
 7. A question says "the number of car journeys was recorded for one week in 2019, but the week included a rail strike". What cleaning issue is this? What should be done?
 
+```youtube
+id: 9p7YTfcBoO8
+title: Calculating Outliers and drawing them on a Box Plot
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. Any three of: missing values, impossible values, typing or decimal errors, mixed units, duplicated records, outliers (B1 each).

@@ -134,6 +134,12 @@ The data $4, 6, 7, 8, 10$ is changed by adding the value 40. Show the effect on 
 6. A data set has mean 50 and median 45. What does this suggest about its shape?
 7. A student writes "the SD of the marks is 6.5 marks squared". What is wrong, and what is the correct statement?
 
+```youtube
+id: ujtzGZ1b1pI
+title: Measures of Location - Year 1 Statistics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. Sum $= 22$, so mean $= \frac{22}{5} = 4.4$ (M1, A1); median $= 3$ (A1); mode $= 3$ (A1).

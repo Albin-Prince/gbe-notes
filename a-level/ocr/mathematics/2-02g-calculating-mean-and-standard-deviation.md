@@ -143,6 +143,12 @@ A set of 8 values has mean 15 and SD 4. Find $\sum x$ and $\sum x^2$.
 6. A set of 6 values has mean 10 and $\sum x^2 = 640$. Find the variance and the SD.
 7. Ten values have $\sum x = 70$. Each value is increased by 4. Find the new mean.
 
+```youtube
+id: oLX8lSadLjk
+title: Variance and Standard Deviation - Year 1 Statistics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $\sum x = 25$, $n = 5$, mean $= 5$ (M1, A1); $\sum x^2 = 4+9+25+36+81 = 155$ (M1); $\frac{155}{5} - 25 = 31 - 25 = 6$ (M1, A1); SD $= \sqrt6 = 2.45$ (3 s.f.) (A1).
