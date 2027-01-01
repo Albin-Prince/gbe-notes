@@ -89,7 +89,7 @@ $X\sim\mathrm{Po}(2)$. Find (a) $P(X=3)$, (b) $P(X\le2)$, (c) $P(X\ge4)$.
 2. $P(X\le2)=e^{-2}\left(1+2+\frac{2^2}{2}\right)=e^{-2}(1+2+2)=5e^{-2}=0.677$ (3 s.f.). (M1 A1)
 3. $P(X\ge4)=1-P(X\le3)=1-e^{-2}\left(5+\frac43\right)=1-\frac{19}{3}e^{-2}=1-0.85712=0.143$ (3 s.f.). (M1 A1)
 
-### Example 2: a complement with non-integer mean (4 marks)
+### Example 2: a complement with non-integer mean (2 marks)
 
 $X\sim\mathrm{Po}(1.5)$. Find $P(X=2)$ and $P(X\ge2)$.
 
@@ -97,7 +97,7 @@ $X\sim\mathrm{Po}(1.5)$. Find $P(X=2)$ and $P(X\ge2)$.
 2. $P(X\ge2)=1-P(X\le1)=1-e^{-1.5}(1+1.5)=1-2.5e^{-1.5}$. (M1)
 3. $=1-0.557825=0.442$ (3 s.f.). (A1)
 
-### Example 3: finding $\lambda$ from a probability (4 marks)
+### Example 3: finding $\lambda$ from a probability (2 marks)
 
 $X\sim\mathrm{Po}(\lambda)$. Given $P(X=0)=0.2$, find $\lambda$ and hence $P(X=2)$.
 
@@ -105,7 +105,7 @@ $X\sim\mathrm{Po}(\lambda)$. Given $P(X=0)=0.2$, find $\lambda$ and hence $P(X=2
 2. $P(X=2)=e^{-\lambda}\frac{\lambda^2}{2}=0.2\times\frac{(\ln5)^2}{2}$. (M1)
 3. $=0.2\times\frac{2.5903}{2}=0.259$ (3 s.f.). (A1)
 
-### Example 4: two independent Poissons (4 marks)
+### Example 4: two independent Poissons (2 marks)
 
 $X\sim\mathrm{Po}(1.2)$ and $Y\sim\mathrm{Po}(1.8)$ are independent. Find $P(X+Y=2)$.
 

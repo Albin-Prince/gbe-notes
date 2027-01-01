@@ -72,7 +72,7 @@ Once the conditions hold, the probability formula is $P(X=r)=e^{-\lambda}\frac{\
 
 ## Worked examples
 
-### Example 1: scaling $\lambda$ for different intervals (4 marks)
+### Example 1: scaling $\lambda$ for different intervals (2 marks)
 
 Calls to a helpline arrive at a constant average rate of 2 per hour. State the parameter $\lambda$ for the number of calls in (a) 30 minutes, (b) 10 minutes, (c) 3 hours, (d) one day.
 
@@ -82,7 +82,7 @@ Calls to a helpline arrive at a constant average rate of 2 per hour. State the p
 4. 3 hours: $\lambda=2\times3=6$. (A1)
 5. One day $=24$ hours: $\lambda=2\times24=48$.
 
-### Example 2: stating conditions and checking them (4 marks)
+### Example 2: stating conditions and checking them (2 marks)
 
 A factory produces cable. Faults occur randomly at a constant rate of 1.5 per metre. State the notation for the number of faults in a 4 m length, and give one condition that might fail.
 
@@ -90,7 +90,7 @@ A factory produces cable. Faults occur randomly at a constant rate of 1.5 per me
 2. Conditions: faults occur singly, independently, at a constant average rate of 1.5 per metre. (B1)
 3. Condition that might fail: faults may cluster in a damaged section of the 4 m length, so events may not be independent and the rate may not be constant. (B1)
 
-### Example 3: Poisson or not? (4 marks)
+### Example 3: Poisson or not? (2 marks)
 
 State, with a reason, whether a Poisson model is suitable for each count:
 
@@ -100,7 +100,7 @@ State, with a reason, whether a Poisson model is suitable for each count:
 2. (b) Poisson: errors occur singly, randomly and at a constant average rate per page of that book (check: no fixed number of possible errors). (B1)
 3. (c) Not Poisson as a single month: the rate is not constant across the month, because the night shift is busier unless the shifts are treated separately with separate $\lambda$. (B1)
 
-### Example 4: using $\lambda$ for a small probability (3 marks)
+### Example 4: using $\lambda$ for a small probability (1 marks)
 
 Flaws occur in glass at a rate of 0.5 per square metre. Find the probability that a $1.5\ \text{m}^2$ pane has no flaws, assuming a Poisson model.
 
