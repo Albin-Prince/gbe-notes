@@ -77,7 +77,7 @@ Solve $\frac{2x+1}{x-3}\ge1$.
 4. Test $x=-5$: numerator $-1$, denominator $-8$, quotient $+\cdot$ so accepted. Test $x=0$: numerator $4$, denominator $-3$, quotient negative, rejected. Test $x=4$: both positive, accepted.
 5. Solution: $x\le-4$ or $x>3$ (A1).
 
-### Example 2 — cancelling a factor (5 marks)
+### Example 2 — cancelling a factor (4 marks)
 
 Solve $\frac{x^2-x-6}{x^2-4x+3}\le0$.
 
@@ -149,6 +149,6 @@ channel: TLMaths
 3. Subtract $1$: $\frac{x-4-(x+1)}{x+1}=\frac{-5}{x+1}\ge0$, so $x+1<0$ and $x<-1$. (A1)
 4. $\frac{(x-2)(x+2)}{x-2}=x+2$ with $x\ne2$. Need $x+2\ge0$ with $x\ne2$: $x\ge-2$, $x\ne2$. (B1 for the restriction.)
 5. Subtract $2$: $\frac{4-2(x+3)}{x+3}=\frac{-2x-2}{x+3}<0$, so $\frac{2x+2}{x+3}>0$. Critical values $-3$ and $-1$ (both open), giving $x<-3$ or $x>-1$. (A1)
-6. Critical values $-2$, $-1$, $2$. The fraction is positive for $x<-2$ and $x>2$ (denominator positive), and on $(-2,-1]$ the numerator is negative and the denominator negative. Solution: $-2<x\le-1$ or $x>2$. (A1)
+6. Critical values $-2$, $-1$, $2$. Sign of $\frac{x+1}{x^2-4}$: negative for $x<-2$ (numerator negative, denominator positive); positive on $(-2,-1]$ (numerator and denominator both negative, zero at $x=-1$); negative on $(-1,2)$; positive for $x>2$; undefined at $x=\pm2$. Solution: $-2<x\le-1$ or $x>2$. (A1)
 7. $x^2+4>0$ and $x^2+1>0$ for every real $x$, so the fraction is positive for every real $x$: the solution is $x\in\mathbb{R}$. (B1)
 8. Subtract $2$: $\frac{x-1-2(x+4)}{x+4}=\frac{-x-9}{x+4}<0$, so $\frac{x+9}{x+4}>0$. Critical values $-9$ and $-4$ (both open), giving $x<-9$ or $x>-4$. (A1)
