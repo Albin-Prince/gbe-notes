@@ -114,6 +114,12 @@ $R=6\times9.8=58.8$ N; $F=\mu R=0.45\times58.8=26.46$ N (M1 A1). $C=\sqrt{58.8^2
 7. A 5 kg block at limiting friction on a horizontal floor has $\mu=0.36$. Find the angle of the contact force to the normal.
 8. Explain why the contact force is not "the normal reaction plus friction" as plain numbers like $12+5=17$ N.
 
+```youtube
+id: B9tvUvc0TaI
+title: Friction on an Inclined Plane - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $C=\sqrt{30^2+8^2}=\sqrt{964}=31.0$ N (M1, A1).

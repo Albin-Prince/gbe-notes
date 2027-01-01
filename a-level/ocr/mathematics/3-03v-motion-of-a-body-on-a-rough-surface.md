@@ -138,6 +138,12 @@ A 2 kg block is projected up a rough plane inclined at $20^\circ$ with $\mu=0.3$
 7. A 7 kg crate on a rough horizontal floor ($\mu=0.25$) is pushed by a horizontal force of 25 N. Find its acceleration.
 8. Explain why the friction on a block sliding down a slope is $\mu mg\cos\theta$ and not $\mu mg$.
 
+```youtube
+id: D4VCy9H7duM
+title: Newton's Law of Motion, F=ma on a rough horizontal plane : example 1 : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $R=98$ N; friction $=0.2\times98=19.6$ N (M1); $40-19.6=10a$, so $a=2.04\ \text{m/s}^2$ (M1, A1).

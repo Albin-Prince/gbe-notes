@@ -144,6 +144,12 @@ A van of mass $1500\ \text{kg}$ with a driving force of $4000\ \text{N}$ acceler
 7. Explain why the same force gives a smaller acceleration to a heavier body.
 8. A $50\ \text{kg}$ crate pushed horizontally has $400\ \text{N}$ forwards and $150\ \text{N}$ of friction. Find its acceleration.
 
+```youtube
+id: NQFAjBSKdH4
+title: Newton's 2nd Law of Motion | F=ma | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Resultant force $=m\times$ acceleration, in the direction of the resultant (1 mark).

@@ -145,6 +145,12 @@ A particle of weight $20\ \text{N}$ is held at rest by a horizontal string of te
 7. Explain why a moving object slows down if no forward force acts on it.
 8. A particle is in equilibrium under a $6\ \text{N}$ force due east and a $8\ \text{N}$ force due north. Find the magnitude of the third force.
 
+```youtube
+id: WaEE_uJfK5A
+title: Using F = ma - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. A body remains at rest or moves with constant velocity unless a resultant external force acts on it (1 mark for rest/constant velocity, 1 mark for resultant force).

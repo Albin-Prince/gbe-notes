@@ -142,6 +142,12 @@ A student models the 2 kg block in Example 3 as on a smooth table. The real bloc
 7. Give two limitations of the smooth-contact model.
 8. A 6 kg block is on a smooth plane at $40^\circ$ and is pulled up the slope by $50\ \text{N}$ parallel to the slope. Find its acceleration and the normal reaction.
 
+```youtube
+id: TpSdi6WwJbg
+title: Connected Particles - Year 1 Mechanics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. No friction acts at the contact, so the only contact force is the normal reaction, perpendicular to the surface. (1 mark)

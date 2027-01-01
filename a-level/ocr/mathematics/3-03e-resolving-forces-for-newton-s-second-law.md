@@ -138,6 +138,12 @@ A block of mass $2\ \text{kg}$ is projected up a smooth plane inclined at $20^\c
 7. Explain why the acceleration of a body on a smooth slope does not depend on its mass.
 8. A $4\ \text{kg}$ block on a smooth plane at $35^\circ$ is pulled up the slope by a force of $40\ \text{N}$ parallel to the slope. Find its acceleration and the normal reaction.
 
+```youtube
+id: Kx2sE1wpWnw
+title: Newton's Law of Motion, F=ma on a smooth inclined plane : example 1 : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Along the slope: $mg\sin\theta$ down the slope; perpendicular to the slope: $mg\cos\theta$ into the slope (2 marks).

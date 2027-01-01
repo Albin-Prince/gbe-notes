@@ -129,6 +129,12 @@ On a planet, a body of mass $8\ \text{kg}$ has weight $28.8\ \text{N}$. Find $g$
 7. Explain why a feather falls more slowly than a coin on Earth but they fall together in a vacuum.
 8. A stone falls from rest for $2.0\ \text{s}$. Find the distance fallen and the speed at the end, using $g=9.8\ \text{m/s}^2$.
 
+```youtube
+id: zhBXtIDx4P4
+title: SUVAT and Acceleration due to Gravity g
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $9.8\ \text{m/s}^2$ (1 mark; allow $9.8$ to $9.81$).

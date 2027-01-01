@@ -148,6 +148,12 @@ Forces $(6\mathbf{i}+2\mathbf{j})$ N, $(-2\mathbf{i}+5\mathbf{j})$ N and $(\math
 7. Particles of mass 4 kg and 1 kg are connected by a light inextensible string over a smooth pulley. Find the acceleration and the tension.
 8. Forces $(5\mathbf{i}+12\mathbf{j})$ N, $(-5\mathbf{i}+b\mathbf{j})$ N and $(0\mathbf{i}-13\mathbf{j})$ N are in equilibrium. Find $b$.
 
+```youtube
+id: 3y_93tCaBeM
+title: Connected Particles - Smooth table with pulley : ExamSolutions Maths Made Easy
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Known sum: $(4+2)\mathbf{i}+(1-5)\mathbf{j}=(6\mathbf{i}-4\mathbf{j})$ N (M1), so $\mathbf{F}=(-6\mathbf{i}+4\mathbf{j})$ N (A1). Magnitude $\sqrt{36+16}=\sqrt{52}=7.21$ N (A1).

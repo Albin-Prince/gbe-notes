@@ -151,6 +151,12 @@ A block of mass 4 kg rests on a smooth plane inclined at 35°. A light inextensi
 7. A 4 kg block rests on a smooth plane inclined at 25°, held by a string over a smooth pulley at the top attached to a hanging mass. Find the normal reaction on the block.
 8. State two limitations of the model in these problems and the effect of each on the predicted acceleration.
 
+```youtube
+id: 6jBiNbLjz9k
+title: Connected Particles
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. Driving forces: $2g=19.6\ \text{N}$ against $3g\sin20^\circ=10.05\ \text{N}$ (M1), so the hanging particle falls and the block rises. $2g-T=2a$, $T-10.05=3a$ (M1): $9.55=5a$, so $a=1.91\ \text{m/s}^2$ (A1) and $T=10.05+3(1.909)=15.8\ \text{N}$ (A1).

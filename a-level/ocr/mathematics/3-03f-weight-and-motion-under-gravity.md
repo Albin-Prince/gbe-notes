@@ -137,6 +137,12 @@ A ball of mass $0.5\ \text{kg}$ is dropped from rest from a height of $20\ \text
 7. Explain why the mass of a ball does not affect its acceleration when it falls freely.
 8. A ball is dropped from rest from $45\ \text{m}$. Find its speed just before impact ($g=9.8\ \text{m/s}^2$).
 
+```youtube
+id: r604qVfIo6w
+title: Vertical Motion under Gravity : ExamSolutions Maths Revision Videos
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Mass is the amount of matter in kg and does not change with location (1). Weight is the gravitational force $W=mg$ in N, acting downwards, and changes with $g$ (1).

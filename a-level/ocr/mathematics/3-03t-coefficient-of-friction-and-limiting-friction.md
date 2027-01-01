@@ -138,6 +138,12 @@ A 2 kg block on a rough horizontal floor is pulled by a rope with force 10 N at 
 7. A student says "a heavier block always has a bigger $\mu$". Explain why this is wrong.
 8. A 3 kg block on a rough horizontal floor is pulled by 15 N at $30^\circ$ above the horizontal and is on the point of moving. Find $\mu$.
 
+```youtube
+id: OR4CjWKAKAU
+title: Friction and Limiting Equilibrium | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $F_{\text{lim}}=0.3\times60=18$ N (M1, A1).

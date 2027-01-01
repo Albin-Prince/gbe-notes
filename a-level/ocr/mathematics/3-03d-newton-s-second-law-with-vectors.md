@@ -138,6 +138,12 @@ A particle of mass $0.5\ \text{kg}$ is acted on by a resultant force of $(3\math
 7. Explain why a body moving at constant velocity can still have several forces acting on it.
 8. A $0.25\ \text{kg}$ particle experiences a force of $(5\mathbf{i}-12\mathbf{j})\ \text{N}$. Find the magnitude of its acceleration.
 
+```youtube
+id: zFdig97mQW8
+title: Forces as Vectors - Year 1 Mechanics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $\mathbf{F}=m\mathbf{a}$ (1); $F_x=ma_x$ and $F_y=ma_y$ (1).

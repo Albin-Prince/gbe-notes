@@ -134,6 +134,12 @@ A 3 kg box on horizontal ground is pulled by a string with tension $T$ at $60^\c
 7. A 2 kg block on a table is pushed by force $10\ \text{N}$ at $30^\circ$ below the horizontal. Find the normal reaction.
 8. A crate of mass 20 kg rests on a smooth slope of $20^\circ$ and is held by a rope parallel to the slope. State, with a reason, whether the normal reaction depends on the tension in the rope.
 
+```youtube
+id: iGjdumOxrj4
+title: Static Forces (3 examples) | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Perpendicular to the surface at the point of contact, pointing away from the surface. (1 mark)

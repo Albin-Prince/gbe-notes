@@ -146,6 +146,12 @@ A sign of weight 20 N hangs in equilibrium from two light strings attached to a 
 7. A block of weight 80 N is held at rest on a slope inclined at 35° by friction alone. Find the friction force and the normal reaction.
 8. A block of weight $W$ rests on a smooth slope inclined at 30°, held by a string parallel to the slope. Without calculation, explain what happens to the tension and the normal reaction if the slope angle is increased.
 
+```youtube
+id: 37vTDTKbRbM
+title: Equilibrium of a particle - Triangle of forces | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. The resultant force on the particle is zero, so its acceleration is zero. (1 mark)

@@ -116,6 +116,12 @@ A 5 kg block is released from rest on a rough plane inclined at $30^\circ$ with 
 7. A 2 kg block is on a rough plane at $40^\circ$ with $\mu=0.6$. Determine whether it slides when released from rest ($g=9.8$ m/s²).
 8. A 10 kg block is on a rough horizontal floor with $\mu=0.25$. A rope pulls with 50 N at $30^\circ$ above the horizontal. Find the normal reaction and decide whether the block moves.
 
+```youtube
+id: LRc30VICcWI
+title: Friction
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $R=6\times9.8=58.8$ N; $\mu R=0.3\times58.8=17.64\approx17.6$ N (M1, A1).

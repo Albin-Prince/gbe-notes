@@ -150,6 +150,12 @@ A block of mass 4 kg rests on a smooth plane inclined at 20°. It is held in equ
 7. Particles of mass 6 kg and 4 kg hang on either side of a smooth pulley. Find the tension in the string and the force exerted by the string on the pulley axle.
 8. A student says "the tension is 20 N because the hanging mass is 2 kg". Explain why this is wrong when the system accelerates at $1\ \text{m/s}^2$.
 
+```youtube
+id: _-9iPu-MqFQ
+title: Pulleys - Year 1 Mechanics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. (a) Light: the string has no mass. Inextensible: the string cannot stretch, so both particles have the same magnitude of acceleration. (b) Smooth pulley: no friction at the axle, so the tension is the same on both sides. (2 marks)

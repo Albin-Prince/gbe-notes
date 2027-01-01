@@ -149,6 +149,12 @@ A car of mass 1500 kg tows a trailer of mass 500 kg up a road inclined at 3° to
 7. A car of mass 1000 kg tows a trailer of mass 500 kg on a level road. The resistance on the car is 400 N and on the trailer 200 N. The acceleration is $0.8\ \text{m/s}^2$. Find the driving force and the coupling tension.
 8. Explain why the normal reaction and the weight of a block on a slope are not a third-law pair, even when the block is at rest.
 
+```youtube
+id: 76knotBH7Oo
+title: Force diagrams - Newton's 3rd Law | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. If body $A$ exerts a force on body $B$, then body $B$ exerts a force on body $A$ of equal size, in the opposite direction, along the same line, at the same time. (2 marks)

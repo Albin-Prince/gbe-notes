@@ -124,6 +124,12 @@ A 2 kg particle has position vector $\mathbf r=(3t^2\mathbf i+t^3\mathbf j)$ m a
 7. A 5 kg particle starts from rest at the origin under a force $(10\mathbf i-15\mathbf j)$ N for 4 s. Find its distance from the origin at the end.
 8. A particle moves with velocity $(6t\mathbf i+3\mathbf j)$ m/s and is at the origin at $t=0$. Find its position vector at $t=2$ s and its acceleration vector.
 
+```youtube
+id: jzJqQxGb9Ww
+title: Newton's Second Law
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $\mathbf a=\frac{6\mathbf i+8\mathbf j}{2}=3\mathbf i+4\mathbf j$ m/s²; magnitude $\sqrt{3^2+4^2}=5$ m/s² (M1, A1, A1).

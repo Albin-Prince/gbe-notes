@@ -129,6 +129,12 @@ There must be $F_{\text{needed}}=mg\sin\theta\le\mu mg\cos\theta$, so $\mu\ge\ta
 7. A 5 kg block on a rough horizontal floor ($\mu=0.25$) is held at rest by a horizontal push of 12 N. State whether it is in limiting equilibrium and justify your answer.
 8. A 4 kg block is on a rough plane at $30^\circ$ with $\mu=0.5$. Determine whether it stays at rest when released.
 
+```youtube
+id: d6rFgZrcIxE
+title: Equilibrium of a Particle on a Rough Slope : M1 OCR June 2012 Q6(iii) : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $R=5\times9.8=49$ N; $P=\mu R=0.4\times49=19.6$ N (M1, A1).

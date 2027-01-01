@@ -154,6 +154,12 @@ A particle is acted on by a force of $7\ \text{N}$ east and a force of $11\ \tex
 7. Explain why a force can change the shape of a body as well as its motion.
 8. A $6\ \text{N}$ force acts at $30^\circ$ above the horizontal and a $10\ \text{N}$ force acts horizontally. Find the magnitude of their resultant, to 3 s.f.
 
+```youtube
+id: V7WBXyaLmkY
+title: Vectors - Resultant Force - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. A quantity that has both size (magnitude) and direction (1 mark).

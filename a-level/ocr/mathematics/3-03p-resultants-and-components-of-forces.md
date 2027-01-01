@@ -143,6 +143,12 @@ Three forces act on a particle: 7 N east, 5 N north and 3 N west. Find the magni
 7. Three forces act on a particle in equilibrium. Two are 12 N east and 5 N north. Find the third force: magnitude and direction.
 8. A 200 N force acts at $30^\circ$ above the positive x-axis and a 100 N force acts at $30^\circ$ below the negative x-axis. Find the y-component of the resultant.
 
+```youtube
+id: EoUf62UlUVw
+title: Resolving Forces
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $R=\sqrt{9^2+12^2}=\sqrt{225}=15$ N (M1, A1).

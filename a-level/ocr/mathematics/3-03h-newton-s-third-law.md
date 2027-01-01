@@ -134,6 +134,12 @@ Particles of mass $2\ \text{kg}$ and $3\ \text{kg}$ are joined by a light rigid 
 7. A person of mass $70\ \text{kg}$ stands on a skateboard on frictionless ground and throws a ball forwards. Describe what happens to the person and name the law involved.
 8. A $2\ \text{kg}$ block and a $6\ \text{kg}$ block touch on a smooth table. A force of $8\ \text{N}$ pushes the $6\ \text{kg}$ block towards the $2\ \text{kg}$ block. Find the force that the $2\ \text{kg}$ block exerts on the $6\ \text{kg}$ block.
 
+```youtube
+id: 9NxqVbufK7U
+title: Newtons 3rd law (Exam Questions) | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. If $A$ exerts a force on $B$, then $B$ exerts a force on $A$ equal in magnitude, opposite in direction, on a different body (1 mark for equal and opposite, 1 for different body/same type).
