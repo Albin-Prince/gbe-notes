@@ -79,7 +79,7 @@ A function is a valid cdf when: $F(x)=0$ far left, $F(x)=1$ far right, it never 
 
 ## Worked examples
 
-### Example 1: build the cdf and use it (5 marks)
+### Example 1: build the cdf and use it (2 marks)
 
 $X$ has pdf $f(x)=\dfrac{x-1}{2}$ for $1\le x\le3$, and $0$ otherwise. Find $F(x)$ and hence $P(1.5<X<2.5)$.
 
@@ -88,7 +88,7 @@ $X$ has pdf $f(x)=\dfrac{x-1}{2}$ for $1\le x\le3$, and $0$ otherwise. Find $F(x
 3. State the full cdf: $F(x)=0$ for $x<1$; $F(x)=\dfrac{(x-1)^2}{4}$ for $1\le x\le3$; $F(x)=1$ for $x>3$. Check $F(3)=\dfrac44=1$ ✓ (B1).
 4. $P(1.5<X<2.5)=F(2.5)-F(1.5)=\dfrac{(1.5)^2}{4}-\dfrac{(0.5)^2}{4}=\dfrac{2.25-0.25}{4}=\dfrac{2}{4}=\dfrac12$ (M1 A1).
 
-### Example 2: median and quartiles (5 marks)
+### Example 2: median and quartiles (3 marks)
 
 For the $X$ in Example 1, find the median and the quartiles.
 
@@ -99,7 +99,7 @@ For the $X$ in Example 1, find the median and the quartiles.
 
 Sanity check: $1<Q_1<2<\text{median}<Q_3<3$ ✓.
 
-### Example 3: pdf from a cdf (4 marks)
+### Example 3: pdf from a cdf (2 marks)
 
 $X$ has cdf $F(x)=0$ for $x<0$; $F(x)=\dfrac{x^2+x}{2}$ for $0\le x\le1$; $F(x)=1$ for $x>1$. Find the pdf and $P(X>0.5)$.
 
@@ -107,7 +107,7 @@ $X$ has cdf $F(x)=0$ for $x<0$; $F(x)=\dfrac{x^2+x}{2}$ for $0\le x\le1$; $F(x)=
 2. Differentiate on the support: $f(x)=F'(x)=\dfrac{2x+1}{2}=x+\dfrac12$ for $0\le x\le1$, and $f(x)=0$ otherwise (M1 A1).
 3. $P(X>0.5)=1-F(0.5)=1-\dfrac{0.25+0.5}{2}=1-0.375=0.625=\dfrac58$ (A1).
 
-### Example 4: median from a piecewise cdf (5 marks)
+### Example 4: median from a piecewise cdf (3 marks)
 
 The cdf of $X$ is $F(x)=0$ for $x<2$; $F(x)=\dfrac{x^2-4}{12}$ for $2\le x\le4$; $F(x)=1$ for $x>4$. Find the median and $P(X>3.5)$.
 

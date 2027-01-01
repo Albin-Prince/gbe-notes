@@ -90,7 +90,7 @@ When a pdf contains an unknown constant $k$:
 
 ## Worked examples
 
-### Example 1: mean and variance of a continuous variable (5 marks)
+### Example 1: mean and variance of a continuous variable (2 marks)
 
 $X$ has pdf $f(x)=\dfrac{3}{8}x^2$ for $0\le x\le2$, and $0$ otherwise. Find $E(X)$ and $\operatorname{Var}(X)$.
 
@@ -101,7 +101,7 @@ $X$ has pdf $f(x)=\dfrac{3}{8}x^2$ for $0\le x\le2$, and $0$ otherwise. Find $E(
 
 Units: $\operatorname{Var}(X)$ is in the square of the units of $X$; the standard deviation is $\sqrt{0.15}\approx0.387$.
 
-### Example 2: a function of $X$ and a linear transformation (5 marks)
+### Example 2: a function of $X$ and a linear transformation (1 marks)
 
 For the same $X$ as Example 1, find $E(3X^2-2X+1)$ and $\operatorname{Var}(4-2X)$.
 
@@ -122,7 +122,7 @@ For the same $X$, find $E\left(\dfrac1X\right)$ and compare it with $\dfrac{1}{E
 3. Meanwhile $\dfrac{1}{E(X)}=\dfrac{1}{1.5}=\dfrac23\approx0.667$ (B1).
 4. The two are different ($0.75\ne0.667$): $E(1/X)\ne1/E(X)$ in general. Only linear functions pass through expectation unchanged (A1).
 
-### Example 4: finding constants from a transformed variable (5 marks)
+### Example 4: finding constants from a transformed variable (3 marks)
 
 $Y=3X+2$ where $X$ is continuous with $E(X)=1.5$ and $\operatorname{Var}(X)=0.15$. It is known that $E(Y)=6.5$ and $\operatorname{Var}(Y)=1.35$. Check the values, and find $E(X^2)$.
 
