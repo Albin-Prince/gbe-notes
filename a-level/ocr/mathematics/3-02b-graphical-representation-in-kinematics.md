@@ -135,6 +135,12 @@ A ball is thrown vertically upwards at $20\ \text{m/s}$ from ground level ($g=10
 7. Explain why the area under an acceleration–time graph has units of m/s.
 8. A ball is thrown up at $15\ \text{m/s}$. With $g=9.8\ \text{m/s}^2$, find the time until it comes back to the same height.
 
+```youtube
+id: 0tV9bcGM4hA
+title: Displacement-Time Graphs - Year 1 Mechanics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. Gradient $=$ acceleration (1); area $=$ displacement (1).

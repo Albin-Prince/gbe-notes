@@ -152,6 +152,12 @@ A train accelerates from rest at $2\ \text{m/s}^2$ for 5 s, then travels at cons
 7. Which suvat equation would you use to find the displacement when only $u$, $v$ and $t$ are known?
 8. Explain why a particle moving with constant acceleration in one direction still has negative acceleration if it is slowing down.
 
+```youtube
+id: 79w5OYsPv2w
+title: Using the Constant Acceleration Formulae - Corbettmaths
+channel: corbettmaths
+```
+
 ## Self-check answers
 
 1. $s$ in m, $u$ and $v$ in m/s, $a$ in m/s², $t$ in s (1 mark for all five with units).

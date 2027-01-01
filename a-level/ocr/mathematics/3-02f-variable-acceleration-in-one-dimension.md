@@ -137,6 +137,12 @@ A particle has velocity $v=4t-t^2$ m/s. Find its displacement from $t=1$ to $t=4
 6. A particle moves with velocity $v=3t-6$ m/s for $0 \le t \le 4$, starting at the origin. Find the distance travelled.
 7. Explain why the definite integral $\int_0^5 (2t-4)\,dt$ is not the distance travelled in Example 3.
 
+```youtube
+id: HvnG05KO0nU
+title: Variable Acceleration - Year 1 Mechanics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. (a) $v=\frac{ds}{dt}=2t-6$ (M1); at $t=4$, $v=8-6=2$ m/s (A1). (b) $2t-6=0 \Rightarrow t=3$ s (A1).

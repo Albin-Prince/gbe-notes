@@ -138,6 +138,12 @@ A runner completes one lap of a 400 m circular track in 50 s and finishes at the
 7. A particle is at $s=4\ \text{m}$ at $t=0$ and at $s=-3\ \text{m}$ at $t=2\ \text{s}$. Find its average velocity.
 8. A car accelerates at $1.8\ \text{m/s}^2$ to the right while moving to the left. State whether the car is speeding up or slowing down, and explain.
 
+```youtube
+id: UFZjlwWd0Ww
+title: Constant Acceleration Formulae - Year 1 Mechanics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. Scalars: speed, distance. Vectors: velocity, displacement, acceleration. (1 mark)

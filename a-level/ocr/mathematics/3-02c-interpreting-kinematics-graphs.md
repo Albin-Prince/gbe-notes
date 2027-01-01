@@ -135,6 +135,12 @@ A particle starts at the origin. Its velocity–time graph is a triangle above t
 7. Explain what a peak on a displacement–time graph tells you about the velocity.
 8. A particle moves with velocity $v=t^2-4$ for $0\le t\le3$. Find the signed area from $t=2$ to $t=3$ and say what it means.
 
+```youtube
+id: G_vVsM_Y_x4
+title: Velocity-Time Graphs - Year 1 Mechanics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $v=0$ there: the particle is momentarily at rest (1) and changes direction if the graph crosses from one side to the other (1).

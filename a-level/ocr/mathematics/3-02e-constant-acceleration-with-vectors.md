@@ -129,6 +129,12 @@ For the ball in Example 3, find the highest point and the velocity there.
 7. Explain why the horizontal speed of a projectile is constant when air resistance is ignored.
 8. A particle has $\mathbf{u}=2\mathbf{i}+2\mathbf{j}\ \text{m/s}$ and $\mathbf{a}=-2\mathbf{i}-2\mathbf{j}\ \text{m/s}^2$. Find its speed after 3 s.
 
+```youtube
+id: v1N4WVnqxnU
+title: Constant Acceleration Vectors : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\mathbf{v}=\mathbf{u}+\mathbf{a}t$ (1): $v_x=u_x+a_x t$ and $v_y=u_y+a_y t$ (1).

@@ -148,6 +148,12 @@ The model in Example 2 predicts a range of $86.3$ m. In a real test the ball lan
 7. A ball is launched at $15$ m/s at $60^\circ$ from the top of a $10$ m wall. Explain why the range formula $\frac{u^2\sin2\theta}{g}$ cannot be used, and find the time of flight ($g=9.8$ m/s²).
 8. A table tennis ball and a steel ball are launched at the same speed and angle. Which lands closer to the modelled range, and why?
 
+```youtube
+id: 4FgCK-fRT9U
+title: Projectiles
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $y=x\tan\theta-\frac{gx^2}{2u^2\cos^2\theta}$ (B1) (B1).

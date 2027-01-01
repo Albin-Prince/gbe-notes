@@ -148,6 +148,12 @@ A small drone is at position vector $(2\mathbf{i}+5\mathbf{j})$ m at $t=0$ and m
 7. A ball is launched at $18$ m/s at $50^\circ$ above the horizontal. Find its speed after $1$ s, using $g=9.8$ m/s².
 8. Explain why the horizontal speed of a projectile is constant in the standard model.
 
+```youtube
+id: Wkh1szAoFmA
+title: Vertical Motion Under Gravity - Year 1 Mechanics [A-level]
+channel: 1st Class Maths
+```
+
 ## Self-check answers
 
 1. $\mathbf{a}=-9.8\mathbf{j}$ m/s², that is $9.8$ m/s² vertically downwards (B1).

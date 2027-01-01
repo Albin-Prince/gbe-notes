@@ -129,6 +129,12 @@ A particle has velocity $\mathbf{v}=(4-t)\mathbf{i}+(t^2-4)\mathbf{j}$ m/s for $
 6. A particle has velocity $\mathbf{v}=2t\mathbf{i}+3\mathbf{j}$ m/s and is at the origin at $t=0$. Find its displacement from $t=0$ to $t=3$ and its magnitude.
 7. Explain why the particle with velocity $\mathbf{v}=(4-t)\mathbf{i}+(t^2-4)\mathbf{j}$ in Example 4 is never at rest.
 
+```youtube
+id: vbEpEGLReUk
+title: Variable Acceleration
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $\mathbf{v}=(3t^2-3)\mathbf{i}+8t\mathbf{j}$ m/s (M1) (A1); $\mathbf{a}=6t\mathbf{i}+8\mathbf{j}$ m/s² (M1) (A1).
