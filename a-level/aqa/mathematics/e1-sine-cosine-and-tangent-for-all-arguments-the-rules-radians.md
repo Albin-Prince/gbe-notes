@@ -137,7 +137,7 @@ A sector of a circle of radius 5 cm has area 20 cm$^2$. Find (a) the angle in ra
 
 1. Using degrees in $s=r\theta$ or $\frac12r^2\theta$, for example $s=6\times1.2^\circ$. Correct: the angle must be in radians, and the calculator must be in RAD mode.
 2. Using the sine rule when the cosine rule is needed: with two sides and the included angle, use the cosine rule.
-3. Using $\sin120^\circ=-\sin120^\circ$ or forgetting that $\cos120^\circ$ is negative. Correct: in the 2nd quadrant $\sin$ is positive and $\cos$ is negative.
+3. Getting the signs wrong in the 2nd quadrant, for example writing $\sin120^\circ=-\frac{\sqrt3}{2}$ or $\cos120^\circ=\frac12$. Correct: $\sin120^\circ=+\frac{\sqrt3}{2}$ and $\cos120^\circ=-\frac12$.
 4. Giving the arc length as the perimeter of a sector. Correct: perimeter is $r\theta+2r$.
 5. Rounding the angle or a side too early and then using the rounded value in $\frac12ab\sin C$. Correct: keep full accuracy to the final answer.
 6. Writing $\frac{a}{\sin A}=\frac{\sin B}{b}$, which mixes sides and sines. Correct: every term is a side over the sine of its opposite angle.
