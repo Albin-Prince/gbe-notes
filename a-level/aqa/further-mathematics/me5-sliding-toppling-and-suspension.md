@@ -67,7 +67,7 @@ A body always settles in the position with its centre of mass as low as possible
 
 ## Worked examples
 
-### Example 1: block, push at height $h$ (5 marks)
+### Example 1: block, push at height $h$ (3 marks)
 
 A uniform block has weight $200$ N, base width $0.6$ m and its centre of mass $0.4$ m above the base. A horizontal force $F=60$ N is applied at height $h$ above the ground. Find the height at which it is about to topple, and the condition on $\mu$ for it to slide instead.
 
@@ -76,7 +76,7 @@ A uniform block has weight $200$ N, base width $0.6$ m and its centre of mass $0
 3. $h=1.0$ m. Below that height the block does not topple. (A1)
 4. Sliding needs $F>\mu W$, that is $60>200\mu$, so $\mu<0.3$. If $\mu<0.3$ the block slides first; if $\mu\ge0.3$ it topples first at $h=1.0$ m. (A1)
 
-### Example 2: block on an incline (5 marks)
+### Example 2: block on an incline (1 marks)
 
 A uniform block has base $0.5$ m and its centre of mass $0.4$ m above the base. The slope is increased slowly. The coefficient of friction is $0.5$. Which happens first, sliding or toppling, and at what angle?
 
@@ -84,7 +84,7 @@ A uniform block has base $0.5$ m and its centre of mass $0.4$ m above the base. 
 2. Toppling when $\tan\theta=\frac{b}{2h}=\frac{0.25}{0.4}=0.625$, so $\theta=\arctan0.625=32.0^{\circ}$. (M1 A1)
 3. Since $26.6^{\circ}<32.0^{\circ}$, the block slides first at $\theta=26.6^{\circ}$. (A1)
 
-### Example 3: uniform ladder against a smooth wall (6 marks)
+### Example 3: uniform ladder against a smooth wall (4 marks)
 
 A uniform ladder of length $L$ and weight $W$ rests on rough horizontal ground at $\theta$ to the horizontal, with its top against a smooth vertical wall. Find the smallest $\theta$ at which it can rest without slipping, given $\mu=0.4$.
 
@@ -94,7 +94,7 @@ A uniform ladder of length $L$ and weight $W$ rests on rough horizontal ground a
 4. No slipping needs $F\le\mu R_f$, so $\frac{W}{2\tan\theta}\le\mu W$, giving $\tan\theta\ge\frac{1}{2\mu}=\frac{1}{0.8}=1.25$. (M1)
 5. $\theta\ge\arctan1.25=51.3^{\circ}$. Smallest angle $51.3^{\circ}$. (A1)
 
-### Example 4: a suspended square lamina (4 marks)
+### Example 4: a suspended square lamina (2 marks)
 
 A uniform square lamina $ABCD$ of side $0.4$ m is suspended freely from the corner $A$. Find the angle that the side $AB$ makes with the vertical.
 

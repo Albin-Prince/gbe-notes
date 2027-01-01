@@ -67,7 +67,7 @@ For forces on a rigid body, replace the system by a resultant force $R$ and a re
 
 ## Worked examples
 
-### Example 1: ladder against a smooth wall (6 marks)
+### Example 1: ladder against a smooth wall (4 marks)
 
 A uniform ladder of weight $200$ N and length $5$ m rests with its foot on rough horizontal ground and its top against a smooth vertical wall, at $60^{\circ}$ to the horizontal. Find the normal reaction at the wall, the reaction at the ground and the least value of $\mu$ for equilibrium.
 
@@ -77,7 +77,7 @@ A uniform ladder of weight $200$ N and length $5$ m rests with its foot on rough
 4. Resolve vertically: $R_f=200$ N. Resolve horizontally: $F=R_w=57.7$ N. Total ground reaction $=\sqrt{200^2+57.7^2}=\sqrt{43333}=208$ N at $\arctan(57.7/200)=16.1^{\circ}$ to the vertical. (M1)
 5. Equilibrium needs $F\le\mu R_f$: $57.7\le200\mu$, so $\mu\ge0.289$. Least $\mu=0.289$. (A1)
 
-### Example 2: beam on two supports (5 marks)
+### Example 2: beam on two supports (3 marks)
 
 A uniform beam $AB$ of length $4$ m and weight $120$ N rests horizontally on supports at $A$ and $B$. A load of $100$ N hangs $1$ m beyond $A$. Find the reactions.
 
@@ -87,7 +87,7 @@ A uniform beam $AB$ of length $4$ m and weight $120$ N rests horizontally on sup
 4. Vertically: $R_A+R_B=220$, so $R_A=220-185=35$ N. Both positive, so the beam stays on both supports. (A1)
 5. Check about $B$: $R_A\times4+100\times1=140+100=240$ and $120\times2=240$. Consistent.
 
-### Example 3: hinged rod held by a string (5 marks)
+### Example 3: hinged rod held by a string (3 marks)
 
 A uniform rod $AB$ of length $2$ m and weight $30$ N is hinged at $A$ and held in equilibrium by a light string attached at $B$ that pulls at $30^{\circ}$ to the horizontal. The rod is horizontal. Find the tension $T$ and the hinge force components.
 
@@ -96,7 +96,7 @@ A uniform rod $AB$ of length $2$ m and weight $30$ N is hinged at $A$ and held i
 3. Horizontal: $X=T\cos30^{\circ}=30\times0.8660=26.0$ N acting on the rod. (M1 A1)
 4. Vertical: $Y+T\sin30^{\circ}=30$, so $Y=30-15=15$ N upwards. (A1)
 
-### Example 4: non-uniform beam, centre of mass (5 marks)
+### Example 4: non-uniform beam, centre of mass (1 marks)
 
 A non-uniform beam $AB$ of length $4$ m rests on supports at $A$ and $B$. A child of weight $240$ N sits $1$ m from $A$. The reactions are $300$ N at $A$ and $140$ N at $B$. Find the weight of the beam and the distance of its centre of mass from $A$.
 
