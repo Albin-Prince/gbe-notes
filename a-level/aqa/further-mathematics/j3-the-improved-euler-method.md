@@ -73,7 +73,7 @@ Unless the question says otherwise, use exactly the predictor–corrector rule a
 
 ## Worked examples
 
-### Example 1: $\frac{dy}{dx}=y$, $y(0)=1$, two steps (5 marks)
+### Example 1: $\frac{dy}{dx}=y$, $y(0)=1$, two steps (6 marks)
 
 Use the improved Euler method with $h=0.1$ to estimate $y(0.2)$.
 
@@ -102,7 +102,7 @@ For $\dfrac{dy}{dx}=2x+y$ with $y(0)=1$ and $h=0.1$, estimate $y(0.1)$ by the im
 3. Improved Euler: $y_1=1+\dfrac{0.1}{2}(1+1.3)=1+0.05(2.3)=1+0.115=1.115$ (A1).
 4. The exact solution is $y=3e^x-2x-2$ (check: $y'=3e^x-2$ and $2x+y=3e^x-2$, yes), so $y(0.1)=3(1.105171)-0.2-2=1.115513$. Euler error $=0.0155$; improved Euler error $=0.0005$: the improved method is about 30 times closer (A1).
 
-### Example 4: cooling model, two steps (5 marks)
+### Example 4: cooling model, two steps (6 marks)
 
 A body cools according to $\dfrac{dT}{dt}=-0.2(T-20)$, where $T$ is the temperature in degrees Celsius and $t$ is in minutes. Given $T(0)=80$, use the improved Euler method with $h=1$ to estimate $T(2)$.
 
