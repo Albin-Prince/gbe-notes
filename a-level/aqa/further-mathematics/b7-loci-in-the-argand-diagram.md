@@ -86,7 +86,7 @@ Typical regions: $\lvert z-z_0\rvert\le r$ is the closed disc (circle and interi
 
 ## Worked examples
 
-### Example 1 (5 marks)
+### Example 1 (6 marks)
 The locus of $z$ is given by $\lvert z-3\rvert=2$. Sketch the locus. Find the greatest and least values of $\lvert z\rvert$, and the greatest and least values of $\arg z$ in radians to 3 significant figures.
 
 **Solution**
@@ -105,7 +105,7 @@ Find the Cartesian equation of the locus $\lvert z-2\rvert=\lvert z-4i\rvert$ an
 $$x-2y+3=0.$$ (A1)
 5. Check at $(1,2)$: $\lvert 1+2i-2\rvert=\lvert-1+2i\rvert=\sqrt5$ and $\lvert 1+2i-4i\rvert=\lvert1-2i\rvert=\sqrt5$. Equal, so the line is correct.
 
-### Example 3 (5 marks)
+### Example 3 (7 marks)
 The locus of $z$ is $\arg(z-2)=\frac{\pi}{3}$.
 (a) Describe the locus. (b) Find the exact point where the locus meets the circle $\lvert z\rvert=4$, giving coordinates to 3 significant figures.
 

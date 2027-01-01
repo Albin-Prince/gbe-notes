@@ -101,7 +101,7 @@ Exact values you will need: $\cos\frac{\pi}{6}=\frac{\sqrt3}{2}$, $\sin\frac{\pi
 
 ## Worked examples
 
-### Example 1 (4 marks)
+### Example 1 (6 marks)
 $z_1=2\left(\cos\frac{\pi}{3}+i\sin\frac{\pi}{3}\right)$ and $z_2=4\left(\cos\frac{\pi}{6}+i\sin\frac{\pi}{6}\right)$. Find $z_1z_2$ and $z_1/z_2$ in the form $r(\cos\theta+i\sin\theta)$ with $-\pi<\theta\le\pi$, and give $z_1/z_2$ in the form $a+bi$.
 
 **Solution**

@@ -103,7 +103,7 @@ Inequalities describe sets of points. Always draw the boundary first, then decid
 
 ## Worked examples
 
-### Example 1: plot, modulus and argument (4 marks)
+### Example 1: plot, modulus and argument (2 marks)
 
 The complex number $z=3+2i$ is given. Plot $z$ and its conjugate $\bar z$ on an Argand diagram, and find $|z|$ and $\arg z$ in radians to 3 significant figures.
 
@@ -111,7 +111,7 @@ The complex number $z=3+2i$ is given. Plot $z$ and its conjugate $\bar z$ on an 
 2. $|z|=\sqrt{3^2+2^2}=\sqrt{13}\approx3.61$ (M1 for the square root, A1 for 3.61).
 3. The point is in the first quadrant, so $\arg z=\arctan\left(\dfrac{2}{3}\right)=0.588$ rad (M1, A1).
 
-### Example 2: argument in the third quadrant (3 marks)
+### Example 2: argument in the third quadrant (4 marks)
 
 Find $|z|$ and the principal argument of $z=-2-2\sqrt{3}i$ in exact radians.
 
@@ -119,7 +119,7 @@ Find $|z|$ and the principal argument of $z=-2-2\sqrt{3}i$ in exact radians.
 2. The point is $( -2,\ -2\sqrt{3})$ in the third quadrant. The acute angle is $\alpha=\arctan\left(\dfrac{2\sqrt{3}}{2}\right)=\arctan\sqrt{3}=\dfrac{\pi}{3}$ (M1).
 3. Third quadrant: $\arg z=-\pi+\dfrac{\pi}{3}=-\dfrac{2\pi}{3}$ (A1).
 
-### Example 3: distance between two complex numbers (3 marks)
+### Example 3: distance between two complex numbers (4 marks)
 
 The points $A$ and $B$ represent $z_1=1+2i$ and $z_2=4+6i$. Find the exact distance $AB$ and the midpoint of $AB$.
 
@@ -127,7 +127,7 @@ The points $A$ and $B$ represent $z_1=1+2i$ and $z_2=4+6i$. Find the exact dista
 2. $AB=|z_1-z_2|=\sqrt{(-3)^2+(-4)^2}=\sqrt{25}=5$ (M1, A1).
 3. Midpoint is $\dfrac{z_1+z_2}{2}=\dfrac{5+8i}{2}=2.5+4i$ (B1).
 
-### Example 4: multiplication by $i$ and a region (4 marks)
+### Example 4: multiplication by $i$ and a region (3 marks)
 
 The point $z=2+i$ is rotated $\dfrac{\pi}{2}$ anticlockwise about the origin. Find the new complex number and its modulus, and sketch the region $|z|\le3,\ \operatorname{Im}z\ge0$.
 

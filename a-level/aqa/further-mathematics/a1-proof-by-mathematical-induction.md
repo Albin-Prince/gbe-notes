@@ -67,7 +67,7 @@ Induction proves a statement true for all $n\ge n_0$. It cannot prove a statemen
 
 ## Worked examples
 
-### Example 1 — sum of squares (5 marks)
+### Example 1 — sum of squares (6 marks)
 
 Prove by induction that $\sum_{r=1}^{n} r^2=\frac{n(n+1)(2n+1)}{6}$ for all integers $n\ge 1$.
 
@@ -98,7 +98,7 @@ Here $7M+1$ is an integer, so $7^{k+1}-1$ is a multiple of $6$. (A1)
 
 **Conclusion:** by mathematical induction, $7^n-1$ is divisible by $6$ for all $n\ge 1$.
 
-### Example 3 — a matrix power (4 marks)
+### Example 3 — a matrix power (2 marks)
 
 The $2\times2$ matrix $M$ has top row $(1\ \ 1)$ and bottom row $(0\ \ 1)$. Prove by induction that for $n\ge 1$, $M^n$ has top row $(1\ \ n)$ and bottom row $(0\ \ 1)$.
 
