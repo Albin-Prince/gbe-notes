@@ -95,7 +95,7 @@ A 90 % confidence interval for the mean delivery time $\mu$, in minutes, is $(31
 3. Reject $H_0$ at the 10 % level (A1).
 4. The whole interval lies above 30, so the data suggest the mean delivery time is greater than 30 minutes. Indeed, the 90 % interval being above 30 is equivalent to rejecting $H_0$: $\mu=30$ against $H_1$: $\mu>30$ at the 5 % one-tailed level (E1).
 
-### Example 3: two claims about one interval (3 marks)
+### Example 3: two claims about one interval (4 marks)
 
 A 95 % confidence interval for the mean fill $\mu$ of bags, in grams, is $(490.1,\ 511.9)$. The target is 500 g. A customer claims the mean is 512 g. Test each claim at the 5 % level, two-tailed.
 
