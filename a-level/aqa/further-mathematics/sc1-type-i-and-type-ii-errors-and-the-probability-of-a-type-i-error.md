@@ -66,7 +66,7 @@ For example, for the rule "reject if $X\ge6$" with $H_0$: $\lambda=2$ and $H_1$:
 
 ## Worked examples
 
-### Example 1: Type I error for a Poisson test (5 marks)
+### Example 1: Type I error for a Poisson test (6 marks)
 
 A single observation $X\sim\mathrm{Po}(\lambda)$ is used to test $H_0$: $\lambda=2$ against $H_1$: $\lambda>2$. (a) The critical region is $X\ge6$. Find the probability of a Type I error and comment on the nominal 5 % level. (b) A student uses $X\ge5$ instead. Find the probability of a Type I error and comment.
 
@@ -76,7 +76,7 @@ A single observation $X\sim\mathrm{Po}(\lambda)$ is used to test $H_0$: $\lambda
 4. (b) $P(X\ge5\mid\mathrm{Po}(2))=1-P(X\le4)=0.0527$ (M1).
 5. $0.0527>0.05$, so the rule $X\ge5$ does not give a 5 % level test; its actual significance level is 5.27 % (A1).
 
-### Example 2: finding the critical region for a binomial test (5 marks)
+### Example 2: finding the critical region for a binomial test (6 marks)
 
 $X\sim\mathrm{B}(20,p)$. A test of $H_0$: $p=0.5$ against $H_1$: $p>0.5$ uses the upper tail at the 5 % nominal level. Find the critical region and the actual probability of a Type I error.
 

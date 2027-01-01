@@ -72,7 +72,7 @@ Using the same test as Example 1, find the power when the true value is $\lambda
 3. Power $=1-0.6160=0.3840$, about 38.4 % (A1).
 4. The power has risen from 21.5 % to 38.4 % because $\lambda=5$ is further from the null value $\lambda=2$, so a count of 6 or more is more likely (E1).
 
-### Example 3: power of a binomial test (5 marks)
+### Example 3: power of a binomial test (6 marks)
 
 $X\sim\mathrm{B}(20,p)$. A test of $H_0$: $p=0.5$ against $H_1$: $p>0.5$ rejects $H_0$ when $X\ge15$. Find the power when $p=0.7$ and when $p=0.8$.
 
