@@ -93,7 +93,7 @@ When a question asks for limitations, link each assumption to the practical situ
 
 ## Worked examples
 
-### Example 1: furniture workshop (3 marks)
+### Example 1: furniture workshop (4 marks)
 
 A carpenter makes $x$ chairs and $y$ tables each week. Each chair takes 2 hours to cut and 1 hour to assemble; each table takes 1 hour to cut and 2 hours to assemble. At most 60 hours of cutting and 48 hours of assembling are available each week. A council contract requires at least 10 items in total. Each chair gives a profit of £30 and each table £40. Formulate this as a linear programming problem. Do not solve it.
 

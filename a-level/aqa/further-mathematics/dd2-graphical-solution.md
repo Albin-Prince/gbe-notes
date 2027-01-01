@@ -73,7 +73,7 @@ An **unbounded region** occurs when the constraints do not close the region in e
 
 ## Worked examples
 
-### Example 1: classical first example (4 marks)
+### Example 1: classical first example (5 marks)
 
 Maximise $P = 3x + 2y$ subject to $x + y \le 4$, $x \le 2$, $x \ge 0$, $y \ge 0$.
 
