@@ -156,6 +156,12 @@ State one thing a calculator used in an OCR H240 exam is not allowed to do.
 7. Is A-level Mathematics H240 linear or modular? Is it tiered?
 8. State the date and time of the June 2027 Paper 3 (H240/03) exam.
 
+```youtube
+id: 2zLFzATSR30
+title: A-Level Maths WHOLE COURSE RECAP
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. H240/01 Pure Mathematics (2 hours); H240/02 Pure Mathematics and Statistics, two sections of about 50 marks (2 hours); H240/03 Pure Mathematics and Mechanics, two sections of about 50 marks (2 hours) (3 marks).
