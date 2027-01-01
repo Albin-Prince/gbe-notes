@@ -153,7 +153,7 @@ $$x\equiv 2\times3=6\pmod 7$$ (M1 A1). Check: $4\times6=24=3\times7+3\equiv3$. S
 
 1. **Forgetting to check closure.** Writing "$a*b=a+b$ is a binary operation" without saying the answer stays in $S$. Subtract on $\mathbb{N}$ shows why closure can fail.
 2. **Using the wrong modulus.** Reducing modulo $6$ when the question says modulo $7$. Underline the modulus in the question.
-3. **Using Fermat's little theorem when $p\nmid a$ fails or $p$ is not prime.** $4^6\equiv1\pmod 7$ is false because $7\nmid4$ is true but $4^6$ must be checked; and $a^{5}\equiv1\pmod 6$ is not a theorem at all because $6$ is not prime.
+3. **Using Fermat's little theorem when $p\nmid a$ fails or $p$ is not prime.** The theorem needs $p$ prime and $p\nmid a$: $2^{2-1}=2\not\equiv1\pmod 2$ because $2\mid2$, and $2^4=16\equiv4\pmod 6$ because $6$ is not prime.
 4. **Assuming $AB=BA$.** Matrix multiplication is not commutative; always multiply in the stated order.
 5. **Giving a non-unique or out-of-set answer.** Saying "$a*b=\pm\sqrt{ab}$" is not a binary operation because the answer is not unique.
 6. **Treating a single example as a proof.** One pair with $a*b=b*a$ or $(a*b)*c=a*(b*c)$ never proves a "for all" statement. Use general letters or a counterexample.
@@ -189,6 +189,6 @@ channel: ExamSolutions
 3. $2^4=16\equiv1\pmod 5$, so $2^{100}=(2^4)^{25}\equiv1^{25}=1\pmod 5$. Answer $1$.
 4. $3\times4=12\equiv2\pmod 5$, so $3*4=2$. $2\times3=6\equiv1\pmod 5$, so $2*3=1$.
 5. $AB=\begin{pmatrix} 2(0)+1(1) & 2(1)+1(0) \\ 1(0)+1(1) & 1(1)+1(0)\end{pmatrix}=\begin{pmatrix} 1 & 2 \\ 1 & 1\end{pmatrix}$. $BA=\begin{pmatrix} 0(2)+1(1) & 0(1)+1(1) \\ 1(2)+0(1) & 1(1)+0(1)\end{pmatrix}=\begin{pmatrix} 1 & 1 \\ 2 & 1\end{pmatrix}$. Different, so not commutative.
-6. $\det A=1\times4-2\times2=4-4=0$. A matrix with zero determinant has no inverse, because $A\begin{pmatrix} 1 \\ -2\end{pmatrix}=\mathbf{0}$ with $\begin{pmatrix} 1 \\ -2\end{pmatrix}\ne\mathbf{0}$, so $A$ cannot be reversed.
+6. $\det A=1\times4-2\times2=4-4=0$. A matrix with zero determinant has no inverse, because $A\begin{pmatrix} 2 \\ -1\end{pmatrix}=\mathbf{0}$ with $\begin{pmatrix} 2 \\ -1\end{pmatrix}\ne\mathbf{0}$, so $A$ cannot be reversed.
 7. $3\times4=12\equiv1\pmod{11}$, so the inverse of $3$ is $4$ and $x\equiv4\pmod{11}$. Check: $3\times4=12=11+1$. Answer $x=4$.
 8. Yes. For any integers $a,b$, $a+b+1$ is a unique integer, so the rule is closed and gives exactly one answer for every ordered pair.
