@@ -71,7 +71,7 @@ Two conditions are needed for a second-order equation: normally $y(0)$ and $y'(0
 
 ## Worked examples
 
-### Example 1: distinct real roots with initial conditions (7 marks)
+### Example 1: distinct real roots with initial conditions (6 marks)
 
 Solve $\frac{d^2y}{dx^2}-3\frac{dy}{dx}+2y=0$ with $y(0)=1$ and $y'(0)=0$.
 
@@ -92,7 +92,7 @@ Solve $y''+4y'+4y=0$ with $y(0)=1$ and $y'(0)=0$.
 4. Differentiate: $y'=Be^{-2x}-2(A+Bx)e^{-2x}$. At $x=0$: $B-2A=0$, so $B=2$ (M1).
 5. Particular solution: $y=(1+2x)e^{-2x}$ (A1). Check: $y(0)=1$, $y'(0)=2-2=0$.
 
-### Example 3: complex roots with initial conditions (6 marks)
+### Example 3: complex roots with initial conditions (7 marks)
 
 Solve $y''-2y'+5y=0$ with $y(0)=1$ and $y'(0)=4$.
 
