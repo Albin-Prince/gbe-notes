@@ -134,6 +134,12 @@ The $n$th term of an AP is $u_n = 3n + 2$. Find the sum of the first 10 terms.
 6. The sum of the first $n$ terms of an AP is $S_n = \frac{n}{2}(5n + 1)$. Find $a$ and $d$.
 7. The $n$th term of two APs are $2n + 5$ and $4n - 1$. Show that their 3rd terms are equal.
 
+```youtube
+id: 7zDVw3DHXOA
+title: A-Level Maths: D4-06 Arithmetic Sequences: Introducing Arithmetic Series
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. $a = 6$, $d = 4$, $u_{15} = 6 + 14(4) = 62$. (2 marks)

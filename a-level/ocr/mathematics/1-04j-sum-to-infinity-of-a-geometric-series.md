@@ -123,6 +123,12 @@ A geometric series has third term $2$ and sum to infinity $16$. Find $a$ and $r$
 6. A GP has $r = -\tfrac15$ and $S_\infty = \tfrac{25}{6}$. Find $a$.
 7. Explain why $1 + \tfrac32 + \tfrac94 + \cdots$ has no sum to infinity.
 
+```youtube
+id: MTOKAA8rRA0
+title: Geometric Series - Sum to Infinity : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. (a) converges, $|r| = \tfrac12 < 1$; (b) diverges, $\tfrac54 > 1$; (c) converges, $0.99 < 1$. (2 marks)

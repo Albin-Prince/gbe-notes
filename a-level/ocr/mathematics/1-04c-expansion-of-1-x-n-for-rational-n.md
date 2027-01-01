@@ -133,6 +133,12 @@ Example: $(1+x)^{10}$ with $x=0.01$: the terms $45x^2=0.0045$ and $120x^3=0.0001
 7. Explain why the expansion of $(1+x)^{-1}$ is infinite.
 8. Expand $(1-x)^{-2}$ to three terms.
 
+```youtube
+id: S70GNLBJpj0
+title: Binomial Expansion : Rational Powers : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $1-x+x^2-\cdots$ (1 mark).

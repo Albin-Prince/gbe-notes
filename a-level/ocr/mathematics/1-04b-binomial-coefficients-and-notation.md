@@ -140,6 +140,12 @@ In the expansion of $(2+kx)^4$, the coefficients of $x^2$ and $x^3$ are equal. G
 7. State $\sum_{r=0}^{4}\binom4r$ and explain how you know.
 8. Find the coefficient of $x^2$ in $(5-x)^4$.
 
+```youtube
+id: MqOhV9110y0
+title: Binomial Expansion | nCr, What is it? | ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\dfrac{7\times6}{2}=21$ (1 mark).

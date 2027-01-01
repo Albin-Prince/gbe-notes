@@ -139,6 +139,12 @@ The $n$th term of a sequence is $u_n = 5n - 3$. Which term equals $47$?
 6. Find the $n$th term of $11, 7, 3, -1, \dots$
 7. The $n$th term is $u_n = 2n^2 + 3n$. Which term equals $65$?
 
+```youtube
+id: Tv9ObyQOGAc
+title: Sequences and Finding the Nth Term
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. Common difference $5$, so $u_n = 5n + c$; $4 - 5 = -1$, so $u_n = 5n - 1$. (2 marks)

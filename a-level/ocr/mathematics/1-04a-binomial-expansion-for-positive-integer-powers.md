@@ -138,6 +138,12 @@ Example: $(1+x)^4=1+4x+6x^2+4x^3+x^4$. With $x=0.01$, $1.01^4\approx1+0.04+0.000
 7. Use the first three terms of $(1+x)^6$ to approximate $1.01^6$.
 8. For $(2-5x)^3$, write down the constant term and the coefficient of $x$.
 
+```youtube
+id: 4oG-XSak22k
+title: Binomial Expansion for a positive integer power : tutorial 2 : ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. 1, 4, 6, 4, 1 (1 mark).

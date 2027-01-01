@@ -130,6 +130,12 @@ Evaluate $\sum_{r=5}^{20} 3$.
 6. Evaluate $\sum_{r=1}^{6}(r^2 + r)$.
 7. Given $\sum_{r=1}^{n} r = 210$, find $n$.
 
+```youtube
+id: wkdMcYfknw8
+title: A-Level Maths: D3-01 Sigma Notation: Introducing Sigma Notation
+channel: TLMaths
+```
+
 ## Self-check answers
 
 1. Terms $2, 5, 8, 11, 14$; sum $= 40$. (2 marks)

@@ -131,6 +131,12 @@ Find the 6th term of the GP $2, -6, 18, \dots$
 6. The 3rd term of a GP is 20 and the 5th is 80. Find the possible values of $r$.
 7. A GP has $a = 5$, $r = \tfrac23$. Show that $S_3 = \tfrac{95}{9}$.
 
+```youtube
+id: iNEE2ghW19A
+title: Geometric Sequences
+channel: Maths Genie
+```
+
 ## Self-check answers
 
 1. $r = 3$; $u_6 = 4(3^5) = 972$; $S_5 = \frac{4(3^5-1)}{3-1} = 2(242) = 484$. (3 marks)

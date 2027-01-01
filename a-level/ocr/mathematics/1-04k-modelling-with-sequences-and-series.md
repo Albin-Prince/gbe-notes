@@ -130,6 +130,12 @@ A saver puts £500 into an account at the end of each year. The account pays no 
 5. A savings plan pays in £200 at the end of each year at 0% interest. How many years until the total reaches £2,000?
 6. The population of a town grows by 2.5% each year from 40,000. Write the population after $n$ years.
 
+```youtube
+id: TwlfJNPvbIA
+title: Geometric Series modelling - How to handle Investment style problems : ExamSolutions Maths Revision
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. AP with $a = 25$, $d = 3$: $u_{12} = 25 + 11(3) = £58$; $S_{12} = 6(50 + 33) = £498$. (3 marks)

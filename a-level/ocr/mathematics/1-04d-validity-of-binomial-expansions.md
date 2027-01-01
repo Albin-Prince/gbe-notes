@@ -136,6 +136,12 @@ Explain why the expansion of $(1+2x)^{-1}$ cannot be used to find $(1+6)^{-1}$ w
 7. Use the first two terms of $(1-2x)^{-1}$ to approximate $(1-0.02)^{-1}$, and comment on accuracy.
 8. Explain why $(1+3x)^{-1}$ cannot be expanded at $x=1$ to give $4^{-1}$.
 
+```youtube
+id: _5CGSTLAjeQ
+title: Binomial Expansion | Validity for Rational Powers | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. $\lvert x\rvert<1$ (1 mark).

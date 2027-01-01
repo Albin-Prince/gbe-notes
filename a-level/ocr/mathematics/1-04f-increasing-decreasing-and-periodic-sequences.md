@@ -122,6 +122,12 @@ The sequence is defined by $u_1 = 2$, $u_{n+1} = \dfrac{1}{1 - u_n}$. Find the p
 6. Give an example of a periodic sequence with period 4.
 7. A sequence has $u_n = (-1)^n n$. Is it periodic? Explain.
 
+```youtube
+id: rMo4xnjJ-Eo
+title: Increasing and decreasing sequences - Proof | ExamSolutions
+channel: ExamSolutions
+```
+
 ## Self-check answers
 
 1. Difference is $-3 < 0$, so the sequence is decreasing (strictly). (1 mark)
